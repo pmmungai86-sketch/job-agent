@@ -43,7 +43,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -62,7 +62,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -81,13 +81,51 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "performance marketing"
     ],
     "found_at": "2026-12-14T13:41:38Z"
+  },
+  {
+    "id": "li-4491119876",
+    "title": "Digital Marketing Manager",
+    "company": "SolarWinds",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-solarwinds-4491119876",
+    "posted_at": "2026-12-14T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-14T14:52:31Z"
+  },
+  {
+    "id": "li-4501215100",
+    "title": "Digital Marketing Specialist",
+    "company": "Westlyn",
+    "location": "West Columbia, SC",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-westlyn-4501215100",
+    "posted_at": "2026-12-14T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-14T14:52:31Z"
   },
   {
     "id": "li-4501788467",
