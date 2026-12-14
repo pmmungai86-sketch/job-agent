@@ -334,6 +334,11 @@ def main():
             html, err = fetch_linkedin_search(
                 keyword, location, hours, easy_only=False, start=page * 25
             )
+            if err and "429" in err and page == 0:
+                time.sleep(120)
+                html, err = fetch_linkedin_search(
+                    keyword, location, hours, easy_only=False, start=0
+                )
             if err:
                 errors.append(f"[{keyword} p{page}] {err}")
                 break
