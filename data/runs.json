@@ -346,5 +346,39 @@
       "[paid social p0] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
+  },
+  {
+    "run_at": "2026-12-14T18:26:43Z",
+    "keywords": [
+      "social media advertising",
+      "digital advertising",
+      "paid acquisition",
+      "digital marketing",
+      "marketing manager",
+      "demand generation"
+    ],
+    "keywords_total": 44,
+    "location": "United States",
+    "results_seen": {
+      "social media advertising": 10,
+      "digital advertising": 0,
+      "paid acquisition": 10,
+      "digital marketing": 0,
+      "marketing manager": 0,
+      "demand generation": 10
+    },
+    "new_jobs": 29,
+    "verified_this_run": 1,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 5,
+    "pruned_irrelevant": 0,
+    "total_jobs_tracked": 119,
+    "errors": [
+      "[digital advertising p0] HTTP 429",
+      "[digital marketing p0] HTTP 429",
+      "[marketing manager p0] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
   }
 ]
