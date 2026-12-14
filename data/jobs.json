@@ -24,7 +24,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -43,13 +43,51 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "performance marketing"
     ],
     "found_at": "2026-12-14T11:46:12Z"
+  },
+  {
+    "id": "li-4499975420",
+    "title": "Performance Marketing Manager, Marketplace Partnership",
+    "company": "Ladders",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-marketplace-partnership-at-ladders-4499975420",
+    "posted_at": "2026-12-14T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-14T13:41:38Z"
+  },
+  {
+    "id": "li-4499968722",
+    "title": "Digital Marketing Manager, Paid Media & SEO",
+    "company": "Ladders",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-paid-media-seo-at-ladders-4499968722",
+    "posted_at": "2026-12-14T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-14T13:41:38Z"
   },
   {
     "id": "li-4501788467",

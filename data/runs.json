@@ -230,5 +230,31 @@
       "[digital marketing p0] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
+  },
+  {
+    "run_at": "2026-12-14T13:49:44Z",
+    "keywords": [
+      "performance marketing",
+      "digital marketing",
+      "digital specialist"
+    ],
+    "location": "United States",
+    "results_seen": {
+      "performance marketing": 10,
+      "digital marketing": 0,
+      "digital specialist": 0
+    },
+    "new_jobs": 7,
+    "verified_this_run": 2,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 5,
+    "pruned_irrelevant": 0,
+    "total_jobs_tracked": 18,
+    "errors": [
+      "[digital marketing p0] HTTP 429",
+      "[digital specialist p0] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
   }
 ]
