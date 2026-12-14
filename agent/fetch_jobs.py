@@ -65,6 +65,8 @@ def fetch_linkedin(keyword, location, hours, easy_only, start=0):
         "f_TPR": f"r{hours * 3600}",
         "start": start,
     }
+    if CONFIG.get("remote_only", False):
+        params["f_WT"] = "2"
     if easy_only:
         params["f_AL"] = "true"
     try:
