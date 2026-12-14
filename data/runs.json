@@ -17,5 +17,24 @@
       "[performance marketing p0] LinkedIn returned HTTP 429",
       "[digital marketing easy-apply p0] LinkedIn returned HTTP 429"
     ]
+  },
+  {
+    "run_at": "2026-12-14T07:07:34Z",
+    "keywords": [
+      "performance marketing",
+      "digital marketing",
+      "digital specialist"
+    ],
+    "location": "United States",
+    "results_seen": {
+      "performance marketing": 15,
+      "digital marketing": 5,
+      "digital specialist": 15
+    },
+    "total_jobs_tracked": 37,
+    "errors": [
+      "[digital marketing easy-apply p0] LinkedIn returned HTTP 429",
+      "[digital marketing p0] LinkedIn returned HTTP 429"
+    ]
   }
 ]
