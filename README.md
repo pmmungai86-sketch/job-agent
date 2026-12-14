@@ -1,6 +1,6 @@
 # Job Agent Dashboard
 
-A credential-free job-watching agent. An hourly GitHub Actions run searches
+A credential-free job-watching agent. An half-half-hourly GitHub Actions run searches
 LinkedIn's **public guest job search** (no login, no password, no API keys) for
 your keywords in your target geography, plus optional keyless remote-job boards.
 It dedupes what it has already seen, tags each job as **Easy Apply** or
@@ -19,7 +19,7 @@ dashboard, click, and apply.
 ### Hourly, automatically (recommended)
 
 1. Push this folder to a GitHub repository.
-2. The workflow `.github/workflows/hourly-jobs.yml` runs at the top of every
+2. The workflow `.github/workflows/half-half-hourly-jobs.yml` runs at the top of every
    hour and commits fresh data. (GitHub disables scheduled workflows on repos
    with no activity for 60 days — any manual interaction re-enables them.)
 3. Optionally enable **Settings → Pages → Deploy from branch (main, /root)** to

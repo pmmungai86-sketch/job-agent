@@ -1,8 +1,8 @@
-name: Hourly job check
+name: Scheduled job check
 
 on:
   schedule:
-    - cron: "0 * * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
 
 permissions:
