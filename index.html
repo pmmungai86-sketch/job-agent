@@ -24,9 +24,18 @@
     max-width: 1100px;
     margin: 0 auto;
   }
-  header { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
   h1 { font-size: 22px; font-weight: 600; }
+  .header-right { display: flex; align-items: center; gap: 12px; }
   .status { color: var(--muted); font-size: 13px; }
+  .status.fresh { color: var(--green); }
+  .status.stale { color: var(--amber); }
+  .refresh {
+    background: var(--panel); border: 1px solid var(--border); color: var(--text);
+    font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 8px; cursor: pointer;
+  }
+  .refresh:hover { border-color: var(--accent); color: var(--accent); }
+  .refresh:disabled { opacity: .6; cursor: wait; }
   .controls { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
   input[type="search"], select {
     background: var(--panel); border: 1px solid var(--border); color: var(--text);
@@ -82,7 +91,10 @@
 <body>
   <header>
     <h1>Job Agent Dashboard</h1>
-    <span class="status" id="status">Loading…</span>
+    <div class="header-right">
+      <span class="status" id="status">Loading…</span>
+      <button id="refreshBtn" class="refresh">↻ Refresh</button>
+    </div>
   </header>
 
   <div class="controls">
@@ -249,15 +261,22 @@ function updateStatus() {
   const last = state.runs[state.runs.length - 1];
   const remoteCount = state.jobs.filter(j => j.remote === true).length;
   const pendingCount = state.jobs.filter(j => j.remote !== true && j.remote !== false).length;
-  document.getElementById("status").textContent = (last
+  const el = document.getElementById("status");
+  el.textContent = (last
     ? `Last checked ${timeAgo(last.run_at)} · ` : "")
     + `${remoteCount} remote jobs · ${state.applied.size} applied · ${pendingCount} pending check`;
+  const age = statusAge();
+  el.className = "status " + (age === null ? "" : (age < 2 ? "fresh" : "stale"));
 }
 
 async function load() {
+  const btn = document.getElementById("refreshBtn");
+  btn.disabled = true;
+  btn.textContent = "Refreshing…";
   try {
+    const bust = `?t=${Date.now()}`;
     const [jobsRes, runsRes] = await Promise.all([
-      fetch("data/jobs.json"), fetch("data/runs.json")
+      fetch("data/jobs.json" + bust), fetch("data/runs.json" + bust)
     ]);
     state.jobs = await jobsRes.json();
     state.jobs.sort((a, b) => {
@@ -271,11 +290,21 @@ async function load() {
   }
   updateStatus();
   renderChips(); renderJobs(); renderRuns();
+  btn.disabled = false;
+  btn.textContent = "↻ Refresh";
+}
+
+function statusAge() {
+  const last = state.runs[state.runs.length - 1];
+  if (!last || !last.run_at) return null;
+  return (Date.now() - new Date(last.run_at).getTime()) / 3600000;
 }
 
 document.getElementById("search").addEventListener("input", e => { state.query = e.target.value; renderJobs(); });
 document.getElementById("applyFilter").addEventListener("change", e => { state.apply = e.target.value; renderJobs(); });
 document.getElementById("timeFilter").addEventListener("change", e => { state.time = e.target.value; renderJobs(); });
+document.getElementById("refreshBtn").addEventListener("click", () => { load(); });
+setInterval(() => { load(); }, 5 * 60 * 1000);
 load();
 </script>
 </body>
