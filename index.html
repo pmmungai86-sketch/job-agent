@@ -32,7 +32,7 @@
     background: var(--panel); border: 1px solid var(--border); color: var(--text);
     border-radius: 8px; padding: 9px 12px; font-size: 14px;
   }
-  input[type="search"] { flex: 1; min-width: 220px; }
+  input[type="search"] { flex: 1; min-width: 200px; }
   .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
   .chip {
     border: 1px solid var(--border); background: var(--panel); color: var(--muted);
@@ -44,6 +44,7 @@
     padding: 16px 18px; margin-bottom: 10px; display: flex; justify-content: space-between;
     gap: 14px; align-items: center; flex-wrap: wrap;
   }
+  .job.applied-card { opacity: .65; border-color: rgba(47,191,113,.4); }
   .job .info { flex: 1; min-width: 240px; }
   .job .title { font-size: 15.5px; font-weight: 600; }
   .job .title a { color: var(--text); text-decoration: none; }
@@ -54,11 +55,19 @@
   }
   .badge.easy { background: rgba(47,191,113,.15); color: var(--green); }
   .badge.external { background: rgba(240,161,50,.15); color: var(--amber); }
+  .badge.applied { background: rgba(79,140,255,.15); color: var(--accent); }
+  .actions { display: flex; gap: 8px; align-items: center; }
   .apply {
     background: var(--accent); color: #fff; text-decoration: none; font-size: 13.5px;
     font-weight: 600; padding: 9px 16px; border-radius: 8px; white-space: nowrap;
   }
   .apply:hover { filter: brightness(1.1); }
+  .mark {
+    background: transparent; border: 1px solid var(--border); color: var(--muted);
+    font-size: 12.5px; padding: 8px 12px; border-radius: 8px; cursor: pointer; white-space: nowrap;
+  }
+  .mark:hover { border-color: var(--green); color: var(--green); }
+  .undo:hover { border-color: var(--amber); color: var(--amber); }
   section h2 { font-size: 15px; font-weight: 600; margin: 26px 0 10px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
   table { width: 100%; border-collapse: collapse; font-size: 13.5px; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
   th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--border); }
@@ -78,9 +87,18 @@
   <div class="controls">
     <input type="search" id="search" placeholder="Search title, company, location…" />
     <select id="applyFilter">
-      <option value="all">All apply types</option>
-      <option value="easy">Easy Apply only</option>
-      <option value="external">External website only</option>
+      <option value="new">New jobs</option>
+      <option value="applied">Applied</option>
+      <option value="all">All jobs</option>
+    </select>
+    <select id="timeFilter">
+      <option value="all">Any time</option>
+      <option value="1">Last 1 hour</option>
+      <option value="3">Last 3 hours</option>
+      <option value="12">Last 12 hours</option>
+      <option value="24">Last 24 hours</option>
+      <option value="48">Last 48 hours</option>
+      <option value="older">Older than 48 hours</option>
     </select>
   </div>
   <div class="filters" id="keywordChips"></div>
@@ -96,7 +114,15 @@
   </section>
 
 <script>
-const state = { jobs: [], runs: [], query: "", apply: "all", keyword: "all" };
+const APPLIED_KEY = "ja-applied";
+const state = {
+  jobs: [], runs: [], query: "", apply: "new", time: "all", keyword: "all",
+  applied: new Set(JSON.parse(localStorage.getItem(APPLIED_KEY) || "[]"))
+};
+
+function saveApplied() {
+  localStorage.setItem(APPLIED_KEY, JSON.stringify([...state.applied]));
+}
 
 function esc(s) {
   return String(s ?? "").replace(/[&<>"']/g, c =>
@@ -111,12 +137,28 @@ function timeAgo(iso) {
   return `${Math.floor(s / 86400)}d ago`;
 }
 
+function jobAgeHours(job) {
+  const t = job.posted_at || job.found_at;
+  if (!t) return null;
+  return (Date.now() - new Date(t).getTime()) / 3600000;
+}
+
+function matchesTime(job) {
+  if (state.time === "all") return true;
+  const age = jobAgeHours(job);
+  if (age === null) return true;
+  if (state.time === "older") return age > 48;
+  return age <= parseFloat(state.time);
+}
+
 function renderJobs() {
   const q = state.query.toLowerCase();
   const list = state.jobs.filter(j => {
-    if (state.apply === "easy" && !j.easy_apply) return false;
-    if (state.apply === "external" && j.easy_apply) return false;
+    const isApplied = state.applied.has(j.id);
+    if (state.apply === "new" && isApplied) return false;
+    if (state.apply === "applied" && !isApplied) return false;
     if (state.keyword !== "all" && !(j.keywords || []).includes(state.keyword)) return false;
+    if (!matchesTime(j)) return false;
     if (q) {
       const hay = `${j.title} ${j.company} ${j.location}`.toLowerCase();
       if (!hay.includes(q)) return false;
@@ -125,9 +167,11 @@ function renderJobs() {
   });
 
   document.getElementById("jobs").innerHTML = list.length === 0
-    ? `<div class="empty">No jobs match. The agent checks every hour — check back soon.</div>`
-    : list.map(j => `
-      <div class="job">
+    ? `<div class="empty">No jobs here yet. The agent checks every hour — check back soon.</div>`
+    : list.map(j => {
+        const isApplied = state.applied.has(j.id);
+        return `
+      <div class="job ${isApplied ? "applied-card" : ""}">
         <div class="info">
           <div class="title"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></div>
           <div class="meta">
@@ -137,9 +181,31 @@ function renderJobs() {
             <span>·</span><span>found ${timeAgo(j.found_at)}</span>
           </div>
         </div>
-        <span class="badge ${j.easy_apply ? "easy" : "external"}">${j.easy_apply ? "Easy Apply" : "External site"}</span>
-        <a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener">Apply →</a>
-      </div>`).join("");
+        <div class="actions">
+          ${isApplied ? `<span class="badge applied">✓ Applied</span>` : ""}
+          <span class="badge ${j.easy_apply ? "easy" : "external"}">${j.easy_apply ? "Easy Apply" : "External site"}</span>
+          ${isApplied
+            ? `<button class="mark undo" data-undo="${esc(j.id)}">Undo</button>`
+            : `<a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener">Apply →</a>
+               <button class="mark" data-applied="${esc(j.id)}">✓ Mark applied</button>`}
+        </div>
+      </div>`;
+      }).join("");
+
+  document.querySelectorAll("[data-applied]").forEach(btn =>
+    btn.addEventListener("click", () => {
+      state.applied.add(btn.dataset.applied);
+      saveApplied();
+      renderJobs();
+      updateStatus();
+    }));
+  document.querySelectorAll("[data-undo]").forEach(btn =>
+    btn.addEventListener("click", () => {
+      state.applied.delete(btn.dataset.undo);
+      saveApplied();
+      renderJobs();
+      updateStatus();
+    }));
 }
 
 function renderRuns() {
@@ -166,6 +232,13 @@ function renderChips() {
     chip.addEventListener("click", () => { state.keyword = chip.dataset.k; renderChips(); renderJobs(); }));
 }
 
+function updateStatus() {
+  const last = state.runs[state.runs.length - 1];
+  document.getElementById("status").textContent = last
+    ? `Last checked ${timeAgo(last.run_at)} · ${state.jobs.length} jobs tracked · ${state.applied.size} applied`
+    : `${state.jobs.length} jobs tracked · ${state.applied.size} applied`;
+}
+
 async function load() {
   try {
     const [jobsRes, runsRes] = await Promise.all([
@@ -173,18 +246,16 @@ async function load() {
     ]);
     state.jobs = await jobsRes.json();
     state.runs = await runsRes.json();
-    const last = state.runs[state.runs.length - 1];
-    document.getElementById("status").textContent = last
-      ? `Last checked ${timeAgo(last.run_at)} · ${state.jobs.length} jobs tracked`
-      : `${state.jobs.length} jobs tracked`;
   } catch (e) {
     document.getElementById("status").textContent = "Could not load data files.";
   }
+  updateStatus();
   renderChips(); renderJobs(); renderRuns();
 }
 
 document.getElementById("search").addEventListener("input", e => { state.query = e.target.value; renderJobs(); });
 document.getElementById("applyFilter").addEventListener("change", e => { state.apply = e.target.value; renderJobs(); });
+document.getElementById("timeFilter").addEventListener("change", e => { state.time = e.target.value; renderJobs(); });
 load();
 </script>
 </body>
