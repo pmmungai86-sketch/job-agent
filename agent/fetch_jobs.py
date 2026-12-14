@@ -250,6 +250,7 @@ def verify_job(job):
         job["verified"] = True
     if easy_apply is not None:
         job["easy_apply"] = easy_apply
+        job["apply_verified"] = True
     if apply_url:
         job["apply_url"] = apply_url
     if date_posted:

@@ -202,13 +202,14 @@ function renderJobs() {
             ${j.posted_at ? `<span>·</span><span>posted ${timeAgo(j.posted_at)}</span>` : ""}
             <span>·</span><span>found ${timeAgo(j.found_at)}</span>
             ${j.remote === true ? `<span>·</span><span style="color:var(--green)">Remote</span>` : ""}
+            ${j.remote === null ? `<span>·</span><span>remote check pending</span>` : ""}
           </div>
         </div>
         <div class="actions">
           ${isApplied ? `<span class="badge applied">✓ Applied</span>` : ""}
-          ${j.remote === null
-            ? `<span class="badge verifying">Verifying…</span>`
-            : `<span class="badge ${j.easy_apply ? "easy" : "external"}">${j.easy_apply ? "Easy Apply" : "External site"}</span>`}
+          ${j.apply_verified
+            ? `<span class="badge ${j.easy_apply ? "easy" : "external"}">${j.easy_apply ? "Easy Apply" : "External site"}</span>`
+            : `<span class="badge verifying">Verifying…</span>`}
           ${isApplied
             ? `<button class="mark undo" data-undo="${esc(j.id)}">Undo</button>`
             : `<a class="apply" href="${esc(j.apply_url || j.url)}" target="_blank" rel="noopener">Apply →</a>
