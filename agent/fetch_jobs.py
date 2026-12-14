@@ -330,25 +330,21 @@ def main():
     for keyword in keywords:
         keyword_seen = 0
         candidates = {}
-        for easy_only in (True, False):
-            for page in range(max_pages):
-                html, err = fetch_linkedin_search(
-                    keyword, location, hours, easy_only, start=page * 25
-                )
-                if err:
-                    errors.append(f"[{keyword} easy={easy_only} p{page}] {err}")
-                    break
-                cards = parse_linkedin_cards(html, keyword, easy_apply=easy_only)
-                for card in cards:
-                    prev = candidates.get(card["id"])
-                    if prev is None:
-                        candidates[card["id"]] = card
-                    elif easy_only:
-                        prev["easy_apply"] = True
-                keyword_seen += len(cards)
-                if len(cards) < 25:
-                    break
-                time.sleep(1.5)
+        for page in range(max_pages):
+            html, err = fetch_linkedin_search(
+                keyword, location, hours, easy_only=False, start=page * 25
+            )
+            if err:
+                errors.append(f"[{keyword} p{page}] {err}")
+                break
+            cards = parse_linkedin_cards(html, keyword, easy_apply=False)
+            for card in cards:
+                if card["id"] not in candidates:
+                    candidates[card["id"]] = card
+            keyword_seen += len(cards)
+            if len(cards) < 25:
+                break
+            time.sleep(2.0)
         counts[keyword] = keyword_seen
 
         for candidate in candidates.values():
@@ -396,25 +392,27 @@ def main():
     ]
     pending.sort(key=lambda job: (job.get("posted_at") or job.get("found_at", "")), reverse=True)
     verified_count = 0
+    rate_limited_runs = 0
     queue = pending[:verify_max]
-    backoffs = 0
     index = 0
     while index < len(queue):
         job, err = verify_job(queue[index])
-        if err == "429" and backoffs < 3:
-            backoffs += 1
-            errors.append(f"[verify] rate limited; waiting 90s (backoff {backoffs}/3)")
-            time.sleep(90)
+        if err == "429" and rate_limited_runs < 2:
+            rate_limited_runs += 1
+            time.sleep(120)
             continue
         if err == "429":
-            errors.append("[verify] rate limit persists; remaining jobs retry next run")
+            errors.append("[verify] LinkedIn rate limit persists; rest of the queue retries next run")
             break
         if err:
             errors.append(f"[verify {queue[index]['id']}] {err}")
         else:
             verified_count += 1
         index += 1
-        time.sleep(1.0)
+        time.sleep(2.0)
+
+    seen = set()
+    errors = [e for e in errors if not (e in seen or seen.add(e))]
 
     jobs = sorted(
         store.values(),

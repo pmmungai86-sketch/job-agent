@@ -56,6 +56,7 @@
   .badge.easy { background: rgba(47,191,113,.15); color: var(--green); }
   .badge.external { background: rgba(240,161,50,.15); color: var(--amber); }
   .badge.applied { background: rgba(79,140,255,.15); color: var(--accent); }
+  .badge.verifying { background: rgba(139,147,167,.15); color: var(--muted); }
   .actions { display: flex; gap: 8px; align-items: center; }
   .apply {
     background: var(--accent); color: #fff; text-decoration: none; font-size: 13.5px;
@@ -156,8 +157,8 @@ function renderJobs() {
   const q = state.query.toLowerCase();
   const list = state.jobs.filter(j => {
     const isApplied = state.applied.has(j.id);
-    if (state.apply === "new" && (isApplied || j.remote !== true)) return false;
-    if (state.apply === "all" && j.remote !== true) return false;
+    if (state.apply === "new" && (isApplied || j.remote === false)) return false;
+    if (state.apply === "all" && j.remote === false) return false;
     if (state.apply === "applied" && !isApplied) return false;
     if (state.apply === "pending" && (j.remote !== null || isApplied)) return false;
     if (state.keyword !== "all" && !(j.keywords || []).includes(state.keyword)) return false;
@@ -193,7 +194,9 @@ function renderJobs() {
         </div>
         <div class="actions">
           ${isApplied ? `<span class="badge applied">✓ Applied</span>` : ""}
-          <span class="badge ${j.easy_apply ? "easy" : "external"}">${j.easy_apply ? "Easy Apply" : "External site"}</span>
+          ${j.remote === null
+            ? `<span class="badge verifying">Verifying…</span>`
+            : `<span class="badge ${j.easy_apply ? "easy" : "external"}">${j.easy_apply ? "Easy Apply" : "External site"}</span>`}
           ${isApplied
             ? `<button class="mark undo" data-undo="${esc(j.id)}">Undo</button>`
             : `<a class="apply" href="${esc(j.apply_url || j.url)}" target="_blank" rel="noopener">Apply →</a>
