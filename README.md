@@ -9,7 +9,9 @@ dashboard, click, and apply.
 
 ## What gets checked
 
-- Keywords and location come from `config.json` (edit freely).
+- Keywords and location come from `config.json` (edit freely). With many keywords,
+  `keywords_per_run` searches a rotating batch each run so every keyword is covered
+  within a few hours without tripping LinkedIn's rate limits.
 - `posted_within_hours` controls how fresh jobs must be (default: last 24h).
 - Easy Apply detection: the agent runs the same search twice — once filtered to
   Easy Apply postings, once unfiltered — and tags the overlap.

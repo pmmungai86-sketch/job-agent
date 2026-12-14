@@ -282,7 +282,7 @@ async function load() {
     state.jobs.sort((a, b) => {
       const ta = a.posted_at || a.found_at || "";
       const tb = b.posted_at || b.found_at || "";
-      return tb.localeCompare(ta);
+      return tb.localeCompare(ta) || (b.found_at || "").localeCompare(a.found_at || "");
     });
     state.runs = await runsRes.json();
   } catch (e) {

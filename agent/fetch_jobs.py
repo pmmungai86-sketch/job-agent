@@ -11,9 +11,10 @@ dashboard.
 """
 
 import json
+import re
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -39,6 +40,8 @@ LINKEDIN_SEARCH_URL = (
 LINKEDIN_JOB_URL = "https://www.linkedin.com/jobs/view/{job_id}/"
 REMOTIVE_URL = "https://remotive.com/api/remote-jobs"
 
+RELATIVE_AGO_RE = re.compile(r"(\d+)\s+(minute|hour|day|week)s?\s+ago", re.I)
+
 
 def title_matches(title, keywords):
     if not title:
@@ -61,6 +64,24 @@ def now_iso():
 
 def text_or(el, default=""):
     return el.get_text(strip=True) if el else default
+
+
+def relative_to_iso(text):
+    """Convert LinkedIn's '5 hours ago' card label into a real timestamp."""
+    match = RELATIVE_AGO_RE.search(text or "")
+    if not match:
+        return ""
+    amount = int(match.group(1))
+    unit = match.group(2).lower()
+    deltas = {
+        "minute": timedelta(minutes=amount),
+        "hour": timedelta(hours=amount),
+        "day": timedelta(days=amount),
+        "week": timedelta(weeks=amount),
+    }
+    return (datetime.now(timezone.utc) - deltas[unit]).strftime(
+        "%Y-%m-%dT%H:%M:%SZ"
+    )
 
 
 def parse_iso(value):
@@ -125,9 +146,12 @@ def parse_linkedin_cards(html, keyword, easy_apply):
         if not job_id or not href:
             continue
         posted_raw = ""
+        relative_text = ""
         time_el = card.select_one("time")
         if time_el:
             posted_raw = time_el.get("datetime", "")
+            relative_text = time_el.get_text(strip=True)
+        posted_at = relative_to_iso(relative_text) or parse_iso(posted_raw)
         jobs.append(
             {
                 "id": f"li-{job_id}",
@@ -135,8 +159,8 @@ def parse_linkedin_cards(html, keyword, easy_apply):
                 "company": text_or(card.select_one(".base-search-card__subtitle")),
                 "location": text_or(card.select_one(".job-search-card__location")),
                 "url": href.split("?")[0],
-                "posted_at": parse_iso(posted_raw),
-                "posted_date_only": len(posted_raw) == 10,
+                "posted_at": posted_at,
+                "posted_date_only": not relative_text and len(posted_raw) == 10,
                 "easy_apply": easy_apply,
                 "remote": None,
                 "verified": False,
@@ -309,6 +333,9 @@ def merge_candidate(store, candidate):
     for keyword in candidate.get("keywords", []):
         if keyword not in current.setdefault("keywords", []):
             current["keywords"].append(keyword)
+    if current.get("posted_date_only") and candidate.get("posted_at") and not candidate.get("posted_date_only"):
+        current["posted_at"] = candidate["posted_at"]
+        current["posted_date_only"] = False
     return "existing"
 
 
@@ -438,7 +465,10 @@ def main():
 
     jobs = sorted(
         store.values(),
-        key=lambda job: (job.get("posted_at") or job.get("found_at", "")),
+        key=lambda job: (
+            job.get("posted_at") or job.get("found_at", ""),
+            job.get("found_at", ""),
+        ),
         reverse=True,
     )
     DATA_DIR.mkdir(parents=True, exist_ok=True)
