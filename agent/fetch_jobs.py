@@ -39,12 +39,20 @@ LINKEDIN_SEARCH_URL = (
 LINKEDIN_JOB_URL = "https://www.linkedin.com/jobs/view/{job_id}/"
 REMOTIVE_URL = "https://remotive.com/api/remote-jobs"
 
-WORKPLACE_TOKENS = {
-    "remote": True,
-    "hybrid": False,
-    "on-site": False,
-    "onsite": False,
-}
+
+def title_matches(title, keywords):
+    if not title:
+        return False
+    title_l = title.lower().replace("-", " ").replace("&", " ")
+    for keyword in keywords:
+        tokens = [
+            word
+            for word in keyword.lower().replace("-", " ").split()
+            if len(word) > 2
+        ]
+        if tokens and all(word in title_l for word in tokens):
+            return True
+    return False
 
 
 def now_iso():
@@ -66,6 +74,24 @@ def parse_iso(value):
         )
     except ValueError:
         return ""
+
+
+def age_hours(job):
+    ref = job.get("posted_at") or job.get("found_at") or ""
+    if not ref:
+        return 0.0
+    try:
+        dt = datetime.fromisoformat(ref.replace("Z", "+00:00"))
+    except ValueError:
+        return 0.0
+    return (datetime.now(timezone.utc) - dt).total_seconds() / 3600.0
+
+
+def is_stale(job, window_hours):
+    if not job.get("posted_at"):
+        return False
+    tolerance = 24 if job.get("posted_date_only") else 0
+    return age_hours(job) > window_hours + tolerance
 
 
 def fetch_linkedin_search(keyword, location, hours, easy_only, start=0):
@@ -112,6 +138,7 @@ def parse_linkedin_cards(html, keyword, easy_apply):
                 "location": text_or(card.select_one(".job-search-card__location")),
                 "url": href.split("?")[0],
                 "posted_at": parse_iso(posted_raw),
+                "posted_date_only": len(posted_raw) == 10,
                 "easy_apply": easy_apply,
                 "remote": None,
                 "verified": False,
@@ -126,10 +153,17 @@ def parse_linkedin_cards(html, keyword, easy_apply):
 
 
 def extract_job_details(soup):
-    """Return (remote, easy_apply, apply_url) — any may be None/'' if unknown."""
+    """Return (remote, easy_apply, apply_url, date_posted).
+
+    Each value may be None/'' if the page does not determine it. Remote comes
+    from the JobPosting JSON-LD (jobLocationType == TELECOMMUTE), which guest
+    pages render for both remote and non-remote jobs. Apply method comes from
+    the apply-button element.
+    """
     remote = None
     easy_apply = None
     apply_url = ""
+    date_posted = ""
 
     for script in soup.find_all("script", type="application/ld+json"):
         try:
@@ -137,41 +171,38 @@ def extract_job_details(soup):
         except (ValueError, TypeError):
             continue
         objs = data if isinstance(data, list) else [data]
-        if any(
-            isinstance(o, dict) and o.get("jobLocationType") == "TELECOMMUTE"
-            for o in objs
-        ):
-            remote = True
+        for obj in objs:
+            if not isinstance(obj, dict):
+                continue
+            is_posting = (
+                obj.get("@type") == "JobPosting"
+                or ("title" in obj and "datePosted" in obj)
+            )
+            if not is_posting:
+                continue
+            if not date_posted and obj.get("datePosted"):
+                date_posted = obj["datePosted"]
+            if obj.get("jobLocationType") == "TELECOMMUTE":
+                remote = True
+            elif remote is None:
+                remote = False
 
-    for node in soup.find_all(string=True):
-        token = node.strip().lower()
-        if token in WORKPLACE_TOKENS:
-            parent = node.find_parent()
-            parent_text = parent.get_text(" ", strip=True) if parent else ""
-            if len(parent_text) <= 80:
-                remote = WORKPLACE_TOKENS[token]
-                break
-
-    for btn in soup.find_all(["button", "a"]):
+    for btn in soup.find_all(class_=lambda c: c and "apply-button" in c):
         label = btn.get_text(" ", strip=True)
-        if not label or len(label) > 60:
-            continue
-        lowered = label.lower()
         href = (btn.get("href") or "").strip()
-        if lowered == "easy apply" and easy_apply is None:
-            easy_apply = True
-        elif "apply" in lowered and easy_apply is None:
-            if href:
-                domain = href.split("/")[2] if href.startswith("http") and len(href.split("/")) > 2 else ""
-                if domain and "linkedin.com" not in domain:
-                    easy_apply = False
-                    apply_url = href
-                elif "linkedin.com" in domain and "/jobs/view/" not in href:
-                    easy_apply = False
-            elif lowered in ("apply", "apply on company website", "continue to apply"):
+        lowered = label.lower()
+        if "easy apply" in lowered:
+            if easy_apply is None:
+                easy_apply = True
+        elif "apply" in lowered:
+            if easy_apply is None:
                 easy_apply = False
+            if href.startswith("http"):
+                domain = href.split("/")[2] if len(href.split("/")) > 2 else ""
+                if domain and "linkedin.com" not in domain and not apply_url:
+                    apply_url = href
 
-    return remote, easy_apply, apply_url
+    return remote, easy_apply, apply_url, date_posted
 
 
 def verify_job(job):
@@ -191,14 +222,19 @@ def verify_job(job):
         return job, f"HTTP {resp.status_code}"
 
     soup = BeautifulSoup(resp.text, "html.parser")
-    remote, easy_apply, apply_url = extract_job_details(soup)
+    remote, easy_apply, apply_url, date_posted = extract_job_details(soup)
     if remote is not None:
         job["remote"] = remote
+        job["verified"] = True
     if easy_apply is not None:
         job["easy_apply"] = easy_apply
     if apply_url:
         job["apply_url"] = apply_url
-    job["verified"] = remote is not None
+    if date_posted:
+        parsed = parse_iso(date_posted)
+        if parsed:
+            job["posted_at"] = parsed
+            job["posted_date_only"] = len(date_posted) == 10
     job["verify_attempts"] = job.get("verify_attempts", 0) + 1
     return job, None
 
@@ -284,6 +320,7 @@ def main():
     keywords = CONFIG.get("keywords", [])
     max_pages = max(1, int(CONFIG.get("max_pages_per_keyword", 8)))
     verify_max = max(0, int(CONFIG.get("verify_max", 60)))
+    strict_title = bool(CONFIG.get("strict_title_match", True))
 
     errors = []
     counts = {}
@@ -315,6 +352,10 @@ def main():
         counts[keyword] = keyword_seen
 
         for candidate in candidates.values():
+            if is_stale(candidate, hours):
+                continue
+            if strict_title and not title_matches(candidate["title"], keywords):
+                continue
             if merge_candidate(store, candidate) == "new":
                 total_new += 1
 
@@ -326,6 +367,25 @@ def main():
                 for job in remote_jobs:
                     if merge_candidate(store, job) == "new":
                         total_new += 1
+
+    stale_ids = [
+        job_id
+        for job_id, job in store.items()
+        if is_stale(job, hours)
+    ]
+    for job_id in stale_ids:
+        del store[job_id]
+
+    if strict_title:
+        irrelevant_ids = [
+            job_id
+            for job_id, job in store.items()
+            if not title_matches(job.get("title", ""), keywords)
+        ]
+        for job_id in irrelevant_ids:
+            del store[job_id]
+    else:
+        irrelevant_ids = []
 
     pending = [
         job
@@ -377,6 +437,8 @@ def main():
         "verified_this_run": verified_count,
         "remote_ok": remote_true,
         "remote_rejected": remote_false,
+        "pruned_stale": len(stale_ids),
+        "pruned_irrelevant": len(irrelevant_ids),
         "total_jobs_tracked": len(jobs),
         "errors": errors,
     }
@@ -387,7 +449,8 @@ def main():
 
     print(
         f"Done. Tracked: {len(jobs)} | new: {total_new} | verified: {verified_count} "
-        f"| remote: {remote_true} | rejected: {remote_false} | errors: {len(errors)}"
+        f"| remote: {remote_true} | rejected: {remote_false} | stale pruned: {len(stale_ids)} "
+        f"| irrelevant pruned: {len(irrelevant_ids)} | errors: {len(errors)}"
     )
     for err in errors:
         print(f"  - {err}", file=sys.stderr)

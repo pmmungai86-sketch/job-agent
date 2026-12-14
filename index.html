@@ -251,6 +251,11 @@ async function load() {
       fetch("data/jobs.json"), fetch("data/runs.json")
     ]);
     state.jobs = await jobsRes.json();
+    state.jobs.sort((a, b) => {
+      const ta = a.posted_at || a.found_at || "";
+      const tb = b.posted_at || b.found_at || "";
+      return tb.localeCompare(ta);
+    });
     state.runs = await runsRes.json();
   } catch (e) {
     document.getElementById("status").textContent = "Could not load data files.";

@@ -42,5 +42,55 @@
       "[digital specialist easy=False p0] HTTP 429",
       "[verify] LinkedIn rate limit reached; remaining jobs retry next run"
     ]
+  },
+  {
+    "run_at": "2026-12-14T08:45:59Z",
+    "keywords": [
+      "performance marketing",
+      "digital marketing",
+      "digital specialist"
+    ],
+    "location": "United States",
+    "results_seen": {
+      "performance marketing": 9,
+      "digital marketing": 9,
+      "digital specialist": 19
+    },
+    "new_jobs": 2,
+    "verified_this_run": 2,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 32,
+    "total_jobs_tracked": 8,
+    "errors": [
+      "[performance marketing easy=False p0] HTTP 429",
+      "[digital marketing easy=False p0] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-14T08:49:58Z",
+    "keywords": [
+      "performance marketing",
+      "digital marketing",
+      "digital specialist"
+    ],
+    "location": "United States",
+    "results_seen": {
+      "performance marketing": 19,
+      "digital marketing": 10,
+      "digital specialist": 10
+    },
+    "new_jobs": 18,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 5,
+    "pruned_irrelevant": 7,
+    "total_jobs_tracked": 14,
+    "errors": [
+      "[digital marketing easy=True p0] HTTP 429",
+      "[digital specialist easy=True p0] HTTP 429",
+      "[verify] LinkedIn rate limit reached; remaining jobs retry next run"
+    ]
   }
 ]
