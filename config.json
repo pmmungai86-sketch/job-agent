@@ -8,5 +8,6 @@
   "remote_only": true,
   "posted_within_hours": 24,
   "include_remote_boards": true,
-  "max_pages_per_keyword": 2
+  "max_pages_per_keyword": 8,
+  "verify_max": 60
 }

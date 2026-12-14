@@ -90,6 +90,7 @@
       <option value="new">New jobs</option>
       <option value="applied">Applied</option>
       <option value="all">All jobs</option>
+      <option value="pending">Pending remote check</option>
     </select>
     <select id="timeFilter">
       <option value="all">Any time</option>
@@ -155,8 +156,10 @@ function renderJobs() {
   const q = state.query.toLowerCase();
   const list = state.jobs.filter(j => {
     const isApplied = state.applied.has(j.id);
-    if (state.apply === "new" && isApplied) return false;
+    if (state.apply === "new" && (isApplied || j.remote !== true)) return false;
+    if (state.apply === "all" && j.remote !== true) return false;
     if (state.apply === "applied" && !isApplied) return false;
+    if (state.apply === "pending" && (j.remote !== null || isApplied)) return false;
     if (state.keyword !== "all" && !(j.keywords || []).includes(state.keyword)) return false;
     if (!matchesTime(j)) return false;
     if (q) {
@@ -179,6 +182,7 @@ function renderJobs() {
             <span>·</span><span>${esc(j.location)}</span>
             ${j.posted_at ? `<span>·</span><span>posted ${timeAgo(j.posted_at)}</span>` : ""}
             <span>·</span><span>found ${timeAgo(j.found_at)}</span>
+            ${j.remote === true ? `<span>·</span><span style="color:var(--green)">Remote</span>` : ""}
           </div>
         </div>
         <div class="actions">
@@ -186,7 +190,7 @@ function renderJobs() {
           <span class="badge ${j.easy_apply ? "easy" : "external"}">${j.easy_apply ? "Easy Apply" : "External site"}</span>
           ${isApplied
             ? `<button class="mark undo" data-undo="${esc(j.id)}">Undo</button>`
-            : `<a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener">Apply →</a>
+            : `<a class="apply" href="${esc(j.apply_url || j.url)}" target="_blank" rel="noopener">Apply →</a>
                <button class="mark" data-applied="${esc(j.id)}">✓ Mark applied</button>`}
         </div>
       </div>`;
@@ -234,9 +238,11 @@ function renderChips() {
 
 function updateStatus() {
   const last = state.runs[state.runs.length - 1];
-  document.getElementById("status").textContent = last
-    ? `Last checked ${timeAgo(last.run_at)} · ${state.jobs.length} jobs tracked · ${state.applied.size} applied`
-    : `${state.jobs.length} jobs tracked · ${state.applied.size} applied`;
+  const remoteCount = state.jobs.filter(j => j.remote === true).length;
+  const pendingCount = state.jobs.filter(j => j.remote !== true && j.remote !== false).length;
+  document.getElementById("status").textContent = (last
+    ? `Last checked ${timeAgo(last.run_at)} · ` : "")
+    + `${remoteCount} remote jobs · ${state.applied.size} applied · ${pendingCount} pending check`;
 }
 
 async function load() {

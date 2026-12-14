@@ -17,5 +17,30 @@
       "[digital marketing easy-apply p0] LinkedIn returned HTTP 429",
       "[digital marketing p0] LinkedIn returned HTTP 429"
     ]
+  },
+  {
+    "run_at": "2026-12-14T07:32:42Z",
+    "keywords": [
+      "performance marketing",
+      "digital marketing",
+      "digital specialist"
+    ],
+    "location": "United States",
+    "results_seen": {
+      "performance marketing": 9,
+      "digital marketing": 9,
+      "digital specialist": 9
+    },
+    "new_jobs": 5,
+    "verified_this_run": 0,
+    "remote_ok": 5,
+    "remote_rejected": 0,
+    "total_jobs_tracked": 38,
+    "errors": [
+      "[performance marketing easy=False p0] HTTP 429",
+      "[digital marketing easy=False p0] HTTP 429",
+      "[digital specialist easy=False p0] HTTP 429",
+      "[verify] LinkedIn rate limit reached; remaining jobs retry next run"
+    ]
   }
 ]

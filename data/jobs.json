@@ -10,7 +10,8 @@
     "source": "linkedin",
     "keywords": [
       "performance marketing",
-      "digital specialist"
+      "digital specialist",
+      "digital marketing"
     ],
     "found_at": "2026-12-14T07:20:44Z"
   },
@@ -152,7 +153,8 @@
     "source": "linkedin",
     "keywords": [
       "performance marketing",
-      "digital specialist"
+      "digital specialist",
+      "digital marketing"
     ],
     "found_at": "2026-12-14T07:20:44Z"
   },
@@ -265,7 +267,9 @@
     "easy_apply": true,
     "source": "linkedin",
     "keywords": [
-      "digital specialist"
+      "digital specialist",
+      "performance marketing",
+      "digital marketing"
     ],
     "found_at": "2026-12-14T07:20:45Z"
   },
@@ -321,7 +325,8 @@
     "easy_apply": true,
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "performance marketing",
+      "digital marketing"
     ],
     "found_at": "2026-12-14T07:20:44Z"
   },
@@ -396,6 +401,96 @@
     "found_at": "2026-12-14T07:20:45Z"
   },
   {
+    "id": "li-4495822402",
+    "title": "Digital Marketing & CRM Manager",
+    "company": "Baird Consulting Group",
+    "location": "Cockeysville, MD",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-crm-manager-at-baird-consulting-group-4495822402",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-14T07:32:40Z"
+  },
+  {
+    "id": "li-4441609661",
+    "title": "Campaign Marketing Manager",
+    "company": "ISMG",
+    "location": "Princeton, NJ",
+    "url": "https://www.linkedin.com/jobs/view/campaign-marketing-manager-at-ismg-4441609661",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-14T07:32:40Z"
+  },
+  {
+    "id": "li-4485394391",
+    "title": "Website Marketing Manager",
+    "company": "SimplePractice",
+    "location": "Los Angeles, CA",
+    "url": "https://www.linkedin.com/jobs/view/website-marketing-manager-at-simplepractice-4485394391",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-14T07:32:40Z"
+  },
+  {
+    "id": "li-4490342759",
+    "title": "Manager, Social Media",
+    "company": "Select Medical",
+    "location": "Mechanicsburg, PA",
+    "url": "https://www.linkedin.com/jobs/view/manager-social-media-at-select-medical-4490342759",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-14T07:32:40Z"
+  },
+  {
+    "id": "li-4467864962",
+    "title": "Director, Growth",
+    "company": "TuneCore",
+    "location": "New York, United States",
+    "url": "https://www.linkedin.com/jobs/view/director-growth-at-tunecore-4467864962",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-14T07:32:40Z"
+  },
+  {
     "id": "remotive-2091171",
     "title": "Customer Service Representative",
     "company": "ShyftOff",
@@ -409,7 +504,9 @@
       "digital marketing",
       "digital specialist"
     ],
-    "found_at": "2026-12-14T07:20:44Z"
+    "found_at": "2026-12-14T07:20:44Z",
+    "remote": true,
+    "verified": true
   },
   {
     "id": "remotive-2091168",
@@ -425,7 +522,9 @@
       "digital marketing",
       "digital specialist"
     ],
-    "found_at": "2026-12-14T07:20:44Z"
+    "found_at": "2026-12-14T07:20:44Z",
+    "remote": true,
+    "verified": true
   },
   {
     "id": "remotive-2091179",
@@ -441,7 +540,9 @@
       "digital marketing",
       "digital specialist"
     ],
-    "found_at": "2026-12-14T07:20:44Z"
+    "found_at": "2026-12-14T07:20:44Z",
+    "remote": true,
+    "verified": true
   },
   {
     "id": "remotive-2091177",
@@ -457,7 +558,9 @@
       "digital marketing",
       "digital specialist"
     ],
-    "found_at": "2026-12-14T07:20:44Z"
+    "found_at": "2026-12-14T07:20:44Z",
+    "remote": true,
+    "verified": true
   },
   {
     "id": "remotive-2069746",
@@ -473,6 +576,8 @@
       "digital marketing",
       "digital specialist"
     ],
-    "found_at": "2026-12-14T07:20:44Z"
+    "found_at": "2026-12-14T07:20:44Z",
+    "remote": true,
+    "verified": true
   }
 ]
