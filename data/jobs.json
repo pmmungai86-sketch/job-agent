@@ -62,7 +62,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -81,7 +81,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -126,6 +126,197 @@
       "digital marketing"
     ],
     "found_at": "2026-12-14T14:52:31Z"
+  },
+  {
+    "id": "li-4499949463",
+    "title": "Senior Growth Manager",
+    "company": "TalentHop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-growth-manager-at-talenthop-4499949463",
+    "posted_at": "2026-12-14T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-14T15:06:03Z"
+  },
+  {
+    "id": "li-4442184450",
+    "title": "Manager, Media Planning & Strategy",
+    "company": "GoTo Foods",
+    "location": "Atlanta, GA",
+    "url": "https://www.linkedin.com/jobs/view/manager-media-planning-strategy-at-goto-foods-4442184450",
+    "posted_at": "2026-12-14T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-14T15:06:04Z"
+  },
+  {
+    "id": "li-4500302083",
+    "title": "Senior Rehab Media Buyer",
+    "company": "TNT Growth",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/senior-rehab-media-buyer-at-tnt-growth-4500302083",
+    "posted_at": "2026-12-14T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media",
+      "media buyer"
+    ],
+    "found_at": "2026-12-14T15:06:04Z"
+  },
+  {
+    "id": "li-4501945048",
+    "title": "Paid Media Specialist",
+    "company": "SalaryGuide",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-specialist-at-salaryguide-4501945048",
+    "posted_at": "2026-12-14T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "found_at": "2026-12-14T15:08:05Z"
+  },
+  {
+    "id": "li-4500927951",
+    "title": "Programmatic Specialist",
+    "company": "H/L Agency",
+    "location": "Oakland, CA",
+    "url": "https://www.linkedin.com/jobs/view/programmatic-specialist-at-h-l-agency-4500927951",
+    "posted_at": "2026-12-14T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "found_at": "2026-12-14T15:08:05Z"
+  },
+  {
+    "id": "li-4500954447",
+    "title": "Media Buyer Partnerships",
+    "company": "Omnicom Precision Marketing",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/media-buyer-partnerships-at-omnicom-precision-marketing-4500954447",
+    "posted_at": "2026-12-14T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "found_at": "2026-12-14T15:08:05Z"
+  },
+  {
+    "id": "li-4499963895",
+    "title": "SEO & PPC Marketing Manager",
+    "company": "Ladders",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/seo-ppc-marketing-manager-at-ladders-4499963895",
+    "posted_at": "2026-12-14T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-14T15:08:06Z"
+  },
+  {
+    "id": "li-4440802248",
+    "title": "Fire Alarm & Security Technician",
+    "company": "Summit Fire & Security",
+    "location": "Little Rock, AR",
+    "url": "https://www.linkedin.com/jobs/view/fire-alarm-security-technician-at-summit-fire-security-4440802248",
+    "posted_at": "2026-12-14T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "sem"
+    ],
+    "found_at": "2026-12-14T15:08:07Z"
+  },
+  {
+    "id": "li-4499966440",
+    "title": "1st Shift Weekend Maintenance Technician",
+    "company": "Seneca Foods Corporation",
+    "location": "Hart, MI",
+    "url": "https://www.linkedin.com/jobs/view/1st-shift-weekend-maintenance-technician-at-seneca-foods-corporation-4499966440",
+    "posted_at": "2026-12-14T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "sem"
+    ],
+    "found_at": "2026-12-14T15:08:07Z"
+  },
+  {
+    "id": "li-4501904498",
+    "title": "Hiring: Experienced Mechanical Assemblers, Engineering Technicians, and Welders (Newport News, VA)",
+    "company": "Serco",
+    "location": "Newport News, VA",
+    "url": "https://www.linkedin.com/jobs/view/hiring-experienced-mechanical-assemblers-engineering-technicians-and-welders-newport-news-va-at-serco-4501904498",
+    "posted_at": "2026-12-14T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "sem"
+    ],
+    "found_at": "2026-12-14T15:08:07Z"
   },
   {
     "id": "li-4501788467",
@@ -380,5 +571,733 @@
       "digital specialist"
     ],
     "found_at": "2026-12-14T08:49:57Z"
+  },
+  {
+    "id": "li-4500907743",
+    "title": "Growth Marketing Manager",
+    "company": "Eight Sleep",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-eight-sleep-4500907743",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-14T15:06:03Z"
+  },
+  {
+    "id": "li-4501784908",
+    "title": "Growth Engineer",
+    "company": "Corgi",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/growth-engineer-at-corgi-4501784908",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-14T15:06:03Z"
+  },
+  {
+    "id": "li-4501793457",
+    "title": "Paid Media Manager (Remote, Cordoba)",
+    "company": "Blacksmith Agency",
+    "location": "Arkansas, United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-remote-cordoba-at-blacksmith-agency-4501793457",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-14T15:06:04Z"
+  },
+  {
+    "id": "li-4501799035",
+    "title": "Paid Media Manager, Multifamily (Remote, Cordoba)",
+    "company": "Blacksmith Agency",
+    "location": "Arkansas, United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-multifamily-remote-cordoba-at-blacksmith-agency-4501799035",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-14T15:06:04Z"
+  },
+  {
+    "id": "li-4485300295",
+    "title": "Manager, Digital Media",
+    "company": "Amsive",
+    "location": "New York City Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/manager-digital-media-at-amsive-4485300295",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-14T15:06:04Z"
+  },
+  {
+    "id": "li-4433006104",
+    "title": "Paid Social Strategist (Remote US) -Future Opening",
+    "company": "Directive",
+    "location": "Tampa, FL",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-strategist-remote-us-future-opening-at-directive-4433006104",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-14T15:06:04Z"
+  },
+  {
+    "id": "li-4411524092",
+    "title": "Investor, Digital Investment",
+    "company": "Horizon Next",
+    "location": "New York City Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/investor-digital-investment-at-horizon-next-4411524092",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "found_at": "2026-12-14T15:08:05Z"
+  },
+  {
+    "id": "li-4476851179",
+    "title": "Sr. Marketing Specialist, Paid Media",
+    "company": "Vitamix",
+    "location": "Olmsted, OH",
+    "url": "https://www.linkedin.com/jobs/view/sr-marketing-specialist-paid-media-at-vitamix-4476851179",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "found_at": "2026-12-14T15:08:05Z"
+  },
+  {
+    "id": "li-4458649340",
+    "title": "Senior Digital Strategist",
+    "company": "Omnicom Media",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-digital-strategist-at-omnicom-media-4458649340",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "found_at": "2026-12-14T15:08:05Z"
+  },
+  {
+    "id": "li-4466872886",
+    "title": "Manager, Paid Search",
+    "company": "Omnicom Media",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/manager-paid-search-at-omnicom-media-4466872886",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "found_at": "2026-12-14T15:08:06Z"
+  },
+  {
+    "id": "li-4501780784",
+    "title": "PPC Manager, Urgent Care (Remote, Orlando)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-urgent-care-remote-orlando-at-blacksmith-agency-4501780784",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "found_at": "2026-12-14T15:08:06Z"
+  },
+  {
+    "id": "li-4501797170",
+    "title": "PPC Manager, Urgent Care (Remote, Nashville)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-urgent-care-remote-nashville-at-blacksmith-agency-4501797170",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "found_at": "2026-12-14T15:08:06Z"
+  },
+  {
+    "id": "li-4501781801",
+    "title": "Search Engine Marketing Manager (Remote, Austin)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-austin-at-blacksmith-agency-4501781801",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-14T15:08:06Z"
+  },
+  {
+    "id": "li-4492741664",
+    "title": "Paid Search Specialist",
+    "company": "Prophet",
+    "location": "New York City Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/paid-search-specialist-at-prophet-4492741664",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-14T15:08:06Z"
+  },
+  {
+    "id": "li-4450264186",
+    "title": "Principal Engineer, Test Engineering",
+    "company": "Semtech",
+    "location": "San Diego, CA",
+    "url": "https://www.linkedin.com/jobs/view/principal-engineer-test-engineering-at-semtech-4450264186",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "sem"
+    ],
+    "found_at": "2026-12-14T15:08:07Z"
+  },
+  {
+    "id": "li-4484566916",
+    "title": "Tax Lead",
+    "company": "Sempra",
+    "location": "San Diego, CA",
+    "url": "https://www.linkedin.com/jobs/view/tax-lead-at-sempra-4484566916",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "sem"
+    ],
+    "found_at": "2026-12-14T15:08:07Z"
+  },
+  {
+    "id": "li-4485602314",
+    "title": "Fire Alarm & Security Technician",
+    "company": "Summit Fire & Security",
+    "location": "College Station, TX",
+    "url": "https://www.linkedin.com/jobs/view/fire-alarm-security-technician-at-summit-fire-security-4485602314",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "sem"
+    ],
+    "found_at": "2026-12-14T15:08:07Z"
+  },
+  {
+    "id": "li-4485370534",
+    "title": "Drillers and Driller Assistants",
+    "company": "S&ME",
+    "location": "Greenville-Spartanburg-Anderson, South Carolina Area",
+    "url": "https://www.linkedin.com/jobs/view/drillers-and-driller-assistants-at-s-me-4485370534",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "sem"
+    ],
+    "found_at": "2026-12-14T15:08:07Z"
+  },
+  {
+    "id": "li-4485371556",
+    "title": "Drillers and Driller Assistants",
+    "company": "S&ME",
+    "location": "Raleigh-Durham-Chapel Hill Area",
+    "url": "https://www.linkedin.com/jobs/view/drillers-and-driller-assistants-at-s-me-4485371556",
+    "posted_at": "2026-12-13T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "sem"
+    ],
+    "found_at": "2026-12-14T15:08:07Z"
+  },
+  {
+    "id": "li-4500581675",
+    "title": "VP, Paid Media",
+    "company": "Buyerlink",
+    "location": "Beverly Hills, CA",
+    "url": "https://www.linkedin.com/jobs/view/vp-paid-media-at-buyerlink-4500581675",
+    "posted_at": "2026-12-12T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-14T15:06:03Z"
+  },
+  {
+    "id": "li-4485608539",
+    "title": "Growth Specialist",
+    "company": "Constellation",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/growth-specialist-at-constellation-4485608539",
+    "posted_at": "2026-12-12T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-14T15:06:03Z"
+  },
+  {
+    "id": "li-4485124416",
+    "title": "Campaign Manager, Paid Social",
+    "company": "Publicis Media",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/campaign-manager-paid-social-at-publicis-media-4485124416",
+    "posted_at": "2026-12-12T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-14T15:06:04Z"
+  },
+  {
+    "id": "li-4500593354",
+    "title": "Associate Director, Paid Social",
+    "company": "Starcom",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/associate-director-paid-social-at-starcom-4500593354",
+    "posted_at": "2026-12-12T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-14T15:06:04Z"
+  },
+  {
+    "id": "li-4492857125",
+    "title": "Campaign Manager, Paid Social",
+    "company": "Zenith",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/campaign-manager-paid-social-at-zenith-4492857125",
+    "posted_at": "2026-12-12T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-14T15:06:04Z"
+  },
+  {
+    "id": "li-4432888560",
+    "title": "Paid Social Strategist (Remote US) -Future Opening",
+    "company": "Directive",
+    "location": "Raleigh, NC",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-strategist-remote-us-future-opening-at-directive-4432888560",
+    "posted_at": "2026-12-12T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-14T15:06:04Z"
+  },
+  {
+    "id": "li-4485102567",
+    "title": "Senior Negotiator, Digital Investment",
+    "company": "Publicis Media",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-negotiator-digital-investment-at-publicis-media-4485102567",
+    "posted_at": "2026-12-12T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "found_at": "2026-12-14T15:08:05Z"
+  },
+  {
+    "id": "li-4493208430",
+    "title": "Media Manager, Global TV, OTT & OLV",
+    "company": "Etsy",
+    "location": "Brooklyn, NY",
+    "url": "https://www.linkedin.com/jobs/view/media-manager-global-tv-ott-olv-at-etsy-4493208430",
+    "posted_at": "2026-12-12T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "found_at": "2026-12-14T15:08:05Z"
+  },
+  {
+    "id": "li-4500902131",
+    "title": "Senior Analyst, Paid Search",
+    "company": "Starcom",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/senior-analyst-paid-search-at-starcom-4500902131",
+    "posted_at": "2026-12-12T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer",
+      "paid search"
+    ],
+    "found_at": "2026-12-14T15:08:05Z"
+  },
+  {
+    "id": "li-4493237118",
+    "title": "Paid Search Analyst (PPC)",
+    "company": "Apex Service Partners",
+    "location": "Dallas-Fort Worth Metroplex",
+    "url": "https://www.linkedin.com/jobs/view/paid-search-analyst-ppc-at-apex-service-partners-4493237118",
+    "posted_at": "2026-12-12T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-14T15:08:06Z"
+  },
+  {
+    "id": "li-4493228317",
+    "title": "Senior Paid Search Analyst (PPC)",
+    "company": "Apex Service Partners",
+    "location": "Dallas-Fort Worth Metroplex",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-search-analyst-ppc-at-apex-service-partners-4493228317",
+    "posted_at": "2026-12-12T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-14T15:08:06Z"
+  },
+  {
+    "id": "li-4500584792",
+    "title": "Manager, Paid Search",
+    "company": "Starcom",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/manager-paid-search-at-starcom-4500584792",
+    "posted_at": "2026-12-12T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "found_at": "2026-12-14T15:08:06Z"
+  },
+  {
+    "id": "li-4466651184",
+    "title": "Director, Paid Search",
+    "company": "Razorfish",
+    "location": "Birmingham, MI",
+    "url": "https://www.linkedin.com/jobs/view/director-paid-search-at-razorfish-4466651184",
+    "posted_at": "2026-12-12T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-14T15:08:06Z"
+  },
+  {
+    "id": "li-4440279527",
+    "title": "Paid Search Strategist",
+    "company": "Razorfish",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/paid-search-strategist-at-razorfish-4440279527",
+    "posted_at": "2026-12-12T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-14T15:08:06Z"
+  },
+  {
+    "id": "li-4493230139",
+    "title": "Director, Paid Search",
+    "company": "DEPT®",
+    "location": "Denver City, UT",
+    "url": "https://www.linkedin.com/jobs/view/director-paid-search-at-dept%C2%AE-4493230139",
+    "posted_at": "2026-12-12T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-14T15:08:06Z"
+  },
+  {
+    "id": "li-4452520012",
+    "title": "SEM Manager",
+    "company": "Suno",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/sem-manager-at-suno-4452520012",
+    "posted_at": "2026-12-12T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-14T15:08:06Z"
+  },
+  {
+    "id": "li-4474866267",
+    "title": "SEM Director",
+    "company": "PMG",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/sem-director-at-pmg-4474866267",
+    "posted_at": "2026-12-12T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-14T15:08:06Z"
+  },
+  {
+    "id": "li-4422152545",
+    "title": "Photo Reticle Technician - All Shifts",
+    "company": "Samsung Semiconductor",
+    "location": "Taylor, TX",
+    "url": "https://www.linkedin.com/jobs/view/photo-reticle-technician-all-shifts-at-samsung-semiconductor-4422152545",
+    "posted_at": "2026-12-12T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "sem"
+    ],
+    "found_at": "2026-12-14T15:08:07Z"
+  },
+  {
+    "id": "li-4501739200",
+    "title": "Hiring: Experienced Mechanical Assemblers, Engineering Technicians, and Welders (Newport News, VA) 1",
+    "company": "Serco",
+    "location": "Portsmouth, VA",
+    "url": "https://www.linkedin.com/jobs/view/hiring-experienced-mechanical-assemblers-engineering-technicians-and-welders-newport-news-va-1-at-serco-4501739200",
+    "posted_at": "2026-12-12T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "sem"
+    ],
+    "found_at": "2026-12-14T15:08:07Z"
   }
 ]

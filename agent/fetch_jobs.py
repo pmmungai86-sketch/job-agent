@@ -312,11 +312,30 @@ def merge_candidate(store, candidate):
     return "existing"
 
 
+def rotate_keywords(keywords, run_count):
+    per_run = max(1, int(CONFIG.get("keywords_per_run", len(keywords))))
+    if per_run >= len(keywords):
+        return list(keywords)
+    start = (run_count * per_run) % len(keywords)
+    return [keywords[(start + i) % len(keywords)] for i in range(per_run)]
+
+
 def main():
     hours = int(CONFIG.get("posted_within_hours", 24))
     location = CONFIG.get("location", "United States")
     keywords = CONFIG.get("keywords", [])
     max_pages = max(1, int(CONFIG.get("max_pages_per_keyword", 8)))
+
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    rotate_file = DATA_DIR / "rotate.json"
+    run_count = 0
+    if rotate_file.exists():
+        try:
+            run_count = int(json.loads(rotate_file.read_text(encoding="utf-8")).get("count", 0))
+        except (ValueError, TypeError):
+            run_count = 0
+    active_keywords = rotate_keywords(keywords, run_count)
+    rotate_file.write_text(json.dumps({"count": run_count + 1}), encoding="utf-8")
     verify_max = max(0, int(CONFIG.get("verify_max", 60)))
     strict_title = bool(CONFIG.get("strict_title_match", True))
 
@@ -325,7 +344,7 @@ def main():
     store = load_jobs()
     total_new = 0
 
-    for keyword in keywords:
+    for keyword in active_keywords:
         keyword_seen = 0
         candidates = {}
         for page in range(max_pages):
@@ -437,7 +456,8 @@ def main():
     remote_false = sum(1 for j in jobs if j.get("remote") is False)
     runs_payload = {
         "run_at": now_iso(),
-        "keywords": keywords,
+        "keywords": active_keywords,
+        "keywords_total": len(keywords),
         "location": location,
         "results_seen": counts,
         "new_jobs": total_new,
