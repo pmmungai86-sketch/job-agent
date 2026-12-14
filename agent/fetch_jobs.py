@@ -88,11 +88,10 @@ def parse_iso(value):
     if not value:
         return ""
     try:
-        return (
-            datetime.fromisoformat(value.replace("Z", "+00:00"))
-            .astimezone(timezone.utc)
-            .strftime("%Y-%m-%dT%H:%M:%SZ")
-        )
+        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     except ValueError:
         return ""
 
@@ -298,6 +297,7 @@ def fetch_remotive(keyword):
                 "url": url,
                 "posted_at": parse_iso(item.get("publication_date", "")),
                 "easy_apply": False,
+                "apply_verified": True,
                 "remote": True,
                 "verified": True,
                 "verify_attempts": 0,
@@ -438,7 +438,8 @@ def main():
         for job in store.values()
         if job["source"] == "linkedin"
         and job.get("verified") is False
-        and job.get("verify_attempts", 0) < 3
+        and job.get("verify_attempts", 0)
+        < (3 if job.get("apply_verified") else 6)
     ]
     pending.sort(key=lambda job: (job.get("posted_at") or job.get("found_at", "")), reverse=True)
     verified_count = 0
@@ -456,7 +457,7 @@ def main():
             break
         if err:
             errors.append(f"[verify {queue[index]['id']}] {err}")
-        else:
+        elif queue[index].get("remote") is not None or queue[index].get("apply_verified"):
             verified_count += 1
         index += 1
         time.sleep(2.0)

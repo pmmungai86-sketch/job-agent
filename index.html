@@ -207,7 +207,7 @@ function renderJobs() {
         </div>
         <div class="actions">
           ${isApplied ? `<span class="badge applied">✓ Applied</span>` : ""}
-          ${j.apply_verified
+          ${(j.apply_verified || j.remote === true)
             ? `<span class="badge ${j.easy_apply ? "easy" : "external"}">${j.easy_apply ? "Easy Apply" : "External site"}</span>`
             : `<span class="badge verifying">Verifying…</span>`}
           ${isApplied
