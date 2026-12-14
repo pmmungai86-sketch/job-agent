@@ -42,18 +42,37 @@ REMOTIVE_URL = "https://remotive.com/api/remote-jobs"
 
 RELATIVE_AGO_RE = re.compile(r"(\d+)\s+(minute|hour|day|week)s?\s+ago", re.I)
 
+ROLE_TITLES = []
+_role_titles_file = Path(__file__).resolve().parent / "role_titles.json"
+if _role_titles_file.exists():
+    try:
+        _loaded = json.loads(_role_titles_file.read_text(encoding="utf-8"))
+        if isinstance(_loaded, list):
+            ROLE_TITLES = [t for t in _loaded if isinstance(t, str) and t.strip()]
+    except ValueError:
+        ROLE_TITLES = []
+
+GENERIC_WORDS = {"senior", "sr", "jr", "ii", "iii", "head", "of", "and", "the", "team"}
+
+
+def _tokens(text):
+    return {
+        word
+        for word in re.findall(r"[a-z0-9]+", text.lower())
+        if word not in GENERIC_WORDS and len(word) > 1
+    }
+
 
 def title_matches(title, keywords):
-    if not title:
+    """True when every significant token of any reference title/keyword
+    appears in the job title. References are the configured keywords plus
+    the full role-title list in agent/role_titles.json."""
+    title_tokens = _tokens(title or "")
+    if not title_tokens:
         return False
-    title_l = title.lower().replace("-", " ").replace("&", " ")
-    for keyword in keywords:
-        tokens = [
-            word
-            for word in keyword.lower().replace("-", " ").split()
-            if len(word) > 2
-        ]
-        if tokens and all(word in title_l for word in tokens):
+    for ref in list(keywords) + ROLE_TITLES:
+        ref_tokens = _tokens(ref)
+        if ref_tokens and ref_tokens <= title_tokens:
             return True
     return False
 
@@ -97,13 +116,10 @@ def parse_iso(value):
 
 
 def age_hours(job):
-    ref = job.get("posted_at") or job.get("found_at") or ""
+    ref = parse_iso(job.get("posted_at") or job.get("found_at") or "")
     if not ref:
         return 0.0
-    try:
-        dt = datetime.fromisoformat(ref.replace("Z", "+00:00"))
-    except ValueError:
-        return 0.0
+    dt = datetime.fromisoformat(ref.replace("Z", "+00:00"))
     return (datetime.now(timezone.utc) - dt).total_seconds() / 3600.0
 
 
@@ -174,15 +190,16 @@ def parse_linkedin_cards(html, keyword, easy_apply):
 
 
 def extract_job_details(soup):
-    """Return (remote, easy_apply, apply_url, date_posted).
+    """Return (remote, apply_url, date_posted).
 
     Each value may be None/'' if the page does not determine it. Remote comes
-    from the JobPosting JSON-LD (jobLocationType == TELECOMMUTE), which guest
-    pages render for both remote and non-remote jobs. Apply method comes from
-    the apply-button element.
+    from the JobPosting JSON-LD (jobLocationType == TELECOMMUTE). The apply
+    button is NOT used to decide Easy Apply: guest pages render a plain
+    'Apply' button for both Easy Apply and external jobs, so apply type is
+    determined by the f_AL=true search filter instead. The button only
+    yields the external apply URL when one is present.
     """
     remote = None
-    easy_apply = None
     apply_url = ""
     date_posted = ""
 
@@ -209,21 +226,13 @@ def extract_job_details(soup):
                 remote = False
 
     for btn in soup.find_all(class_=lambda c: c and "apply-button" in c):
-        label = btn.get_text(" ", strip=True)
         href = (btn.get("href") or "").strip()
-        lowered = label.lower()
-        if "easy apply" in lowered:
-            if easy_apply is None:
-                easy_apply = True
-        elif "apply" in lowered:
-            if easy_apply is None:
-                easy_apply = False
-            if href.startswith("http"):
-                domain = href.split("/")[2] if len(href.split("/")) > 2 else ""
-                if domain and "linkedin.com" not in domain and not apply_url:
-                    apply_url = href
+        if href.startswith("http"):
+            domain = href.split("/")[2] if len(href.split("/")) > 2 else ""
+            if domain and "linkedin.com" not in domain and not apply_url:
+                apply_url = href
 
-    return remote, easy_apply, apply_url, date_posted
+    return remote, apply_url, date_posted
 
 
 def verify_job(job):
@@ -243,13 +252,10 @@ def verify_job(job):
         return job, f"HTTP {resp.status_code}"
 
     soup = BeautifulSoup(resp.text, "html.parser")
-    remote, easy_apply, apply_url, date_posted = extract_job_details(soup)
+    remote, apply_url, date_posted = extract_job_details(soup)
     if remote is not None:
         job["remote"] = remote
         job["verified"] = True
-    if easy_apply is not None:
-        job["easy_apply"] = easy_apply
-        job["apply_verified"] = True
     if apply_url:
         job["apply_url"] = apply_url
     if date_posted:
@@ -340,6 +346,74 @@ def merge_candidate(store, candidate):
     return "existing"
 
 
+def dedupe_store(store):
+    """Collapse jobs that share the same title and company into one record.
+
+    LinkedIn often serves the same posting under multiple ids. The best
+    record is kept (LinkedIn source first, then precise posted time, then
+    most verification attempts) and everything known about the duplicates
+    is merged into it.
+    """
+    groups = {}
+    order = []
+    for job_id, job in store.items():
+        key = (
+            (job.get("title") or "").strip().lower(),
+            (job.get("company") or "").strip().lower(),
+        )
+        if not key[0] or not key[1]:
+            key = ("__id__", job_id)
+        if key not in groups:
+            groups[key] = []
+            order.append(key)
+        groups[key].append(job)
+
+    def rank(job):
+        return (
+            1 if job.get("source") == "linkedin" else 0,
+            0 if job.get("posted_date_only") else 1,
+            job.get("verify_attempts", 0),
+        )
+
+    merged_store = {}
+    removed = 0
+    for key in order:
+        group = groups[key]
+        best = max(group, key=rank)
+        for other in group:
+            if other is best:
+                continue
+            removed += 1
+            for keyword in other.get("keywords", []):
+                if keyword not in best.setdefault("keywords", []):
+                    best["keywords"].append(keyword)
+            if other.get("easy_apply"):
+                best["easy_apply"] = True
+            if other.get("apply_verified"):
+                best["apply_verified"] = True
+            if other.get("remote") is True:
+                best["remote"] = True
+                best["verified"] = True
+            elif other.get("remote") is False and best.get("remote") is None:
+                best["remote"] = False
+                best["verified"] = True
+            if not best.get("apply_url") and other.get("apply_url"):
+                best["apply_url"] = other["apply_url"]
+            if best.get("posted_date_only") and other.get("posted_at") and not other.get("posted_date_only"):
+                best["posted_at"] = other["posted_at"]
+                best["posted_date_only"] = False
+            best["verify_attempts"] = max(
+                best.get("verify_attempts", 0), other.get("verify_attempts", 0)
+            )
+            found = min(
+                best.get("found_at", ""), other.get("found_at", "")
+            )
+            if found:
+                best["found_at"] = found
+        merged_store[best["id"]] = best
+    return merged_store, removed
+
+
 def rotate_keywords(keywords, run_count):
     per_run = max(1, int(CONFIG.get("keywords_per_run", len(keywords))))
     if per_run >= len(keywords):
@@ -371,10 +445,14 @@ def main():
     counts = {}
     store = load_jobs()
     total_new = 0
+    easy_ids_all = set()
+    easy_keywords_ok = set()
 
     for keyword in active_keywords:
         keyword_seen = 0
         candidates = {}
+        easy_ids_kw = set()
+        easy_search_ok = False
         for page in range(max_pages):
             html, err = fetch_linkedin_search(
                 keyword, location, hours, easy_only=False, start=page * 25
@@ -397,11 +475,28 @@ def main():
             time.sleep(2.0)
         counts[keyword] = keyword_seen
 
+        html, err = fetch_linkedin_search(
+            keyword, location, hours, easy_only=True, start=0
+        )
+        if err:
+            errors.append(f"[{keyword} f_AL] {err}")
+        else:
+            easy_search_ok = True
+            easy_keywords_ok.add(keyword)
+            for card in parse_linkedin_cards(html, keyword, easy_apply=True):
+                easy_ids_all.add(card["id"])
+                easy_ids_kw.add(card["id"])
+                if card["id"] not in candidates:
+                    candidates[card["id"]] = card
+
         for candidate in candidates.values():
             if is_stale(candidate, hours):
                 continue
             if strict_title and not title_matches(candidate["title"], keywords):
                 continue
+            if easy_search_ok:
+                candidate["easy_apply"] = candidate["id"] in easy_ids_kw
+                candidate["apply_verified"] = True
             if merge_candidate(store, candidate) == "new":
                 total_new += 1
 
@@ -433,13 +528,27 @@ def main():
     else:
         irrelevant_ids = []
 
+    store, dupes_removed = dedupe_store(store)
+
+    for job in store.values():
+        if job.get("source") != "linkedin":
+            continue
+        if not easy_keywords_ok:
+            continue
+        if not set(job.get("keywords", [])) & easy_keywords_ok:
+            continue
+        if job["id"] in easy_ids_all:
+            job["easy_apply"] = True
+        else:
+            job["easy_apply"] = False
+        job["apply_verified"] = True
+
     pending = [
         job
         for job in store.values()
         if job["source"] == "linkedin"
         and job.get("verified") is False
-        and job.get("verify_attempts", 0)
-        < (3 if job.get("apply_verified") else 6)
+        and job.get("verify_attempts", 0) < 6
     ]
     pending.sort(key=lambda job: (job.get("posted_at") or job.get("found_at", "")), reverse=True)
     verified_count = 0
@@ -457,7 +566,7 @@ def main():
             break
         if err:
             errors.append(f"[verify {queue[index]['id']}] {err}")
-        elif queue[index].get("remote") is not None or queue[index].get("apply_verified"):
+        elif queue[index].get("remote") is not None:
             verified_count += 1
         index += 1
         time.sleep(2.0)
@@ -498,6 +607,8 @@ def main():
         "remote_rejected": remote_false,
         "pruned_stale": len(stale_ids),
         "pruned_irrelevant": len(irrelevant_ids),
+        "dupes_removed": dupes_removed,
+        "easy_apply_total": sum(1 for j in jobs if j.get("easy_apply")),
         "total_jobs_tracked": len(jobs),
         "errors": errors,
     }
@@ -509,7 +620,8 @@ def main():
     print(
         f"Done. Tracked: {len(jobs)} | new: {total_new} | verified: {verified_count} "
         f"| remote: {remote_true} | rejected: {remote_false} | stale pruned: {len(stale_ids)} "
-        f"| irrelevant pruned: {len(irrelevant_ids)} | errors: {len(errors)}"
+        f"| irrelevant pruned: {len(irrelevant_ids)} | dupes removed: {dupes_removed} "
+        f"| easy apply: {runs_payload['easy_apply_total']} | errors: {len(errors)}"
     )
     for err in errors:
         print(f"  - {err}", file=sys.stderr)

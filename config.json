@@ -21,6 +21,7 @@
     "social media advertising",
     "digital advertising",
     "paid acquisition",
+    "digital performance",
     "digital marketing",
     "marketing manager",
     "demand generation",
@@ -50,7 +51,7 @@
   "remote_only": true,
   "posted_within_hours": 48,
   "include_remote_boards": true,
-  "max_pages_per_keyword": 8,
+  "max_pages_per_keyword": 4,
   "verify_max": 8,
-  "strict_title_match": false
+  "strict_title_match": true
 }

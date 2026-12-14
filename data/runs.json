@@ -412,5 +412,41 @@
       "[account-based marketing p0] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
+  },
+  {
+    "run_at": "2026-12-14T20:41:52Z",
+    "keywords": [
+      "b2b marketing",
+      "ecommerce marketing",
+      "retail media",
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "b2b marketing": 10,
+      "ecommerce marketing": 10,
+      "retail media": 10,
+      "email marketing": 10,
+      "crm marketing": 10,
+      "lifecycle marketing": 10
+    },
+    "new_jobs": 43,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 5,
+    "pruned_irrelevant": 52,
+    "dupes_removed": 9,
+    "easy_apply_total": 19,
+    "total_jobs_tracked": 134,
+    "errors": [
+      "[ecommerce marketing f_AL] HTTP 429",
+      "[retail media f_AL] HTTP 429",
+      "[crm marketing f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
   }
 ]

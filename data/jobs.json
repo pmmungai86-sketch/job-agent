@@ -1,22 +1,24 @@
 [
   {
-    "id": "li-4500327652",
-    "title": "Business Development Rep",
-    "company": "Ridge Behavioral Health System",
-    "location": "Lexington County, SC",
-    "url": "https://www.linkedin.com/jobs/view/business-development-rep-at-ridge-behavioral-health-system-4500327652",
-    "posted_at": "2026-12-14T19:48:11Z",
+    "id": "li-4502235326",
+    "title": "DTC Marketing Manager",
+    "company": "Real Botanicals",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/dtc-marketing-manager-at-real-botanicals-4502235326",
+    "posted_at": "2026-12-14T19:59:26Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "customer acquisition"
+      "ecommerce marketing",
+      "lifecycle marketing"
     ],
-    "found_at": "2026-12-14T19:55:11Z"
+    "found_at": "2026-12-14T20:33:26Z",
+    "apply_verified": true
   },
   {
     "id": "li-4500323773",
@@ -29,13 +31,93 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "b2b marketing"
     ],
-    "found_at": "2026-12-14T19:57:12Z"
+    "found_at": "2026-12-14T19:57:12Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502219705",
+    "title": "Lifecycle Marketing Manager",
+    "company": "Stanley 1913",
+    "location": "Seattle, WA",
+    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-at-stanley-1913-4502219705",
+    "posted_at": "2026-12-14T19:35:28Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-14T20:35:28Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501278187",
+    "title": "Sr Digital Marketing Manger",
+    "company": "Link Snacks",
+    "location": "Minneapolis, MN",
+    "url": "https://www.linkedin.com/jobs/view/sr-digital-marketing-manger-at-link-snacks-4501278187",
+    "posted_at": "2026-12-14T19:33:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing",
+      "retail media"
+    ],
+    "found_at": "2026-12-14T20:33:26Z"
+  },
+  {
+    "id": "li-4501269297",
+    "title": "Digital Marketing Specialist",
+    "company": "Trends International LLC",
+    "location": "Indianapolis, IN",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-trends-international-llc-4501269297",
+    "posted_at": "2026-12-14T19:33:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "found_at": "2026-12-14T20:33:26Z"
+  },
+  {
+    "id": "li-4502240019",
+    "title": "eCommerce Marketing Manager",
+    "company": "eCommerce Placement",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ecommerce-marketing-manager-at-ecommerce-placement-4502240019",
+    "posted_at": "2026-12-14T19:33:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "found_at": "2026-12-14T20:33:26Z"
   },
   {
     "id": "li-4500316952",
@@ -48,7 +130,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -74,7 +156,8 @@
     "keywords": [
       "b2b marketing"
     ],
-    "found_at": "2026-12-14T19:57:12Z"
+    "found_at": "2026-12-14T19:57:12Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502213714",
@@ -93,7 +176,49 @@
     "keywords": [
       "b2b marketing"
     ],
-    "found_at": "2026-12-14T19:57:12Z"
+    "found_at": "2026-12-14T19:57:12Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501261308",
+    "title": "Email Marketing Automation Specialist",
+    "company": "Fordham University",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/email-marketing-automation-specialist-at-fordham-university-4501261308",
+    "posted_at": "2026-12-14T18:35:28Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "crm marketing"
+    ],
+    "found_at": "2026-12-14T20:35:28Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502221168",
+    "title": "Account Based Marketing Manager",
+    "company": "Relay",
+    "location": "Raleigh, NC",
+    "url": "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-relay-4502221168",
+    "posted_at": "2026-12-14T18:31:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-14T20:31:25Z",
+    "apply_verified": true
   },
   {
     "id": "li-4493040326",
@@ -103,7 +228,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-revenue-marketing-at-openasset-4493040326",
     "posted_at": "2026-12-14T17:57:12Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -112,7 +237,8 @@
     "keywords": [
       "b2b marketing"
     ],
-    "found_at": "2026-12-14T19:57:12Z"
+    "found_at": "2026-12-14T19:57:12Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502201149",
@@ -153,49 +279,11 @@
     "found_at": "2026-12-14T19:55:10Z"
   },
   {
-    "id": "li-4469934818",
-    "title": "Product-Led Growth Marketer",
-    "company": "Socure",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/product-led-growth-marketer-at-socure-4469934818",
-    "posted_at": "2026-12-14T17:55:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "found_at": "2026-12-14T19:55:10Z"
-  },
-  {
     "id": "li-4492482854",
     "title": "Marketing Development Representative",
     "company": "Socure",
     "location": "Miami, FL",
     "url": "https://www.linkedin.com/jobs/view/marketing-development-representative-at-socure-4492482854",
-    "posted_at": "2026-12-14T17:55:09Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lead generation"
-    ],
-    "found_at": "2026-12-14T19:55:09Z"
-  },
-  {
-    "id": "li-4492704468",
-    "title": "Marketing Development Representative",
-    "company": "Socure",
-    "location": "Seattle, WA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-development-representative-at-socure-4492704468",
     "posted_at": "2026-12-14T17:55:09Z",
     "posted_date_only": false,
     "easy_apply": false,
@@ -228,6 +316,66 @@
     ],
     "found_at": "2026-12-14T18:18:37Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4410617655",
+    "title": "Senior Manager, Customer Lifecycle",
+    "company": "FanDuel",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-customer-lifecycle-at-fanduel-4410617655",
+    "posted_at": "2026-12-14T17:37:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-14T20:37:31Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4473514538",
+    "title": "Sr. Director, CRM & Lifecycle Marketing",
+    "company": "Equinox",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/sr-director-crm-lifecycle-marketing-at-equinox-4473514538",
+    "posted_at": "2026-12-14T17:37:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing",
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-14T20:37:30Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4493657758",
+    "title": "Lead Customer Marketing Specialist",
+    "company": "Honeywell Technologies",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/lead-customer-marketing-specialist-at-honeywell-technologies-4493657758",
+    "posted_at": "2026-12-14T17:37:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing"
+    ],
+    "found_at": "2026-12-14T20:37:30Z"
   },
   {
     "id": "li-4476604169",
@@ -268,25 +416,6 @@
     "found_at": "2026-12-14T18:18:37Z"
   },
   {
-    "id": "li-4501261072",
-    "title": "Manager, Social",
-    "company": "Infinite Roar",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/manager-social-at-infinite-roar-4501261072",
-    "posted_at": "2026-12-14T17:16:36Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "social media advertising"
-    ],
-    "found_at": "2026-12-14T18:16:36Z"
-  },
-  {
     "id": "li-4501255357",
     "title": "Associate Director, Paid Social (QSR Client)",
     "company": "Spark Foundry",
@@ -304,25 +433,6 @@
       "social media advertising"
     ],
     "found_at": "2026-12-14T18:16:36Z"
-  },
-  {
-    "id": "li-4501983850",
-    "title": "Provider Outreach & Business Development Representative",
-    "company": "Keta Medical Center",
-    "location": "West New York, NJ",
-    "url": "https://www.linkedin.com/jobs/view/provider-outreach-business-development-representative-at-keta-medical-center-4501983850",
-    "posted_at": "2026-12-14T16:55:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "customer acquisition"
-    ],
-    "found_at": "2026-12-14T19:55:11Z"
   },
   {
     "id": "li-4491951826",
@@ -344,12 +454,53 @@
     "found_at": "2026-12-14T19:55:11Z"
   },
   {
-    "id": "li-4441291063",
-    "title": "Sales Development Representative",
-    "company": "Metaview",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/sales-development-representative-at-metaview-4441291063",
-    "posted_at": "2026-12-14T16:55:09Z",
+    "id": "li-4499999821",
+    "title": "Marketing Communications Coordinator",
+    "company": "London Approach",
+    "location": "Philadelphia, PA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-communications-coordinator-at-london-approach-4499999821",
+    "posted_at": "2026-12-14T16:35:29Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-14T20:35:29Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4499994877",
+    "title": "Senior Manager, Lifecycle & Retention Marketing",
+    "company": "Zazu Digital Talent",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-lifecycle-retention-marketing-at-zazu-digital-talent-4499994877",
+    "posted_at": "2026-12-14T16:35:29Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-14T20:35:29Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4449193096",
+    "title": "Digital Marketing Coordinator",
+    "company": "United Legwear & Apparel Co.",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-coordinator-at-united-legwear-apparel-co-4449193096",
+    "posted_at": "2026-12-14T16:33:26Z",
     "posted_date_only": false,
     "easy_apply": false,
     "remote": null,
@@ -358,9 +509,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "lead generation"
+      "ecommerce marketing"
     ],
-    "found_at": "2026-12-14T19:55:09Z"
+    "found_at": "2026-12-14T20:33:26Z"
   },
   {
     "id": "li-4499853094",
@@ -408,7 +559,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-marketing-transformation-global-commercial-finance-technology-leader-new-york-ny-at-monday-talent-4486907155",
     "posted_at": "2026-12-14T15:57:12Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -417,26 +568,8 @@
     "keywords": [
       "b2b marketing"
     ],
-    "found_at": "2026-12-14T19:57:12Z"
-  },
-  {
-    "id": "li-4501982263",
-    "title": "Business Development Officer, Commercial Real Estate",
-    "company": "Big Think Capital",
-    "location": "Miami, FL",
-    "url": "https://www.linkedin.com/jobs/view/business-development-officer-commercial-real-estate-at-big-think-capital-4501982263",
-    "posted_at": "2026-12-14T15:55:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "customer acquisition"
-    ],
-    "found_at": "2026-12-14T19:55:11Z"
+    "found_at": "2026-12-14T19:57:12Z",
+    "apply_verified": true
   },
   {
     "id": "li-4501227998",
@@ -458,25 +591,6 @@
     "found_at": "2026-12-14T19:55:10Z"
   },
   {
-    "id": "li-4501252116",
-    "title": "Sales Development Representative (SDR)",
-    "company": "FF Inc",
-    "location": "Sugar Land, TX",
-    "url": "https://www.linkedin.com/jobs/view/sales-development-representative-sdr-at-ff-inc-4501252116",
-    "posted_at": "2026-12-14T15:55:09Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lead generation"
-    ],
-    "found_at": "2026-12-14T19:55:09Z"
-  },
-  {
     "id": "li-4468828071",
     "title": "Director, Paid Social",
     "company": "New York Post",
@@ -494,63 +608,6 @@
       "pinterest ads"
     ],
     "found_at": "2026-12-14T16:45:12Z"
-  },
-  {
-    "id": "li-4432888553",
-    "title": "Senior Meta Strategist (Remote US) - Future Opening",
-    "company": "Directive",
-    "location": "Denver, CO",
-    "url": "https://www.linkedin.com/jobs/view/senior-meta-strategist-remote-us-future-opening-at-directive-4432888553",
-    "posted_at": "2026-12-14T15:43:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-14T16:43:11Z"
-  },
-  {
-    "id": "li-4501971731",
-    "title": "Director of TikTok Shop Accounts",
-    "company": "zeroto1",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-of-tiktok-shop-accounts-at-zeroto1-4501971731",
-    "posted_at": "2026-12-14T15:41:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-14T16:41:10Z"
-  },
-  {
-    "id": "li-4501228880",
-    "title": "Client Solutions Vertical Manager - Dining - New York - GBS",
-    "company": "TikTok",
-    "location": "New York, United States",
-    "url": "https://www.linkedin.com/jobs/view/client-solutions-vertical-manager-dining-new-york-gbs-at-tiktok-4501228880",
-    "posted_at": "2026-12-14T15:41:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-14T16:41:10Z"
   },
   {
     "id": "li-4469278453",
@@ -573,44 +630,6 @@
     "found_at": "2026-12-14T18:18:37Z"
   },
   {
-    "id": "li-4487820536",
-    "title": "Business Development Representative",
-    "company": "Homeland Talent Solutions",
-    "location": "Brooklyn, NY",
-    "url": "https://www.linkedin.com/jobs/view/business-development-representative-at-homeland-talent-solutions-4487820536",
-    "posted_at": "2026-12-14T14:55:09Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lead generation"
-    ],
-    "found_at": "2026-12-14T19:55:09Z"
-  },
-  {
-    "id": "li-4490817122",
-    "title": "Head of TikTok Shop",
-    "company": "Zazu Digital Talent",
-    "location": "Austin, Texas Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/head-of-tiktok-shop-at-zazu-digital-talent-4490817122",
-    "posted_at": "2026-12-14T14:41:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-14T16:41:10Z"
-  },
-  {
     "id": "li-4499983620",
     "title": "Head of Growth",
     "company": "Zazu Digital Talent",
@@ -626,17 +645,18 @@
     "source": "linkedin",
     "keywords": [
       "tiktok ads",
-      "growth marketing"
+      "growth marketing",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-14T16:41:10Z"
   },
   {
-    "id": "li-4499986666",
-    "title": "Head of TikTok Shop",
-    "company": "Zazu Digital Talent",
+    "id": "li-4501964875",
+    "title": "Email Marketing Specialist - 100% Remote",
+    "company": "Torentify",
     "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/head-of-tiktok-shop-at-zazu-digital-talent-4499986666",
-    "posted_at": "2026-12-14T14:41:10Z",
+    "url": "https://www.linkedin.com/jobs/view/email-marketing-specialist-100%25-remote-at-torentify-4501964875",
+    "posted_at": "2026-12-14T14:35:28Z",
     "posted_date_only": false,
     "easy_apply": false,
     "remote": null,
@@ -645,17 +665,18 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "tiktok ads"
+      "email marketing"
     ],
-    "found_at": "2026-12-14T16:41:10Z"
+    "found_at": "2026-12-14T20:35:28Z",
+    "apply_verified": true
   },
   {
-    "id": "li-4394366265",
-    "title": "Account Representative, Eats SMB Chicago",
-    "company": "Uber",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/account-representative-eats-smb-chicago-at-uber-4394366265",
-    "posted_at": "2026-12-14T13:55:11Z",
+    "id": "li-4501221808",
+    "title": "Marketing Specialist",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-haystack-4501221808",
+    "posted_at": "2026-12-14T13:35:28Z",
     "posted_date_only": false,
     "easy_apply": false,
     "remote": null,
@@ -664,17 +685,18 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "customer acquisition"
+      "email marketing"
     ],
-    "found_at": "2026-12-14T19:55:11Z"
+    "found_at": "2026-12-14T20:35:28Z",
+    "apply_verified": true
   },
   {
-    "id": "li-4459458895",
-    "title": "SMB Senior Account Executive, Comcast Business",
-    "company": "Comcast",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/smb-senior-account-executive-comcast-business-at-comcast-4459458895",
-    "posted_at": "2026-12-14T12:55:11Z",
+    "id": "li-4499979109",
+    "title": "Lifecycle Marketing Manager (Members)",
+    "company": "Ladders",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-members-at-ladders-4499979109",
+    "posted_at": "2026-12-14T12:37:31Z",
     "posted_date_only": false,
     "easy_apply": false,
     "remote": null,
@@ -683,17 +705,18 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "customer acquisition"
+      "lifecycle marketing"
     ],
-    "found_at": "2026-12-14T19:55:11Z"
+    "found_at": "2026-12-14T20:37:31Z",
+    "apply_verified": true
   },
   {
-    "id": "li-4400685557",
-    "title": "Business Development Representative",
-    "company": "Oscilar",
-    "location": "Palo Alto, CA",
-    "url": "https://www.linkedin.com/jobs/view/business-development-representative-at-oscilar-4400685557",
-    "posted_at": "2026-12-14T12:55:09Z",
+    "id": "li-4452847420",
+    "title": "Affiliate Retail Media Growth Lead",
+    "company": "impact.com",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/affiliate-retail-media-growth-lead-at-impact-com-4452847420",
+    "posted_at": "2026-12-14T12:33:27Z",
     "posted_date_only": false,
     "easy_apply": false,
     "remote": null,
@@ -702,9 +725,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "lead generation"
+      "retail media"
     ],
-    "found_at": "2026-12-14T19:55:09Z"
+    "found_at": "2026-12-14T20:33:27Z"
   },
   {
     "id": "li-4499958983",
@@ -742,7 +765,8 @@
     "keywords": [
       "b2b marketing"
     ],
-    "found_at": "2026-12-14T19:57:12Z"
+    "found_at": "2026-12-14T19:57:12Z",
+    "apply_verified": true
   },
   {
     "id": "li-4499978203",
@@ -808,25 +832,6 @@
     "company": "Ladders",
     "location": "United States",
     "url": "https://www.linkedin.com/jobs/view/vice-president-performance-marketing-at-ladders-4499976327",
-    "posted_at": "2026-12-14T11:43:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-14T16:43:11Z"
-  },
-  {
-    "id": "li-4499964850",
-    "title": "Head of Performance Creative",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/head-of-performance-creative-at-ladders-4499964850",
     "posted_at": "2026-12-14T11:43:11Z",
     "posted_date_only": false,
     "easy_apply": false,
@@ -918,6 +923,47 @@
     "found_at": "2026-12-14T11:46:12Z"
   },
   {
+    "id": "li-4500982231",
+    "title": "Vice President, CRM & Loyalty (Consumer)- Multisite Marketing",
+    "company": "Pure Search",
+    "location": "Washington, DC",
+    "url": "https://www.linkedin.com/jobs/view/vice-president-crm-loyalty-consumer-multisite-marketing-at-pure-search-4500982231",
+    "posted_at": "2026-12-14T10:37:30Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing",
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-14T20:37:30Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501939632",
+    "title": "Marketing Manager – Field & Brand Marketing",
+    "company": "TAC Security",
+    "location": "San Francisco Bay Area",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-%E2%80%93-field-brand-marketing-at-tac-security-4501939632",
+    "posted_at": "2026-12-14T10:31:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-14T20:31:25Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4485906546",
     "title": "Senior Manager, Paid Social Media, Consumer Solutions",
     "company": "Labcorp",
@@ -935,6 +981,86 @@
       "social media advertising"
     ],
     "found_at": "2026-12-14T18:16:36Z"
+  },
+  {
+    "id": "li-4500979054",
+    "title": "ABM Manager, New Verticals",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/abm-manager-new-verticals-at-jobgether-4500979054",
+    "posted_at": "2026-12-14T09:31:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-14T20:31:25Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4495428485",
+    "title": "Senior Field Marketing Manager",
+    "company": "Scout Global",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-field-marketing-manager-at-scout-global-4495428485",
+    "posted_at": "2026-12-14T09:31:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-14T20:31:25Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4466926558",
+    "title": "Sr Director, Data Center Partner Marketing - OEM, Cloud & ISV",
+    "company": "AMD",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/sr-director-data-center-partner-marketing-oem-cloud-isv-at-amd-4466926558",
+    "posted_at": "2026-12-14T09:31:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-14T20:31:25Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501943122",
+    "title": "Field Marketing Manager - North America",
+    "company": "FRAMECAD",
+    "location": "Texas, United States",
+    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-north-america-at-framecad-4501943122",
+    "posted_at": "2026-12-14T08:31:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-14T20:31:25Z",
+    "apply_verified": true
   },
   {
     "id": "li-4499949463",
@@ -958,12 +1084,12 @@
     "found_at": "2026-12-14T15:06:03Z"
   },
   {
-    "id": "li-4501937050",
-    "title": "Demand Generation Specialist (Remote)",
-    "company": "M3 USA",
-    "location": "Creve Coeur, MO",
-    "url": "https://www.linkedin.com/jobs/view/demand-generation-specialist-remote-at-m3-usa-4501937050",
-    "posted_at": "2026-12-14T07:22:38Z",
+    "id": "li-4499948432",
+    "title": "Marketing Director",
+    "company": "TalentHop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-director-at-talenthop-4499948432",
+    "posted_at": "2026-12-14T07:33:26Z",
     "posted_date_only": false,
     "easy_apply": false,
     "remote": null,
@@ -972,10 +1098,72 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "demand generation",
-      "lead generation"
+      "ecommerce marketing"
     ],
-    "found_at": "2026-12-14T18:22:38Z"
+    "found_at": "2026-12-14T20:33:26Z"
+  },
+  {
+    "id": "li-4501937050",
+    "title": "Demand Generation Specialist (Remote)",
+    "company": "M3 USA",
+    "location": "Creve Coeur, MO",
+    "url": "https://www.linkedin.com/jobs/view/demand-generation-specialist-remote-at-m3-usa-4501937050",
+    "posted_at": "2026-12-14T07:22:38Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation",
+      "lead generation",
+      "b2b marketing",
+      "email marketing"
+    ],
+    "found_at": "2026-12-14T18:22:38Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4500935964",
+    "title": "Email & SMS Marketing Strategist",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/email-sms-marketing-strategist-at-jobgether-4500935964",
+    "posted_at": "2026-12-14T05:35:28Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-14T20:35:28Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4491400373",
+    "title": "Manager - Amazon Retail Media (CDMO - LDB)",
+    "company": "L'Oréal",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/manager-amazon-retail-media-cdmo-ldb-at-l-or%C3%A9al-4491400373",
+    "posted_at": "2026-12-14T05:33:27Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retail media"
+    ],
+    "found_at": "2026-12-14T20:33:27Z"
   },
   {
     "id": "li-4501921309",
@@ -994,7 +1182,8 @@
     "keywords": [
       "b2b marketing"
     ],
-    "found_at": "2026-12-14T19:57:12Z"
+    "found_at": "2026-12-14T19:57:12Z",
+    "apply_verified": true
   },
   {
     "id": "li-4500925669",
@@ -1017,32 +1206,33 @@
     "found_at": "2026-12-14T19:55:10Z"
   },
   {
-    "id": "li-4440802248",
-    "title": "Fire Alarm & Security Technician",
-    "company": "Summit Fire & Security",
-    "location": "Little Rock, AR",
-    "url": "https://www.linkedin.com/jobs/view/fire-alarm-security-technician-at-summit-fire-security-4440802248",
-    "posted_at": "2026-12-14T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
+    "id": "li-4494895566",
+    "title": "GTM Engineer | 6x Growth 2026 | Top 10 High-Growth US Fintech | $250k + Equity | NYC | In-Person",
+    "company": "Open Talent",
+    "location": "New York City Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/gtm-engineer-6x-growth-2026-top-10-high-growth-us-fintech-%24250k-%2B-equity-nyc-in-person-at-open-talent-4494895566",
+    "posted_at": "2026-12-14T00:35:29Z",
+    "posted_date_only": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "sem"
+      "email marketing"
     ],
-    "found_at": "2026-12-14T15:08:07Z"
+    "found_at": "2026-12-14T20:35:29Z",
+    "apply_verified": true
   },
   {
-    "id": "li-4499966440",
-    "title": "1st Shift Weekend Maintenance Technician",
-    "company": "Seneca Foods Corporation",
-    "location": "Hart, MI",
-    "url": "https://www.linkedin.com/jobs/view/1st-shift-weekend-maintenance-technician-at-seneca-foods-corporation-4499966440",
-    "posted_at": "2026-12-14T00:00:00Z",
-    "posted_date_only": true,
+    "id": "li-4501908204",
+    "title": "Email Marketing Specialist",
+    "company": "Ramsey Solutions",
+    "location": "Nashville, TN",
+    "url": "https://www.linkedin.com/jobs/view/email-marketing-specialist-at-ramsey-solutions-4501908204",
+    "posted_at": "2026-12-14T00:35:28Z",
+    "posted_date_only": false,
     "easy_apply": false,
     "remote": null,
     "verified": false,
@@ -1050,28 +1240,11 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "sem"
+      "email marketing",
+      "crm marketing"
     ],
-    "found_at": "2026-12-14T15:08:07Z"
-  },
-  {
-    "id": "li-4501904498",
-    "title": "Hiring: Experienced Mechanical Assemblers, Engineering Technicians, and Welders (Newport News, VA)",
-    "company": "Serco",
-    "location": "Newport News, VA",
-    "url": "https://www.linkedin.com/jobs/view/hiring-experienced-mechanical-assemblers-engineering-technicians-and-welders-newport-news-va-at-serco-4501904498",
-    "posted_at": "2026-12-14T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "sem"
-    ],
-    "found_at": "2026-12-14T15:08:07Z"
+    "found_at": "2026-12-14T20:35:28Z",
+    "apply_verified": true
   },
   {
     "id": "li-4499963895",
@@ -1112,25 +1285,6 @@
     "found_at": "2026-12-14T15:08:05Z"
   },
   {
-    "id": "li-4500927951",
-    "title": "Programmatic Specialist",
-    "company": "H/L Agency",
-    "location": "Oakland, CA",
-    "url": "https://www.linkedin.com/jobs/view/programmatic-specialist-at-h-l-agency-4500927951",
-    "posted_at": "2026-12-14T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer"
-    ],
-    "found_at": "2026-12-14T15:08:05Z"
-  },
-  {
     "id": "li-4500954447",
     "title": "Media Buyer Partnerships",
     "company": "Omnicom Precision Marketing",
@@ -1148,25 +1302,6 @@
       "media buyer"
     ],
     "found_at": "2026-12-14T15:08:05Z"
-  },
-  {
-    "id": "li-4442184450",
-    "title": "Manager, Media Planning & Strategy",
-    "company": "GoTo Foods",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/manager-media-planning-strategy-at-goto-foods-4442184450",
-    "posted_at": "2026-12-14T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media"
-    ],
-    "found_at": "2026-12-14T15:06:04Z"
   },
   {
     "id": "li-4500302083",
@@ -1314,7 +1449,8 @@
     "keywords": [
       "b2b marketing"
     ],
-    "found_at": "2026-12-14T19:57:12Z"
+    "found_at": "2026-12-14T19:57:12Z",
+    "apply_verified": true
   },
   {
     "id": "li-4487483857",
@@ -1334,6 +1470,26 @@
       "tiktok ads"
     ],
     "found_at": "2026-12-14T16:41:10Z"
+  },
+  {
+    "id": "li-4500918867",
+    "title": "Email Marketing Specialist",
+    "company": "Insight Global",
+    "location": "Irving, TX",
+    "url": "https://www.linkedin.com/jobs/view/email-marketing-specialist-at-insight-global-4500918867",
+    "posted_at": "2026-12-13T21:35:29Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-14T20:35:29Z",
+    "apply_verified": true
   },
   {
     "id": "li-4501784908",
@@ -1356,6 +1512,210 @@
     "found_at": "2026-12-14T15:06:03Z"
   },
   {
+    "id": "li-4450607958",
+    "title": "melin Lifecycle Marketing Manager",
+    "company": "melin",
+    "location": "San Clemente, CA",
+    "url": "https://www.linkedin.com/jobs/view/melin-lifecycle-marketing-manager-at-melin-4450607958",
+    "posted_at": "2026-12-13T20:37:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-14T20:37:31Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4475132223",
+    "title": "Senior Lifecycle Marketing Manager",
+    "company": "CookUnity",
+    "location": "New York City Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/senior-lifecycle-marketing-manager-at-cookunity-4475132223",
+    "posted_at": "2026-12-13T20:37:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-14T20:37:31Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4493296093",
+    "title": "Marketing Manager, Lifecycle Management",
+    "company": "ADT",
+    "location": "Boca Raton, FL",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-lifecycle-management-at-adt-4493296093",
+    "posted_at": "2026-12-13T20:37:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing",
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-14T20:37:30Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4441609661",
+    "title": "Campaign Marketing Manager",
+    "company": "ISMG",
+    "location": "Princeton, NJ",
+    "url": "https://www.linkedin.com/jobs/view/campaign-marketing-manager-at-ismg-4441609661",
+    "posted_at": "2026-12-13T20:35:29Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-14T20:35:29Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4477807843",
+    "title": "Senior Email Marketing Specialist",
+    "company": "Vivid Seats",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/senior-email-marketing-specialist-at-vivid-seats-4477807843",
+    "posted_at": "2026-12-13T20:35:28Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-14T20:35:28Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4493334197",
+    "title": "Sr Lifecycle Marketing Associate",
+    "company": "Happen Bank",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/sr-lifecycle-marketing-associate-at-happen-bank-4493334197",
+    "posted_at": "2026-12-13T20:35:28Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-14T20:35:28Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4495822402",
+    "title": "Digital Marketing & CRM Manager",
+    "company": "Baird Consulting Group",
+    "location": "Cockeysville, MD",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-crm-manager-at-baird-consulting-group-4495822402",
+    "posted_at": "2026-12-13T20:35:28Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing",
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-14T08:49:56Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4476851179",
+    "title": "Sr. Marketing Specialist, Paid Media",
+    "company": "Vitamix",
+    "location": "Olmsted, OH",
+    "url": "https://www.linkedin.com/jobs/view/sr-marketing-specialist-paid-media-at-vitamix-4476851179",
+    "posted_at": "2026-12-13T20:33:27Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer",
+      "retail media"
+    ],
+    "found_at": "2026-12-14T15:08:05Z"
+  },
+  {
+    "id": "li-4412941643",
+    "title": "Category Marketing Manager",
+    "company": "Whatnot",
+    "location": "Seattle, WA",
+    "url": "https://www.linkedin.com/jobs/view/category-marketing-manager-at-whatnot-4412941643",
+    "posted_at": "2026-12-13T20:33:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "found_at": "2026-12-14T20:33:26Z"
+  },
+  {
+    "id": "li-4499599272",
+    "title": "Digital & Loyalty Marketing Manager",
+    "company": "Green Valley Grocery",
+    "location": "Henderson, NV",
+    "url": "https://www.linkedin.com/jobs/view/digital-loyalty-marketing-manager-at-green-valley-grocery-4499599272",
+    "posted_at": "2026-12-13T20:33:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "found_at": "2026-12-14T20:33:26Z"
+  },
+  {
     "id": "li-4457934139",
     "title": "Principal Product Marketing Manager - Cloud Memory",
     "company": "Micron Technology",
@@ -1372,7 +1732,8 @@
     "keywords": [
       "b2b marketing"
     ],
-    "found_at": "2026-12-14T19:57:12Z"
+    "found_at": "2026-12-14T19:57:12Z",
+    "apply_verified": true
   },
   {
     "id": "li-4500929061",
@@ -1391,83 +1752,8 @@
     "keywords": [
       "b2b marketing"
     ],
-    "found_at": "2026-12-14T19:57:12Z"
-  },
-  {
-    "id": "li-4499920561",
-    "title": "Area Sales Representative - Nashville | Company Hiring",
-    "company": "FirstCash",
-    "location": "Davidson County, TN",
-    "url": "https://www.linkedin.com/jobs/view/area-sales-representative-nashville-company-hiring-at-firstcash-4499920561",
-    "posted_at": "2026-12-13T19:55:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "customer acquisition"
-    ],
-    "found_at": "2026-12-14T19:55:11Z"
-  },
-  {
-    "id": "li-4467137253",
-    "title": "SMB Senior Account Executive, Comcast Business",
-    "company": "Comcast",
-    "location": "Florence, AL",
-    "url": "https://www.linkedin.com/jobs/view/smb-senior-account-executive-comcast-business-at-comcast-4467137253",
-    "posted_at": "2026-12-13T19:55:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "customer acquisition"
-    ],
-    "found_at": "2026-12-14T19:55:11Z"
-  },
-  {
-    "id": "li-4501733884",
-    "title": "Sr Solution Sales Executive - Payer Solutions - Remote",
-    "company": "Optum",
-    "location": "Eden Prairie, MN",
-    "url": "https://www.linkedin.com/jobs/view/sr-solution-sales-executive-payer-solutions-remote-at-optum-4501733884",
-    "posted_at": "2026-12-13T19:55:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "customer acquisition"
-    ],
-    "found_at": "2026-12-14T19:55:11Z"
-  },
-  {
-    "id": "li-4499585986",
-    "title": "Business Development Executive",
-    "company": "Jobot",
-    "location": "Rossville, GA",
-    "url": "https://www.linkedin.com/jobs/view/business-development-executive-at-jobot-4499585986",
-    "posted_at": "2026-12-13T19:55:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "customer acquisition"
-    ],
-    "found_at": "2026-12-14T19:55:11Z"
+    "found_at": "2026-12-14T19:57:12Z",
+    "apply_verified": true
   },
   {
     "id": "li-4500589419",
@@ -1506,82 +1792,6 @@
       "growth marketing"
     ],
     "found_at": "2026-12-14T19:55:10Z"
-  },
-  {
-    "id": "li-4485136377",
-    "title": "Commercial Sales Development Representative",
-    "company": "Delinea",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/commercial-sales-development-representative-at-delinea-4485136377",
-    "posted_at": "2026-12-13T19:55:09Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lead generation"
-    ],
-    "found_at": "2026-12-14T19:55:09Z"
-  },
-  {
-    "id": "li-4500925476",
-    "title": "Business Development Representative",
-    "company": "Evlo AI",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/business-development-representative-at-evlo-ai-4500925476",
-    "posted_at": "2026-12-13T19:55:09Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lead generation"
-    ],
-    "found_at": "2026-12-14T19:55:09Z"
-  },
-  {
-    "id": "li-4400692180",
-    "title": "Business Development Representative",
-    "company": "Oscilar",
-    "location": "New York, United States",
-    "url": "https://www.linkedin.com/jobs/view/business-development-representative-at-oscilar-4400692180",
-    "posted_at": "2026-12-13T19:55:09Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lead generation"
-    ],
-    "found_at": "2026-12-14T19:55:09Z"
-  },
-  {
-    "id": "li-4500928358",
-    "title": "Client Solutions Manager - GBS",
-    "company": "TikTok",
-    "location": "New York, United States",
-    "url": "https://www.linkedin.com/jobs/view/client-solutions-manager-gbs-at-tiktok-4500928358",
-    "posted_at": "2026-12-13T19:41:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-14T16:41:10Z"
   },
   {
     "id": "li-4500929328",
@@ -1644,25 +1854,6 @@
       "paid acquisition"
     ],
     "found_at": "2026-12-14T18:18:37Z"
-  },
-  {
-    "id": "li-4500931304",
-    "title": "Social Media Manager",
-    "company": "Evlo AI",
-    "location": "Washington, DC",
-    "url": "https://www.linkedin.com/jobs/view/social-media-manager-at-evlo-ai-4500931304",
-    "posted_at": "2026-12-13T19:16:36Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "social media advertising"
-    ],
-    "found_at": "2026-12-14T18:16:36Z"
   },
   {
     "id": "li-4501795444",
@@ -1743,25 +1934,6 @@
     "found_at": "2026-12-14T18:22:38Z"
   },
   {
-    "id": "li-4500594265",
-    "title": "Senior Analyst, Paid Search",
-    "company": "Starcom",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/senior-analyst-paid-search-at-starcom-4500594265",
-    "posted_at": "2026-12-13T18:18:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid acquisition"
-    ],
-    "found_at": "2026-12-14T18:18:37Z"
-  },
-  {
     "id": "li-4501780810",
     "title": "PPC Manager, Urgent Care (Remote, Seattle)",
     "company": "Blacksmith Agency",
@@ -1801,31 +1973,11 @@
     "found_at": "2026-12-14T15:08:06Z"
   },
   {
-    "id": "li-4458649340",
-    "title": "Senior Digital Strategist",
-    "company": "Omnicom Media",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/senior-digital-strategist-at-omnicom-media-4458649340",
-    "posted_at": "2026-12-13T18:18:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "paid acquisition"
-    ],
-    "found_at": "2026-12-14T15:08:05Z"
-  },
-  {
-    "id": "li-4500902131",
+    "id": "li-4500594265",
     "title": "Senior Analyst, Paid Search",
     "company": "Starcom",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/senior-analyst-paid-search-at-starcom-4500902131",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-analyst-paid-search-at-starcom-4500594265",
     "posted_at": "2026-12-13T18:18:37Z",
     "posted_date_only": false,
     "easy_apply": false,
@@ -1835,9 +1987,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
+      "paid acquisition",
       "media buyer",
-      "paid search",
-      "paid acquisition"
+      "paid search"
     ],
     "found_at": "2026-12-14T15:08:05Z"
   },
@@ -1847,63 +1999,6 @@
     "company": "Directive",
     "location": "Raleigh, NC",
     "url": "https://www.linkedin.com/jobs/view/senior-social-media-advertising-strategist-remote-us-future-opening-at-directive-4433007012",
-    "posted_at": "2026-12-13T18:16:36Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "social media advertising"
-    ],
-    "found_at": "2026-12-14T18:16:36Z"
-  },
-  {
-    "id": "li-4433007014",
-    "title": "Senior Social Media Advertising Strategist (Remote US) -Future Opening",
-    "company": "Directive",
-    "location": "Tampa, FL",
-    "url": "https://www.linkedin.com/jobs/view/senior-social-media-advertising-strategist-remote-us-future-opening-at-directive-4433007014",
-    "posted_at": "2026-12-13T18:16:36Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "social media advertising"
-    ],
-    "found_at": "2026-12-14T18:16:36Z"
-  },
-  {
-    "id": "li-4490342759",
-    "title": "Manager, Social Media",
-    "company": "Select Medical",
-    "location": "Mechanicsburg, PA",
-    "url": "https://www.linkedin.com/jobs/view/manager-social-media-at-select-medical-4490342759",
-    "posted_at": "2026-12-13T18:16:36Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "social media advertising"
-    ],
-    "found_at": "2026-12-14T18:16:36Z"
-  },
-  {
-    "id": "li-4477838779",
-    "title": "Social Media Manager",
-    "company": "Torus",
-    "location": "Salt Lake City, UT",
-    "url": "https://www.linkedin.com/jobs/view/social-media-manager-at-torus-4477838779",
     "posted_at": "2026-12-13T18:16:36Z",
     "posted_date_only": false,
     "easy_apply": false,
@@ -1957,163 +2052,11 @@
     "found_at": "2026-12-14T15:06:04Z"
   },
   {
-    "id": "li-4492880124",
-    "title": "TIKTOK SHOP Campaign Specialist",
-    "company": "CJ",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/tiktok-shop-campaign-specialist-at-cj-4492880124",
-    "posted_at": "2026-12-13T16:45:12Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "pinterest ads"
-    ],
-    "found_at": "2026-12-14T16:45:12Z"
-  },
-  {
-    "id": "li-4492870557",
-    "title": "TIKTOK SHOP Campaign Specialist",
-    "company": "CJ",
-    "location": "Needham, MA",
-    "url": "https://www.linkedin.com/jobs/view/tiktok-shop-campaign-specialist-at-cj-4492870557",
-    "posted_at": "2026-12-13T16:45:12Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "pinterest ads"
-    ],
-    "found_at": "2026-12-14T16:45:12Z"
-  },
-  {
-    "id": "li-4492875499",
-    "title": "Campaign Specialist,  Influencer | TikTok  Shop",
-    "company": "CJ",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/campaign-specialist-influencer-tiktok-shop-at-cj-4492875499",
-    "posted_at": "2026-12-13T16:45:12Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "pinterest ads"
-    ],
-    "found_at": "2026-12-14T16:45:12Z"
-  },
-  {
-    "id": "li-4492869674",
-    "title": "TIKTOK SHOP Campaign Specialist",
-    "company": "CJ",
-    "location": "Agoura Hills, CA",
-    "url": "https://www.linkedin.com/jobs/view/tiktok-shop-campaign-specialist-at-cj-4492869674",
-    "posted_at": "2026-12-13T16:45:12Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "pinterest ads"
-    ],
-    "found_at": "2026-12-14T16:45:12Z"
-  },
-  {
     "id": "li-4492853314",
     "title": "Manager, Commerce/Retail Media (Amazon)",
     "company": "Spark Foundry",
     "location": "Birmingham, MI",
     "url": "https://www.linkedin.com/jobs/view/manager-commerce-retail-media-amazon-at-spark-foundry-4492853314",
-    "posted_at": "2026-12-13T16:45:12Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "pinterest ads"
-    ],
-    "found_at": "2026-12-14T16:45:12Z"
-  },
-  {
-    "id": "li-4466645122",
-    "title": "Director, Paid Social",
-    "company": "New York Post",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/director-paid-social-at-new-york-post-4466645122",
-    "posted_at": "2026-12-13T16:45:12Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "pinterest ads"
-    ],
-    "found_at": "2026-12-14T16:45:12Z"
-  },
-  {
-    "id": "li-4492809459",
-    "title": "Campaign Specialist,  Influencer | TikTok  Shop",
-    "company": "CJ",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/campaign-specialist-influencer-tiktok-shop-at-cj-4492809459",
-    "posted_at": "2026-12-13T16:45:12Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "pinterest ads"
-    ],
-    "found_at": "2026-12-14T16:45:12Z"
-  },
-  {
-    "id": "li-4492848587",
-    "title": "Manager, Commerce/Retail Media (Amazon)",
-    "company": "Spark Foundry",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/manager-commerce-retail-media-amazon-at-spark-foundry-4492848587",
-    "posted_at": "2026-12-13T16:45:12Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "pinterest ads"
-    ],
-    "found_at": "2026-12-14T16:45:12Z"
-  },
-  {
-    "id": "li-4492884035",
-    "title": "Campaign Specialist,  Influencer | TikTok  Shop",
-    "company": "CJ",
-    "location": "Santa Barbara, CA",
-    "url": "https://www.linkedin.com/jobs/view/campaign-specialist-influencer-tiktok-shop-at-cj-4492884035",
     "posted_at": "2026-12-13T16:45:12Z",
     "posted_date_only": false,
     "easy_apply": false,
@@ -2166,120 +2109,6 @@
       "linkedin ads"
     ],
     "found_at": "2026-12-14T15:06:03Z"
-  },
-  {
-    "id": "li-4476209468",
-    "title": "Vice President Director, Commerce Media",
-    "company": "Digitas North America",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/vice-president-director-commerce-media-at-digitas-north-america-4476209468",
-    "posted_at": "2026-12-13T16:41:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-14T16:41:10Z"
-  },
-  {
-    "id": "li-4450264186",
-    "title": "Principal Engineer, Test Engineering",
-    "company": "Semtech",
-    "location": "San Diego, CA",
-    "url": "https://www.linkedin.com/jobs/view/principal-engineer-test-engineering-at-semtech-4450264186",
-    "posted_at": "2026-12-13T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "sem"
-    ],
-    "found_at": "2026-12-14T15:08:07Z"
-  },
-  {
-    "id": "li-4484566916",
-    "title": "Tax Lead",
-    "company": "Sempra",
-    "location": "San Diego, CA",
-    "url": "https://www.linkedin.com/jobs/view/tax-lead-at-sempra-4484566916",
-    "posted_at": "2026-12-13T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "sem"
-    ],
-    "found_at": "2026-12-14T15:08:07Z"
-  },
-  {
-    "id": "li-4485602314",
-    "title": "Fire Alarm & Security Technician",
-    "company": "Summit Fire & Security",
-    "location": "College Station, TX",
-    "url": "https://www.linkedin.com/jobs/view/fire-alarm-security-technician-at-summit-fire-security-4485602314",
-    "posted_at": "2026-12-13T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "sem"
-    ],
-    "found_at": "2026-12-14T15:08:07Z"
-  },
-  {
-    "id": "li-4485370534",
-    "title": "Drillers and Driller Assistants",
-    "company": "S&ME",
-    "location": "Greenville-Spartanburg-Anderson, South Carolina Area",
-    "url": "https://www.linkedin.com/jobs/view/drillers-and-driller-assistants-at-s-me-4485370534",
-    "posted_at": "2026-12-13T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "sem"
-    ],
-    "found_at": "2026-12-14T15:08:07Z"
-  },
-  {
-    "id": "li-4485371556",
-    "title": "Drillers and Driller Assistants",
-    "company": "S&ME",
-    "location": "Raleigh-Durham-Chapel Hill Area",
-    "url": "https://www.linkedin.com/jobs/view/drillers-and-driller-assistants-at-s-me-4485371556",
-    "posted_at": "2026-12-13T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "sem"
-    ],
-    "found_at": "2026-12-14T15:08:07Z"
   },
   {
     "id": "li-4501780784",
@@ -2358,44 +2187,6 @@
     "found_at": "2026-12-14T15:08:06Z"
   },
   {
-    "id": "li-4411524092",
-    "title": "Investor, Digital Investment",
-    "company": "Horizon Next",
-    "location": "New York City Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/investor-digital-investment-at-horizon-next-4411524092",
-    "posted_at": "2026-12-13T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer"
-    ],
-    "found_at": "2026-12-14T15:08:05Z"
-  },
-  {
-    "id": "li-4476851179",
-    "title": "Sr. Marketing Specialist, Paid Media",
-    "company": "Vitamix",
-    "location": "Olmsted, OH",
-    "url": "https://www.linkedin.com/jobs/view/sr-marketing-specialist-paid-media-at-vitamix-4476851179",
-    "posted_at": "2026-12-13T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer"
-    ],
-    "found_at": "2026-12-14T15:08:05Z"
-  },
-  {
     "id": "li-4501793457",
     "title": "Paid Media Manager (Remote, Cordoba)",
     "company": "Blacksmith Agency",
@@ -2434,25 +2225,6 @@
     "found_at": "2026-12-14T15:06:04Z"
   },
   {
-    "id": "li-4485300295",
-    "title": "Manager, Digital Media",
-    "company": "Amsive",
-    "location": "New York City Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/manager-digital-media-at-amsive-4485300295",
-    "posted_at": "2026-12-13T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media"
-    ],
-    "found_at": "2026-12-14T15:06:04Z"
-  },
-  {
     "id": "li-4500907743",
     "title": "Growth Marketing Manager",
     "company": "Eight Sleep",
@@ -2477,25 +2249,6 @@
     "company": "Greystone",
     "location": "New York, NY",
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-associate-at-greystone-4477880107",
-    "posted_at": "2026-12-13T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital specialist"
-    ],
-    "found_at": "2026-12-14T08:49:57Z"
-  },
-  {
-    "id": "li-4500922706",
-    "title": "Digital Communications Specialist II",
-    "company": "Melaleuca: The Wellness Company",
-    "location": "Idaho Falls, ID",
-    "url": "https://www.linkedin.com/jobs/view/digital-communications-specialist-ii-at-melaleuca-the-wellness-company-4500922706",
     "posted_at": "2026-12-13T00:00:00Z",
     "posted_date_only": true,
     "easy_apply": false,
@@ -2570,25 +2323,6 @@
     "found_at": "2026-12-14T08:49:56Z"
   },
   {
-    "id": "li-4495822402",
-    "title": "Digital Marketing & CRM Manager",
-    "company": "Baird Consulting Group",
-    "location": "Cockeysville, MD",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-crm-manager-at-baird-consulting-group-4495822402",
-    "posted_at": "2026-12-13T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "found_at": "2026-12-14T08:49:56Z"
-  },
-  {
     "id": "li-4501588550",
     "title": "Digital Marketing Lead",
     "company": "Codal",
@@ -2646,27 +2380,6 @@
     "found_at": "2026-12-14T08:49:55Z"
   },
   {
-    "id": "li-4500920575",
-    "title": "Digital Marketing Specialist",
-    "company": "Evlo AI",
-    "location": "Phoenix, AZ",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-evlo-ai-4500920575",
-    "posted_at": "2026-12-13T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "digital marketing",
-      "digital specialist"
-    ],
-    "found_at": "2026-12-14T08:49:55Z"
-  },
-  {
     "id": "li-4467898941",
     "title": "Senior Director of Performance Marketing",
     "company": "EF Ultimate Break",
@@ -2703,44 +2416,6 @@
       "performance marketing"
     ],
     "found_at": "2026-12-14T08:49:55Z"
-  },
-  {
-    "id": "li-4422152545",
-    "title": "Photo Reticle Technician - All Shifts",
-    "company": "Samsung Semiconductor",
-    "location": "Taylor, TX",
-    "url": "https://www.linkedin.com/jobs/view/photo-reticle-technician-all-shifts-at-samsung-semiconductor-4422152545",
-    "posted_at": "2026-12-12T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "sem"
-    ],
-    "found_at": "2026-12-14T15:08:07Z"
-  },
-  {
-    "id": "li-4501739200",
-    "title": "Hiring: Experienced Mechanical Assemblers, Engineering Technicians, and Welders (Newport News, VA) 1",
-    "company": "Serco",
-    "location": "Portsmouth, VA",
-    "url": "https://www.linkedin.com/jobs/view/hiring-experienced-mechanical-assemblers-engineering-technicians-and-welders-newport-news-va-1-at-serco-4501739200",
-    "posted_at": "2026-12-12T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "sem"
-    ],
-    "found_at": "2026-12-14T15:08:07Z"
   },
   {
     "id": "li-4493237118",
@@ -2900,44 +2575,6 @@
     "found_at": "2026-12-14T15:08:06Z"
   },
   {
-    "id": "li-4485102567",
-    "title": "Senior Negotiator, Digital Investment",
-    "company": "Publicis Media",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/senior-negotiator-digital-investment-at-publicis-media-4485102567",
-    "posted_at": "2026-12-12T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer"
-    ],
-    "found_at": "2026-12-14T15:08:05Z"
-  },
-  {
-    "id": "li-4493208430",
-    "title": "Media Manager, Global TV, OTT & OLV",
-    "company": "Etsy",
-    "location": "Brooklyn, NY",
-    "url": "https://www.linkedin.com/jobs/view/media-manager-global-tv-ott-olv-at-etsy-4493208430",
-    "posted_at": "2026-12-12T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer"
-    ],
-    "found_at": "2026-12-14T15:08:05Z"
-  },
-  {
     "id": "li-4485124416",
     "title": "Campaign Manager, Paid Social",
     "company": "Publicis Media",
@@ -2962,25 +2599,6 @@
     "company": "Zenith",
     "location": "New York, NY",
     "url": "https://www.linkedin.com/jobs/view/campaign-manager-paid-social-at-zenith-4492857125",
-    "posted_at": "2026-12-12T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media"
-    ],
-    "found_at": "2026-12-14T15:06:04Z"
-  },
-  {
-    "id": "li-4432888560",
-    "title": "Paid Social Strategist (Remote US) -Future Opening",
-    "company": "Directive",
-    "location": "Raleigh, NC",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-strategist-remote-us-future-opening-at-directive-4432888560",
     "posted_at": "2026-12-12T00:00:00Z",
     "posted_date_only": true,
     "easy_apply": false,

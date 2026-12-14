@@ -10,19 +10,23 @@ dashboard, click, and apply.
 ## What gets checked
 
 - Keywords and location come from `config.json` (edit freely). With many keywords,
-  `keywords_per_run` searches a rotating batch each run so every keyword is covered
-  within a few hours without tripping LinkedIn's rate limits.
-- `posted_within_hours` controls how fresh jobs must be (default: last 24h).
-- Easy Apply detection: the agent runs the same search twice — once filtered to
-  Easy Apply postings, once unfiltered — and tags the overlap.
+  `keywords_per_run` searches a rotating batch each run (every 30 minutes) so every
+  keyword is covered within a few hours without tripping LinkedIn's rate limits.
+- `posted_within_hours` controls how fresh jobs must be (currently 48h).
+- Relevance: a job is kept only if its title matches the configured keywords or
+  the reference role-title list in `agent/role_titles.json`.
+- Easy Apply detection: each run also runs the search with LinkedIn's
+  Easy-Apply-only filter (`f_AL=true`) per active keyword. Job pages show a plain
+  "Apply" button for both Easy Apply and external jobs, so the search filter is
+  the only reliable signal.
 
 ## Running it
 
 ### Hourly, automatically (recommended)
 
 1. Push this folder to a GitHub repository.
-2. The workflow `.github/workflows/half-half-hourly-jobs.yml` runs at the top of every
-   hour and commits fresh data. (GitHub disables scheduled workflows on repos
+2. The workflow `.github/workflows/hourly-jobs.yml` runs every 30 minutes and
+   commits fresh data. (GitHub disables scheduled workflows on repos
    with no activity for 60 days — any manual interaction re-enables them.)
 3. Optionally enable **Settings → Pages → Deploy from branch (main, /root)** to
    serve `index.html` as your live dashboard at `https://<user>.github.io/<repo>/`.
