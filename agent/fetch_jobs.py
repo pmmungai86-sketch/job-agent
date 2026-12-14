@@ -396,18 +396,24 @@ def main():
     ]
     pending.sort(key=lambda job: (job.get("posted_at") or job.get("found_at", "")), reverse=True)
     verified_count = 0
-    rate_limited = False
-    for job in pending[:verify_max]:
-        if rate_limited:
-            break
-        job, err = verify_job(job)
+    queue = pending[:verify_max]
+    backoffs = 0
+    index = 0
+    while index < len(queue):
+        job, err = verify_job(queue[index])
+        if err == "429" and backoffs < 3:
+            backoffs += 1
+            errors.append(f"[verify] rate limited; waiting 90s (backoff {backoffs}/3)")
+            time.sleep(90)
+            continue
         if err == "429":
-            errors.append("[verify] LinkedIn rate limit reached; remaining jobs retry next run")
-            rate_limited = True
-        elif err:
-            errors.append(f"[verify {job['id']}] {err}")
+            errors.append("[verify] rate limit persists; remaining jobs retry next run")
+            break
+        if err:
+            errors.append(f"[verify {queue[index]['id']}] {err}")
         else:
             verified_count += 1
+        index += 1
         time.sleep(1.0)
 
     jobs = sorted(

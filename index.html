@@ -169,8 +169,14 @@ function renderJobs() {
     return true;
   });
 
+  const pendingCount = state.jobs.filter(j => j.remote !== true && j.remote !== false).length;
+  let emptyMsg = "No jobs here yet. The agent checks every hour — check back soon.";
+  if (list.length === 0 && pendingCount > 0) {
+    emptyMsg = pendingCount + " job" + (pendingCount === 1 ? "" : "s")
+      + " found and waiting for remote-status verification. The agent verifies them on each run — open the dropdown above and choose \"Pending remote check\" to see them meanwhile.";
+  }
   document.getElementById("jobs").innerHTML = list.length === 0
-    ? `<div class="empty">No jobs here yet. The agent checks every hour — check back soon.</div>`
+    ? `<div class="empty">${emptyMsg}</div>`
     : list.map(j => {
         const isApplied = state.applied.has(j.id);
         return `
