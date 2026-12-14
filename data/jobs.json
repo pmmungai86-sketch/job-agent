@@ -24,13 +24,32 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "digital marketing"
     ],
     "found_at": "2026-12-14T11:05:53Z"
+  },
+  {
+    "id": "li-4448428467",
+    "title": "Performance Marketing Manager",
+    "company": "ShopBack",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-shopback-4448428467",
+    "posted_at": "2026-12-14T00:00:00Z",
+    "posted_date_only": true,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-14T11:46:12Z"
   },
   {
     "id": "li-4501788467",
@@ -81,7 +100,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
