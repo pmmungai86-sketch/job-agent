@@ -1,0 +1,21 @@
+[
+  {
+    "run_at": "2026-12-14T06:34:39Z",
+    "keywords": [
+      "performance marketing",
+      "digital marketing",
+      "digital specialist"
+    ],
+    "location": "United States",
+    "results_seen": {
+      "performance marketing": 5,
+      "digital marketing": 15,
+      "digital specialist": 15
+    },
+    "total_jobs_tracked": 31,
+    "errors": [
+      "[performance marketing p0] LinkedIn returned HTTP 429",
+      "[digital marketing easy-apply p0] LinkedIn returned HTTP 429"
+    ]
+  }
+]

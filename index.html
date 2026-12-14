@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Job Agent Dashboard</title>
+<style>
+  :root {
+    --bg: #0f1117;
+    --panel: #171a23;
+    --border: #262b38;
+    --text: #e6e9f0;
+    --muted: #8b93a7;
+    --accent: #4f8cff;
+    --green: #2fbf71;
+    --amber: #f0a132;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    padding: 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  header { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  h1 { font-size: 22px; font-weight: 600; }
+  .status { color: var(--muted); font-size: 13px; }
+  .controls { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
+  input[type="search"], select {
+    background: var(--panel); border: 1px solid var(--border); color: var(--text);
+    border-radius: 8px; padding: 9px 12px; font-size: 14px;
+  }
+  input[type="search"] { flex: 1; min-width: 220px; }
+  .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  .chip {
+    border: 1px solid var(--border); background: var(--panel); color: var(--muted);
+    padding: 5px 12px; border-radius: 999px; font-size: 12.5px; cursor: pointer;
+  }
+  .chip.active { border-color: var(--accent); color: var(--accent); }
+  .job {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+    padding: 16px 18px; margin-bottom: 10px; display: flex; justify-content: space-between;
+    gap: 14px; align-items: center; flex-wrap: wrap;
+  }
+  .job .info { flex: 1; min-width: 240px; }
+  .job .title { font-size: 15.5px; font-weight: 600; }
+  .job .title a { color: var(--text); text-decoration: none; }
+  .job .title a:hover { color: var(--accent); }
+  .job .meta { color: var(--muted); font-size: 13px; margin-top: 4px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .badge {
+    font-size: 11.5px; font-weight: 600; padding: 3px 10px; border-radius: 999px; white-space: nowrap;
+  }
+  .badge.easy { background: rgba(47,191,113,.15); color: var(--green); }
+  .badge.external { background: rgba(240,161,50,.15); color: var(--amber); }
+  .apply {
+    background: var(--accent); color: #fff; text-decoration: none; font-size: 13.5px;
+    font-weight: 600; padding: 9px 16px; border-radius: 8px; white-space: nowrap;
+  }
+  .apply:hover { filter: brightness(1.1); }
+  section h2 { font-size: 15px; font-weight: 600; margin: 26px 0 10px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+  tr:last-child td { border-bottom: none; }
+  td.num { text-align: right; }
+  .empty { color: var(--muted); padding: 30px; text-align: center; border: 1px dashed var(--border); border-radius: 12px; }
+  .err { color: var(--amber); font-size: 12.5px; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Job Agent Dashboard</h1>
+    <span class="status" id="status">Loading…</span>
+  </header>
+
+  <div class="controls">
+    <input type="search" id="search" placeholder="Search title, company, location…" />
+    <select id="applyFilter">
+      <option value="all">All apply types</option>
+      <option value="easy">Easy Apply only</option>
+      <option value="external">External website only</option>
+    </select>
+  </div>
+  <div class="filters" id="keywordChips"></div>
+
+  <section id="jobsSection">
+    <h2>Jobs found</h2>
+    <div id="jobs"></div>
+  </section>
+
+  <section>
+    <h2>Agent run history</h2>
+    <div id="runs"></div>
+  </section>
+
+<script>
+const state = { jobs: [], runs: [], query: "", apply: "all", keyword: "all" };
+
+function esc(s) {
+  return String(s ?? "").replace(/[&<>"']/g, c =>
+    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+function timeAgo(iso) {
+  if (!iso) return "";
+  const s = (Date.now() - new Date(iso).getTime()) / 1000;
+  if (s < 3600) return `${Math.max(1, Math.floor(s / 60))}m ago`;
+  if (s < 86400) return `${Math.floor(s / 3600)}h ago`;
+  return `${Math.floor(s / 86400)}d ago`;
+}
+
+function renderJobs() {
+  const q = state.query.toLowerCase();
+  const list = state.jobs.filter(j => {
+    if (state.apply === "easy" && !j.easy_apply) return false;
+    if (state.apply === "external" && j.easy_apply) return false;
+    if (state.keyword !== "all" && !(j.keywords || []).includes(state.keyword)) return false;
+    if (q) {
+      const hay = `${j.title} ${j.company} ${j.location}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  document.getElementById("jobs").innerHTML = list.length === 0
+    ? `<div class="empty">No jobs match. The agent checks every hour — check back soon.</div>`
+    : list.map(j => `
+      <div class="job">
+        <div class="info">
+          <div class="title"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></div>
+          <div class="meta">
+            <span>${esc(j.company)}</span>
+            <span>·</span><span>${esc(j.location)}</span>
+            ${j.posted_at ? `<span>·</span><span>posted ${timeAgo(j.posted_at)}</span>` : ""}
+            <span>·</span><span>found ${timeAgo(j.found_at)}</span>
+          </div>
+        </div>
+        <span class="badge ${j.easy_apply ? "easy" : "external"}">${j.easy_apply ? "Easy Apply" : "External site"}</span>
+        <a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener">Apply →</a>
+      </div>`).join("");
+}
+
+function renderRuns() {
+  const el = document.getElementById("runs");
+  if (!state.runs.length) { el.innerHTML = `<div class="empty">No runs recorded yet.</div>`; return; }
+  const rows = [...state.runs].reverse().map(r => `
+    <tr>
+      <td>${esc(r.run_at)}</td>
+      <td class="num">${esc(Object.values(r.results_seen || {}).reduce((a, b) => a + b, 0))}</td>
+      <td class="num">${esc(r.total_jobs_tracked)}</td>
+      <td>${(r.errors || []).length ? `<span class="err">${esc(r.errors.length)} warning(s)</span>` : "OK"}</td>
+    </tr>`).join("");
+  el.innerHTML = `<table>
+    <thead><tr><th>Run time (UTC)</th><th class="num">Results seen</th><th class="num">Jobs tracked</th><th>Status</th></tr></thead>
+    <tbody>${rows}</tbody></table>`;
+}
+
+function renderChips() {
+  const keywords = [...new Set(state.jobs.flatMap(j => j.keywords || []))];
+  const el = document.getElementById("keywordChips");
+  el.innerHTML = ["all", ...keywords].map(k =>
+    `<button class="chip ${state.keyword === k ? "active" : ""}" data-k="${esc(k)}">${esc(k)}</button>`).join("");
+  el.querySelectorAll(".chip").forEach(chip =>
+    chip.addEventListener("click", () => { state.keyword = chip.dataset.k; renderChips(); renderJobs(); }));
+}
+
+async function load() {
+  try {
+    const [jobsRes, runsRes] = await Promise.all([
+      fetch("data/jobs.json"), fetch("data/runs.json")
+    ]);
+    state.jobs = await jobsRes.json();
+    state.runs = await runsRes.json();
+    const last = state.runs[state.runs.length - 1];
+    document.getElementById("status").textContent = last
+      ? `Last checked ${timeAgo(last.run_at)} · ${state.jobs.length} jobs tracked`
+      : `${state.jobs.length} jobs tracked`;
+  } catch (e) {
+    document.getElementById("status").textContent = "Could not load data files.";
+  }
+  renderChips(); renderJobs(); renderRuns();
+}
+
+document.getElementById("search").addEventListener("input", e => { state.query = e.target.value; renderJobs(); });
+document.getElementById("applyFilter").addEventListener("change", e => { state.apply = e.target.value; renderJobs(); });
+load();
+</script>
+</body>
+</html>
