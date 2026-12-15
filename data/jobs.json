@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4501426420",
+    "title": "Associate Director, Paid Media Desk",
+    "company": "Publicis Collective",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/associate-director-paid-media-desk-at-publicis-collective-4501426420",
+    "posted_at": "2026-12-15T05:17:48Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "pinterest ads"
+    ],
+    "found_at": "2026-12-15T06:17:48Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4499477726",
     "title": "Meta Ads Manager",
     "company": "Fast Lane Drive",
@@ -95,7 +115,8 @@
     "source": "linkedin",
     "keywords": [
       "ppc",
-      "google shopping"
+      "google shopping",
+      "pinterest ads"
     ],
     "found_at": "2026-12-15T02:16:01Z",
     "apply_verified": true
@@ -137,6 +158,26 @@
       "performance marketing"
     ],
     "found_at": "2026-12-15T00:09:17Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501400186",
+    "title": "Associate Director, Paid Social",
+    "company": "Publicis Groupe",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/associate-director-paid-social-at-publicis-groupe-4501400186",
+    "posted_at": "2026-12-14T23:17:48Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "pinterest ads"
+    ],
+    "found_at": "2026-12-15T06:17:48Z",
     "apply_verified": true
   },
   {
@@ -212,9 +253,11 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "manychat"
+      "manychat",
+      "paid social"
     ],
-    "found_at": "2026-12-15T00:07:15Z"
+    "found_at": "2026-12-15T00:07:15Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502225759",
@@ -232,7 +275,8 @@
     "source": "linkedin",
     "keywords": [
       "hubspot marketing",
-      "performance marketing"
+      "performance marketing",
+      "digital advertising"
     ],
     "found_at": "2026-12-14T22:54:10Z",
     "apply_verified": true
@@ -476,7 +520,9 @@
       "performance marketing",
       "paid media",
       "ppc",
-      "youtube ads"
+      "youtube ads",
+      "pinterest ads",
+      "digital advertising"
     ],
     "found_at": "2026-12-15T00:09:17Z",
     "apply_verified": true
@@ -618,7 +664,10 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid media"
+      "paid media",
+      "paid social",
+      "social media advertising",
+      "digital advertising"
     ],
     "found_at": "2026-12-15T00:09:18Z",
     "apply_verified": true
@@ -761,7 +810,8 @@
     "source": "linkedin",
     "keywords": [
       "ecommerce marketing",
-      "retail media"
+      "retail media",
+      "digital advertising"
     ],
     "found_at": "2026-12-14T20:33:26Z",
     "apply_verified": true
@@ -807,6 +857,26 @@
     "found_at": "2026-12-14T20:33:26Z"
   },
   {
+    "id": "li-4501279081",
+    "title": "Social Media Manager, Healthcare Advertising",
+    "company": "Precision Medicine Group",
+    "location": "Costa Mesa, CA",
+    "url": "https://www.linkedin.com/jobs/view/social-media-manager-healthcare-advertising-at-precision-medicine-group-4501279081",
+    "posted_at": "2026-12-14T19:17:49Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-15T06:17:49Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4500316952",
     "title": "Director, Paid Media",
     "company": "Keeper Security, Inc.",
@@ -823,7 +893,8 @@
     "keywords": [
       "user acquisition",
       "performance marketing",
-      "paid media"
+      "paid media",
+      "digital advertising"
     ],
     "found_at": "2026-12-14T19:55:11Z",
     "apply_verified": true
@@ -1463,7 +1534,10 @@
       "ppc",
       "google shopping",
       "youtube ads",
-      "meta ads"
+      "meta ads",
+      "pinterest ads",
+      "paid social",
+      "digital advertising"
     ],
     "found_at": "2026-12-14T18:18:37Z",
     "apply_verified": true
@@ -1484,7 +1558,8 @@
     "source": "linkedin",
     "keywords": [
       "social media advertising",
-      "paid media"
+      "paid media",
+      "paid social"
     ],
     "found_at": "2026-12-14T18:16:36Z",
     "apply_verified": true
@@ -1749,9 +1824,31 @@
     "source": "linkedin",
     "keywords": [
       "paid acquisition",
-      "paid media"
+      "paid media",
+      "paid social",
+      "digital advertising"
     ],
     "found_at": "2026-12-14T18:18:37Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4107391033",
+    "title": "Paid Social Lead",
+    "company": "PMG",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-lead-at-pmg-4107391033",
+    "posted_at": "2026-12-14T16:17:49Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-15T06:17:49Z",
     "apply_verified": true
   },
   {
@@ -1810,7 +1907,8 @@
     "keywords": [
       "pinterest ads"
     ],
-    "found_at": "2026-12-14T16:45:12Z"
+    "found_at": "2026-12-14T16:45:12Z",
+    "apply_verified": true
   },
   {
     "id": "li-4500300237",
@@ -1853,6 +1951,26 @@
       "performance marketing"
     ],
     "found_at": "2026-12-14T18:18:37Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501237477",
+    "title": "Paid Social Manager",
+    "company": "EVERSANA INTOUCH",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-manager-at-eversana-intouch-4501237477",
+    "posted_at": "2026-12-14T15:17:49Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-15T06:17:49Z",
     "apply_verified": true
   },
   {
@@ -2271,9 +2389,11 @@
     "source": "linkedin",
     "keywords": [
       "linkedin ads",
-      "meta ads"
+      "meta ads",
+      "paid social"
     ],
-    "found_at": "2026-12-14T16:43:11Z"
+    "found_at": "2026-12-14T16:43:11Z",
+    "apply_verified": true
   },
   {
     "id": "li-4499976327",
@@ -2682,6 +2802,66 @@
       "email marketing"
     ],
     "found_at": "2026-12-14T18:22:38Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501784662",
+    "title": "Paid Social Media Manager (Remote, Houston)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-media-manager-remote-houston-at-blacksmith-agency-4501784662",
+    "posted_at": "2026-12-14T06:17:49Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-15T06:17:49Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501786641",
+    "title": "Paid Social Media Manager (Remote, Miami)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-media-manager-remote-miami-at-blacksmith-agency-4501786641",
+    "posted_at": "2026-12-14T06:17:49Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-15T06:17:49Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4476120743",
+    "title": "Performance Creative Strategist (Paid Social)",
+    "company": "Beam",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/performance-creative-strategist-paid-social-at-beam-4476120743",
+    "posted_at": "2026-12-14T06:17:49Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-15T06:17:49Z",
     "apply_verified": true
   },
   {
@@ -4352,9 +4532,11 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "social media advertising"
+      "social media advertising",
+      "paid social"
     ],
-    "found_at": "2026-12-14T18:16:36Z"
+    "found_at": "2026-12-14T18:16:36Z",
+    "apply_verified": true
   },
   {
     "id": "li-4476899097",
@@ -4372,9 +4554,11 @@
     "source": "linkedin",
     "keywords": [
       "social media advertising",
-      "meta ads"
+      "meta ads",
+      "paid social"
     ],
-    "found_at": "2026-12-14T18:16:36Z"
+    "found_at": "2026-12-14T18:16:36Z",
+    "apply_verified": true
   },
   {
     "id": "li-4500593354",
@@ -4414,7 +4598,8 @@
     "keywords": [
       "pinterest ads"
     ],
-    "found_at": "2026-12-14T16:45:12Z"
+    "found_at": "2026-12-14T16:45:12Z",
+    "apply_verified": true
   },
   {
     "id": "li-4433006104",
@@ -4432,7 +4617,8 @@
     "source": "linkedin",
     "keywords": [
       "paid media",
-      "linkedin ads"
+      "linkedin ads",
+      "paid social"
     ],
     "found_at": "2026-12-14T15:06:04Z",
     "apply_verified": true
