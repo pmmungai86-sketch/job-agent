@@ -829,5 +829,36 @@
       "[manychat f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
+  },
+  {
+    "run_at": "2026-12-15T16:07:55Z",
+    "keywords": [
+      "performance marketing",
+      "paid media",
+      "media buyer",
+      "paid search",
+      "search engine marketing",
+      "sem"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "performance marketing": 10,
+      "paid media": 10,
+      "media buyer": 10,
+      "paid search": 10,
+      "search engine marketing": 10,
+      "sem": 10
+    },
+    "new_jobs": 20,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 4,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 1,
+    "easy_apply_total": 101,
+    "total_jobs_tracked": 304,
+    "errors": []
   }
 ]
