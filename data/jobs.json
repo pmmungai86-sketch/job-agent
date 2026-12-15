@@ -1,5 +1,166 @@
 [
   {
+    "id": "li-4502651677",
+    "title": "Senior Marketing Operations Manager",
+    "company": "Field Nation",
+    "location": "Minneapolis, MN",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-operations-manager-at-field-nation-4502651677",
+    "posted_at": "2026-12-15T12:08:34Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-15T12:33:34Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501474509",
+    "title": "Senior Marketing Orchestration Manager",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-orchestration-manager-at-jobgether-4501474509",
+    "posted_at": "2026-12-15T12:00:34Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-15T12:33:34Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4493986566",
+    "title": "Lifecycle Marketing Manager (Onboarding & Retention)",
+    "company": "DISCO",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-onboarding-retention-at-disco-4493986566",
+    "posted_at": "2026-12-15T11:31:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "found_at": "2026-12-15T12:31:32Z"
+  },
+  {
+    "id": "li-4501446969",
+    "title": "Manager, Email & SMS Marketing",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/manager-email-sms-marketing-at-jobgether-4501446969",
+    "posted_at": "2026-12-15T10:29:30Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "marketing automation"
+    ],
+    "found_at": "2026-12-15T12:29:30Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4475621228",
+    "title": "Senior Marketing Operations Specialist",
+    "company": "East West Bank",
+    "location": "Pasadena, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-operations-specialist-at-east-west-bank-4475621228",
+    "posted_at": "2026-12-15T10:29:30Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "marketing automation",
+      "marketing operations"
+    ],
+    "found_at": "2026-12-15T12:29:30Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4500385956",
+    "title": "Senior Manager, Marketing Operations",
+    "company": "TalentHop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-marketing-operations-at-talenthop-4500385956",
+    "posted_at": "2026-12-15T09:33:34Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-15T12:33:34Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502615906",
+    "title": "Marketing Automations Manager, Digital Communications",
+    "company": "Harris Blitzer Sports & Entertainment",
+    "location": "Camden, NJ",
+    "url": "https://www.linkedin.com/jobs/view/marketing-automations-manager-digital-communications-at-harris-blitzer-sports-entertainment-4502615906",
+    "posted_at": "2026-12-15T08:29:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing"
+    ],
+    "found_at": "2026-12-15T12:29:31Z"
+  },
+  {
+    "id": "li-4502631085",
+    "title": "Marketing Operations Manager (tvScientific)",
+    "company": "Pinterest",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-tvscientific-at-pinterest-4502631085",
+    "posted_at": "2026-12-15T07:33:34Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-15T12:33:34Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502611815",
     "title": "Central Region Marketing Manager – Cisco Security GTM",
     "company": "Cisco",
@@ -40,6 +201,90 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502284168",
+    "title": "Senior Manager, Marketing Operations",
+    "company": "White Cap",
+    "location": "Atlanta, GA",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-marketing-operations-at-white-cap-4502284168",
+    "posted_at": "2026-12-15T06:33:34Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-15T12:33:34Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501436155",
+    "title": "Senior Manager, Marketing Operations",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-marketing-operations-at-jobgether-4501436155",
+    "posted_at": "2026-12-15T06:33:34Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-15T12:33:34Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501428217",
+    "title": "Lifecycle Marketing Manager",
+    "company": "Alaska Airlines",
+    "location": "SeaTac, WA",
+    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-at-alaska-airlines-4501428217",
+    "posted_at": "2026-12-15T05:29:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "retention marketing"
+    ],
+    "found_at": "2026-12-15T12:29:30Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501422589",
+    "title": "Marketing Specialist-CRM Platform (Acquisition)",
+    "company": "Acima",
+    "location": "Draper, UT",
+    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-crm-platform-acquisition-at-acima-4501422589",
+    "posted_at": "2026-12-15T05:29:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "retention marketing"
+    ],
+    "found_at": "2026-12-15T12:29:30Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4501426420",
     "title": "Associate Director, Paid Media Desk",
     "company": "Publicis Collective",
@@ -57,6 +302,87 @@
       "pinterest ads"
     ],
     "found_at": "2026-12-15T06:17:48Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502299499",
+    "title": "Email Marketing Specialist",
+    "company": "Farmers Insurance",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/email-marketing-specialist-at-farmers-insurance-4502299499",
+    "posted_at": "2026-12-15T04:29:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-15T12:29:30Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502293519",
+    "title": "Senior Director, Marketing Capabilities and Operations",
+    "company": "Innoviva Specialty Therapeutics, Inc.",
+    "location": "Waltham, MA",
+    "url": "https://www.linkedin.com/jobs/view/senior-director-marketing-capabilities-and-operations-at-innoviva-specialty-therapeutics-inc-4502293519",
+    "posted_at": "2026-12-15T03:33:34Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-15T12:33:34Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4500362457",
+    "title": "Specialist, Marketing Operations",
+    "company": "CMCO Brasil",
+    "location": "Hartland, WI",
+    "url": "https://www.linkedin.com/jobs/view/specialist-marketing-operations-at-cmco-brasil-4500362457",
+    "posted_at": "2026-12-15T02:33:34Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-15T12:33:34Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501299256",
+    "title": "Email Marketing Specialist",
+    "company": "Ameris Bank",
+    "location": "Atlanta, GA",
+    "url": "https://www.linkedin.com/jobs/view/email-marketing-specialist-at-ameris-bank-4501299256",
+    "posted_at": "2026-12-15T02:29:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "crm marketing"
+    ],
+    "found_at": "2026-12-15T12:29:30Z",
     "apply_verified": true
   },
   {
@@ -116,6 +442,27 @@
       "demand generation"
     ],
     "found_at": "2026-12-15T08:42:44Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501412192",
+    "title": "Senior Marketing Specialist, Lifecycle & CRM",
+    "company": "PDI Technologies",
+    "location": "Alpharetta, GA",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-specialist-lifecycle-crm-at-pdi-technologies-4501412192",
+    "posted_at": "2026-12-15T01:31:32Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing",
+      "marketing automation"
+    ],
+    "found_at": "2026-12-15T12:31:32Z",
     "apply_verified": true
   },
   {
@@ -238,6 +585,47 @@
     "found_at": "2026-12-15T08:38:42Z"
   },
   {
+    "id": "li-4471684948",
+    "title": "Marketing Technology & Data Operations Manager",
+    "company": "AARP",
+    "location": "Washington, DC",
+    "url": "https://www.linkedin.com/jobs/view/marketing-technology-data-operations-manager-at-aarp-4471684948",
+    "posted_at": "2026-12-15T00:33:34Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-15T12:33:34Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502280057",
+    "title": "Lifecycle Marketing Specialist",
+    "company": "Stanley 1913",
+    "location": "Seattle, WA",
+    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-specialist-at-stanley-1913-4502280057",
+    "posted_at": "2026-12-15T00:29:30Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "marketing automation"
+    ],
+    "found_at": "2026-12-15T12:29:30Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4501403105",
     "title": "Google Ads Specialist (USA - Remote)",
     "company": "Carepod",
@@ -335,6 +723,26 @@
       "lead generation"
     ],
     "found_at": "2026-12-15T08:44:45Z"
+  },
+  {
+    "id": "li-4501292549",
+    "title": "Marketing Email Developer",
+    "company": "OnePay",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-email-developer-at-onepay-4501292549",
+    "posted_at": "2026-12-14T23:29:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-15T12:29:30Z",
+    "apply_verified": true
   },
   {
     "id": "li-4501400329",
@@ -496,6 +904,45 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502245686",
+    "title": "Senior Marketing Lead",
+    "company": "AIR Communities",
+    "location": "Denver, CO",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-lead-at-air-communities-4502245686",
+    "posted_at": "2026-12-14T22:33:34Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-15T12:33:34Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502261180",
+    "title": "Senior Manager of Lifecycle Marketing",
+    "company": "Circle",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-of-lifecycle-marketing-at-circle-4502261180",
+    "posted_at": "2026-12-14T22:31:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "found_at": "2026-12-15T12:31:32Z"
+  },
+  {
     "id": "li-4502225759",
     "title": "Growth Marketing Manager",
     "company": "VIO Med Spa",
@@ -537,7 +984,8 @@
     "keywords": [
       "marketing operations"
     ],
-    "found_at": "2026-12-14T22:52:06Z"
+    "found_at": "2026-12-14T22:52:06Z",
+    "apply_verified": true
   },
   {
     "id": "li-4495423109",
@@ -657,7 +1105,8 @@
     "keywords": [
       "marketing operations"
     ],
-    "found_at": "2026-12-14T22:52:06Z"
+    "found_at": "2026-12-14T22:52:06Z",
+    "apply_verified": true
   },
   {
     "id": "li-4488008724",
@@ -990,7 +1439,8 @@
     "keywords": [
       "marketing operations"
     ],
-    "found_at": "2026-12-14T22:52:06Z"
+    "found_at": "2026-12-14T22:52:06Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502217939",
@@ -1040,7 +1490,7 @@
     "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-at-stanley-1913-4502219705",
     "posted_at": "2026-12-14T19:35:28Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -1710,7 +2160,7 @@
     "url": "https://www.linkedin.com/jobs/view/salesforce-marketing-cloud-sfmc-administrator-at-gspann-technologies-inc-4496488300",
     "posted_at": "2026-12-14T17:52:06Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -1777,7 +2227,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-14T20:37:31Z",
     "apply_verified": true
@@ -2024,7 +2475,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-marketing-associate-at-iterative-health-4499993871",
     "posted_at": "2026-12-14T16:52:06Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2280,7 +2731,8 @@
     "source": "linkedin",
     "keywords": [
       "marketing automation",
-      "martech"
+      "martech",
+      "marketing operations"
     ],
     "found_at": "2026-12-14T22:52:06Z",
     "apply_verified": true
@@ -2592,6 +3044,25 @@
     "apply_verified": true
   },
   {
+    "id": "li-4499963902",
+    "title": "Growth Marketing Manager (Lifecycle)",
+    "company": "Ladders",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-lifecycle-at-ladders-4499963902",
+    "posted_at": "2026-12-14T12:31:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "found_at": "2026-12-15T12:31:32Z"
+  },
+  {
     "id": "li-4499958983",
     "title": "Director, Demand Generation",
     "company": "Ladders",
@@ -2891,7 +3362,8 @@
     "keywords": [
       "marketing operations"
     ],
-    "found_at": "2026-12-14T22:52:06Z"
+    "found_at": "2026-12-14T22:52:06Z",
+    "apply_verified": true
   },
   {
     "id": "li-4485365669",
@@ -2992,7 +3464,8 @@
     "keywords": [
       "marketing operations"
     ],
-    "found_at": "2026-12-14T22:52:06Z"
+    "found_at": "2026-12-14T22:52:06Z",
+    "apply_verified": true
   },
   {
     "id": "li-4500979054",
@@ -3823,7 +4296,7 @@
     "url": "https://www.linkedin.com/jobs/view/gtm-engineer-6x-growth-2026-top-10-high-growth-us-fintech-%24250k-%2B-equity-nyc-in-person-at-open-talent-4494895566",
     "posted_at": "2026-12-14T00:35:29Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4335,7 +4808,7 @@
     "url": "https://www.linkedin.com/jobs/view/sr-manager-director-customer-acquisition-marketing-operations-at-ampion-pbc-4499932257",
     "posted_at": "2026-12-13T22:52:06Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4365,7 +4838,8 @@
     "keywords": [
       "marketing operations"
     ],
-    "found_at": "2026-12-14T22:52:06Z"
+    "found_at": "2026-12-14T22:52:06Z",
+    "apply_verified": true
   },
   {
     "id": "li-4477642378",
@@ -4384,7 +4858,8 @@
     "keywords": [
       "marketing operations"
     ],
-    "found_at": "2026-12-14T22:52:06Z"
+    "found_at": "2026-12-14T22:52:06Z",
+    "apply_verified": true
   },
   {
     "id": "li-4500915698",
@@ -4403,7 +4878,8 @@
     "keywords": [
       "marketing operations"
     ],
-    "found_at": "2026-12-14T22:52:06Z"
+    "found_at": "2026-12-14T22:52:06Z",
+    "apply_verified": true
   },
   {
     "id": "li-4493279919",
@@ -4422,7 +4898,8 @@
     "keywords": [
       "marketing operations"
     ],
-    "found_at": "2026-12-14T22:52:06Z"
+    "found_at": "2026-12-14T22:52:06Z",
+    "apply_verified": true
   },
   {
     "id": "li-4487483857",
@@ -4523,7 +5000,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-14T20:37:31Z",
     "apply_verified": true
