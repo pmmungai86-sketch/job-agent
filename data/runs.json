@@ -937,5 +937,41 @@
       "[pinterest ads f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
+  },
+  {
+    "run_at": "2026-12-15T20:53:22Z",
+    "keywords": [
+      "social media advertising",
+      "digital advertising",
+      "paid acquisition",
+      "digital performance",
+      "digital marketing",
+      "marketing manager"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "social media advertising": 10,
+      "digital advertising": 0,
+      "paid acquisition": 10,
+      "digital performance": 10,
+      "digital marketing": 0,
+      "marketing manager": 10
+    },
+    "new_jobs": 37,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 18,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 5,
+    "easy_apply_total": 116,
+    "total_jobs_tracked": 314,
+    "errors": [
+      "[digital advertising p0] HTTP 429",
+      "[digital marketing p0] HTTP 429",
+      "[digital marketing f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
   }
 ]

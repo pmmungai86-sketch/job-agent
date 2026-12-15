@@ -1,5 +1,166 @@
 [
   {
+    "id": "li-4502742643",
+    "title": "Paid Media Specialist",
+    "company": "NAVEX",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-specialist-at-navex-4502742643",
+    "posted_at": "2026-12-15T20:01:14Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid acquisition"
+    ],
+    "found_at": "2026-12-15T20:47:14Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4500785209",
+    "title": "Paid Media Director",
+    "company": "Confidential",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-director-at-confidential-4500785209",
+    "posted_at": "2026-12-15T19:57:14Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid acquisition",
+      "digital performance"
+    ],
+    "found_at": "2026-12-15T20:47:14Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501816564",
+    "title": "Marketing Manager",
+    "company": "NXT Wash LLC",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-nxt-wash-llc-4501816564",
+    "posted_at": "2026-12-15T18:49:17Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-15T20:49:17Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502724542",
+    "title": "Brand Marketing Manager",
+    "company": "Belmont Park Village",
+    "location": "Elmont, NY",
+    "url": "https://www.linkedin.com/jobs/view/brand-marketing-manager-at-belmont-park-village-4502724542",
+    "posted_at": "2026-12-15T18:49:16Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-15T20:49:16Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501814604",
+    "title": "Marketing Manager",
+    "company": "Evlo AI",
+    "location": "Atlanta, GA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-evlo-ai-4501814604",
+    "posted_at": "2026-12-15T18:49:16Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-15T20:49:16Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501824194",
+    "title": "Digital Marketing Specialist",
+    "company": "Evlo AI",
+    "location": "Seattle, WA",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-evlo-ai-4501824194",
+    "posted_at": "2026-12-15T18:47:15Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital performance"
+    ],
+    "found_at": "2026-12-15T20:47:15Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502729598",
+    "title": "PPC Manager, Urgent Care (Remote, Atlanta)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-urgent-care-remote-atlanta-at-blacksmith-agency-4502729598",
+    "posted_at": "2026-12-15T18:47:14Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid acquisition"
+    ],
+    "found_at": "2026-12-15T20:47:14Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4492077706",
+    "title": "Growth Marketing Specialist, Social, Creators and Automation",
+    "company": "IONOS",
+    "location": "Philadelphia, PA",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-specialist-social-creators-and-automation-at-ionos-4492077706",
+    "posted_at": "2026-12-15T18:45:12Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "social media advertising"
+    ],
+    "found_at": "2026-12-15T20:45:12Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4501830115",
     "title": "Growth Marketing Manager (Paid Social)",
     "company": "Youer®",
@@ -15,7 +176,8 @@
     "source": "linkedin",
     "keywords": [
       "facebook ads",
-      "paid social"
+      "paid social",
+      "social media advertising"
     ],
     "found_at": "2026-12-15T19:22:40Z",
     "apply_verified": true
@@ -81,6 +243,88 @@
     "apply_verified": true
   },
   {
+    "id": "li-4494078416",
+    "title": "Marketing Manager",
+    "company": "HELIX Environmental Planning, Inc.",
+    "location": "San Diego, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-helix-environmental-planning-inc-4494078416",
+    "posted_at": "2026-12-15T17:49:16Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-15T20:49:16Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4493693857",
+    "title": "America's Marketing Manager",
+    "company": "Vialto",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/america-s-marketing-manager-at-vialto-4493693857",
+    "posted_at": "2026-12-15T17:49:16Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-15T20:49:16Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4485755283",
+    "title": "Growth Marketing Manager",
+    "company": "Wellspect HealthCare",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-wellspect-healthcare-4485755283",
+    "posted_at": "2026-12-15T17:47:15Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital performance"
+    ],
+    "found_at": "2026-12-15T20:47:15Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4488239548",
+    "title": "Acquisition Marketing Lead",
+    "company": "Sploot Veterinary Care",
+    "location": "Denver, CO",
+    "url": "https://www.linkedin.com/jobs/view/acquisition-marketing-lead-at-sploot-veterinary-care-4488239548",
+    "posted_at": "2026-12-15T17:47:13Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital advertising",
+      "paid acquisition",
+      "digital performance"
+    ],
+    "found_at": "2026-12-15T20:47:13Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4493686980",
     "title": "Senior SMC Marketing Specialist (Paid Media)",
     "company": "Snap Inc.",
@@ -100,6 +344,66 @@
       "paid social"
     ],
     "found_at": "2026-12-15T19:22:38Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502700796",
+    "title": "Marketing Manager",
+    "company": "Tata Technologies",
+    "location": "Detroit, MI",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-tata-technologies-4502700796",
+    "posted_at": "2026-12-15T16:49:17Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-15T20:49:17Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4490755698",
+    "title": "Marketing Manager",
+    "company": "Copperweld",
+    "location": "Nashville Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-copperweld-4490755698",
+    "posted_at": "2026-12-15T16:49:16Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-15T20:49:16Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502701483",
+    "title": "Paid Social & Creative Strategy Manager",
+    "company": "Curex",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-creative-strategy-manager-at-curex-4502701483",
+    "posted_at": "2026-12-15T16:45:12Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "social media advertising"
+    ],
+    "found_at": "2026-12-15T20:45:12Z",
     "apply_verified": true
   },
   {
@@ -225,7 +529,9 @@
     "keywords": [
       "performance marketing",
       "paid media",
-      "linkedin ads"
+      "linkedin ads",
+      "digital advertising",
+      "paid acquisition"
     ],
     "found_at": "2026-12-15T16:07:28Z",
     "apply_verified": true
@@ -247,7 +553,8 @@
     "keywords": [
       "meta ads",
       "facebook ads",
-      "paid social"
+      "paid social",
+      "social media advertising"
     ],
     "found_at": "2026-12-15T19:22:38Z",
     "apply_verified": true
@@ -310,7 +617,8 @@
     "keywords": [
       "paid media",
       "facebook ads",
-      "paid social"
+      "paid social",
+      "social media advertising"
     ],
     "found_at": "2026-12-15T16:07:29Z",
     "apply_verified": true
@@ -332,7 +640,8 @@
     "keywords": [
       "paid search",
       "search engine marketing",
-      "google ads"
+      "google ads",
+      "paid acquisition"
     ],
     "found_at": "2026-12-15T16:07:31Z",
     "apply_verified": true
@@ -355,7 +664,8 @@
       "performance marketing",
       "paid media",
       "media buyer",
-      "google ads"
+      "google ads",
+      "paid acquisition"
     ],
     "found_at": "2026-12-15T16:07:27Z",
     "apply_verified": true
@@ -397,6 +707,66 @@
       "ai marketing"
     ],
     "found_at": "2026-12-15T14:28:33Z"
+  },
+  {
+    "id": "li-4492657259",
+    "title": "Marketing Manager Medical North America - Ophthalmology",
+    "company": "Leica Microsystems",
+    "location": "Atlanta, GA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-medical-north-america-ophthalmology-at-leica-microsystems-4492657259",
+    "posted_at": "2026-12-15T12:49:16Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-15T20:49:16Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4493679326",
+    "title": "Marketing Manager",
+    "company": "BOK Financial",
+    "location": "Tulsa, OK",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-bok-financial-4493679326",
+    "posted_at": "2026-12-15T12:49:16Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-15T20:49:16Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4482086219",
+    "title": "Digital Marketing Manager",
+    "company": "Legend Senior Living®",
+    "location": "Wichita, KS",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-legend-senior-living%C2%AE-4482086219",
+    "posted_at": "2026-12-15T12:47:15Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital performance"
+    ],
+    "found_at": "2026-12-15T20:47:15Z",
+    "apply_verified": true
   },
   {
     "id": "li-4492659388",
@@ -521,6 +891,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4501462692",
+    "title": "Field Marketing Manager - Americas",
+    "company": "AMDT",
+    "location": "Alpharetta, GA",
+    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-americas-at-amdt-4501462692",
+    "posted_at": "2026-12-15T11:49:16Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-15T20:49:16Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4493986566",
     "title": "Lifecycle Marketing Manager (Onboarding & Retention)",
     "company": "DISCO",
@@ -538,6 +928,46 @@
       "retention marketing"
     ],
     "found_at": "2026-12-15T12:31:32Z"
+  },
+  {
+    "id": "li-4502637766",
+    "title": "Digital Paid Media Strategist",
+    "company": "Schott, Bublitz & Engel, s.c.",
+    "location": "Madison, WI",
+    "url": "https://www.linkedin.com/jobs/view/digital-paid-media-strategist-at-schott-bublitz-engel-s-c-4502637766",
+    "posted_at": "2026-12-15T10:47:14Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid acquisition"
+    ],
+    "found_at": "2026-12-15T20:47:14Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4486404763",
+    "title": "Senior Specialist, Global Social & Content Marketing",
+    "company": "We. Communications",
+    "location": "Portland, OR",
+    "url": "https://www.linkedin.com/jobs/view/senior-specialist-global-social-content-marketing-at-we-communications-4486404763",
+    "posted_at": "2026-12-15T10:45:12Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "social media advertising"
+    ],
+    "found_at": "2026-12-15T20:45:12Z",
+    "apply_verified": true
   },
   {
     "id": "li-4501446969",
@@ -619,7 +1049,8 @@
     "keywords": [
       "media buyer",
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "paid acquisition"
     ],
     "found_at": "2026-12-15T16:07:30Z",
     "apply_verified": true
@@ -640,7 +1071,8 @@
     "source": "linkedin",
     "keywords": [
       "paid media",
-      "media buyer"
+      "media buyer",
+      "paid acquisition"
     ],
     "found_at": "2026-12-15T16:07:29Z",
     "apply_verified": true
@@ -759,9 +1191,11 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "account-based marketing"
+      "account-based marketing",
+      "marketing manager"
     ],
-    "found_at": "2026-12-15T10:45:48Z"
+    "found_at": "2026-12-15T10:45:48Z",
+    "apply_verified": true
   },
   {
     "id": "li-4501426544",
@@ -1031,6 +1465,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4500357588",
+    "title": "Product Marketing Manager - RevolutionEHR",
+    "company": "PracticeTek",
+    "location": "Las Vegas, NV",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-revolutionehr-at-practicetek-4500357588",
+    "posted_at": "2026-12-15T01:49:16Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-15T20:49:16Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502265741",
     "title": "Senior Manager, Demand Generation",
     "company": "ZoomInfo",
@@ -1133,6 +1587,46 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502274291",
+    "title": "Marketing Manager",
+    "company": "James Hardie",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-james-hardie-4502274291",
+    "posted_at": "2026-12-15T00:49:17Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-15T20:49:17Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4500771500",
+    "title": "Sr. Rehab Media Buyer",
+    "company": "TNT Growth",
+    "location": "Miami, FL",
+    "url": "https://www.linkedin.com/jobs/view/sr-rehab-media-buyer-at-tnt-growth-4500771500",
+    "posted_at": "2026-12-15T00:47:14Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid acquisition"
+    ],
+    "found_at": "2026-12-15T20:47:14Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4500366136",
     "title": "Senior Demand Generation Manager [AQ-31061]",
     "company": "Aquent",
@@ -1189,7 +1683,8 @@
     "keywords": [
       "digital performance"
     ],
-    "found_at": "2026-12-15T08:38:42Z"
+    "found_at": "2026-12-15T08:38:42Z",
+    "apply_verified": true
   },
   {
     "id": "li-4491533651",
@@ -1208,7 +1703,8 @@
     "keywords": [
       "digital performance"
     ],
-    "found_at": "2026-12-15T08:38:42Z"
+    "found_at": "2026-12-15T08:38:42Z",
+    "apply_verified": true
   },
   {
     "id": "li-4471684948",
@@ -1310,7 +1806,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "performance marketing",
+      "digital performance"
     ],
     "found_at": "2026-12-15T16:07:27Z",
     "apply_verified": true
@@ -1330,7 +1827,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "digital performance"
     ],
     "found_at": "2026-12-15T10:49:49Z",
     "apply_verified": true
@@ -1695,7 +2193,8 @@
     "keywords": [
       "ppc",
       "media buyer",
-      "paid social"
+      "paid social",
+      "paid acquisition"
     ],
     "found_at": "2026-12-15T02:16:02Z",
     "apply_verified": true
@@ -1997,6 +2496,86 @@
     "apply_verified": true
   },
   {
+    "id": "li-4460110927",
+    "title": "Commercial Lifecycle Marketing Manager",
+    "company": "First United Bank",
+    "location": "Plano, TX",
+    "url": "https://www.linkedin.com/jobs/view/commercial-lifecycle-marketing-manager-at-first-united-bank-4460110927",
+    "posted_at": "2026-12-14T20:49:17Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-15T20:49:17Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501242471",
+    "title": "Retail Marketing Manager",
+    "company": "PrincePerelson and Associates",
+    "location": "Salt Lake City, UT",
+    "url": "https://www.linkedin.com/jobs/view/retail-marketing-manager-at-princeperelson-and-associates-4501242471",
+    "posted_at": "2026-12-14T20:49:17Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-15T20:49:17Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501962949",
+    "title": "Marketing Manager",
+    "company": "OnePoint BFG Wealth Partners",
+    "location": "Minneapolis, MN",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-onepoint-bfg-wealth-partners-4501962949",
+    "posted_at": "2026-12-14T20:49:17Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-15T20:49:17Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4432898273",
+    "title": "Senior Social Media Advertising Strategist (Remote US) -Future Opening",
+    "company": "Directive",
+    "location": "Stamford, CT",
+    "url": "https://www.linkedin.com/jobs/view/senior-social-media-advertising-strategist-remote-us-future-opening-at-directive-4432898273",
+    "posted_at": "2026-12-14T20:45:12Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "social media advertising"
+    ],
+    "found_at": "2026-12-15T20:45:12Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502240201",
     "title": "Paid Social Supervisor",
     "company": "Laughlin Constable",
@@ -2244,7 +2823,8 @@
       "ecommerce marketing",
       "google shopping",
       "digital marketing",
-      "search engine marketing"
+      "search engine marketing",
+      "digital performance"
     ],
     "found_at": "2026-12-14T20:33:26Z",
     "apply_verified": true
@@ -2284,7 +2864,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid social"
+      "paid social",
+      "social media advertising"
     ],
     "found_at": "2026-12-15T06:17:49Z",
     "apply_verified": true
@@ -2307,7 +2888,8 @@
       "user acquisition",
       "performance marketing",
       "paid media",
-      "digital advertising"
+      "digital advertising",
+      "paid acquisition"
     ],
     "found_at": "2026-12-14T19:55:11Z",
     "apply_verified": true
@@ -2389,7 +2971,8 @@
     "source": "linkedin",
     "keywords": [
       "paid media",
-      "ppc"
+      "ppc",
+      "paid acquisition"
     ],
     "found_at": "2026-12-15T00:09:18Z",
     "apply_verified": true
@@ -2571,7 +3154,8 @@
     "source": "linkedin",
     "keywords": [
       "search engine marketing",
-      "paid search"
+      "paid search",
+      "paid acquisition"
     ],
     "found_at": "2026-12-15T02:15:59Z",
     "apply_verified": true
@@ -3031,7 +3615,8 @@
       "paid search",
       "google ads",
       "facebook ads",
-      "linkedin ads"
+      "linkedin ads",
+      "digital performance"
     ],
     "found_at": "2026-12-14T18:18:37Z",
     "apply_verified": true
@@ -3230,14 +3815,15 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-roylo-partners-4501237669",
     "posted_at": "2026-12-14T16:40:43Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "digital advertising"
     ],
     "found_at": "2026-12-15T08:40:43Z",
     "apply_verified": true
@@ -3552,7 +4138,8 @@
       "tiktok ads",
       "growth marketing",
       "ecommerce marketing",
-      "performance marketing"
+      "performance marketing",
+      "digital performance"
     ],
     "found_at": "2026-12-14T16:41:10Z",
     "apply_verified": true
@@ -4168,7 +4755,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "marketing manager"
     ],
     "found_at": "2026-12-14T20:31:25Z",
     "apply_verified": true
@@ -4190,7 +4778,8 @@
     "keywords": [
       "social media advertising"
     ],
-    "found_at": "2026-12-14T18:16:36Z"
+    "found_at": "2026-12-14T18:16:36Z",
+    "apply_verified": true
   },
   {
     "id": "li-4448758169",
@@ -4778,7 +5367,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-growth-specialist-at-jm-test-systems-llc-4485377262",
     "posted_at": "2026-12-14T02:16:03Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5723,297 +6312,6 @@
       "google ads"
     ],
     "found_at": "2026-12-14T15:06:03Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4450607958",
-    "title": "melin Lifecycle Marketing Manager",
-    "company": "melin",
-    "location": "San Clemente, CA",
-    "url": "https://www.linkedin.com/jobs/view/melin-lifecycle-marketing-manager-at-melin-4450607958",
-    "posted_at": "2026-12-13T20:37:31Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing"
-    ],
-    "found_at": "2026-12-14T20:37:31Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4475132223",
-    "title": "Senior Lifecycle Marketing Manager",
-    "company": "CookUnity",
-    "location": "New York City Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/senior-lifecycle-marketing-manager-at-cookunity-4475132223",
-    "posted_at": "2026-12-13T20:37:31Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing",
-      "retention marketing"
-    ],
-    "found_at": "2026-12-14T20:37:31Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4493296093",
-    "title": "Marketing Manager, Lifecycle Management",
-    "company": "ADT",
-    "location": "Boca Raton, FL",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-lifecycle-management-at-adt-4493296093",
-    "posted_at": "2026-12-13T20:37:30Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "lifecycle marketing"
-    ],
-    "found_at": "2026-12-14T20:37:30Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4441609661",
-    "title": "Campaign Marketing Manager",
-    "company": "ISMG",
-    "location": "Princeton, NJ",
-    "url": "https://www.linkedin.com/jobs/view/campaign-marketing-manager-at-ismg-4441609661",
-    "posted_at": "2026-12-13T20:35:29Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing"
-    ],
-    "found_at": "2026-12-14T20:35:29Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4477807843",
-    "title": "Senior Email Marketing Specialist",
-    "company": "Vivid Seats",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/senior-email-marketing-specialist-at-vivid-seats-4477807843",
-    "posted_at": "2026-12-13T20:35:28Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "martech"
-    ],
-    "found_at": "2026-12-14T20:35:28Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4493334197",
-    "title": "Sr Lifecycle Marketing Associate",
-    "company": "Happen Bank",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/sr-lifecycle-marketing-associate-at-happen-bank-4493334197",
-    "posted_at": "2026-12-13T20:35:28Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing"
-    ],
-    "found_at": "2026-12-14T20:35:28Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4495822402",
-    "title": "Digital Marketing & CRM Manager",
-    "company": "Baird Consulting Group",
-    "location": "Cockeysville, MD",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-crm-manager-at-baird-consulting-group-4495822402",
-    "posted_at": "2026-12-13T20:35:28Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing",
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "marketing automation",
-      "martech"
-    ],
-    "found_at": "2026-12-14T08:49:56Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4476851179",
-    "title": "Sr. Marketing Specialist, Paid Media",
-    "company": "Vitamix",
-    "location": "Olmsted, OH",
-    "url": "https://www.linkedin.com/jobs/view/sr-marketing-specialist-paid-media-at-vitamix-4476851179",
-    "posted_at": "2026-12-13T20:33:27Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "retail media"
-    ],
-    "found_at": "2026-12-14T15:08:05Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4412941643",
-    "title": "Category Marketing Manager",
-    "company": "Whatnot",
-    "location": "Seattle, WA",
-    "url": "https://www.linkedin.com/jobs/view/category-marketing-manager-at-whatnot-4412941643",
-    "posted_at": "2026-12-13T20:33:26Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-14T20:33:26Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499599272",
-    "title": "Digital & Loyalty Marketing Manager",
-    "company": "Green Valley Grocery",
-    "location": "Henderson, NV",
-    "url": "https://www.linkedin.com/jobs/view/digital-loyalty-marketing-manager-at-green-valley-grocery-4499599272",
-    "posted_at": "2026-12-13T20:33:26Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-14T20:33:26Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4457934139",
-    "title": "Principal Product Marketing Manager - Cloud Memory",
-    "company": "Micron Technology",
-    "location": "Boise, ID",
-    "url": "https://www.linkedin.com/jobs/view/principal-product-marketing-manager-cloud-memory-at-micron-technology-4457934139",
-    "posted_at": "2026-12-13T19:57:12Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-14T19:57:12Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500929061",
-    "title": "Director of Marketing",
-    "company": "Haystack",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-at-haystack-4500929061",
-    "posted_at": "2026-12-13T19:57:12Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-14T19:57:12Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500589419",
-    "title": "User Growth Lead (Snaplii App)",
-    "company": "Snaplii",
-    "location": "San Mateo, CA",
-    "url": "https://www.linkedin.com/jobs/view/user-growth-lead-snaplii-app-at-snaplii-4500589419",
-    "posted_at": "2026-12-13T19:55:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "user acquisition"
-    ],
-    "found_at": "2026-12-14T19:55:11Z"
-  },
-  {
-    "id": "li-4483905624",
-    "title": "Confluent - Growth Marketing Manager (B2B SaaS)",
-    "company": "IBM",
-    "location": "Rochester, MN",
-    "url": "https://www.linkedin.com/jobs/view/confluent-growth-marketing-manager-b2b-saas-at-ibm-4483905624",
-    "posted_at": "2026-12-13T19:55:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "found_at": "2026-12-14T19:55:10Z",
     "apply_verified": true
   },
   {
