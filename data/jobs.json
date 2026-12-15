@@ -10,12 +10,13 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "google ads"
     ],
     "found_at": "2026-12-15T16:07:31Z",
     "apply_verified": true
@@ -31,13 +32,14 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "media buyer",
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "google ads"
     ],
     "found_at": "2026-12-15T16:07:30Z",
     "apply_verified": true
@@ -140,7 +142,8 @@
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "google ads"
     ],
     "found_at": "2026-12-15T16:07:31Z",
     "apply_verified": true
@@ -162,7 +165,8 @@
     "keywords": [
       "performance marketing",
       "paid media",
-      "media buyer"
+      "media buyer",
+      "google ads"
     ],
     "found_at": "2026-12-15T16:07:27Z",
     "apply_verified": true
@@ -280,7 +284,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "search engine marketing"
+      "search engine marketing",
+      "google ads"
     ],
     "found_at": "2026-12-15T16:07:32Z",
     "apply_verified": true
@@ -1032,7 +1037,8 @@
       "ppc",
       "google shopping",
       "pinterest ads",
-      "media buyer"
+      "media buyer",
+      "google ads"
     ],
     "found_at": "2026-12-15T02:16:01Z",
     "apply_verified": true
@@ -1621,7 +1627,8 @@
       "search engine marketing",
       "ppc",
       "google shopping",
-      "paid search"
+      "paid search",
+      "google ads"
     ],
     "found_at": "2026-12-15T02:15:59Z",
     "apply_verified": true
@@ -2768,7 +2775,8 @@
       "pinterest ads",
       "paid social",
       "digital advertising",
-      "paid search"
+      "paid search",
+      "google ads"
     ],
     "found_at": "2026-12-14T18:18:37Z",
     "apply_verified": true
@@ -4309,7 +4317,8 @@
     "source": "linkedin",
     "keywords": [
       "google shopping",
-      "microsoft ads"
+      "microsoft ads",
+      "google ads"
     ],
     "found_at": "2026-12-15T02:16:03Z",
     "apply_verified": true
@@ -4604,7 +4613,8 @@
     "keywords": [
       "google ads"
     ],
-    "found_at": "2026-12-15T02:16:02Z"
+    "found_at": "2026-12-15T02:16:02Z",
+    "apply_verified": true
   },
   {
     "id": "li-4501798183",
@@ -4623,7 +4633,8 @@
     "keywords": [
       "google ads"
     ],
-    "found_at": "2026-12-15T02:16:02Z"
+    "found_at": "2026-12-15T02:16:02Z",
+    "apply_verified": true
   },
   {
     "id": "li-4501780733",
@@ -4642,7 +4653,8 @@
     "keywords": [
       "google ads"
     ],
-    "found_at": "2026-12-15T02:16:02Z"
+    "found_at": "2026-12-15T02:16:02Z",
+    "apply_verified": true
   },
   {
     "id": "li-4501797170",
@@ -5445,7 +5457,8 @@
       "ppc",
       "google shopping",
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "google ads"
     ],
     "found_at": "2026-12-14T15:06:03Z",
     "apply_verified": true
@@ -6018,69 +6031,6 @@
       "social media advertising"
     ],
     "found_at": "2026-12-14T15:06:04Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4492853314",
-    "title": "Manager, Commerce/Retail Media (Amazon)",
-    "company": "Spark Foundry",
-    "location": "Birmingham, MI",
-    "url": "https://www.linkedin.com/jobs/view/manager-commerce-retail-media-amazon-at-spark-foundry-4492853314",
-    "posted_at": "2026-12-13T16:45:12Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "pinterest ads"
-    ],
-    "found_at": "2026-12-14T16:45:12Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4433006104",
-    "title": "Paid Social Strategist (Remote US) -Future Opening",
-    "company": "Directive",
-    "location": "Tampa, FL",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-strategist-remote-us-future-opening-at-directive-4433006104",
-    "posted_at": "2026-12-13T16:43:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media",
-      "linkedin ads",
-      "paid social"
-    ],
-    "found_at": "2026-12-14T15:06:04Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500581675",
-    "title": "VP, Paid Media",
-    "company": "Buyerlink",
-    "location": "Beverly Hills, CA",
-    "url": "https://www.linkedin.com/jobs/view/vp-paid-media-at-buyerlink-4500581675",
-    "posted_at": "2026-12-13T16:43:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-14T15:06:03Z",
     "apply_verified": true
   },
   {
