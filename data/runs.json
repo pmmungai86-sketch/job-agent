@@ -899,5 +899,43 @@
       "[youtube ads f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
+  },
+  {
+    "run_at": "2026-12-15T19:30:45Z",
+    "keywords": [
+      "meta ads",
+      "facebook ads",
+      "tiktok ads",
+      "linkedin ads",
+      "pinterest ads",
+      "paid social"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "meta ads": 8,
+      "facebook ads": 10,
+      "tiktok ads": 10,
+      "linkedin ads": 0,
+      "pinterest ads": 0,
+      "paid social": 10
+    },
+    "new_jobs": 19,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 17,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 3,
+    "easy_apply_total": 106,
+    "total_jobs_tracked": 300,
+    "errors": [
+      "[meta ads f_AL] HTTP 429",
+      "[tiktok ads f_AL] HTTP 429",
+      "[linkedin ads p0] HTTP 429",
+      "[pinterest ads p0] HTTP 429",
+      "[pinterest ads f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
   }
 ]
