@@ -1,5 +1,24 @@
 [
   {
+    "id": "li-4499477726",
+    "title": "Meta Ads Manager",
+    "company": "Fast Lane Drive",
+    "location": "San Diego, CA",
+    "url": "https://www.linkedin.com/jobs/view/meta-ads-manager-at-fast-lane-drive-4499477726",
+    "posted_at": "2026-12-15T02:13:04Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads"
+    ],
+    "found_at": "2026-12-15T04:13:04Z"
+  },
+  {
     "id": "li-4500372104",
     "title": "Paid Acquisition Manager",
     "company": "TalentHop",
@@ -38,6 +57,26 @@
       "google shopping"
     ],
     "found_at": "2026-12-15T02:16:02Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502277897",
+    "title": "Paid Media Assistant",
+    "company": "Moonbug Entertainment",
+    "location": "Los Angeles, CA",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-assistant-at-moonbug-entertainment-4502277897",
+    "posted_at": "2026-12-15T01:11:03Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-15T04:11:03Z",
     "apply_verified": true
   },
   {
@@ -378,6 +417,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4500337671",
+    "title": "Head of Paid Media",
+    "company": "Trybe",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/head-of-paid-media-at-trybe-4500337671",
+    "posted_at": "2026-12-14T21:17:05Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "tiktok ads"
+    ],
+    "found_at": "2026-12-15T04:17:05Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502222906",
     "title": "Senior PPC Manager (Fully Remote)",
     "company": "three&six",
@@ -416,7 +475,8 @@
     "keywords": [
       "performance marketing",
       "paid media",
-      "ppc"
+      "ppc",
+      "youtube ads"
     ],
     "found_at": "2026-12-15T00:09:17Z",
     "apply_verified": true
@@ -1060,7 +1120,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "retail media"
+      "retail media",
+      "youtube ads"
     ],
     "found_at": "2026-12-14T21:15:11Z",
     "apply_verified": true
@@ -1400,7 +1461,9 @@
       "paid media",
       "media buyer",
       "ppc",
-      "google shopping"
+      "google shopping",
+      "youtube ads",
+      "meta ads"
     ],
     "found_at": "2026-12-14T18:18:37Z",
     "apply_verified": true
@@ -1424,6 +1487,26 @@
       "paid media"
     ],
     "found_at": "2026-12-14T18:16:36Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501240106",
+    "title": "YouTube Ads Marketplace Optimization Staff Software Engineer",
+    "company": "Google",
+    "location": "Mountain View, CA",
+    "url": "https://www.linkedin.com/jobs/view/youtube-ads-marketplace-optimization-staff-software-engineer-at-google-4501240106",
+    "posted_at": "2026-12-14T17:11:03Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-15T04:11:03Z",
     "apply_verified": true
   },
   {
@@ -1915,6 +1998,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4493745924",
+    "title": "Staff Software Engineer, YouTube Ads Experiences",
+    "company": "Google",
+    "location": "Mountain View, CA",
+    "url": "https://www.linkedin.com/jobs/view/staff-software-engineer-youtube-ads-experiences-at-google-4493745924",
+    "posted_at": "2026-12-14T13:11:03Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-15T04:11:03Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4420182685",
     "title": "Marketing Communications Manager",
     "company": "Creative Circle",
@@ -2034,6 +2137,25 @@
     "apply_verified": true
   },
   {
+    "id": "li-4499961971",
+    "title": "Senior Manager, Paid Social Media, Consumer Solutions",
+    "company": "Ladders",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-paid-social-media-consumer-solutions-at-ladders-4499961971",
+    "posted_at": "2026-12-14T12:13:04Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads"
+    ],
+    "found_at": "2026-12-15T04:13:04Z"
+  },
+  {
     "id": "li-4500978703",
     "title": "VP of Marketing",
     "company": "Turbine",
@@ -2148,7 +2270,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "linkedin ads"
+      "linkedin ads",
+      "meta ads"
     ],
     "found_at": "2026-12-14T16:43:11Z"
   },
@@ -2224,9 +2347,11 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "tiktok ads"
+      "tiktok ads",
+      "meta ads"
     ],
-    "found_at": "2026-12-14T16:41:10Z"
+    "found_at": "2026-12-14T16:41:10Z",
+    "apply_verified": true
   },
   {
     "id": "li-4448428467",
@@ -2428,7 +2553,9 @@
     "keywords": [
       "media buyer",
       "google ads",
-      "google shopping"
+      "google shopping",
+      "youtube ads",
+      "meta ads"
     ],
     "found_at": "2026-12-14T15:08:05Z",
     "apply_verified": true
@@ -2572,7 +2699,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google shopping"
+      "google shopping",
+      "microsoft ads"
     ],
     "found_at": "2026-12-15T02:16:03Z",
     "apply_verified": true
@@ -2637,6 +2765,67 @@
       "b2b marketing"
     ],
     "found_at": "2026-12-14T19:57:12Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4467898941",
+    "title": "Senior Director of Performance Marketing",
+    "company": "EF Ultimate Break",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/senior-director-of-performance-marketing-at-ef-ultimate-break-4467898941",
+    "posted_at": "2026-12-14T04:13:04Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing",
+      "meta ads"
+    ],
+    "found_at": "2026-12-14T08:49:55Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4468015579",
+    "title": "Digital Marketing Analyst",
+    "company": "YPM",
+    "location": "Irvine, CA",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-analyst-at-ypm-4468015579",
+    "posted_at": "2026-12-14T04:11:03Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-15T04:11:03Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501778876",
+    "title": "PPC Manager, HVAC (Remote, Salt Lake City)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-hvac-remote-salt-lake-city-at-blacksmith-agency-4501778876",
+    "posted_at": "2026-12-14T04:11:02Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "microsoft ads"
+    ],
+    "found_at": "2026-12-15T04:11:02Z",
     "apply_verified": true
   },
   {
@@ -3605,7 +3794,8 @@
       "tiktok ads",
       "manychat"
     ],
-    "found_at": "2026-12-14T16:41:10Z"
+    "found_at": "2026-12-14T16:41:10Z",
+    "apply_verified": true
   },
   {
     "id": "li-4500918867",
@@ -4018,7 +4208,8 @@
     "source": "linkedin",
     "keywords": [
       "linkedin ads",
-      "user acquisition"
+      "user acquisition",
+      "meta ads"
     ],
     "found_at": "2026-12-14T16:43:11Z"
   },
@@ -4180,7 +4371,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "social media advertising"
+      "social media advertising",
+      "meta ads"
     ],
     "found_at": "2026-12-14T18:16:36Z"
   },
@@ -4403,26 +4595,6 @@
       "digital marketing"
     ],
     "found_at": "2026-12-14T08:49:56Z"
-  },
-  {
-    "id": "li-4467898941",
-    "title": "Senior Director of Performance Marketing",
-    "company": "EF Ultimate Break",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/senior-director-of-performance-marketing-at-ef-ultimate-break-4467898941",
-    "posted_at": "2026-12-13T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing"
-    ],
-    "found_at": "2026-12-14T08:49:55Z",
-    "apply_verified": true
   },
   {
     "id": "li-4477642117",
