@@ -1,5 +1,83 @@
 [
   {
+    "id": "li-4502681204",
+    "title": "Product Marketing Manager",
+    "company": "Franklin Fitch",
+    "location": "New York City Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-at-franklin-fitch-4502681204",
+    "posted_at": "2026-12-15T13:54:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-15T14:28:33Z"
+  },
+  {
+    "id": "li-4485781626",
+    "title": "Solutions Marketing Manager, Emerging Industries",
+    "company": "Anthropic",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/solutions-marketing-manager-emerging-industries-at-anthropic-4485781626",
+    "posted_at": "2026-12-15T13:49:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-15T14:28:33Z"
+  },
+  {
+    "id": "li-4492659388",
+    "title": "Marketing Strategist",
+    "company": "Creative Circle",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-strategist-at-creative-circle-4492659388",
+    "posted_at": "2026-12-15T12:34:36Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-15T14:34:36Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4500720447",
+    "title": "Marketing Coordinator [SK-31143]",
+    "company": "Skill",
+    "location": "Los Angeles, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-coordinator-sk-31143-at-skill-4500720447",
+    "posted_at": "2026-12-15T12:34:36Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-15T14:34:36Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502651677",
     "title": "Senior Marketing Operations Manager",
     "company": "Field Nation",
@@ -122,6 +200,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4501470841",
+    "title": "Marketing Leader – Remote & Independent",
+    "company": "LiveHappy Initiative",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-leader-%E2%80%93-remote-independent-at-livehappy-initiative-4501470841",
+    "posted_at": "2026-12-15T08:34:36Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-15T14:34:36Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502615906",
     "title": "Marketing Automations Manager, Digital Communications",
     "company": "Harris Blitzer Sports & Entertainment",
@@ -239,6 +337,25 @@
     ],
     "found_at": "2026-12-15T12:33:34Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4500483396",
+    "title": "Senior Strategist, Paid Social",
+    "company": "Code3",
+    "location": "New York City Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/senior-strategist-paid-social-at-code3-4500483396",
+    "posted_at": "2026-12-15T05:32:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "manychat"
+    ],
+    "found_at": "2026-12-15T14:32:35Z"
   },
   {
     "id": "li-4501428217",
@@ -442,6 +559,26 @@
       "demand generation"
     ],
     "found_at": "2026-12-15T08:42:44Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502282771",
+    "title": "Marketing Manager",
+    "company": "BCforward",
+    "location": "Redmond, WA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-bcforward-4502282771",
+    "posted_at": "2026-12-15T01:34:36Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-15T14:34:36Z",
     "apply_verified": true
   },
   {
@@ -831,7 +968,7 @@
     "url": "https://www.linkedin.com/jobs/view/patient-recruitment-marketing-communications-lead-at-idr-inc-4502263473",
     "posted_at": "2026-12-14T23:09:16Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -840,7 +977,8 @@
     "keywords": [
       "fractional marketing"
     ],
-    "found_at": "2026-12-15T00:07:16Z"
+    "found_at": "2026-12-15T00:07:16Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502259301",
@@ -1116,7 +1254,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-integrated-marketing-manager-b2b-technology-at-blend-4488008724",
     "posted_at": "2026-12-14T22:07:16Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -1125,7 +1263,8 @@
     "keywords": [
       "fractional marketing"
     ],
-    "found_at": "2026-12-15T00:07:16Z"
+    "found_at": "2026-12-15T00:07:16Z",
+    "apply_verified": true
   },
   {
     "id": "li-4501277574",
@@ -1380,7 +1519,8 @@
     "keywords": [
       "fractional marketing"
     ],
-    "found_at": "2026-12-15T00:07:16Z"
+    "found_at": "2026-12-15T00:07:16Z",
+    "apply_verified": true
   },
   {
     "id": "li-4500331654",
@@ -1399,7 +1539,8 @@
     "keywords": [
       "fractional marketing"
     ],
-    "found_at": "2026-12-15T00:07:16Z"
+    "found_at": "2026-12-15T00:07:16Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502235326",
@@ -2787,7 +2928,7 @@
     "url": "https://www.linkedin.com/jobs/view/copywriter-marketing-executive-at-creations-marketing-4501222963",
     "posted_at": "2026-12-14T15:07:16Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2796,7 +2937,8 @@
     "keywords": [
       "fractional marketing"
     ],
-    "found_at": "2026-12-15T00:07:16Z"
+    "found_at": "2026-12-15T00:07:16Z",
+    "apply_verified": true
   },
   {
     "id": "li-4499983620",
@@ -2972,7 +3114,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-communications-manager-at-creative-circle-4420182685",
     "posted_at": "2026-12-14T13:07:16Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2981,7 +3123,8 @@
     "keywords": [
       "fractional marketing"
     ],
-    "found_at": "2026-12-15T00:07:16Z"
+    "found_at": "2026-12-15T00:07:16Z",
+    "apply_verified": true
   },
   {
     "id": "li-4451040004",
@@ -4427,7 +4570,8 @@
     "keywords": [
       "fractional marketing"
     ],
-    "found_at": "2026-12-15T00:07:16Z"
+    "found_at": "2026-12-15T00:07:16Z",
+    "apply_verified": true
   },
   {
     "id": "li-4458932209",
