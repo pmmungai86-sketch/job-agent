@@ -10,7 +10,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -57,6 +57,27 @@
       "ai marketing"
     ],
     "found_at": "2026-12-16T09:51:37Z"
+  },
+  {
+    "id": "li-4494480731",
+    "title": "Paid Social Senior Associate",
+    "company": "JPMorganChase",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-senior-associate-at-jpmorganchase-4494480731",
+    "posted_at": "2026-12-16T09:48:56Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads",
+      "paid social"
+    ],
+    "found_at": "2026-12-16T12:48:56Z",
+    "apply_verified": true
   },
   {
     "id": "li-4476042672",
@@ -450,7 +471,8 @@
       "ppc",
       "meta ads",
       "paid social",
-      "digital performance"
+      "digital performance",
+      "facebook ads"
     ],
     "found_at": "2026-12-16T03:14:21Z",
     "apply_verified": true
@@ -614,7 +636,8 @@
     "source": "linkedin",
     "keywords": [
       "meta ads",
-      "paid social"
+      "paid social",
+      "facebook ads"
     ],
     "found_at": "2026-12-16T04:19:37Z",
     "apply_verified": true
@@ -834,7 +857,8 @@
     "source": "linkedin",
     "keywords": [
       "meta ads",
-      "paid social"
+      "paid social",
+      "facebook ads"
     ],
     "found_at": "2026-12-16T04:19:37Z",
     "apply_verified": true
@@ -964,7 +988,8 @@
       "user acquisition",
       "performance marketing",
       "ppc",
-      "paid social"
+      "paid social",
+      "facebook ads"
     ],
     "found_at": "2026-12-15T20:47:14Z",
     "apply_verified": true
@@ -2113,7 +2138,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-paid-media-at-lhh-4501802276",
     "posted_at": "2026-12-15T16:22:40Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2830,7 +2855,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-paid-media-at-jobgether-4501477385",
     "posted_at": "2026-12-15T12:22:40Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4085,7 +4110,7 @@
     "url": "https://www.linkedin.com/jobs/view/google-ads-specialist-usa-remote-at-carepod-4501403105",
     "posted_at": "2026-12-15T00:16:01Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6365,7 +6390,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-director-at-walrath-recruiting-inc-4501975637",
     "posted_at": "2026-12-14T16:18:37Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6753,229 +6778,6 @@
       "fractional marketing"
     ],
     "found_at": "2026-12-15T00:07:16Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4451040004",
-    "title": "Marketing Technology Consultant (Adobe CDP)",
-    "company": "Bounteous",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-technology-consultant-adobe-cdp-at-bounteous-4451040004",
-    "posted_at": "2026-12-14T12:54:07Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech"
-    ],
-    "found_at": "2026-12-14T22:54:07Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499979109",
-    "title": "Lifecycle Marketing Manager (Members)",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-members-at-ladders-4499979109",
-    "posted_at": "2026-12-14T12:37:31Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing"
-    ],
-    "found_at": "2026-12-14T20:37:31Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4452847420",
-    "title": "Affiliate Retail Media Growth Lead",
-    "company": "impact.com",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/affiliate-retail-media-growth-lead-at-impact-com-4452847420",
-    "posted_at": "2026-12-14T12:33:27Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retail media"
-    ],
-    "found_at": "2026-12-14T20:33:27Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499963902",
-    "title": "Growth Marketing Manager (Lifecycle)",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-lifecycle-at-ladders-4499963902",
-    "posted_at": "2026-12-14T12:31:32Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retention marketing"
-    ],
-    "found_at": "2026-12-15T12:31:32Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499958983",
-    "title": "Director, Demand Generation",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-demand-generation-at-ladders-4499958983",
-    "posted_at": "2026-12-14T12:22:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "found_at": "2026-12-14T18:22:38Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499963895",
-    "title": "SEO & PPC Marketing Manager",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/seo-ppc-marketing-manager-at-ladders-4499963895",
-    "posted_at": "2026-12-14T12:15:59Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing",
-      "google shopping"
-    ],
-    "found_at": "2026-12-14T15:08:06Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499961971",
-    "title": "Senior Manager, Paid Social Media, Consumer Solutions",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-paid-social-media-consumer-solutions-at-ladders-4499961971",
-    "posted_at": "2026-12-14T12:13:04Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "facebook ads"
-    ],
-    "found_at": "2026-12-15T04:13:04Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500978703",
-    "title": "VP of Marketing",
-    "company": "Turbine",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/vp-of-marketing-at-turbine-4500978703",
-    "posted_at": "2026-12-14T11:57:12Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-14T19:57:12Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499978203",
-    "title": "Senior Manager, Growth Marketing",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-growth-marketing-at-ladders-4499978203",
-    "posted_at": "2026-12-14T11:55:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "found_at": "2026-12-14T19:55:10Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4491858780",
-    "title": "Director - Marketing AI Transformation (CDMO)",
-    "company": "L'Oréal",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/director-marketing-ai-transformation-cdmo-at-l-or%C3%A9al-4491858780",
-    "posted_at": "2026-12-14T11:54:08Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-14T22:54:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4424457818",
-    "title": "Marketing Operations Manager",
-    "company": "Basis",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-basis-4424457818",
-    "posted_at": "2026-12-14T11:52:06Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-14T22:52:06Z",
     "apply_verified": true
   },
   {
