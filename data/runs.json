@@ -1,32 +1,5 @@
 [
   {
-    "run_at": "2026-12-14T08:56:40Z",
-    "keywords": [
-      "performance marketing",
-      "digital marketing",
-      "digital specialist"
-    ],
-    "location": "United States",
-    "results_seen": {
-      "performance marketing": 10,
-      "digital marketing": 0,
-      "digital specialist": 19
-    },
-    "new_jobs": 5,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 5,
-    "pruned_irrelevant": 0,
-    "total_jobs_tracked": 14,
-    "errors": [
-      "[performance marketing easy=True p0] HTTP 429",
-      "[digital marketing easy=True p0] HTTP 429",
-      "[digital marketing easy=False p0] HTTP 429",
-      "[verify] LinkedIn rate limit reached; remaining jobs retry next run"
-    ]
-  },
-  {
     "run_at": "2026-12-14T09:03:31Z",
     "keywords": [
       "performance marketing",
@@ -1791,6 +1764,47 @@
       "[account-based marketing p0] HTTP 429",
       "[account-based marketing f_AL] HTTP 429",
       "[retail media p0] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-16T23:39:38Z",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing automation",
+      "marketing operations"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "email marketing": 10,
+      "crm marketing": 0,
+      "lifecycle marketing": 10,
+      "retention marketing": 0,
+      "marketing automation": 10,
+      "marketing operations": 0
+    },
+    "new_jobs": 10,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 15,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 1,
+    "easy_apply_total": 109,
+    "total_jobs_tracked": 294,
+    "errors": [
+      "[email marketing f_AL] HTTP 429",
+      "[crm marketing p0] HTTP 429",
+      "[crm marketing f_AL] HTTP 429",
+      "[lifecycle marketing f_AL] HTTP 429",
+      "[retention marketing p0] HTTP 429",
+      "[retention marketing f_AL] HTTP 429",
+      "[marketing automation f_AL] HTTP 429",
+      "[marketing operations p0] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }

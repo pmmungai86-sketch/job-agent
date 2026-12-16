@@ -1,5 +1,24 @@
 [
   {
+    "id": "li-4503274894",
+    "title": "Email Marketing Specialist",
+    "company": "Chester River Consulting",
+    "location": "Pensacola, FL",
+    "url": "https://www.linkedin.com/jobs/view/email-marketing-specialist-at-chester-river-consulting-4503274894",
+    "posted_at": "2026-12-16T23:21:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-16T23:29:32Z"
+  },
+  {
     "id": "li-4503269648",
     "title": "Manager, Digital Marketing - Retail Media (Amazon)",
     "company": "The Wonderful Company",
@@ -178,6 +197,25 @@
     ],
     "found_at": "2026-12-16T19:37:06Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4503235759",
+    "title": "Email and SMS Marketing Specialist",
+    "company": "Feld Entertainment",
+    "location": "Ellenton, FL",
+    "url": "https://www.linkedin.com/jobs/view/email-and-sms-marketing-specialist-at-feld-entertainment-4503235759",
+    "posted_at": "2026-12-16T18:29:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-16T23:29:32Z"
   },
   {
     "id": "li-4503233302",
@@ -708,6 +746,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4503005951",
+    "title": "Director, Marketing Operations",
+    "company": "Savills North America",
+    "location": "New York City Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/director-marketing-operations-at-savills-north-america-4503005951",
+    "posted_at": "2026-12-16T14:35:35Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-16T23:35:35Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4460089404",
     "title": "Director, Marketing Operations",
     "company": "Maven Clinic",
@@ -724,7 +782,8 @@
     "keywords": [
       "marketing operations"
     ],
-    "found_at": "2026-12-16T16:35:19Z"
+    "found_at": "2026-12-16T16:35:19Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502142172",
@@ -1644,7 +1703,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "retention marketing"
+      "retention marketing",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-16T01:05:08Z",
     "apply_verified": true
@@ -1790,6 +1850,26 @@
       "growth marketing"
     ],
     "found_at": "2026-12-16T14:49:30Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4500719895",
+    "title": "Marketing Strategy Manager",
+    "company": "EHE Health",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/marketing-strategy-manager-at-ehe-health-4500719895",
+    "posted_at": "2026-12-15T23:35:35Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-16T23:35:35Z",
     "apply_verified": true
   },
   {
@@ -2409,7 +2489,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing automation"
+      "marketing automation",
+      "marketing operations"
     ],
     "found_at": "2026-12-16T01:07:09Z",
     "apply_verified": true
@@ -2499,7 +2580,8 @@
     "keywords": [
       "marketing operations"
     ],
-    "found_at": "2026-12-16T16:35:19Z"
+    "found_at": "2026-12-16T16:35:19Z",
+    "apply_verified": true
   },
   {
     "id": "li-4501806970",
@@ -2631,14 +2713,15 @@
     "url": "https://www.linkedin.com/jobs/view/sales-marketing-operations-coordinator-at-melanin-money-4500763793",
     "posted_at": "2026-12-15T19:11:13Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "hubspot marketing"
+      "hubspot marketing",
+      "marketing operations"
     ],
     "found_at": "2026-12-16T01:11:13Z",
     "apply_verified": true
@@ -4494,7 +4577,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-marketing-orchestration-manager-at-jobgether-4501474509",
     "posted_at": "2026-12-15T12:00:34Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5038,7 +5121,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-manager-marketing-operations-at-jobgether-4501436155",
     "posted_at": "2026-12-15T06:33:34Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5208,7 +5291,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-director-marketing-capabilities-and-operations-at-innoviva-specialty-therapeutics-inc-4502293519",
     "posted_at": "2026-12-15T03:33:34Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5889,209 +5972,6 @@
       "lead generation"
     ],
     "found_at": "2026-12-15T08:44:45Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501292549",
-    "title": "Marketing Email Developer",
-    "company": "OnePay",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-email-developer-at-onepay-4501292549",
-    "posted_at": "2026-12-14T23:29:30Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing"
-    ],
-    "found_at": "2026-12-15T12:29:30Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501400329",
-    "title": "Growth Marketing Manager, U.S.",
-    "company": "Saje Natural Wellness",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-u-s-at-saje-natural-wellness-4501400329",
-    "posted_at": "2026-12-14T23:28:17Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-15T00:09:17Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501400186",
-    "title": "Associate Director, Paid Social",
-    "company": "Publicis Groupe",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/associate-director-paid-social-at-publicis-groupe-4501400186",
-    "posted_at": "2026-12-14T23:17:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "pinterest ads"
-    ],
-    "found_at": "2026-12-15T06:17:48Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501401175",
-    "title": "Manager, Search Marketing",
-    "company": "Digitas North America",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/manager-search-marketing-at-digitas-north-america-4501401175",
-    "posted_at": "2026-12-14T23:15:59Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-15T02:15:59Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501292467",
-    "title": "Campaign Manager, Paid Social",
-    "company": "Zenith",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/campaign-manager-paid-social-at-zenith-4501292467",
-    "posted_at": "2026-12-14T23:14:18Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media"
-    ],
-    "found_at": "2026-12-15T00:09:18Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502263473",
-    "title": "Patient Recruitment Marketing & Communications Lead",
-    "company": "IDR, Inc.",
-    "location": "Rochester, MN",
-    "url": "https://www.linkedin.com/jobs/view/patient-recruitment-marketing-communications-lead-at-idr-inc-4502263473",
-    "posted_at": "2026-12-14T23:09:16Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-15T00:07:16Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502258436",
-    "title": "Associate Director, Paid Search",
-    "company": "Syntra Antwerpen en Vlaams Brabant (Syntra AB)",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/associate-director-paid-search-at-syntra-antwerpen-en-vlaams-brabant-syntra-ab-4502258436",
-    "posted_at": "2026-12-14T23:07:31Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search"
-    ],
-    "found_at": "2026-12-15T16:07:31Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502259301",
-    "title": "Supervisor, Paid Social (EST hours)",
-    "company": "Code3",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/supervisor-paid-social-est-hours-at-code3-4502259301",
-    "posted_at": "2026-12-14T23:07:15Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "manychat",
-      "paid social"
-    ],
-    "found_at": "2026-12-15T00:07:15Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501282718",
-    "title": "Digital Marketing & Ecommerce Manager",
-    "company": "JobSquad Florida",
-    "location": "Miami Lakes, FL",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-ecommerce-manager-at-jobsquad-florida-4501282718",
-    "posted_at": "2026-12-14T22:49:49Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-15T10:49:49Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501269905",
-    "title": "Growth Marketing Manager",
-    "company": "Convey",
-    "location": "Denver, CO",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-convey-4501269905",
-    "posted_at": "2026-12-14T22:42:44Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation",
-      "growth marketing"
-    ],
-    "found_at": "2026-12-15T08:42:44Z",
     "apply_verified": true
   },
   {
