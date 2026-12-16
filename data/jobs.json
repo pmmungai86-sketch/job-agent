@@ -10,13 +10,53 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "digital advertising"
     ],
     "found_at": "2026-12-16T20:41:25Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4494636185",
+    "title": "Senior Demand Generation Marketing Manager",
+    "company": "Wrike",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-demand-generation-marketing-manager-at-wrike-4494636185",
+    "posted_at": "2026-12-16T18:41:37Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "found_at": "2026-12-16T21:41:37Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4494731026",
+    "title": "Senior Manager of Demand Generation",
+    "company": "ECI Software Solutions",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-of-demand-generation-at-eci-software-solutions-4494731026",
+    "posted_at": "2026-12-16T18:41:37Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "found_at": "2026-12-16T21:41:37Z",
     "apply_verified": true
   },
   {
@@ -214,7 +254,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital advertising"
+      "digital advertising",
+      "digital marketing",
+      "demand generation"
     ],
     "found_at": "2026-12-16T20:41:25Z",
     "apply_verified": true
@@ -297,7 +339,8 @@
     "source": "linkedin",
     "keywords": [
       "performance marketing",
-      "digital advertising"
+      "digital advertising",
+      "digital marketing"
     ],
     "found_at": "2026-12-16T17:36:24Z",
     "apply_verified": true
@@ -445,6 +488,45 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502147019",
+    "title": "Demand Generation Manager",
+    "company": "Saisystems Health",
+    "location": "Shelton, CT",
+    "url": "https://www.linkedin.com/jobs/view/demand-generation-manager-at-saisystems-health-4502147019",
+    "posted_at": "2026-12-16T14:41:37Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "found_at": "2026-12-16T21:41:37Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4494152467",
+    "title": "Marketing Manager",
+    "company": "DRB Homes",
+    "location": "Tampa, FL",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-drb-homes-4494152467",
+    "posted_at": "2026-12-16T14:39:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-16T21:39:36Z"
+  },
+  {
     "id": "li-4501165998",
     "title": "Senior Media Buyer",
     "company": "Weiss Ratings",
@@ -584,6 +666,26 @@
       "email marketing"
     ],
     "found_at": "2026-12-16T15:42:25Z"
+  },
+  {
+    "id": "li-4469781434",
+    "title": "Manager, B2B Marketing",
+    "company": "Betterment",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/manager-b2b-marketing-at-betterment-4469781434",
+    "posted_at": "2026-12-16T13:41:37Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "found_at": "2026-12-16T21:41:37Z",
+    "apply_verified": true
   },
   {
     "id": "li-4486049948",
@@ -1563,7 +1665,8 @@
     "keywords": [
       "demand generation"
     ],
-    "found_at": "2026-12-16T06:15:22Z"
+    "found_at": "2026-12-16T06:15:22Z",
+    "apply_verified": true
   },
   {
     "id": "li-4501849142",
@@ -1912,7 +2015,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "growth marketing"
+      "growth marketing",
+      "demand generation"
     ],
     "found_at": "2026-12-15T22:12:47Z",
     "apply_verified": true
@@ -3659,7 +3763,7 @@
     "url": "https://www.linkedin.com/jobs/view/field-marketing-specialist-at-avance-consulting-4501492257",
     "posted_at": "2026-12-15T15:10:45Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4162,7 +4266,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-green-data-talent-international-4502642641",
     "posted_at": "2026-12-15T12:07:32Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5261,7 +5365,8 @@
       "demand generation",
       "growth marketing",
       "account-based marketing",
-      "ai marketing"
+      "ai marketing",
+      "lead generation"
     ],
     "found_at": "2026-12-15T08:42:44Z",
     "apply_verified": true
@@ -6053,260 +6158,6 @@
       "lifecycle marketing"
     ],
     "found_at": "2026-12-14T22:50:05Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500337671",
-    "title": "Head of Paid Media",
-    "company": "Trybe",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/head-of-paid-media-at-trybe-4500337671",
-    "posted_at": "2026-12-14T21:17:05Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-15T04:17:05Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502222906",
-    "title": "Senior PPC Manager (Fully Remote)",
-    "company": "three&six",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-ppc-manager-fully-remote-at-three-six-4502222906",
-    "posted_at": "2026-12-14T21:15:59Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing",
-      "ppc",
-      "google shopping",
-      "paid search",
-      "google ads"
-    ],
-    "found_at": "2026-12-15T02:15:59Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502241339",
-    "title": "Senior Manager, Paid Media, PATTERN",
-    "company": "BEACH HOUSE GROUP",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-paid-media-pattern-at-beach-house-group-4502241339",
-    "posted_at": "2026-12-14T21:09:17Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "paid media",
-      "ppc",
-      "youtube ads",
-      "pinterest ads",
-      "digital advertising",
-      "digital performance"
-    ],
-    "found_at": "2026-12-15T00:09:17Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501272560",
-    "title": "Director of Growth Marketing",
-    "company": "HIRECLOUT",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/director-of-growth-marketing-at-hireclout-4501272560",
-    "posted_at": "2026-12-14T20:54:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing",
-      "demand generation",
-      "growth marketing"
-    ],
-    "found_at": "2026-12-14T22:54:10Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502237433",
-    "title": "Marketing Coordinator",
-    "company": "Kite Technology Group",
-    "location": "Owings Mills, MD",
-    "url": "https://www.linkedin.com/jobs/view/marketing-coordinator-at-kite-technology-group-4502237433",
-    "posted_at": "2026-12-14T20:54:09Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-14T22:54:09Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500336561",
-    "title": "Vice President Marketing",
-    "company": "US AI",
-    "location": "Washington DC-Baltimore Area",
-    "url": "https://www.linkedin.com/jobs/view/vice-president-marketing-at-us-ai-4500336561",
-    "posted_at": "2026-12-14T20:54:08Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-14T22:54:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4494972505",
-    "title": "Director of Product Marketing",
-    "company": "Skai",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/director-of-product-marketing-at-skai-4494972505",
-    "posted_at": "2026-12-14T20:54:08Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-14T22:54:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501274515",
-    "title": "Senior Vice President Marketing",
-    "company": "HIRECLOUT",
-    "location": "Louisville, CO",
-    "url": "https://www.linkedin.com/jobs/view/senior-vice-president-marketing-at-hireclout-4501274515",
-    "posted_at": "2026-12-14T20:54:08Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing",
-      "hubspot marketing",
-      "gohighlevel"
-    ],
-    "found_at": "2026-12-14T22:54:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4460110927",
-    "title": "Commercial Lifecycle Marketing Manager",
-    "company": "First United Bank",
-    "location": "Plano, TX",
-    "url": "https://www.linkedin.com/jobs/view/commercial-lifecycle-marketing-manager-at-first-united-bank-4460110927",
-    "posted_at": "2026-12-14T20:49:17Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-15T20:49:17Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501242471",
-    "title": "Retail Marketing Manager",
-    "company": "PrincePerelson and Associates",
-    "location": "Salt Lake City, UT",
-    "url": "https://www.linkedin.com/jobs/view/retail-marketing-manager-at-princeperelson-and-associates-4501242471",
-    "posted_at": "2026-12-14T20:49:17Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-15T20:49:17Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501962949",
-    "title": "Marketing Manager",
-    "company": "OnePoint BFG Wealth Partners",
-    "location": "Minneapolis, MN",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-onepoint-bfg-wealth-partners-4501962949",
-    "posted_at": "2026-12-14T20:49:17Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-15T20:49:17Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4432898273",
-    "title": "Senior Social Media Advertising Strategist (Remote US) -Future Opening",
-    "company": "Directive",
-    "location": "Stamford, CT",
-    "url": "https://www.linkedin.com/jobs/view/senior-social-media-advertising-strategist-remote-us-future-opening-at-directive-4432898273",
-    "posted_at": "2026-12-14T20:45:12Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "social media advertising"
-    ],
-    "found_at": "2026-12-15T20:45:12Z",
     "apply_verified": true
   },
   {
