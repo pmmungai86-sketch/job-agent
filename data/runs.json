@@ -1539,5 +1539,45 @@
       "[marketing manager f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
+  },
+  {
+    "run_at": "2026-12-16T14:57:33Z",
+    "keywords": [
+      "demand generation",
+      "lead generation",
+      "growth marketing",
+      "customer acquisition",
+      "user acquisition",
+      "account-based marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "demand generation": 10,
+      "lead generation": 10,
+      "growth marketing": 0,
+      "customer acquisition": 0,
+      "user acquisition": 0,
+      "account-based marketing": 10
+    },
+    "new_jobs": 12,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 6,
+    "pruned_irrelevant": 1,
+    "dupes_removed": 3,
+    "easy_apply_total": 119,
+    "total_jobs_tracked": 332,
+    "errors": [
+      "[demand generation f_AL] HTTP 429",
+      "[lead generation f_AL] HTTP 429",
+      "[growth marketing p0] HTTP 429",
+      "[customer acquisition p0] HTTP 429",
+      "[user acquisition p0] HTTP 429",
+      "[user acquisition f_AL] HTTP 429",
+      "[account-based marketing f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
   }
 ]
