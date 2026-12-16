@@ -10,13 +10,33 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "retention marketing"
     ],
     "found_at": "2026-12-16T01:05:08Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501857164",
+    "title": "Associate, Brand Deals Growth Strategy (3P Enablement), YouTube",
+    "company": "Google",
+    "location": "San Bruno, CA",
+    "url": "https://www.linkedin.com/jobs/view/associate-brand-deals-growth-strategy-3p-enablement-youtube-at-google-4501857164",
+    "posted_at": "2026-12-16T00:19:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-16T04:19:36Z",
     "apply_verified": true
   },
   {
@@ -114,7 +134,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ppc"
+      "ppc",
+      "meta ads"
     ],
     "found_at": "2026-12-16T03:14:21Z",
     "apply_verified": true
@@ -261,6 +282,25 @@
     ],
     "found_at": "2026-12-15T23:48:54Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4501848085",
+    "title": "Digital Marketing Manager",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-haystack-4501848085",
+    "posted_at": "2026-12-15T22:19:37Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads"
+    ],
+    "found_at": "2026-12-16T04:19:37Z"
   },
   {
     "id": "li-4501832506",
@@ -421,6 +461,25 @@
     ],
     "found_at": "2026-12-16T01:11:11Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4501828338",
+    "title": "Paid Social & Growth Marketing Specialist (Meta / Facebook Ads)",
+    "company": "SurMarketing",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-growth-marketing-specialist-meta-facebook-ads-at-surmarketing-4501828338",
+    "posted_at": "2026-12-15T20:19:37Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads"
+    ],
+    "found_at": "2026-12-16T04:19:37Z"
   },
   {
     "id": "li-4502738682",
@@ -883,7 +942,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "social media advertising"
+      "social media advertising",
+      "youtube ads"
     ],
     "found_at": "2026-12-15T20:45:12Z",
     "apply_verified": true
@@ -1028,7 +1088,9 @@
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "ppc"
+      "ppc",
+      "youtube ads",
+      "tiktok ads"
     ],
     "found_at": "2026-12-16T03:12:19Z",
     "apply_verified": true
@@ -1236,7 +1298,8 @@
       "paid acquisition",
       "digital performance",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "youtube ads"
     ],
     "found_at": "2026-12-15T20:47:13Z",
     "apply_verified": true
@@ -1716,7 +1779,8 @@
       "paid search",
       "search engine marketing",
       "google ads",
-      "google shopping"
+      "google shopping",
+      "youtube ads"
     ],
     "found_at": "2026-12-15T16:07:30Z",
     "apply_verified": true
@@ -1912,6 +1976,46 @@
       "retention marketing"
     ],
     "found_at": "2026-12-15T23:48:59Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4500303245",
+    "title": "Entry Level Marketing and Sales",
+    "company": "Pace Marketing Inc.",
+    "location": "Wilmington, DE",
+    "url": "https://www.linkedin.com/jobs/view/entry-level-marketing-and-sales-at-pace-marketing-inc-4500303245",
+    "posted_at": "2026-12-15T14:17:35Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance max"
+    ],
+    "found_at": "2026-12-16T04:17:35Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4499989908",
+    "title": "Marketing Campaign Specialist -Entry Level",
+    "company": "Pace Marketing Inc.",
+    "location": "Newark, DE",
+    "url": "https://www.linkedin.com/jobs/view/marketing-campaign-specialist-entry-level-at-pace-marketing-inc-4499989908",
+    "posted_at": "2026-12-15T14:17:35Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance max"
+    ],
+    "found_at": "2026-12-16T04:17:35Z",
     "apply_verified": true
   },
   {
@@ -3309,7 +3413,8 @@
     "source": "linkedin",
     "keywords": [
       "paid acquisition",
-      "ppc"
+      "ppc",
+      "youtube ads"
     ],
     "found_at": "2026-12-15T20:47:14Z",
     "apply_verified": true
@@ -4173,7 +4278,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-manager-paid-media-pattern-at-beach-house-group-4502241339",
     "posted_at": "2026-12-14T21:09:17Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5031,7 +5136,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-growth-manager-at-shameless-foods-4502218004",
     "posted_at": "2026-12-14T18:15:11Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5398,7 +5503,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-specialist-at-private-company-4500314525",
     "posted_at": "2026-12-14T17:18:37Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -7042,89 +7147,6 @@
       "b2b marketing"
     ],
     "found_at": "2026-12-14T19:57:12Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4467898941",
-    "title": "Senior Director of Performance Marketing",
-    "company": "EF Ultimate Break",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/senior-director-of-performance-marketing-at-ef-ultimate-break-4467898941",
-    "posted_at": "2026-12-14T04:13:04Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "meta ads"
-    ],
-    "found_at": "2026-12-14T08:49:55Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4468015579",
-    "title": "Digital Marketing Analyst",
-    "company": "YPM",
-    "location": "Irvine, CA",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-analyst-at-ypm-4468015579",
-    "posted_at": "2026-12-14T04:11:03Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads"
-    ],
-    "found_at": "2026-12-15T04:11:03Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501778876",
-    "title": "PPC Manager, HVAC (Remote, Salt Lake City)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/ppc-manager-hvac-remote-salt-lake-city-at-blacksmith-agency-4501778876",
-    "posted_at": "2026-12-14T04:11:02Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "microsoft ads"
-    ],
-    "found_at": "2026-12-15T04:11:02Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500925669",
-    "title": "Growth Marketer",
-    "company": "Unit",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketer-at-unit-4500925669",
-    "posted_at": "2026-12-14T03:55:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing",
-      "user acquisition",
-      "performance marketing"
-    ],
-    "found_at": "2026-12-14T19:55:10Z",
     "apply_verified": true
   },
   {
