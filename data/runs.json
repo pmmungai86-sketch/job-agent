@@ -1112,5 +1112,43 @@
       "[media buyer f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
+  },
+  {
+    "run_at": "2026-12-16T03:20:26Z",
+    "keywords": [
+      "paid search",
+      "search engine marketing",
+      "sem",
+      "ppc",
+      "google ads",
+      "google shopping"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "paid search": 10,
+      "search engine marketing": 10,
+      "sem": 10,
+      "ppc": 0,
+      "google ads": 0,
+      "google shopping": 10
+    },
+    "new_jobs": 20,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 4,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 5,
+    "easy_apply_total": 125,
+    "total_jobs_tracked": 348,
+    "errors": [
+      "[search engine marketing f_AL] HTTP 429",
+      "[sem f_AL] HTTP 429",
+      "[ppc p0] HTTP 429",
+      "[google ads p0] HTTP 429",
+      "[google ads f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
   }
 ]

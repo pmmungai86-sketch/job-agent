@@ -10,13 +10,33 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "retention marketing"
     ],
     "found_at": "2026-12-16T01:05:08Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501855389",
+    "title": "Manager, Paid Search",
+    "company": "Omnicom Media",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/manager-paid-search-at-omnicom-media-4501855389",
+    "posted_at": "2026-12-16T00:12:18Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "found_at": "2026-12-16T03:12:18Z",
     "apply_verified": true
   },
   {
@@ -77,6 +97,26 @@
       "retention marketing"
     ],
     "found_at": "2026-12-16T01:05:08Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501849142",
+    "title": "Performance Marketing Manager or Specialist (Paid Media)",
+    "company": "Robert Half",
+    "location": "Denver, CO",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-or-specialist-paid-media-at-robert-half-4501849142",
+    "posted_at": "2026-12-15T23:14:21Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "found_at": "2026-12-16T03:14:21Z",
     "apply_verified": true
   },
   {
@@ -383,6 +423,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502738682",
+    "title": "Paid Media Manager",
+    "company": "CE Digital",
+    "location": "Nashville, TN",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-at-ce-digital-4502738682",
+    "posted_at": "2026-12-15T20:14:21Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "found_at": "2026-12-16T03:14:21Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4500763902",
     "title": "Senior Paid Search Specialist",
     "company": "Soft2Bet",
@@ -397,7 +457,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "user acquisition"
+      "user acquisition",
+      "paid search",
+      "google shopping"
     ],
     "found_at": "2026-12-15T22:12:50Z",
     "apply_verified": true
@@ -481,7 +543,8 @@
       "paid acquisition",
       "digital performance",
       "user acquisition",
-      "performance marketing"
+      "performance marketing",
+      "ppc"
     ],
     "found_at": "2026-12-15T20:47:14Z",
     "apply_verified": true
@@ -524,6 +587,83 @@
       "gohighlevel"
     ],
     "found_at": "2026-12-16T02:20:11Z"
+  },
+  {
+    "id": "li-4501827218",
+    "title": "SEO / SEM Specialist",
+    "company": "Evlo AI",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/seo-sem-specialist-at-evlo-ai-4501827218",
+    "posted_at": "2026-12-15T19:16:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "found_at": "2026-12-16T03:16:22Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4478915292",
+    "title": "Director, Search Engine Marketing",
+    "company": "Horizon Media",
+    "location": "New York City Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/director-search-engine-marketing-at-horizon-media-4478915292",
+    "posted_at": "2026-12-15T19:12:19Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-16T03:12:19Z"
+  },
+  {
+    "id": "li-4502724659",
+    "title": "Search Engine Marketing Manager (Remote, Chicago)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-chicago-at-blacksmith-agency-4502724659",
+    "posted_at": "2026-12-15T19:12:19Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-16T03:12:19Z"
+  },
+  {
+    "id": "li-4502724714",
+    "title": "Search Engine Marketing Manager (Remote, Nashville)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-nashville-at-blacksmith-agency-4502724714",
+    "posted_at": "2026-12-15T19:12:19Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-16T03:12:19Z"
   },
   {
     "id": "li-4500763793",
@@ -870,6 +1010,27 @@
       "ecommerce marketing"
     ],
     "found_at": "2026-12-15T22:12:47Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4500746826",
+    "title": "Senior Paid Media Manager (B2C)",
+    "company": "WinIt",
+    "location": "New York, United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-media-manager-b2c-at-winit-4500746826",
+    "posted_at": "2026-12-15T18:12:19Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "ppc"
+    ],
+    "found_at": "2026-12-16T03:12:19Z",
     "apply_verified": true
   },
   {
@@ -1530,7 +1691,8 @@
     "keywords": [
       "paid search",
       "search engine marketing",
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-15T16:07:31Z",
     "apply_verified": true
@@ -1553,7 +1715,8 @@
       "media buyer",
       "paid search",
       "search engine marketing",
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-15T16:07:30Z",
     "apply_verified": true
@@ -1681,7 +1844,8 @@
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "google shopping"
     ],
     "found_at": "2026-12-15T16:07:31Z",
     "apply_verified": true
@@ -1809,7 +1973,9 @@
       "paid search",
       "search engine marketing",
       "google ads",
-      "paid acquisition"
+      "paid acquisition",
+      "ppc",
+      "google shopping"
     ],
     "found_at": "2026-12-15T16:07:31Z",
     "apply_verified": true
@@ -1834,7 +2000,8 @@
       "media buyer",
       "google ads",
       "paid acquisition",
-      "user acquisition"
+      "user acquisition",
+      "google shopping"
     ],
     "found_at": "2026-12-15T16:07:27Z",
     "apply_verified": true
@@ -1877,6 +2044,26 @@
       "ai marketing"
     ],
     "found_at": "2026-12-15T14:28:33Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501475641",
+    "title": "Growth Marketing & AI Manager",
+    "company": "GILDED",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-ai-manager-at-gilded-4501475641",
+    "posted_at": "2026-12-15T13:16:23Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "found_at": "2026-12-16T03:16:23Z",
     "apply_verified": true
   },
   {
@@ -2079,7 +2266,8 @@
     "keywords": [
       "search engine marketing",
       "google ads",
-      "demand generation"
+      "demand generation",
+      "google shopping"
     ],
     "found_at": "2026-12-15T16:07:32Z",
     "apply_verified": true
@@ -2544,6 +2732,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4501443067",
+    "title": "Paid Search Lead",
+    "company": "IW Group Inc.",
+    "location": "Los Angeles, CA",
+    "url": "https://www.linkedin.com/jobs/view/paid-search-lead-at-iw-group-inc-4501443067",
+    "posted_at": "2026-12-15T07:16:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "found_at": "2026-12-16T03:16:22Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502611815",
     "title": "Central Region Marketing Manager – Cisco Security GTM",
     "company": "Cisco",
@@ -2774,6 +2982,26 @@
       "marketing operations"
     ],
     "found_at": "2026-12-15T12:33:34Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501288686",
+    "title": "Paid Search Strategist",
+    "company": "Razorfish",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/paid-search-strategist-at-razorfish-4501288686",
+    "posted_at": "2026-12-15T03:12:18Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "found_at": "2026-12-16T03:12:18Z",
     "apply_verified": true
   },
   {
@@ -3080,7 +3308,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid acquisition"
+      "paid acquisition",
+      "ppc"
     ],
     "found_at": "2026-12-15T20:47:14Z",
     "apply_verified": true
@@ -3756,7 +3985,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-manager-at-russell-tobin-4500329940",
     "posted_at": "2026-12-14T22:16:02Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3944,7 +4173,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-manager-paid-media-pattern-at-beach-house-group-4502241339",
     "posted_at": "2026-12-14T21:09:17Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4385,7 +4614,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-trends-international-llc-4501269297",
     "posted_at": "2026-12-14T19:33:26Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -5810,7 +6039,7 @@
     "url": "https://www.linkedin.com/jobs/view/search-manager-growth-marketing-at-brunt-workwear-4459336014",
     "posted_at": "2026-12-14T13:16:03Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6574,7 +6803,7 @@
     "url": "https://www.linkedin.com/jobs/view/client-facing-google-ads-strategist-ppc-client-success-manager-csm-at-more-than-scaling-4501932436",
     "posted_at": "2026-12-14T08:16:03Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6739,7 +6968,7 @@
     "url": "https://www.linkedin.com/jobs/view/google-meta-ads-specialist-lead-generation-at-stopgap-australia-marketing-digital-creative-recruitment-4500942859",
     "posted_at": "2026-12-14T06:16:03Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
