@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4501892326",
+    "title": "Director, CRM Lifecycle Marketing",
+    "company": "Expedia Group",
+    "location": "Seattle, WA",
+    "url": "https://www.linkedin.com/jobs/view/director-crm-lifecycle-marketing-at-expedia-group-4501892326",
+    "posted_at": "2026-12-16T06:59:17Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "found_at": "2026-12-16T08:59:17Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503026909",
     "title": "Senior Growth Marketer",
     "company": "WHS Inc.",
@@ -17,6 +37,25 @@
       "growth marketing"
     ],
     "found_at": "2026-12-16T06:17:23Z"
+  },
+  {
+    "id": "li-4503034235",
+    "title": "Marketing Automation & Lifecycle Specialist",
+    "company": "PrestigePEO",
+    "location": "Tampa, FL",
+    "url": "https://www.linkedin.com/jobs/view/marketing-automation-lifecycle-specialist-at-prestigepeo-4503034235",
+    "posted_at": "2026-12-16T05:01:18Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing automation"
+    ],
+    "found_at": "2026-12-16T09:01:18Z"
   },
   {
     "id": "li-4503041019",
@@ -2671,7 +2710,7 @@
     "url": "https://www.linkedin.com/jobs/view/vice-president-customer-growth-loyalty-at-wingstop-restaurants-inc-4502642557",
     "posted_at": "2026-12-15T11:48:59Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2812,7 +2851,7 @@
     "url": "https://www.linkedin.com/jobs/view/manager-email-sms-marketing-at-jobgether-4501446969",
     "posted_at": "2026-12-15T10:29:30Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3945,7 +3984,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-and-marketing-automation-manager-at-national-institute-for-trial-advocacy-4500785396",
     "posted_at": "2026-12-14T23:48:58Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -7064,146 +7103,6 @@
       "meta ads"
     ],
     "found_at": "2026-12-14T15:08:05Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4467864962",
-    "title": "Director, Growth",
-    "company": "TuneCore",
-    "location": "New York, United States",
-    "url": "https://www.linkedin.com/jobs/view/director-growth-at-tunecore-4467864962",
-    "posted_at": "2026-12-14T08:46:46Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "found_at": "2026-12-15T08:46:46Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500926499",
-    "title": "Head of Growth (Revenue & Conversion Optimization)",
-    "company": "Section 8 Training",
-    "location": "Miami-Fort Lauderdale Area",
-    "url": "https://www.linkedin.com/jobs/view/head-of-growth-revenue-conversion-optimization-at-section-8-training-4500926499",
-    "posted_at": "2026-12-14T08:46:46Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "found_at": "2026-12-15T08:46:46Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4477876196",
-    "title": "Senior Demand Generation Manager",
-    "company": "Egnyte",
-    "location": "California, United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-demand-generation-manager-at-egnyte-4477876196",
-    "posted_at": "2026-12-14T08:42:44Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "found_at": "2026-12-15T08:42:44Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4485640468",
-    "title": "Director, SMB & Mid-Market Marketing",
-    "company": "Consensus Cloud Solutions",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-smb-mid-market-marketing-at-consensus-cloud-solutions-4485640468",
-    "posted_at": "2026-12-14T08:42:44Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "found_at": "2026-12-15T08:42:44Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501943122",
-    "title": "Field Marketing Manager - North America",
-    "company": "FRAMECAD",
-    "location": "Texas, United States",
-    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-north-america-at-framecad-4501943122",
-    "posted_at": "2026-12-14T08:31:25Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-14T20:31:25Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501932436",
-    "title": "Client-Facing Google Ads Strategist (PPC) Client Success Manager (CSM)",
-    "company": "More Than Scaling",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/client-facing-google-ads-strategist-ppc-client-success-manager-csm-at-more-than-scaling-4501932436",
-    "posted_at": "2026-12-14T08:16:03Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google shopping"
-    ],
-    "found_at": "2026-12-15T02:16:03Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499957044",
-    "title": "Head of Product Marketing (East Coast US)",
-    "company": "n8n",
-    "location": "Virginia, United States",
-    "url": "https://www.linkedin.com/jobs/view/head-of-product-marketing-east-coast-us-at-n8n-4499957044",
-    "posted_at": "2026-12-14T07:54:08Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-14T22:54:08Z",
     "apply_verified": true
   },
   {

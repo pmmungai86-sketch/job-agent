@@ -1308,5 +1308,46 @@
       "[retail media p0] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
+  },
+  {
+    "run_at": "2026-12-16T09:07:21Z",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing automation",
+      "marketing operations"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "email marketing": 0,
+      "crm marketing": 0,
+      "lifecycle marketing": 0,
+      "retention marketing": 10,
+      "marketing automation": 10,
+      "marketing operations": 0
+    },
+    "new_jobs": 11,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 11,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 5,
+    "easy_apply_total": 127,
+    "total_jobs_tracked": 347,
+    "errors": [
+      "[email marketing p0] HTTP 429",
+      "[email marketing f_AL] HTTP 429",
+      "[crm marketing p0] HTTP 429",
+      "[lifecycle marketing p0] HTTP 429",
+      "[lifecycle marketing f_AL] HTTP 429",
+      "[marketing automation f_AL] HTTP 429",
+      "[marketing operations p0] HTTP 429",
+      "[marketing operations f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
   }
 ]
