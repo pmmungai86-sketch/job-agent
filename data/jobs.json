@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4503024850",
+    "title": "Performance Ad Designer, Paid Social",
+    "company": "Hercules",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/performance-ad-designer-paid-social-at-hercules-4503024850",
+    "posted_at": "2026-12-16T04:29:15Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-16T05:15:15Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503001742",
     "title": "Senior Lifecycle Marketing Manager, Subscriptions, Ring & Blink",
     "company": "Amazon",
@@ -40,6 +60,25 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502784831",
+    "title": "Senior Paid Search and Performance Media Manager",
+    "company": "Eating Recovery Center",
+    "location": "Aspen, CO",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-search-and-performance-media-manager-at-eating-recovery-center-4502784831",
+    "posted_at": "2026-12-16T00:17:17Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid acquisition"
+    ],
+    "found_at": "2026-12-16T05:17:17Z"
+  },
+  {
     "id": "li-4501855389",
     "title": "Manager, Paid Search",
     "company": "Omnicom Media",
@@ -54,7 +93,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid search"
+      "paid search",
+      "paid acquisition"
     ],
     "found_at": "2026-12-16T03:12:18Z",
     "apply_verified": true
@@ -135,7 +175,8 @@
     "source": "linkedin",
     "keywords": [
       "ppc",
-      "meta ads"
+      "meta ads",
+      "paid social"
     ],
     "found_at": "2026-12-16T03:14:21Z",
     "apply_verified": true
@@ -298,9 +339,30 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "meta ads"
+      "meta ads",
+      "paid social"
     ],
-    "found_at": "2026-12-16T04:19:37Z"
+    "found_at": "2026-12-16T04:19:37Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502767004",
+    "title": "Paid Media Specialist",
+    "company": "The Network, A NAVEX Global Company",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-specialist-at-the-network-a-navex-global-company-4502767004",
+    "posted_at": "2026-12-15T22:17:17Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid acquisition"
+    ],
+    "found_at": "2026-12-16T05:17:17Z"
   },
   {
     "id": "li-4501832506",
@@ -423,6 +485,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4501819875",
+    "title": "Paid Media Planner",
+    "company": "24 Seven Talent",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-planner-at-24-seven-talent-4501819875",
+    "posted_at": "2026-12-15T21:15:15Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-16T05:15:15Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4501841072",
     "title": "Director, Growth Marketing - Fanatics Financial Services",
     "company": "Fanatics",
@@ -470,16 +552,18 @@
     "url": "https://www.linkedin.com/jobs/view/paid-social-growth-marketing-specialist-meta-facebook-ads-at-surmarketing-4501828338",
     "posted_at": "2026-12-15T20:19:37Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "meta ads"
+      "meta ads",
+      "paid social"
     ],
-    "found_at": "2026-12-16T04:19:37Z"
+    "found_at": "2026-12-16T04:19:37Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502738682",
@@ -603,7 +687,8 @@
       "digital performance",
       "user acquisition",
       "performance marketing",
-      "ppc"
+      "ppc",
+      "paid social"
     ],
     "found_at": "2026-12-15T20:47:14Z",
     "apply_verified": true
@@ -665,6 +750,26 @@
       "google shopping"
     ],
     "found_at": "2026-12-16T03:16:22Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501831028",
+    "title": "Senior Coordinator, Paid Media",
+    "company": "January Digital",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/senior-coordinator-paid-media-at-january-digital-4501831028",
+    "posted_at": "2026-12-15T19:15:14Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "pinterest ads"
+    ],
+    "found_at": "2026-12-16T05:15:14Z",
     "apply_verified": true
   },
   {
@@ -1090,7 +1195,8 @@
       "paid search",
       "ppc",
       "youtube ads",
-      "tiktok ads"
+      "tiktok ads",
+      "pinterest ads"
     ],
     "found_at": "2026-12-16T03:12:19Z",
     "apply_verified": true
@@ -3551,7 +3657,7 @@
     "url": "https://www.linkedin.com/jobs/view/google-ads-specialist-usa-remote-at-carepod-4501403105",
     "posted_at": "2026-12-15T00:16:01Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3625,7 +3731,8 @@
     "keywords": [
       "performance marketing",
       "digital performance",
-      "user acquisition"
+      "user acquisition",
+      "pinterest ads"
     ],
     "found_at": "2026-12-15T16:07:27Z",
     "apply_verified": true
@@ -4002,7 +4109,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-vio-med-spa-4502225759",
     "posted_at": "2026-12-14T22:31:10Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -4067,7 +4174,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-manager-ppc-at-attorney-assistant-4502234724",
     "posted_at": "2026-12-14T22:16:02Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4763,7 +4870,7 @@
     "url": "https://www.linkedin.com/jobs/view/social-media-manager-healthcare-advertising-at-precision-medicine-group-4501279081",
     "posted_at": "2026-12-14T19:17:49Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5503,7 +5610,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-specialist-at-private-company-4500314525",
     "posted_at": "2026-12-14T17:18:37Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5828,7 +5935,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-director-at-walrath-recruiting-inc-4501975637",
     "posted_at": "2026-12-14T16:18:37Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -7127,26 +7234,6 @@
       "retail media"
     ],
     "found_at": "2026-12-14T20:33:27Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501921309",
-    "title": "VP Marketing - Denver",
-    "company": "Auror",
-    "location": "Denver, CO",
-    "url": "https://www.linkedin.com/jobs/view/vp-marketing-denver-at-auror-4501921309",
-    "posted_at": "2026-12-14T04:57:12Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-14T19:57:12Z",
     "apply_verified": true
   },
   {
