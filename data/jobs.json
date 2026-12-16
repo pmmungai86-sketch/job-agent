@@ -1,5 +1,45 @@
 [
   {
+    "id": "li-4503233302",
+    "title": "Demand Generation Specialist",
+    "company": "AutoVitals",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/demand-generation-specialist-at-autovitals-4503233302",
+    "posted_at": "2026-12-16T17:45:34Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-16T18:45:34Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502169158",
+    "title": "Digital marketing strategist / Google Ads manager",
+    "company": "Simply Clear Marketing",
+    "location": "San Luis Obispo, CA",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-strategist-google-ads-manager-at-simply-clear-marketing-4502169158",
+    "posted_at": "2026-12-16T17:45:34Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-16T18:45:34Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4469278453",
     "title": "Director of Performance Marketing & Growth",
     "company": "Zinda Law Group, PLLC",
@@ -10,7 +50,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +70,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -50,7 +90,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -58,6 +98,45 @@
     ],
     "found_at": "2026-12-16T17:38:26Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4502140930",
+    "title": "Manager, Paid Search",
+    "company": "24 Seven Talent",
+    "location": "New York City Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/manager-paid-search-at-24-seven-talent-4502140930",
+    "posted_at": "2026-12-16T16:41:32Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-16T18:41:32Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501189377",
+    "title": "Senior Associate, Paid Search",
+    "company": "WPP Media",
+    "location": "New York, United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-associate-paid-search-at-wpp-media-4501189377",
+    "posted_at": "2026-12-16T16:39:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "found_at": "2026-12-16T18:39:31Z"
   },
   {
     "id": "li-4481524387",
@@ -175,7 +254,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "media buyer"
+      "media buyer",
+      "search engine marketing"
     ],
     "found_at": "2026-12-16T17:38:26Z",
     "apply_verified": true
@@ -402,6 +482,25 @@
       "marketing manager"
     ],
     "found_at": "2026-12-16T13:58:46Z"
+  },
+  {
+    "id": "li-4494474733",
+    "title": "Paid Media Manager (Search)",
+    "company": "PIM Brands",
+    "location": "Park Ridge, NJ",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-search-at-pim-brands-4494474733",
+    "posted_at": "2026-12-16T12:43:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "found_at": "2026-12-16T18:43:33Z"
   },
   {
     "id": "li-4454945685",
@@ -637,7 +736,8 @@
     "keywords": [
       "google ads",
       "google shopping",
-      "growth marketing"
+      "growth marketing",
+      "search engine marketing"
     ],
     "found_at": "2026-12-16T11:42:26Z",
     "apply_verified": true
@@ -2355,6 +2455,25 @@
     "found_at": "2026-12-16T11:42:25Z"
   },
   {
+    "id": "li-4494081425",
+    "title": "Manager, Paid Search/SEM (Entertainment Client)",
+    "company": "Spark Foundry",
+    "location": "Seattle, WA",
+    "url": "https://www.linkedin.com/jobs/view/manager-paid-search-sem-entertainment-client-at-spark-foundry-4494081425",
+    "posted_at": "2026-12-15T18:39:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "found_at": "2026-12-16T18:39:31Z"
+  },
+  {
     "id": "li-4501830115",
     "title": "Growth Marketing Manager (Paid Social)",
     "company": "Youer®",
@@ -2487,7 +2606,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-manager-b2c-at-winit-4500746826",
     "posted_at": "2026-12-15T18:12:19Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3240,7 +3359,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-associate-paid-search-at-stagwell-media-4491415576",
     "posted_at": "2026-12-15T15:37:30Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -3855,7 +3974,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-green-data-talent-international-4502642641",
     "posted_at": "2026-12-15T12:07:32Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6482,456 +6601,6 @@
       "hubspot marketing"
     ],
     "found_at": "2026-12-14T22:54:09Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4485739053",
-    "title": "Account-Based Marketing Manager",
-    "company": "CCS Fundraising",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-ccs-fundraising-4485739053",
-    "posted_at": "2026-12-14T18:45:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-15T10:45:48Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4496479600",
-    "title": "Digital Marketing Specialist",
-    "company": "ATA International",
-    "location": "Little Rock, AR",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-ata-international-4496479600",
-    "posted_at": "2026-12-14T18:40:43Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "found_at": "2026-12-15T08:40:43Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501261308",
-    "title": "Email Marketing Automation Specialist",
-    "company": "Fordham University",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/email-marketing-automation-specialist-at-fordham-university-4501261308",
-    "posted_at": "2026-12-14T18:35:28Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "crm marketing"
-    ],
-    "found_at": "2026-12-14T20:35:28Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502221168",
-    "title": "Account Based Marketing Manager",
-    "company": "Relay",
-    "location": "Raleigh, NC",
-    "url": "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-relay-4502221168",
-    "posted_at": "2026-12-14T18:31:25Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing",
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-14T20:31:25Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4494010963",
-    "title": "Manager, Paid Search/SEM (Entertainment Client)",
-    "company": "Spark Foundry",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/manager-paid-search-sem-entertainment-client-at-spark-foundry-4494010963",
-    "posted_at": "2026-12-14T18:15:59Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing",
-      "paid search",
-      "paid acquisition"
-    ],
-    "found_at": "2026-12-15T02:15:59Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502216498",
-    "title": "Paid Search Manager (Remote, Mendoza)",
-    "company": "Blacksmith Agency",
-    "location": "Arkansas, United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-search-manager-remote-mendoza-at-blacksmith-agency-4502216498",
-    "posted_at": "2026-12-14T18:15:59Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-15T02:15:59Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500325384",
-    "title": "Associate Director, Paid Search",
-    "company": "AbelsonTaylor Group",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/associate-director-paid-search-at-abelsontaylor-group-4500325384",
-    "posted_at": "2026-12-14T18:15:59Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing",
-      "paid search"
-    ],
-    "found_at": "2026-12-15T02:15:59Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502215112",
-    "title": "Retail Media Analyst",
-    "company": "Trilyon, Inc.",
-    "location": "Santa Monica, CA",
-    "url": "https://www.linkedin.com/jobs/view/retail-media-analyst-at-trilyon-inc-4502215112",
-    "posted_at": "2026-12-14T18:15:11Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retail media"
-    ],
-    "found_at": "2026-12-14T21:15:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502218004",
-    "title": "Senior Growth Manager",
-    "company": "Shameless Foods",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-growth-manager-at-shameless-foods-4502218004",
-    "posted_at": "2026-12-14T18:15:11Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retail media",
-      "youtube ads"
-    ],
-    "found_at": "2026-12-14T21:15:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501264006",
-    "title": "Media Buyer",
-    "company": "Martin Retail Group",
-    "location": "Birmingham, AL",
-    "url": "https://www.linkedin.com/jobs/view/media-buyer-at-martin-retail-group-4501264006",
-    "posted_at": "2026-12-14T18:09:19Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer"
-    ],
-    "found_at": "2026-12-15T00:09:19Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4487276509",
-    "title": "Paid Media Strategist: Google & LI",
-    "company": "ProperExpression",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-strategist-google-li-at-properexpression-4487276509",
-    "posted_at": "2026-12-14T18:09:19Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer"
-    ],
-    "found_at": "2026-12-15T00:09:19Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501999812",
-    "title": "Paid Media Supervisor",
-    "company": "Padilla",
-    "location": "Richmond, VA",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-supervisor-at-padilla-4501999812",
-    "posted_at": "2026-12-14T18:09:18Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media",
-      "media buyer"
-    ],
-    "found_at": "2026-12-15T00:09:18Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500307699",
-    "title": "Product Marketing Associate I",
-    "company": "HighLevel",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/product-marketing-associate-i-at-highlevel-4500307699",
-    "posted_at": "2026-12-14T18:07:14Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "gohighlevel"
-    ],
-    "found_at": "2026-12-15T00:07:14Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4493040326",
-    "title": "Director of Revenue Marketing",
-    "company": "OpenAsset",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/director-of-revenue-marketing-at-openasset-4493040326",
-    "posted_at": "2026-12-14T17:57:12Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing",
-      "ai marketing",
-      "demand generation",
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-14T19:57:12Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502201149",
-    "title": "Vice President of Growth",
-    "company": "Segrera Associates",
-    "location": "Boca Raton, FL",
-    "url": "https://www.linkedin.com/jobs/view/vice-president-of-growth-at-segrera-associates-4502201149",
-    "posted_at": "2026-12-14T17:55:11Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "customer acquisition"
-    ],
-    "found_at": "2026-12-14T19:55:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4491731222",
-    "title": "Product-Led Growth Marketer",
-    "company": "Socure",
-    "location": "Tysons Corner, VA",
-    "url": "https://www.linkedin.com/jobs/view/product-led-growth-marketer-at-socure-4491731222",
-    "posted_at": "2026-12-14T17:55:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "found_at": "2026-12-14T19:55:10Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4492482854",
-    "title": "Marketing Development Representative",
-    "company": "Socure",
-    "location": "Miami, FL",
-    "url": "https://www.linkedin.com/jobs/view/marketing-development-representative-at-socure-4492482854",
-    "posted_at": "2026-12-14T17:55:09Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lead generation"
-    ],
-    "found_at": "2026-12-14T19:55:09Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501245722",
-    "title": "Demand Generation Marketing Manager",
-    "company": "Remote Hunter",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/demand-generation-marketing-manager-at-remote-hunter-4501245722",
-    "posted_at": "2026-12-14T17:54:09Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-14T22:54:09Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499192836",
-    "title": "Director, Marketing & GTM Enablement",
-    "company": "CLASSIC.COM",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-marketing-gtm-enablement-at-classic-com-4499192836",
-    "posted_at": "2026-12-14T17:54:09Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-14T22:54:09Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4496488300",
-    "title": "Salesforce Marketing Cloud (SFMC) Administrator",
-    "company": "GSPANN Technologies, Inc",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/salesforce-marketing-cloud-sfmc-administrator-at-gspann-technologies-inc-4496488300",
-    "posted_at": "2026-12-14T17:52:06Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing automation"
-    ],
-    "found_at": "2026-12-14T22:52:06Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500322059",
-    "title": "Digital Marketing Manager",
-    "company": "Specialized Recruiting Group - Charlotte, NC",
-    "location": "Charlotte, NC",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-specialized-recruiting-group-charlotte-nc-4500322059",
-    "posted_at": "2026-12-14T17:40:43Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "found_at": "2026-12-15T08:40:43Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501244912",
-    "title": "Paid Media Specialist - Google & Social",
-    "company": "PathRight Medical Inc.",
-    "location": "Orem, UT",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-specialist-google-social-at-pathright-medical-inc-4501244912",
-    "posted_at": "2026-12-14T17:38:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid acquisition"
-    ],
-    "found_at": "2026-12-14T18:18:37Z",
     "apply_verified": true
   },
   {
