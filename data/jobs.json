@@ -1,5 +1,45 @@
 [
   {
+    "id": "li-4483782636",
+    "title": "Senior Growth Marketing Manager (Paid Search)",
+    "company": "Age of Learning",
+    "location": "Los Angeles, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-growth-marketing-manager-paid-search-at-age-of-learning-4483782636",
+    "posted_at": "2026-12-16T11:09:26Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads",
+      "google shopping"
+    ],
+    "found_at": "2026-12-16T11:42:26Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501150542",
+    "title": "PPC Specialist (Remote)",
+    "company": "Puffy",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-specialist-remote-at-puffy-4501150542",
+    "posted_at": "2026-12-16T10:42:25Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "found_at": "2026-12-16T11:42:25Z"
+  },
+  {
     "id": "li-4494457058",
     "title": "Principal Product Marketing Manager - AI",
     "company": "Snowflake",
@@ -266,7 +306,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid acquisition"
+      "paid acquisition",
+      "ppc"
     ],
     "found_at": "2026-12-16T05:17:17Z"
   },
@@ -286,7 +327,8 @@
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "paid acquisition"
+      "paid acquisition",
+      "ppc"
     ],
     "found_at": "2026-12-16T03:12:18Z",
     "apply_verified": true
@@ -835,7 +877,8 @@
       "user acquisition",
       "paid search",
       "google shopping",
-      "search engine marketing"
+      "search engine marketing",
+      "google ads"
     ],
     "found_at": "2026-12-15T22:12:50Z",
     "apply_verified": true
@@ -1040,7 +1083,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "search engine marketing"
+      "search engine marketing",
+      "google ads"
     ],
     "found_at": "2026-12-16T03:12:19Z",
     "apply_verified": true
@@ -1060,7 +1104,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "search engine marketing"
+      "search engine marketing",
+      "google ads"
     ],
     "found_at": "2026-12-16T03:12:19Z",
     "apply_verified": true
@@ -1265,7 +1310,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid acquisition"
+      "paid acquisition",
+      "ppc"
     ],
     "found_at": "2026-12-15T20:47:14Z",
     "apply_verified": true
@@ -1290,6 +1336,105 @@
     ],
     "found_at": "2026-12-15T20:45:12Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4502726629",
+    "title": "Search Marketing Manager (Remote, Salt Lake City)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-salt-lake-city-at-blacksmith-agency-4502726629",
+    "posted_at": "2026-12-15T18:42:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-16T11:42:26Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502731519",
+    "title": "Search Engine Marketing Manager (Remote, New York)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-new-york-at-blacksmith-agency-4502731519",
+    "posted_at": "2026-12-15T18:42:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-16T11:42:26Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502722867",
+    "title": "Search Engine Marketing Manager (Remote, San Antonio)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-san-antonio-at-blacksmith-agency-4502722867",
+    "posted_at": "2026-12-15T18:42:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-16T11:42:26Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502719804",
+    "title": "Search Marketing Manager (Remote, Minneapolis)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-minneapolis-at-blacksmith-agency-4502719804",
+    "posted_at": "2026-12-15T18:42:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-16T11:42:26Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502728941",
+    "title": "PPC Manager, Urgent Care (Remote, Mendoza)",
+    "company": "Blacksmith Agency",
+    "location": "Arkansas, United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-urgent-care-remote-mendoza-at-blacksmith-agency-4502728941",
+    "posted_at": "2026-12-15T18:42:25Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "found_at": "2026-12-16T11:42:25Z"
   },
   {
     "id": "li-4501830115",
@@ -1424,7 +1569,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-manager-b2c-at-winit-4500746826",
     "posted_at": "2026-12-15T18:12:19Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -1435,7 +1580,8 @@
       "ppc",
       "youtube ads",
       "tiktok ads",
-      "pinterest ads"
+      "pinterest ads",
+      "google ads"
     ],
     "found_at": "2026-12-16T03:12:19Z",
     "apply_verified": true
@@ -1633,7 +1779,7 @@
     "url": "https://www.linkedin.com/jobs/view/acquisition-marketing-lead-at-sploot-veterinary-care-4488239548",
     "posted_at": "2026-12-15T17:47:13Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2505,7 +2651,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-marketing-ai-manager-at-gilded-4501475641",
     "posted_at": "2026-12-15T13:16:23Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3008,7 +3154,8 @@
       "media buyer",
       "paid search",
       "search engine marketing",
-      "paid acquisition"
+      "paid acquisition",
+      "ppc"
     ],
     "found_at": "2026-12-15T16:07:30Z",
     "apply_verified": true
@@ -3791,7 +3938,7 @@
     "url": "https://www.linkedin.com/jobs/view/sr-rehab-media-buyer-at-tnt-growth-4500771500",
     "posted_at": "2026-12-15T00:47:14Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4014,7 +4161,8 @@
       "performance marketing",
       "digital performance",
       "user acquisition",
-      "pinterest ads"
+      "pinterest ads",
+      "ppc"
     ],
     "found_at": "2026-12-15T16:07:27Z",
     "apply_verified": true
@@ -5108,7 +5256,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-trends-international-llc-4501269297",
     "posted_at": "2026-12-14T19:33:26Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -5525,7 +5673,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-growth-manager-at-shameless-foods-4502218004",
     "posted_at": "2026-12-14T18:15:11Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6828,153 +6976,6 @@
       "hubspot marketing"
     ],
     "found_at": "2026-12-14T22:52:06Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499964812",
-    "title": "Global Director, Demand Generation",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/global-director-demand-generation-at-ladders-4499964812",
-    "posted_at": "2026-12-14T11:43:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "linkedin ads",
-      "demand generation"
-    ],
-    "found_at": "2026-12-14T16:43:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499982015",
-    "title": "Senior Paid Social Specialist",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-paid-social-specialist-at-ladders-4499982015",
-    "posted_at": "2026-12-14T11:43:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "linkedin ads",
-      "meta ads",
-      "paid social",
-      "facebook ads"
-    ],
-    "found_at": "2026-12-14T16:43:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499976327",
-    "title": "Vice President, Performance Marketing",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/vice-president-performance-marketing-at-ladders-4499976327",
-    "posted_at": "2026-12-14T11:43:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-14T16:43:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499971509",
-    "title": "Director of Growth Marketing",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-of-growth-marketing-at-ladders-4499971509",
-    "posted_at": "2026-12-14T11:43:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-14T16:43:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499978205",
-    "title": "Director of Demand Marketing",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-of-demand-marketing-at-ladders-4499978205",
-    "posted_at": "2026-12-14T11:43:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-14T16:43:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4364754483",
-    "title": "Senior Director, Paid Social",
-    "company": "Digital Matter",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/senior-director-paid-social-at-digital-matter-4364754483",
-    "posted_at": "2026-12-14T11:41:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads",
-      "meta ads",
-      "facebook ads"
-    ],
-    "found_at": "2026-12-14T16:41:10Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4448428467",
-    "title": "Performance Marketing Manager",
-    "company": "ShopBack",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-shopback-4448428467",
-    "posted_at": "2026-12-14T10:55:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "user acquisition"
-    ],
-    "found_at": "2026-12-14T11:46:12Z",
     "apply_verified": true
   },
   {
