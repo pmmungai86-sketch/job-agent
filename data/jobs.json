@@ -10,7 +10,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -29,7 +29,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -834,7 +834,8 @@
     "keywords": [
       "user acquisition",
       "paid search",
-      "google shopping"
+      "google shopping",
+      "search engine marketing"
     ],
     "found_at": "2026-12-15T22:12:50Z",
     "apply_verified": true
@@ -1021,7 +1022,8 @@
     "keywords": [
       "search engine marketing"
     ],
-    "found_at": "2026-12-16T03:12:19Z"
+    "found_at": "2026-12-16T03:12:19Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502724659",
@@ -1040,7 +1042,8 @@
     "keywords": [
       "search engine marketing"
     ],
-    "found_at": "2026-12-16T03:12:19Z"
+    "found_at": "2026-12-16T03:12:19Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502724714",
@@ -1059,7 +1062,8 @@
     "keywords": [
       "search engine marketing"
     ],
-    "found_at": "2026-12-16T03:12:19Z"
+    "found_at": "2026-12-16T03:12:19Z",
+    "apply_verified": true
   },
   {
     "id": "li-4500763793",
@@ -1420,7 +1424,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-manager-b2c-at-winit-4500746826",
     "posted_at": "2026-12-15T18:12:19Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3796,7 +3800,8 @@
     "keywords": [
       "paid acquisition",
       "ppc",
-      "youtube ads"
+      "youtube ads",
+      "paid search"
     ],
     "found_at": "2026-12-15T20:47:14Z",
     "apply_verified": true
@@ -3945,7 +3950,8 @@
       "pinterest ads",
       "media buyer",
       "google ads",
-      "retail media"
+      "retail media",
+      "search engine marketing"
     ],
     "found_at": "2026-12-15T02:16:01Z",
     "apply_verified": true
@@ -5102,7 +5108,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-trends-international-llc-4501269297",
     "posted_at": "2026-12-14T19:33:26Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -6211,7 +6217,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-director-at-walrath-recruiting-inc-4501975637",
     "posted_at": "2026-12-14T16:18:37Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6969,111 +6975,6 @@
       "user acquisition"
     ],
     "found_at": "2026-12-14T11:46:12Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4373239396",
-    "title": "Director, Global Marketing Operations",
-    "company": "Snowflake",
-    "location": "Menlo Park, CA",
-    "url": "https://www.linkedin.com/jobs/view/director-global-marketing-operations-at-snowflake-4373239396",
-    "posted_at": "2026-12-14T10:52:06Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-14T22:52:06Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4485365669",
-    "title": "ABM Manager, Strategic Products",
-    "company": "Engine",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/abm-manager-strategic-products-at-engine-4485365669",
-    "posted_at": "2026-12-14T10:45:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-15T10:45:48Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500982231",
-    "title": "Vice President, CRM & Loyalty (Consumer)- Multisite Marketing",
-    "company": "Pure Search",
-    "location": "Washington, DC",
-    "url": "https://www.linkedin.com/jobs/view/vice-president-crm-loyalty-consumer-multisite-marketing-at-pure-search-4500982231",
-    "posted_at": "2026-12-14T10:37:30Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "martech",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-14T20:37:30Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501939632",
-    "title": "Marketing Manager – Field & Brand Marketing",
-    "company": "TAC Security",
-    "location": "San Francisco Bay Area",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-%E2%80%93-field-brand-marketing-at-tac-security-4501939632",
-    "posted_at": "2026-12-14T10:31:25Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing",
-      "marketing manager"
-    ],
-    "found_at": "2026-12-14T20:31:25Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4485906546",
-    "title": "Senior Manager, Paid Social Media, Consumer Solutions",
-    "company": "Labcorp",
-    "location": "Durham, NC",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-paid-social-media-consumer-solutions-at-labcorp-4485906546",
-    "posted_at": "2026-12-14T10:16:36Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "social media advertising"
-    ],
-    "found_at": "2026-12-14T18:16:36Z",
     "apply_verified": true
   },
   {
