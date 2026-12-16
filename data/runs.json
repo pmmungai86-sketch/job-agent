@@ -1,30 +1,5 @@
 [
   {
-    "run_at": "2026-12-14T07:32:42Z",
-    "keywords": [
-      "performance marketing",
-      "digital marketing",
-      "digital specialist"
-    ],
-    "location": "United States",
-    "results_seen": {
-      "performance marketing": 9,
-      "digital marketing": 9,
-      "digital specialist": 9
-    },
-    "new_jobs": 5,
-    "verified_this_run": 0,
-    "remote_ok": 5,
-    "remote_rejected": 0,
-    "total_jobs_tracked": 38,
-    "errors": [
-      "[performance marketing easy=False p0] HTTP 429",
-      "[digital marketing easy=False p0] HTTP 429",
-      "[digital specialist easy=False p0] HTTP 429",
-      "[verify] LinkedIn rate limit reached; remaining jobs retry next run"
-    ]
-  },
-  {
     "run_at": "2026-12-14T08:45:59Z",
     "keywords": [
       "performance marketing",
@@ -1749,6 +1724,45 @@
       "[facebook ads p0] HTTP 429",
       "[tiktok ads p0] HTTP 429",
       "[tiktok ads f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-16T20:45:28Z",
+    "keywords": [
+      "linkedin ads",
+      "pinterest ads",
+      "paid social",
+      "social media advertising",
+      "digital advertising",
+      "paid acquisition"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "linkedin ads": 10,
+      "pinterest ads": 0,
+      "paid social": 10,
+      "social media advertising": 0,
+      "digital advertising": 10,
+      "paid acquisition": 10
+    },
+    "new_jobs": 17,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 14,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 7,
+    "easy_apply_total": 108,
+    "total_jobs_tracked": 310,
+    "errors": [
+      "[pinterest ads p0] HTTP 429",
+      "[pinterest ads f_AL] HTTP 429",
+      "[paid social f_AL] HTTP 429",
+      "[social media advertising p0] HTTP 429",
+      "[social media advertising f_AL] HTTP 429",
+      "[paid acquisition f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
