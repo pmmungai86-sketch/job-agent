@@ -1039,5 +1039,39 @@
     "errors": [
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
+  },
+  {
+    "run_at": "2026-12-16T01:11:34Z",
+    "keywords": [
+      "retention marketing",
+      "marketing automation",
+      "marketing operations",
+      "martech",
+      "ai marketing",
+      "hubspot marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "retention marketing": 10,
+      "marketing automation": 10,
+      "marketing operations": 0,
+      "martech": 10,
+      "ai marketing": 10,
+      "hubspot marketing": 9
+    },
+    "new_jobs": 37,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 24,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 7,
+    "easy_apply_total": 126,
+    "total_jobs_tracked": 346,
+    "errors": [
+      "[marketing operations p0] HTTP 429",
+      "[marketing operations f_AL] HTTP 429"
+    ]
   }
 ]
