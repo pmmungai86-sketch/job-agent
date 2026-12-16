@@ -1268,5 +1268,45 @@
       "[growth marketing f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
+  },
+  {
+    "run_at": "2026-12-16T07:49:05Z",
+    "keywords": [
+      "customer acquisition",
+      "user acquisition",
+      "account-based marketing",
+      "b2b marketing",
+      "ecommerce marketing",
+      "retail media"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "customer acquisition": 10,
+      "user acquisition": 10,
+      "account-based marketing": 0,
+      "b2b marketing": 0,
+      "ecommerce marketing": 10,
+      "retail media": 0
+    },
+    "new_jobs": 9,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 10,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 4,
+    "easy_apply_total": 128,
+    "total_jobs_tracked": 352,
+    "errors": [
+      "[customer acquisition f_AL] HTTP 429",
+      "[user acquisition f_AL] HTTP 429",
+      "[account-based marketing p0] HTTP 429",
+      "[b2b marketing p0] HTTP 429",
+      "[b2b marketing f_AL] HTTP 429",
+      "[ecommerce marketing f_AL] HTTP 429",
+      "[retail media p0] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
   }
 ]

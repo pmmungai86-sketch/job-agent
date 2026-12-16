@@ -10,13 +10,32 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "growth marketing"
     ],
     "found_at": "2026-12-16T06:17:23Z"
+  },
+  {
+    "id": "li-4503041019",
+    "title": "Vice President, Business Development & Marketing",
+    "company": "Miller Vein",
+    "location": "Farmington, MI",
+    "url": "https://www.linkedin.com/jobs/view/vice-president-business-development-marketing-at-miller-vein-4503041019",
+    "posted_at": "2026-12-16T04:36:53Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "customer acquisition"
+    ],
+    "found_at": "2026-12-16T07:36:53Z"
   },
   {
     "id": "li-4503024850",
@@ -29,7 +48,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -231,7 +250,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "growth marketing"
+      "growth marketing",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-16T06:17:23Z"
   },
@@ -2330,7 +2350,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ai marketing"
+      "ai marketing",
+      "account-based marketing"
     ],
     "found_at": "2026-12-15T14:28:33Z",
     "apply_verified": true
@@ -3795,7 +3816,7 @@
     "url": "https://www.linkedin.com/jobs/view/google-ads-specialist-usa-remote-at-carepod-4501403105",
     "posted_at": "2026-12-15T00:16:01Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4396,7 +4417,7 @@
     "url": "https://www.linkedin.com/jobs/view/b2b-marketing-events-specialist-at-e123-4500350039",
     "posted_at": "2026-12-14T22:12:51Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5277,7 +5298,7 @@
     "url": "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-relay-4502221168",
     "posted_at": "2026-12-14T18:31:25Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5381,7 +5402,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-growth-manager-at-shameless-foods-4502218004",
     "posted_at": "2026-12-14T18:15:11Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6987,7 +7008,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-field-marketing-manager-at-scout-global-4495428485",
     "posted_at": "2026-12-14T09:31:25Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -7183,131 +7204,6 @@
       "ai marketing"
     ],
     "found_at": "2026-12-14T22:54:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499949463",
-    "title": "Senior Growth Manager",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-growth-manager-at-talenthop-4499949463",
-    "posted_at": "2026-12-14T07:41:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "tiktok ads",
-      "user acquisition"
-    ],
-    "found_at": "2026-12-14T15:06:03Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499948432",
-    "title": "Marketing Director",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-director-at-talenthop-4499948432",
-    "posted_at": "2026-12-14T07:33:26Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-14T20:33:26Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501937050",
-    "title": "Demand Generation Specialist (Remote)",
-    "company": "M3 USA",
-    "location": "Creve Coeur, MO",
-    "url": "https://www.linkedin.com/jobs/view/demand-generation-specialist-remote-at-m3-usa-4501937050",
-    "posted_at": "2026-12-14T07:22:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation",
-      "lead generation",
-      "b2b marketing",
-      "email marketing"
-    ],
-    "found_at": "2026-12-14T18:22:38Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501784662",
-    "title": "Paid Social Media Manager (Remote, Houston)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-media-manager-remote-houston-at-blacksmith-agency-4501784662",
-    "posted_at": "2026-12-14T06:17:49Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid social"
-    ],
-    "found_at": "2026-12-15T06:17:49Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501786641",
-    "title": "Paid Social Media Manager (Remote, Miami)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-media-manager-remote-miami-at-blacksmith-agency-4501786641",
-    "posted_at": "2026-12-14T06:17:49Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid social"
-    ],
-    "found_at": "2026-12-15T06:17:49Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4476120743",
-    "title": "Performance Creative Strategist (Paid Social)",
-    "company": "Beam",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/performance-creative-strategist-paid-social-at-beam-4476120743",
-    "posted_at": "2026-12-14T06:17:49Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid social"
-    ],
-    "found_at": "2026-12-15T06:17:49Z",
     "apply_verified": true
   },
   {
