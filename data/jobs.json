@@ -1,5 +1,28 @@
 [
   {
+    "id": "li-4503435986",
+    "title": "Sr. Paid Search Marketing Manager (PPC)",
+    "company": "PlanetArt",
+    "location": "Pleasanton, CA",
+    "url": "https://www.linkedin.com/jobs/view/sr-paid-search-marketing-manager-ppc-at-planetart-4503435986",
+    "posted_at": "2026-12-17T07:45:01Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "ppc",
+      "google ads",
+      "google shopping"
+    ],
+    "found_at": "2026-12-17T09:45:01Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4501663185",
     "title": "Head of Product Marketing (East Coast US)",
     "company": "n8n",
@@ -10,7 +33,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -138,6 +161,48 @@
       "retention marketing"
     ],
     "found_at": "2026-12-17T07:55:43Z"
+  },
+  {
+    "id": "li-4503407432",
+    "title": "Senior Paid Search Manager",
+    "company": "Fabletics",
+    "location": "El Segundo, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-search-manager-at-fabletics-4503407432",
+    "posted_at": "2026-12-17T04:49:06Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "found_at": "2026-12-17T09:49:06Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503419762",
+    "title": "Senior Paid Search Manager",
+    "company": "ProSites",
+    "location": "Murrieta, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-search-manager-at-prosites-4503419762",
+    "posted_at": "2026-12-17T04:45:02Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing",
+      "google ads",
+      "google shopping"
+    ],
+    "found_at": "2026-12-17T09:45:02Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503414588",
@@ -448,7 +513,7 @@
     "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-at-sentic-4502191397",
     "posted_at": "2026-12-16T22:38:13Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -456,9 +521,12 @@
     "source": "linkedin",
     "keywords": [
       "search engine marketing",
-      "ppc"
+      "ppc",
+      "google ads",
+      "google shopping"
     ],
-    "found_at": "2026-12-17T01:38:13Z"
+    "found_at": "2026-12-17T01:38:13Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503269648",
@@ -619,7 +687,9 @@
     "source": "linkedin",
     "keywords": [
       "performance marketing",
-      "pinterest ads"
+      "pinterest ads",
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-17T01:32:11Z",
     "apply_verified": true
@@ -1004,7 +1074,8 @@
     "source": "linkedin",
     "keywords": [
       "google ads",
-      "microsoft ads"
+      "microsoft ads",
+      "google shopping"
     ],
     "found_at": "2026-12-16T18:45:34Z",
     "apply_verified": true
@@ -1251,7 +1322,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "search engine marketing"
+      "search engine marketing",
+      "google shopping"
     ],
     "found_at": "2026-12-16T18:41:32Z",
     "apply_verified": true
@@ -1295,9 +1367,11 @@
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "paid acquisition"
+      "paid acquisition",
+      "google shopping"
     ],
-    "found_at": "2026-12-16T18:39:31Z"
+    "found_at": "2026-12-16T18:39:31Z",
+    "apply_verified": true
   },
   {
     "id": "li-4481524387",
@@ -2353,6 +2427,25 @@
     "apply_verified": true
   },
   {
+    "id": "li-4494416780",
+    "title": "Senior Manager, SEM",
+    "company": "Monks",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-sem-at-monks-4494416780",
+    "posted_at": "2026-12-16T10:45:02Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-17T09:45:02Z"
+  },
+  {
     "id": "li-4503074072",
     "title": "Senior Manager-Base Marketing Loyalty Strategy",
     "company": "Verizon",
@@ -3014,7 +3107,8 @@
     "keywords": [
       "google ads"
     ],
-    "found_at": "2026-12-17T02:42:47Z"
+    "found_at": "2026-12-17T02:42:47Z",
+    "apply_verified": true
   },
   {
     "id": "li-4501864417",
@@ -3074,7 +3168,8 @@
     "source": "linkedin",
     "keywords": [
       "search engine marketing",
-      "ppc"
+      "ppc",
+      "paid search"
     ],
     "found_at": "2026-12-17T01:38:13Z"
   },
@@ -4391,7 +4486,8 @@
     "source": "linkedin",
     "keywords": [
       "paid acquisition",
-      "ppc"
+      "ppc",
+      "paid search"
     ],
     "found_at": "2026-12-15T20:47:14Z",
     "apply_verified": true
@@ -4675,7 +4771,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-manager-b2c-at-winit-4500746826",
     "posted_at": "2026-12-15T18:12:19Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5430,7 +5526,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-associate-paid-search-at-stagwell-media-4491415576",
     "posted_at": "2026-12-15T15:37:30Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -6050,7 +6146,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-green-data-talent-international-4502642641",
     "posted_at": "2026-12-15T12:07:32Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6399,47 +6495,6 @@
       "hubspot marketing"
     ],
     "found_at": "2026-12-16T01:07:09Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500385956",
-    "title": "Senior Manager, Marketing Operations",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-marketing-operations-at-talenthop-4500385956",
-    "posted_at": "2026-12-15T09:33:34Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-15T12:33:34Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500393407",
-    "title": "Marketing Technologist",
-    "company": "Brilliant Infotech Inc.",
-    "location": "Washington, DC",
-    "url": "https://www.linkedin.com/jobs/view/marketing-technologist-at-brilliant-infotech-inc-4500393407",
-    "posted_at": "2026-12-15T09:09:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech"
-    ],
-    "found_at": "2026-12-16T01:09:10Z",
     "apply_verified": true
   }
 ]
