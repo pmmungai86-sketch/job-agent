@@ -10,7 +10,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -36,6 +36,46 @@
       "fractional marketing"
     ],
     "found_at": "2026-12-17T00:09:12Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4496809692",
+    "title": "Senior Associate, Paid Social",
+    "company": "WPP Media",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/senior-associate-paid-social-at-wpp-media-4496809692",
+    "posted_at": "2026-12-16T22:41:40Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-17T03:41:40Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503276152",
+    "title": "Paid Social Manager",
+    "company": "HawkSEM",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-manager-at-hawksem-4503276152",
+    "posted_at": "2026-12-16T22:41:40Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-17T03:41:40Z",
     "apply_verified": true
   },
   {
@@ -174,7 +214,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "performance marketing",
+      "pinterest ads"
     ],
     "found_at": "2026-12-17T01:32:11Z",
     "apply_verified": true
@@ -475,7 +516,8 @@
     "keywords": [
       "paid social"
     ],
-    "found_at": "2026-12-16T20:39:23Z"
+    "found_at": "2026-12-16T20:39:23Z",
+    "apply_verified": true
   },
   {
     "id": "li-4494388787",
@@ -494,7 +536,8 @@
     "keywords": [
       "paid social"
     ],
-    "found_at": "2026-12-16T20:39:23Z"
+    "found_at": "2026-12-16T20:39:23Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503239151",
@@ -678,7 +721,8 @@
     "source": "linkedin",
     "keywords": [
       "meta ads",
-      "digital advertising"
+      "digital advertising",
+      "tiktok ads"
     ],
     "found_at": "2026-12-16T19:37:07Z",
     "apply_verified": true
@@ -763,6 +807,27 @@
       "ai marketing"
     ],
     "found_at": "2026-12-17T00:05:08Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503220096",
+    "title": "Associate Director, Paid Social",
+    "company": "Wpromote",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/associate-director-paid-social-at-wpromote-4503220096",
+    "posted_at": "2026-12-16T15:41:37Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "tiktok ads",
+      "paid social"
+    ],
+    "found_at": "2026-12-17T03:41:37Z",
     "apply_verified": true
   },
   {
@@ -1678,6 +1743,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4501149350",
+    "title": "Paid Social Strategist",
+    "company": "TalentHop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-strategist-at-talenthop-4501149350",
+    "posted_at": "2026-12-16T09:41:37Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "tiktok ads"
+    ],
+    "found_at": "2026-12-17T03:41:37Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4494601038",
     "title": "Manager, Growth Marketing (Reactivations)",
     "company": "HelloFresh",
@@ -1774,6 +1859,26 @@
       "hubspot marketing"
     ],
     "found_at": "2026-12-16T09:53:38Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501118876",
+    "title": "Senior Growth Manager",
+    "company": "TalentHop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-growth-manager-at-talenthop-4501118876",
+    "posted_at": "2026-12-16T07:41:37Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "tiktok ads"
+    ],
+    "found_at": "2026-12-17T03:41:37Z",
     "apply_verified": true
   },
   {
@@ -1937,6 +2042,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4485897455",
+    "title": "Marketing Manager, Paid Social",
+    "company": "Rover",
+    "location": "Greater Seattle Area",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-paid-social-at-rover-4485897455",
+    "posted_at": "2026-12-16T03:41:40Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-17T03:41:40Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502794419",
     "title": "Sr. Digital Marketing Manager, SimpleTexting",
     "company": "Sinch",
@@ -2051,7 +2176,9 @@
     "source": "linkedin",
     "keywords": [
       "performance marketing",
-      "ppc"
+      "ppc",
+      "linkedin ads",
+      "pinterest ads"
     ],
     "found_at": "2026-12-17T01:32:10Z",
     "apply_verified": true
@@ -2236,7 +2363,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "manychat"
+      "manychat",
+      "tiktok ads",
+      "paid social"
     ],
     "found_at": "2026-12-17T00:07:11Z",
     "apply_verified": true
@@ -2608,7 +2737,8 @@
     "keywords": [
       "meta ads",
       "paid social",
-      "facebook ads"
+      "facebook ads",
+      "linkedin ads"
     ],
     "found_at": "2026-12-16T04:19:37Z",
     "apply_verified": true
@@ -3358,7 +3488,10 @@
     "source": "linkedin",
     "keywords": [
       "social media advertising",
-      "youtube ads"
+      "youtube ads",
+      "tiktok ads",
+      "pinterest ads",
+      "paid social"
     ],
     "found_at": "2026-12-15T20:45:12Z",
     "apply_verified": true
@@ -3499,7 +3632,8 @@
     "keywords": [
       "facebook ads",
       "paid social",
-      "social media advertising"
+      "social media advertising",
+      "tiktok ads"
     ],
     "found_at": "2026-12-15T19:22:40Z",
     "apply_verified": true
@@ -3519,9 +3653,11 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "meta ads"
+      "meta ads",
+      "linkedin ads"
     ],
-    "found_at": "2026-12-15T19:22:38Z"
+    "found_at": "2026-12-15T19:22:38Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502736021",
@@ -4210,7 +4346,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "user acquisition"
+      "user acquisition",
+      "pinterest ads"
     ],
     "found_at": "2026-12-15T22:12:50Z",
     "apply_verified": true
@@ -4401,7 +4538,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "linkedin ads"
+      "linkedin ads",
+      "pinterest ads"
     ],
     "found_at": "2026-12-15T19:24:41Z",
     "apply_verified": true
@@ -4554,7 +4692,8 @@
       "paid media",
       "facebook ads",
       "paid social",
-      "social media advertising"
+      "social media advertising",
+      "tiktok ads"
     ],
     "found_at": "2026-12-15T16:07:29Z",
     "apply_verified": true
@@ -4949,7 +5088,8 @@
     "source": "linkedin",
     "keywords": [
       "facebook ads",
-      "linkedin ads"
+      "linkedin ads",
+      "pinterest ads"
     ],
     "found_at": "2026-12-15T19:22:40Z",
     "apply_verified": true
@@ -5598,7 +5738,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "manychat"
+      "manychat",
+      "tiktok ads"
     ],
     "found_at": "2026-12-15T14:32:35Z",
     "apply_verified": true
@@ -5711,46 +5852,6 @@
       "email marketing"
     ],
     "found_at": "2026-12-15T12:29:30Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502293519",
-    "title": "Senior Director, Marketing Capabilities and Operations",
-    "company": "Innoviva Specialty Therapeutics, Inc.",
-    "location": "Waltham, MA",
-    "url": "https://www.linkedin.com/jobs/view/senior-director-marketing-capabilities-and-operations-at-innoviva-specialty-therapeutics-inc-4502293519",
-    "posted_at": "2026-12-15T03:33:34Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-15T12:33:34Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501288686",
-    "title": "Paid Search Strategist",
-    "company": "Razorfish",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/paid-search-strategist-at-razorfish-4501288686",
-    "posted_at": "2026-12-15T03:12:18Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search"
-    ],
-    "found_at": "2026-12-16T03:12:18Z",
     "apply_verified": true
   }
 ]
