@@ -1,5 +1,64 @@
 [
   {
+    "id": "li-4503780273",
+    "title": "Developer Marketing Manager, Agent Fabric",
+    "company": "Salesforce",
+    "location": "Atlanta, GA",
+    "url": "https://www.linkedin.com/jobs/view/developer-marketing-manager-agent-fabric-at-salesforce-4503780273",
+    "posted_at": "2026-12-17T22:29:59Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-17T22:31:59Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502477619",
+    "title": "Senior Marketing Cloud and Automation Specialist",
+    "company": "Plymouth Rock Assurance",
+    "location": "Greater Boston",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-cloud-and-automation-specialist-at-plymouth-rock-assurance-4502477619",
+    "posted_at": "2026-12-17T22:28:56Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing automation"
+    ],
+    "found_at": "2026-12-17T22:31:56Z"
+  },
+  {
+    "id": "li-4502474664",
+    "title": "Salesforce Marketing Cloud (SFMC) Functional Consultant",
+    "company": "GAC Solutions",
+    "location": "New York, United States",
+    "url": "https://www.linkedin.com/jobs/view/salesforce-marketing-cloud-sfmc-functional-consultant-at-gac-solutions-4502474664",
+    "posted_at": "2026-12-17T21:51:58Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-17T22:31:58Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502036196",
     "title": "Email Marketing & Campaign Specialist",
     "company": "Find Great People | FGP",
@@ -160,6 +219,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502451848",
+    "title": "Marketing Manager (NetSuite) (life sciences, health and hospitality, manufacturing)",
+    "company": "Rhizome HR",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-netsuite-life-sciences-health-and-hospitality-manufacturing-at-rhizome-hr-4502451848",
+    "posted_at": "2026-12-17T19:32:00Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-17T22:32:00Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503747594",
     "title": "Product Marketing Manager, Amazon Payments",
     "company": "Amazon",
@@ -293,7 +372,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "account-based marketing"
+      "account-based marketing",
+      "ai marketing"
     ],
     "found_at": "2026-12-17T20:40:02Z",
     "apply_verified": true
@@ -333,7 +413,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "crm marketing"
+      "crm marketing",
+      "marketing automation",
+      "martech"
     ],
     "found_at": "2026-12-17T21:36:48Z",
     "apply_verified": true
@@ -353,7 +435,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "ai marketing"
     ],
     "found_at": "2026-12-17T21:34:45Z",
     "apply_verified": true
@@ -497,9 +580,30 @@
     "source": "linkedin",
     "keywords": [
       "crm marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-17T21:36:48Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502448656",
+    "title": "Marketing Operations Sr Consultant",
+    "company": "Travelers",
+    "location": "Hartford, CT",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-sr-consultant-at-travelers-4502448656",
+    "posted_at": "2026-12-17T17:31:57Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-17T22:31:57Z",
     "apply_verified": true
   },
   {
@@ -601,6 +705,26 @@
       "b2b marketing"
     ],
     "found_at": "2026-12-17T21:34:45Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503734179",
+    "title": "Marketing Operations Lead (Remote)",
+    "company": "Crewlia",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4503734179",
+    "posted_at": "2026-12-17T16:31:57Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-17T22:31:57Z",
     "apply_verified": true
   },
   {
@@ -763,7 +887,8 @@
     "source": "linkedin",
     "keywords": [
       "crm marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-17T21:36:48Z",
     "apply_verified": true
@@ -785,7 +910,8 @@
     "keywords": [
       "email marketing",
       "crm marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-17T21:36:47Z",
     "apply_verified": true
@@ -808,6 +934,26 @@
       "google shopping"
     ],
     "found_at": "2026-12-17T17:34:43Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502002501",
+    "title": "Digital Marketing Strategist",
+    "company": "CTC",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-strategist-at-ctc-4502002501",
+    "posted_at": "2026-12-17T15:31:57Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-17T22:31:57Z",
     "apply_verified": true
   },
   {
@@ -1257,7 +1403,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-17T21:34:45Z",
     "apply_verified": true
@@ -1607,7 +1754,8 @@
     "keywords": [
       "martech"
     ],
-    "found_at": "2026-12-17T15:37:55Z"
+    "found_at": "2026-12-17T15:37:55Z",
+    "apply_verified": true
   },
   {
     "id": "li-4495214473",
@@ -1667,6 +1815,26 @@
       "linkedin ads"
     ],
     "found_at": "2026-12-17T11:34:44Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4486893353",
+    "title": "Engineering Manager, MarTech",
+    "company": "Petco",
+    "location": "San Antonio, TX",
+    "url": "https://www.linkedin.com/jobs/view/engineering-manager-martech-at-petco-4486893353",
+    "posted_at": "2026-12-17T09:31:58Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-17T22:31:58Z",
     "apply_verified": true
   },
   {
@@ -2413,6 +2581,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4492723273",
+    "title": "Marketing Operations Analyst",
+    "company": "Frazier Industrial Company",
+    "location": "Long Valley, NJ",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-analyst-at-frazier-industrial-company-4492723273",
+    "posted_at": "2026-12-16T22:31:57Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-17T22:31:57Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503269648",
     "title": "Manager, Digital Marketing - Retail Media (Amazon)",
     "company": "The Wonderful Company",
@@ -2440,7 +2628,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-ai-b2b-saas-84761-at-onward-search-4491330544",
     "posted_at": "2026-12-16T22:05:08Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3096,7 +3284,7 @@
     "url": "https://www.linkedin.com/jobs/view/head-of-growth-at-dataworks-4487035447",
     "posted_at": "2026-12-16T18:05:08Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3765,7 +3953,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-associate-at-sapio-sciences-4503208806",
     "posted_at": "2026-12-16T16:20:22Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4063,7 +4251,8 @@
     "keywords": [
       "crm marketing",
       "lifecycle marketing",
-      "marketing automation"
+      "marketing automation",
+      "marketing operations"
     ],
     "found_at": "2026-12-17T06:57:40Z",
     "apply_verified": true
@@ -4076,7 +4265,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-marketing-operations-manager-at-field-nation-4501486684",
     "posted_at": "2026-12-16T14:49:48Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4601,7 +4790,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "hubspot marketing"
+      "hubspot marketing",
+      "marketing operations"
     ],
     "found_at": "2026-12-17T00:05:09Z",
     "apply_verified": true
@@ -4965,7 +5155,7 @@
     "url": "https://www.linkedin.com/jobs/view/vp-product-marketing-executive-thought-leadership-at-collibra-4494186609",
     "posted_at": "2026-12-16T10:05:08Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5777,7 +5967,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "martech"
+      "martech",
+      "marketing operations"
     ],
     "found_at": "2026-12-16T01:09:10Z",
     "apply_verified": true
@@ -6159,131 +6350,6 @@
       "gohighlevel"
     ],
     "found_at": "2026-12-16T17:32:21Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501848085",
-    "title": "Digital Marketing Manager",
-    "company": "Haystack",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-haystack-4501848085",
-    "posted_at": "2026-12-15T22:19:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "paid social",
-      "facebook ads",
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-16T04:19:37Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502767004",
-    "title": "Paid Media Specialist",
-    "company": "The Network, A NAVEX Global Company",
-    "location": "Charlotte, NC",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-specialist-at-the-network-a-navex-global-company-4502767004",
-    "posted_at": "2026-12-15T22:17:17Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid acquisition",
-      "media buyer",
-      "paid media"
-    ],
-    "found_at": "2026-12-16T05:17:17Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501832506",
-    "title": "Head of Digital Marketing",
-    "company": "OutScout",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/head-of-digital-marketing-at-outscout-4501832506",
-    "posted_at": "2026-12-15T22:11:13Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-16T01:11:13Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4491744419",
-    "title": "Director of Marketing Operations",
-    "company": "HirexHire",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-operations-at-hirexhire-4491744419",
-    "posted_at": "2026-12-15T22:11:12Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-16T01:11:12Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500784542",
-    "title": "Senior Growth Marketing Manager",
-    "company": "Savvy",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/senior-growth-marketing-manager-at-savvy-4500784542",
-    "posted_at": "2026-12-15T22:08:47Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "found_at": "2026-12-15T22:12:47Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4483944192",
-    "title": "Director Customer Marketing",
-    "company": "Authority Brands",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/director-customer-marketing-at-authority-brands-4483944192",
-    "posted_at": "2026-12-15T21:48:58Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing"
-    ],
-    "found_at": "2026-12-15T23:48:58Z",
     "apply_verified": true
   }
 ]
