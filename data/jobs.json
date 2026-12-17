@@ -1,5 +1,104 @@
 [
   {
+    "id": "li-4499025995",
+    "title": "Head of Demand Generation",
+    "company": "Confidential Hires",
+    "location": "Austin, Texas Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/head-of-demand-generation-at-confidential-hires-4499025995",
+    "posted_at": "2026-12-17T12:32:07Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "found_at": "2026-12-17T12:49:07Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4488432133",
+    "title": "Performance Marketing Specialist",
+    "company": "Apres Nail",
+    "location": "City of Industry, CA",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-specialist-at-apres-nail-4488432133",
+    "posted_at": "2026-12-17T11:59:04Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital performance"
+    ],
+    "found_at": "2026-12-17T12:45:04Z"
+  },
+  {
+    "id": "li-4487037480",
+    "title": "Digital Marketing Specialist",
+    "company": "J.S. Held LLC",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-j-s-held-llc-4487037480",
+    "posted_at": "2026-12-17T11:47:05Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-17T12:47:05Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503458348",
+    "title": "Strategic Marketing Manager",
+    "company": "Capital Digestive Care",
+    "location": "Silver Spring, MD",
+    "url": "https://www.linkedin.com/jobs/view/strategic-marketing-manager-at-capital-digestive-care-4503458348",
+    "posted_at": "2026-12-17T10:47:06Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-17T12:47:06Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4494673105",
+    "title": "Digital Marketing Manager",
+    "company": "MetTel",
+    "location": "Holmdel, NJ",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-mettel-4494673105",
+    "posted_at": "2026-12-17T10:47:05Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-17T12:47:05Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4479027814",
     "title": "Sr. Marketing Technology Manager - Demand Systems",
     "company": "LinkedIn",
@@ -17,6 +116,26 @@
       "linkedin ads"
     ],
     "found_at": "2026-12-17T11:34:44Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503462252",
+    "title": "Senior Associate Digital Marketing Manager",
+    "company": "Central Garden & Pet",
+    "location": "Franklin, WI",
+    "url": "https://www.linkedin.com/jobs/view/senior-associate-digital-marketing-manager-at-central-garden-pet-4503462252",
+    "posted_at": "2026-12-17T09:47:05Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-17T12:47:05Z",
     "apply_verified": true
   },
   {
@@ -141,6 +260,26 @@
       "marketing operations"
     ],
     "found_at": "2026-12-17T07:57:44Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503433754",
+    "title": "Director of Demand Generation",
+    "company": "Todyl",
+    "location": "Atlanta, GA",
+    "url": "https://www.linkedin.com/jobs/view/director-of-demand-generation-at-todyl-4503433754",
+    "posted_at": "2026-12-17T06:49:07Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "found_at": "2026-12-17T12:49:07Z",
     "apply_verified": true
   },
   {
@@ -281,7 +420,8 @@
     "keywords": [
       "demand generation"
     ],
-    "found_at": "2026-12-17T05:40:22Z"
+    "found_at": "2026-12-17T05:40:22Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503415498",
@@ -762,7 +902,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-operations-manager-at-midwest-express-clinic-4491881636",
     "posted_at": "2026-12-16T20:15:25Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -1106,7 +1246,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-montiel-hodge-llc-4503217802",
     "posted_at": "2026-12-16T17:48:03Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -1218,7 +1358,8 @@
     "keywords": [
       "demand generation"
     ],
-    "found_at": "2026-12-17T05:40:22Z"
+    "found_at": "2026-12-17T05:40:22Z",
+    "apply_verified": true
   },
   {
     "id": "li-4486307329",
@@ -1365,6 +1506,25 @@
     ],
     "found_at": "2026-12-17T04:48:01Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4503225375",
+    "title": "Performance Marketing Specialist",
+    "company": "LendingTree",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-specialist-at-lendingtree-4503225375",
+    "posted_at": "2026-12-16T16:45:04Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital performance"
+    ],
+    "found_at": "2026-12-17T12:45:04Z"
   },
   {
     "id": "li-4501193292",
@@ -3082,7 +3242,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "demand generation"
     ],
     "found_at": "2026-12-17T04:48:02Z",
     "apply_verified": true
@@ -3248,7 +3409,8 @@
     "keywords": [
       "b2b marketing",
       "ai marketing",
-      "account-based marketing"
+      "account-based marketing",
+      "demand generation"
     ],
     "found_at": "2026-12-16T15:38:22Z",
     "apply_verified": true
@@ -6080,276 +6242,6 @@
       "martech"
     ],
     "found_at": "2026-12-16T01:09:10Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4492657259",
-    "title": "Marketing Manager Medical North America - Ophthalmology",
-    "company": "Leica Microsystems",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-medical-north-america-ophthalmology-at-leica-microsystems-4492657259",
-    "posted_at": "2026-12-15T12:49:16Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-15T20:49:16Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4493679326",
-    "title": "Marketing Manager",
-    "company": "BOK Financial",
-    "location": "Tulsa, OK",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-bok-financial-4493679326",
-    "posted_at": "2026-12-15T12:49:16Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-15T20:49:16Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4492660881",
-    "title": "Retail Media Ad Operations Manager",
-    "company": "Acosta",
-    "location": "Lewisville, TX",
-    "url": "https://www.linkedin.com/jobs/view/retail-media-ad-operations-manager-at-acosta-4492660881",
-    "posted_at": "2026-12-15T12:48:56Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retail media"
-    ],
-    "found_at": "2026-12-15T23:48:56Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4482086219",
-    "title": "Digital Marketing Manager",
-    "company": "Legend Senior Living®",
-    "location": "Wichita, KS",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-legend-senior-living%C2%AE-4482086219",
-    "posted_at": "2026-12-15T12:47:15Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital performance"
-    ],
-    "found_at": "2026-12-15T20:47:15Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4492659388",
-    "title": "Marketing Strategist",
-    "company": "Creative Circle",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-strategist-at-creative-circle-4492659388",
-    "posted_at": "2026-12-15T12:34:36Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-15T14:34:36Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500720447",
-    "title": "Marketing Coordinator [SK-31143]",
-    "company": "Skill",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-coordinator-sk-31143-at-skill-4500720447",
-    "posted_at": "2026-12-15T12:34:36Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-15T14:34:36Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501477385",
-    "title": "Director, Paid Media",
-    "company": "Jobgether",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-paid-media-at-jobgether-4501477385",
-    "posted_at": "2026-12-15T12:22:40Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads",
-      "linkedin ads",
-      "pinterest ads"
-    ],
-    "found_at": "2026-12-15T19:22:40Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502651677",
-    "title": "Senior Marketing Operations Manager",
-    "company": "Field Nation",
-    "location": "Minneapolis, MN",
-    "url": "https://www.linkedin.com/jobs/view/senior-marketing-operations-manager-at-field-nation-4502651677",
-    "posted_at": "2026-12-15T12:08:34Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations",
-      "martech",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-15T12:33:34Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502642641",
-    "title": "Digital Marketing Manager",
-    "company": "Green Data Talent International",
-    "location": "Philadelphia, PA",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-green-data-talent-international-4502642641",
-    "posted_at": "2026-12-15T12:07:32Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing",
-      "google ads",
-      "demand generation",
-      "google shopping"
-    ],
-    "found_at": "2026-12-15T16:07:32Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501474509",
-    "title": "Senior Marketing Orchestration Manager",
-    "company": "Jobgether",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-marketing-orchestration-manager-at-jobgether-4501474509",
-    "posted_at": "2026-12-15T12:00:34Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-15T12:33:34Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501462692",
-    "title": "Field Marketing Manager - Americas",
-    "company": "AMDT",
-    "location": "Alpharetta, GA",
-    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-americas-at-amdt-4501462692",
-    "posted_at": "2026-12-15T11:49:16Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager",
-      "account-based marketing",
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-15T20:49:16Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502642557",
-    "title": "Vice President, Customer Growth & Loyalty",
-    "company": "Wingstop Restaurants Inc.",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/vice-president-customer-growth-loyalty-at-wingstop-restaurants-inc-4502642557",
-    "posted_at": "2026-12-15T11:48:59Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing",
-      "retention marketing"
-    ],
-    "found_at": "2026-12-15T23:48:59Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501458862",
-    "title": "Field Marketing Specialist - Americas",
-    "company": "AMDT",
-    "location": "Alpharetta, GA",
-    "url": "https://www.linkedin.com/jobs/view/field-marketing-specialist-americas-at-amdt-4501458862",
-    "posted_at": "2026-12-15T11:48:54Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-15T23:48:54Z",
     "apply_verified": true
   }
 ]
