@@ -1,5 +1,45 @@
 [
   {
+    "id": "li-4479027814",
+    "title": "Sr. Marketing Technology Manager - Demand Systems",
+    "company": "LinkedIn",
+    "location": "Sunnyvale, CA",
+    "url": "https://www.linkedin.com/jobs/view/sr-marketing-technology-manager-demand-systems-at-linkedin-4479027814",
+    "posted_at": "2026-12-17T10:34:44Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-17T11:34:44Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4487015422",
+    "title": "Principal Product Manager, Lead Generation",
+    "company": "LinkedIn",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/principal-product-manager-lead-generation-at-linkedin-4487015422",
+    "posted_at": "2026-12-17T09:34:44Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-17T11:34:44Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503435986",
     "title": "Sr. Paid Search Marketing Manager (PPC)",
     "company": "PlanetArt",
@@ -20,6 +60,26 @@
       "google shopping"
     ],
     "found_at": "2026-12-17T09:45:01Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502334792",
+    "title": "Director of Marketing & Intake",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-intake-at-jobgether-4502334792",
+    "posted_at": "2026-12-17T07:34:45Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-17T11:34:45Z",
     "apply_verified": true
   },
   {
@@ -3097,7 +3157,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-manager-paid-social-at-rover-4485897455",
     "posted_at": "2026-12-16T03:41:40Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5059,7 +5119,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "media buyer"
+      "media buyer",
+      "paid social"
     ],
     "found_at": "2026-12-16T17:38:26Z",
     "apply_verified": true
@@ -5572,7 +5633,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-associate-paid-search-at-stagwell-media-4491415576",
     "posted_at": "2026-12-15T15:37:30Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -6289,86 +6350,6 @@
       "b2b marketing"
     ],
     "found_at": "2026-12-15T23:48:54Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4493986566",
-    "title": "Lifecycle Marketing Manager (Onboarding & Retention)",
-    "company": "DISCO",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-onboarding-retention-at-disco-4493986566",
-    "posted_at": "2026-12-15T11:31:32Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retention marketing"
-    ],
-    "found_at": "2026-12-15T12:31:32Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4484603864",
-    "title": "Senior User Acquisition Manager",
-    "company": "ARB Interactive",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-user-acquisition-manager-at-arb-interactive-4484603864",
-    "posted_at": "2026-12-15T11:12:49Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "user acquisition"
-    ],
-    "found_at": "2026-12-15T22:12:49Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4465400221",
-    "title": "Director, Marketing (Robinson Managed Solutions)",
-    "company": "C.H. Robinson",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/director-marketing-robinson-managed-solutions-at-c-h-robinson-4465400221",
-    "posted_at": "2026-12-15T10:48:54Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-15T23:48:54Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502637766",
-    "title": "Digital Paid Media Strategist",
-    "company": "Schott, Bublitz & Engel, s.c.",
-    "location": "Madison, WI",
-    "url": "https://www.linkedin.com/jobs/view/digital-paid-media-strategist-at-schott-bublitz-engel-s-c-4502637766",
-    "posted_at": "2026-12-15T10:47:14Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid acquisition"
-    ],
-    "found_at": "2026-12-15T20:47:14Z",
     "apply_verified": true
   }
 ]

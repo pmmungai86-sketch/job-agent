@@ -1,41 +1,5 @@
 [
   {
-    "run_at": "2026-12-14T21:21:16Z",
-    "keywords": [
-      "b2b marketing",
-      "ecommerce marketing",
-      "retail media",
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "b2b marketing": 10,
-      "ecommerce marketing": 10,
-      "retail media": 0,
-      "email marketing": 10,
-      "crm marketing": 10,
-      "lifecycle marketing": 10
-    },
-    "new_jobs": 11,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 5,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 1,
-    "easy_apply_total": 25,
-    "total_jobs_tracked": 139,
-    "errors": [
-      "[ecommerce marketing f_AL] HTTP 429",
-      "[retail media p0] HTTP 429",
-      "[crm marketing f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-14T22:58:13Z",
     "keywords": [
       "retention marketing",
@@ -1891,6 +1855,46 @@
       "[microsoft ads f_AL] HTTP 429",
       "[facebook ads f_AL] HTTP 429",
       "[tiktok ads p0] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-17T11:46:50Z",
+    "keywords": [
+      "linkedin ads",
+      "pinterest ads",
+      "paid social",
+      "social media advertising",
+      "digital advertising",
+      "paid acquisition"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "linkedin ads": 10,
+      "pinterest ads": 0,
+      "paid social": 10,
+      "social media advertising": 0,
+      "digital advertising": 10,
+      "paid acquisition": 0
+    },
+    "new_jobs": 16,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 9,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 8,
+    "easy_apply_total": 130,
+    "total_jobs_tracked": 306,
+    "errors": [
+      "[pinterest ads p0] HTTP 429",
+      "[pinterest ads f_AL] HTTP 429",
+      "[social media advertising p0] HTTP 429",
+      "[social media advertising f_AL] HTTP 429",
+      "[digital advertising f_AL] HTTP 429",
+      "[paid acquisition p0] HTTP 429",
+      "[paid acquisition f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
