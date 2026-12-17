@@ -10,7 +10,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1375,7 +1375,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-roylo-partners-4502147480",
     "posted_at": "2026-12-16T16:32:21Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3630,7 +3630,7 @@
     "url": "https://www.linkedin.com/jobs/view/operating-executive-marketing-the-brydon-group-at-the-brydon-group-4503203500",
     "posted_at": "2026-12-15T22:32:21Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3681,7 +3681,8 @@
     "source": "linkedin",
     "keywords": [
       "paid acquisition",
-      "media buyer"
+      "media buyer",
+      "paid media"
     ],
     "found_at": "2026-12-16T05:17:17Z",
     "apply_verified": true
@@ -6439,48 +6440,6 @@
       "martech"
     ],
     "found_at": "2026-12-16T01:09:10Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501470841",
-    "title": "Marketing Leader – Remote & Independent",
-    "company": "LiveHappy Initiative",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-leader-%E2%80%93-remote-independent-at-livehappy-initiative-4501470841",
-    "posted_at": "2026-12-15T08:34:36Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-15T14:34:36Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502615906",
-    "title": "Marketing Automations Manager, Digital Communications",
-    "company": "Harris Blitzer Sports & Entertainment",
-    "location": "Camden, NJ",
-    "url": "https://www.linkedin.com/jobs/view/marketing-automations-manager-digital-communications-at-harris-blitzer-sports-entertainment-4502615906",
-    "posted_at": "2026-12-15T08:29:31Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "marketing automation",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-15T12:29:31Z",
     "apply_verified": true
   }
 ]
