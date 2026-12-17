@@ -19,6 +19,26 @@
     "found_at": "2026-12-16T23:29:32Z"
   },
   {
+    "id": "li-4501617672",
+    "title": "Marketing Manager",
+    "company": "Creative Circle",
+    "location": "Houston, TX",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-creative-circle-4501617672",
+    "posted_at": "2026-12-16T23:16:12Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-17T00:09:12Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503269648",
     "title": "Manager, Digital Marketing - Retail Media (Amazon)",
     "company": "The Wonderful Company",
@@ -36,6 +56,26 @@
       "ecommerce marketing"
     ],
     "found_at": "2026-12-16T22:35:42Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4491330544",
+    "title": "Senior Product Marketing Manager - AI & B2B SaaS [84761]",
+    "company": "Onward Search",
+    "location": "San Francisco Bay Area",
+    "url": "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-ai-b2b-saas-84761-at-onward-search-4491330544",
+    "posted_at": "2026-12-16T22:05:08Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-17T00:05:08Z",
     "apply_verified": true
   },
   {
@@ -119,6 +159,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4503271023",
+    "title": "Demand Generation Marketer",
+    "company": "Mondo",
+    "location": "Los Angeles, CA",
+    "url": "https://www.linkedin.com/jobs/view/demand-generation-marketer-at-mondo-4503271023",
+    "posted_at": "2026-12-16T20:09:12Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-17T00:09:12Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503247877",
     "title": "Director of E-Commerce & Digital Marketing",
     "company": "Southern Shirt (SSCO)",
@@ -136,6 +196,46 @@
       "ecommerce marketing"
     ],
     "found_at": "2026-12-16T22:35:42Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502180031",
+    "title": "GTM Engineer (Marketing & RevOps)",
+    "company": "iLabor",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/gtm-engineer-marketing-revops-at-ilabor-4502180031",
+    "posted_at": "2026-12-16T19:05:10Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "gohighlevel"
+    ],
+    "found_at": "2026-12-17T00:05:10Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503228884",
+    "title": "Digital Marketing Specialist",
+    "company": "Northmarq",
+    "location": "Minneapolis, MN",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-northmarq-4503228884",
+    "posted_at": "2026-12-16T19:05:09Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-17T00:05:09Z",
     "apply_verified": true
   },
   {
@@ -216,6 +316,65 @@
       "email marketing"
     ],
     "found_at": "2026-12-16T23:29:32Z"
+  },
+  {
+    "id": "li-4494792180",
+    "title": "Senior Director, Developer Marketing",
+    "company": "NVIDIA",
+    "location": "Santa Clara, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-director-developer-marketing-at-nvidia-4494792180",
+    "posted_at": "2026-12-16T18:05:08Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-17T00:05:08Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4487035447",
+    "title": "Head of Growth",
+    "company": "Dataworks",
+    "location": "San Francisco Bay Area",
+    "url": "https://www.linkedin.com/jobs/view/head-of-growth-at-dataworks-4487035447",
+    "posted_at": "2026-12-16T18:05:08Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-17T00:05:08Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4487257436",
+    "title": "Director, Marketing Enablement",
+    "company": "Princess Cruises",
+    "location": "Miami, FL",
+    "url": "https://www.linkedin.com/jobs/view/director-marketing-enablement-at-princess-cruises-4487257436",
+    "posted_at": "2026-12-16T18:05:07Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-17T00:05:07Z"
   },
   {
     "id": "li-4503233302",
@@ -512,7 +671,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-roylo-partners-4502147480",
     "posted_at": "2026-12-16T16:32:21Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -542,6 +701,26 @@
       "hubspot marketing"
     ],
     "found_at": "2026-12-16T16:37:22Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502712740",
+    "title": "Head of Product Marketing",
+    "company": "UnifyApps",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/head-of-product-marketing-at-unifyapps-4502712740",
+    "posted_at": "2026-12-16T16:05:08Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-17T00:05:08Z",
     "apply_verified": true
   },
   {
@@ -664,6 +843,26 @@
       "retail media"
     ],
     "found_at": "2026-12-16T15:40:24Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501186214",
+    "title": "Director, GTM Activation & Demand Generation",
+    "company": "Napster Corp.",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/director-gtm-activation-demand-generation-at-napster-corp-4501186214",
+    "posted_at": "2026-12-16T15:05:08Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-17T00:05:08Z",
     "apply_verified": true
   },
   {
@@ -1028,6 +1227,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4469400143",
+    "title": "Marketing Technology Manager",
+    "company": "Husch Blackwell",
+    "location": "Madison, WI",
+    "url": "https://www.linkedin.com/jobs/view/marketing-technology-manager-at-husch-blackwell-4469400143",
+    "posted_at": "2026-12-16T12:05:09Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-17T00:05:09Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4484382316",
     "title": "Director of Digital Marketing",
     "company": "Cloudinary",
@@ -1166,7 +1385,8 @@
     "keywords": [
       "ai marketing"
     ],
-    "found_at": "2026-12-16T16:35:21Z"
+    "found_at": "2026-12-16T16:35:21Z",
+    "apply_verified": true
   },
   {
     "id": "li-4501149883",
@@ -1185,7 +1405,8 @@
     "keywords": [
       "ai marketing"
     ],
-    "found_at": "2026-12-16T16:35:21Z"
+    "found_at": "2026-12-16T16:35:21Z",
+    "apply_verified": true
   },
   {
     "id": "li-4494732740",
@@ -1204,7 +1425,8 @@
     "keywords": [
       "ai marketing"
     ],
-    "found_at": "2026-12-16T16:35:21Z"
+    "found_at": "2026-12-16T16:35:21Z",
+    "apply_verified": true
   },
   {
     "id": "li-4483782636",
@@ -1351,6 +1573,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4494186609",
+    "title": "VP, Product Marketing & Executive Thought Leadership",
+    "company": "Collibra",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/vp-product-marketing-executive-thought-leadership-at-collibra-4494186609",
+    "posted_at": "2026-12-16T10:05:08Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-17T00:05:08Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4494457058",
     "title": "Principal Product Marketing Manager - AI",
     "company": "Snowflake",
@@ -1367,7 +1609,8 @@
     "keywords": [
       "ai marketing"
     ],
-    "found_at": "2026-12-16T09:51:37Z"
+    "found_at": "2026-12-16T09:51:37Z",
+    "apply_verified": true
   },
   {
     "id": "li-4494480731",
@@ -1446,7 +1689,28 @@
     "keywords": [
       "ai marketing"
     ],
-    "found_at": "2026-12-16T09:51:37Z"
+    "found_at": "2026-12-16T09:51:37Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502112078",
+    "title": "Director, Product Marketing - Trust & Security",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/director-product-marketing-trust-security-at-jobgether-4502112078",
+    "posted_at": "2026-12-16T09:05:08Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-17T00:05:08Z",
+    "apply_verified": true
   },
   {
     "id": "li-4470388646",
@@ -1466,6 +1730,26 @@
       "hubspot marketing"
     ],
     "found_at": "2026-12-16T09:53:38Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4496430522",
+    "title": "Growth Marketing Manager - Remote",
+    "company": "YO HR Consultancy",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-remote-at-yo-hr-consultancy-4496430522",
+    "posted_at": "2026-12-16T07:09:12Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-17T00:09:12Z",
     "apply_verified": true
   },
   {
@@ -1662,7 +1946,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "ai marketing"
     ],
     "found_at": "2026-12-16T15:38:22Z",
     "apply_verified": true
@@ -1793,6 +2078,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4501800394",
+    "title": "Marketing Manager (III)- #26-31490",
+    "company": "US Tech Solutions",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-iii-%2326-31490-at-us-tech-solutions-4501800394",
+    "posted_at": "2026-12-16T00:09:12Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-17T00:09:12Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502780992",
     "title": "Manager, Marketing Technology(MarTech)",
     "company": "Aloola.io",
@@ -1810,6 +2115,26 @@
       "martech"
     ],
     "found_at": "2026-12-16T01:09:10Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502259301",
+    "title": "Supervisor, Paid Social (EST hours)",
+    "company": "Code3",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/supervisor-paid-social-est-hours-at-code3-4502259301",
+    "posted_at": "2026-12-16T00:07:11Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "manychat"
+    ],
+    "found_at": "2026-12-17T00:07:11Z",
     "apply_verified": true
   },
   {
@@ -2150,7 +2475,7 @@
     "url": "https://www.linkedin.com/jobs/view/operating-executive-marketing-the-brydon-group-at-the-brydon-group-4503203500",
     "posted_at": "2026-12-15T22:32:21Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2713,7 +3038,7 @@
     "url": "https://www.linkedin.com/jobs/view/sales-marketing-operations-coordinator-at-melanin-money-4500763793",
     "posted_at": "2026-12-15T19:11:13Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3525,7 +3850,7 @@
     "url": "https://www.linkedin.com/jobs/view/product-marketing-director-the-media-machine-at-gale-4501806303",
     "posted_at": "2026-12-15T17:11:12Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4954,7 +5279,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-leader-%E2%80%93-remote-independent-at-livehappy-initiative-4501470841",
     "posted_at": "2026-12-15T08:34:36Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5121,7 +5446,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-manager-marketing-operations-at-jobgether-4501436155",
     "posted_at": "2026-12-15T06:33:34Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5373,7 +5698,7 @@
     "url": "https://www.linkedin.com/jobs/view/customer-engagement-specialist-at-yami-4490942323",
     "posted_at": "2026-12-15T02:22:12Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5806,272 +6131,6 @@
       "growth marketing"
     ],
     "found_at": "2026-12-15T22:12:47Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502274552",
-    "title": "Media Buyer - Paid Media (Non-Amazon Channels)",
-    "company": "Triquetra",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/media-buyer-paid-media-non-amazon-channels-at-triquetra-4502274552",
-    "posted_at": "2026-12-15T00:05:19Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer"
-    ],
-    "found_at": "2026-12-15T00:09:19Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500739461",
-    "title": "Senior Director - Performance Marketing (Remote)",
-    "company": "Puffy",
-    "location": "Minneapolis, MN",
-    "url": "https://www.linkedin.com/jobs/view/senior-director-performance-marketing-remote-at-puffy-4500739461",
-    "posted_at": "2026-12-15T00:00:00Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "digital performance",
-      "user acquisition",
-      "pinterest ads",
-      "ppc",
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-15T16:07:27Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502249948",
-    "title": "DTC Ecommerce Growth Manager",
-    "company": "Proper Ecom",
-    "location": "Miami, FL",
-    "url": "https://www.linkedin.com/jobs/view/dtc-ecommerce-growth-manager-at-proper-ecom-4502249948",
-    "posted_at": "2026-12-14T23:49:49Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing",
-      "digital performance"
-    ],
-    "found_at": "2026-12-15T10:49:49Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4486451937",
-    "title": "Director Customer Relationship Marketing (CRM)",
-    "company": "Lowe's Companies, Inc.",
-    "location": "Mooresville, NC",
-    "url": "https://www.linkedin.com/jobs/view/director-customer-relationship-marketing-crm-at-lowe-s-companies-inc-4486451937",
-    "posted_at": "2026-12-14T23:48:59Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing"
-    ],
-    "found_at": "2026-12-15T23:48:59Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500785396",
-    "title": "Digital and Marketing Automation Manager",
-    "company": "National Institute for Trial Advocacy",
-    "location": "Louisville, CO",
-    "url": "https://www.linkedin.com/jobs/view/digital-and-marketing-automation-manager-at-national-institute-for-trial-advocacy-4500785396",
-    "posted_at": "2026-12-14T23:48:58Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing"
-    ],
-    "found_at": "2026-12-15T23:48:58Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500340772",
-    "title": "Amazon Advertising and Digital Shelf Specialist",
-    "company": "Buyers Products Company",
-    "location": "Mentor, OH",
-    "url": "https://www.linkedin.com/jobs/view/amazon-advertising-and-digital-shelf-specialist-at-buyers-products-company-4500340772",
-    "posted_at": "2026-12-14T23:48:56Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retail media"
-    ],
-    "found_at": "2026-12-15T23:48:56Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500340890",
-    "title": "Account-Based Marketing Integrated Campaign Specialist",
-    "company": "Backblaze",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/account-based-marketing-integrated-campaign-specialist-at-backblaze-4500340890",
-    "posted_at": "2026-12-14T23:45:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-15T10:45:48Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501294337",
-    "title": "Demand Generation Manager",
-    "company": "Talentfoot Executive Search",
-    "location": "Austin, TX",
-    "url": "https://www.linkedin.com/jobs/view/demand-generation-manager-at-talentfoot-executive-search-4501294337",
-    "posted_at": "2026-12-14T23:44:45Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lead generation"
-    ],
-    "found_at": "2026-12-15T08:44:45Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500954447",
-    "title": "Media Buyer Partnerships",
-    "company": "Omnicom Precision Marketing",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/media-buyer-partnerships-at-omnicom-precision-marketing-4500954447",
-    "posted_at": "2026-12-14T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer"
-    ],
-    "found_at": "2026-12-14T15:08:05Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501215100",
-    "title": "Digital Marketing Specialist",
-    "company": "Westlyn",
-    "location": "West Columbia, SC",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-westlyn-4501215100",
-    "posted_at": "2026-12-14T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "found_at": "2026-12-14T14:52:31Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499975420",
-    "title": "Performance Marketing Manager, Marketplace Partnership",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-marketplace-partnership-at-ladders-4499975420",
-    "posted_at": "2026-12-14T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing"
-    ],
-    "found_at": "2026-12-14T13:41:38Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499968722",
-    "title": "Digital Marketing Manager, Paid Media & SEO",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-paid-media-seo-at-ladders-4499968722",
-    "posted_at": "2026-12-14T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing"
-    ],
-    "found_at": "2026-12-14T13:41:38Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4460143630",
-    "title": "Marketing Manager, Multifamily Digital Marketing",
-    "company": "Cushman & Wakefield",
-    "location": "Las Vegas, NV",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-multifamily-digital-marketing-at-cushman-wakefield-4460143630",
-    "posted_at": "2026-12-14T00:00:00Z",
-    "posted_date_only": true,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "found_at": "2026-12-14T11:05:53Z",
     "apply_verified": true
   }
 ]
