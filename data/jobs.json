@@ -79,6 +79,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502320007",
+    "title": "Digital Marketing Automation Analyst, SCU Credit Union, Brockton, MA",
+    "company": "Cooperative Credit Union Association",
+    "location": "Brockton, MA",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-automation-analyst-scu-credit-union-brockton-ma-at-cooperative-credit-union-association-4502320007",
+    "posted_at": "2026-12-17T00:57:40Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing"
+    ],
+    "found_at": "2026-12-17T06:57:40Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503414082",
     "title": "Field Marketing Manager",
     "company": "Cornerstone OnDemand",
@@ -127,7 +147,7 @@
     "url": "https://www.linkedin.com/jobs/view/email-marketing-specialist-at-chester-river-consulting-4503274894",
     "posted_at": "2026-12-16T23:21:32Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 4,
@@ -136,7 +156,8 @@
     "keywords": [
       "email marketing"
     ],
-    "found_at": "2026-12-16T23:29:32Z"
+    "found_at": "2026-12-16T23:29:32Z",
+    "apply_verified": true
   },
   {
     "id": "li-4501617672",
@@ -464,6 +485,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4503239907",
+    "title": "Salesforce Marketing Cloud Email Developer",
+    "company": "Freeman+Leonard",
+    "location": "Dallas-Fort Worth Metroplex",
+    "url": "https://www.linkedin.com/jobs/view/salesforce-marketing-cloud-email-developer-at-freeman%2Bleonard-4503239907",
+    "posted_at": "2026-12-16T19:55:39Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-17T06:55:39Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4491188942",
     "title": "Marketing Manager",
     "company": "Connect Search, LLC",
@@ -659,9 +700,11 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "email marketing"
+      "email marketing",
+      "crm marketing"
     ],
-    "found_at": "2026-12-16T23:29:32Z"
+    "found_at": "2026-12-16T23:29:32Z",
+    "apply_verified": true
   },
   {
     "id": "li-4494792180",
@@ -1182,6 +1225,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502130848",
+    "title": "Senior Marketing Manager, Customer/Lifecycle Marketing",
+    "company": "Solvo Global",
+    "location": "Chandler, AZ",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-manager-customer-lifecycle-marketing-at-solvo-global-4502130848",
+    "posted_at": "2026-12-16T15:59:41Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-17T06:59:41Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502132729",
     "title": "Digital Marketing Specialist",
     "company": "Roylo Partners",
@@ -1299,7 +1362,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "hubspot marketing"
+      "hubspot marketing",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-16T16:37:22Z",
     "apply_verified": true
@@ -1362,6 +1426,26 @@
       "ai marketing"
     ],
     "found_at": "2026-12-17T00:05:08Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4487078505",
+    "title": "Lifecycle Marketing & Operations Manager",
+    "company": "Consensus Cloud Solutions",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-operations-manager-at-consensus-cloud-solutions-4487078505",
+    "posted_at": "2026-12-16T14:57:40Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing"
+    ],
+    "found_at": "2026-12-17T06:57:40Z",
     "apply_verified": true
   },
   {
@@ -1539,9 +1623,12 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing automation"
+      "marketing automation",
+      "email marketing",
+      "crm marketing"
     ],
-    "found_at": "2026-12-16T16:35:18Z"
+    "found_at": "2026-12-16T16:35:18Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503091959",
@@ -1588,6 +1675,28 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502140091",
+    "title": "Email Marketing Specialist",
+    "company": "Wright-Patt Credit Union",
+    "location": "Beavercreek, OH",
+    "url": "https://www.linkedin.com/jobs/view/email-marketing-specialist-at-wright-patt-credit-union-4502140091",
+    "posted_at": "2026-12-16T13:55:39Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-17T06:55:39Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4494767808",
     "title": "Email Marketing Lead",
     "company": "EchoStar Corporation",
@@ -1604,7 +1713,8 @@
     "keywords": [
       "email marketing"
     ],
-    "found_at": "2026-12-16T15:42:25Z"
+    "found_at": "2026-12-16T15:42:25Z",
+    "apply_verified": true
   },
   {
     "id": "li-4469781434",
@@ -1667,6 +1777,26 @@
       "marketing manager"
     ],
     "found_at": "2026-12-16T13:58:46Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4493062370",
+    "title": "Lifecycle Marketing Manager",
+    "company": "Sony Interactive Entertainment",
+    "location": "San Mateo, CA",
+    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-at-sony-interactive-entertainment-4493062370",
+    "posted_at": "2026-12-16T12:57:40Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing"
+    ],
+    "found_at": "2026-12-17T06:57:40Z",
     "apply_verified": true
   },
   {
@@ -2036,7 +2166,8 @@
     "keywords": [
       "lifecycle marketing"
     ],
-    "found_at": "2026-12-16T15:44:26Z"
+    "found_at": "2026-12-16T15:44:26Z",
+    "apply_verified": true
   },
   {
     "id": "li-4501150542",
@@ -2380,6 +2511,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4501444940",
+    "title": "Senior Manager of Lifecycle Marketing",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-of-lifecycle-marketing-at-jobgether-4501444940",
+    "posted_at": "2026-12-16T06:59:41Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-17T06:59:41Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4501892326",
     "title": "Director, CRM Lifecycle Marketing",
     "company": "Expedia Group",
@@ -2395,7 +2546,8 @@
     "source": "linkedin",
     "keywords": [
       "retention marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "crm marketing"
     ],
     "found_at": "2026-12-16T08:59:17Z",
     "apply_verified": true
@@ -3971,7 +4123,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "crm marketing"
+      "crm marketing",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-15T23:48:58Z",
     "apply_verified": true
@@ -5018,7 +5171,8 @@
     "keywords": [
       "email marketing"
     ],
-    "found_at": "2026-12-16T15:42:25Z"
+    "found_at": "2026-12-16T15:42:25Z",
+    "apply_verified": true
   },
   {
     "id": "li-4493692721",
@@ -5756,7 +5910,7 @@
     "url": "https://www.linkedin.com/jobs/view/vice-president-customer-growth-loyalty-at-wingstop-restaurants-inc-4502642557",
     "posted_at": "2026-12-15T11:48:59Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6185,110 +6339,6 @@
       "google shopping"
     ],
     "found_at": "2026-12-16T03:16:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502611815",
-    "title": "Central Region Marketing Manager – Cisco Security GTM",
-    "company": "Cisco",
-    "location": "Colorado Springs, CO",
-    "url": "https://www.linkedin.com/jobs/view/central-region-marketing-manager-%E2%80%93-cisco-security-gtm-at-cisco-4502611815",
-    "posted_at": "2026-12-15T06:45:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "marketing manager"
-    ],
-    "found_at": "2026-12-15T10:45:48Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501426544",
-    "title": "Growth Lead, Paperpal",
-    "company": "Jobgether",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/growth-lead-paperpal-at-jobgether-4501426544",
-    "posted_at": "2026-12-15T06:42:44Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation",
-      "growth marketing",
-      "user acquisition"
-    ],
-    "found_at": "2026-12-15T08:42:44Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502284168",
-    "title": "Senior Manager, Marketing Operations",
-    "company": "White Cap",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-marketing-operations-at-white-cap-4502284168",
-    "posted_at": "2026-12-15T06:33:34Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-15T12:33:34Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501436155",
-    "title": "Senior Manager, Marketing Operations",
-    "company": "Jobgether",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-marketing-operations-at-jobgether-4501436155",
-    "posted_at": "2026-12-15T06:33:34Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-15T12:33:34Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501407385",
-    "title": "Digital Marketing Manager",
-    "company": "Flex",
-    "location": "Austin, TX",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-flex-4501407385",
-    "posted_at": "2026-12-15T06:13:21Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "found_at": "2026-12-16T06:13:21Z",
     "apply_verified": true
   }
 ]

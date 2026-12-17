@@ -1,36 +1,5 @@
 [
   {
-    "run_at": "2026-12-14T15:12:13Z",
-    "keywords": [
-      "performance marketing",
-      "paid media",
-      "media buyer",
-      "paid search",
-      "search engine marketing",
-      "sem"
-    ],
-    "keywords_total": 44,
-    "location": "United States",
-    "results_seen": {
-      "performance marketing": 10,
-      "paid media": 10,
-      "media buyer": 10,
-      "paid search": 10,
-      "search engine marketing": 10,
-      "sem": 10
-    },
-    "new_jobs": 53,
-    "verified_this_run": 2,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 5,
-    "pruned_irrelevant": 0,
-    "total_jobs_tracked": 68,
-    "errors": [
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-14T16:51:18Z",
     "keywords": [
       "meta ads",
@@ -1870,6 +1839,45 @@
       "[lead generation f_AL] HTTP 429",
       "[customer acquisition p0] HTTP 429",
       "[user acquisition f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-17T07:03:41Z",
+    "keywords": [
+      "b2b marketing",
+      "ecommerce marketing",
+      "retail media",
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "b2b marketing": 0,
+      "ecommerce marketing": 10,
+      "retail media": 0,
+      "email marketing": 10,
+      "crm marketing": 10,
+      "lifecycle marketing": 0
+    },
+    "new_jobs": 13,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 10,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 1,
+    "easy_apply_total": 129,
+    "total_jobs_tracked": 306,
+    "errors": [
+      "[b2b marketing p0] HTTP 429",
+      "[b2b marketing f_AL] HTTP 429",
+      "[ecommerce marketing f_AL] HTTP 429",
+      "[retail media p0] HTTP 429",
+      "[retail media f_AL] HTTP 429",
+      "[lifecycle marketing p0] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
