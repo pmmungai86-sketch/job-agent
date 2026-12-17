@@ -1,39 +1,5 @@
 [
   {
-    "run_at": "2026-12-14T16:51:18Z",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "tiktok ads",
-      "linkedin ads",
-      "pinterest ads",
-      "paid social"
-    ],
-    "keywords_total": 44,
-    "location": "United States",
-    "results_seen": {
-      "meta ads": 0,
-      "facebook ads": 0,
-      "tiktok ads": 10,
-      "linkedin ads": 10,
-      "pinterest ads": 10,
-      "paid social": 0
-    },
-    "new_jobs": 32,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 5,
-    "pruned_irrelevant": 0,
-    "total_jobs_tracked": 95,
-    "errors": [
-      "[meta ads p0] HTTP 429",
-      "[facebook ads p0] HTTP 429",
-      "[paid social p0] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-14T18:26:43Z",
     "keywords": [
       "social media advertising",
@@ -1878,6 +1844,42 @@
       "[retail media p0] HTTP 429",
       "[retail media f_AL] HTTP 429",
       "[lifecycle marketing p0] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-17T08:03:50Z",
+    "keywords": [
+      "retention marketing",
+      "marketing automation",
+      "marketing operations",
+      "martech",
+      "ai marketing",
+      "hubspot marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "retention marketing": 10,
+      "marketing automation": 0,
+      "marketing operations": 10,
+      "martech": 10,
+      "ai marketing": 10,
+      "hubspot marketing": 9
+    },
+    "new_jobs": 22,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 8,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 7,
+    "easy_apply_total": 128,
+    "total_jobs_tracked": 313,
+    "errors": [
+      "[retention marketing f_AL] HTTP 429",
+      "[marketing automation p0] HTTP 429",
+      "[marketing automation f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
