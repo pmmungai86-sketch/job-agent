@@ -1,42 +1,5 @@
 [
   {
-    "run_at": "2026-12-15T02:20:07Z",
-    "keywords": [
-      "paid search",
-      "search engine marketing",
-      "sem",
-      "ppc",
-      "google ads",
-      "google shopping"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "paid search": 0,
-      "search engine marketing": 10,
-      "sem": 10,
-      "ppc": 10,
-      "google ads": 10,
-      "google shopping": 10
-    },
-    "new_jobs": 30,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 5,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 0,
-    "easy_apply_total": 62,
-    "total_jobs_tracked": 221,
-    "errors": [
-      "[paid search p0] HTTP 429",
-      "[paid search f_AL] HTTP 429",
-      "[search engine marketing f_AL] HTTP 429",
-      "[google ads f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-15T04:21:08Z",
     "keywords": [
       "performance max",
@@ -1896,6 +1859,42 @@
       "[customer acquisition f_AL] HTTP 429",
       "[b2b marketing f_AL] HTTP 429",
       "[ecommerce marketing p0] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-17T14:53:56Z",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing automation",
+      "marketing operations"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "email marketing": 10,
+      "crm marketing": 0,
+      "lifecycle marketing": 10,
+      "retention marketing": 10,
+      "marketing automation": 10,
+      "marketing operations": 10
+    },
+    "new_jobs": 17,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 12,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 6,
+    "easy_apply_total": 130,
+    "total_jobs_tracked": 304,
+    "errors": [
+      "[email marketing f_AL] HTTP 429",
+      "[crm marketing p0] HTTP 429",
+      "[crm marketing f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }

@@ -1,5 +1,46 @@
 [
   {
+    "id": "li-4503712195",
+    "title": "Head of Customer Growth & Retention",
+    "company": "Manière De Voir",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/head-of-customer-growth-retention-at-mani%C3%A8re-de-voir-4503712195",
+    "posted_at": "2026-12-17T14:35:46Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "found_at": "2026-12-17T14:49:46Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502407981",
+    "title": "Senior Product-Led Growth Marketing Manager",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-product-led-growth-marketing-manager-at-jobgether-4502407981",
+    "posted_at": "2026-12-17T14:29:45Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing",
+      "retention marketing"
+    ],
+    "found_at": "2026-12-17T14:47:45Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4476476525",
     "title": "Retail Media Trader - Amazon DSP",
     "company": "Creative Circle",
@@ -10,7 +51,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -200,6 +241,28 @@
     "apply_verified": true
   },
   {
+    "id": "li-4485544162",
+    "title": "Sr. Associate, Dasher Retention Marketing",
+    "company": "DoorDash",
+    "location": "Seattle, WA",
+    "url": "https://www.linkedin.com/jobs/view/sr-associate-dasher-retention-marketing-at-doordash-4485544162",
+    "posted_at": "2026-12-17T09:45:44Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "lifecycle marketing",
+      "retention marketing"
+    ],
+    "found_at": "2026-12-17T14:45:44Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4487015422",
     "title": "Principal Product Manager, Lead Generation",
     "company": "LinkedIn",
@@ -378,7 +441,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "hubspot marketing"
+      "hubspot marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-17T07:59:47Z",
     "apply_verified": true
@@ -440,7 +504,8 @@
     "keywords": [
       "retention marketing"
     ],
-    "found_at": "2026-12-17T07:55:43Z"
+    "found_at": "2026-12-17T07:55:43Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503407432",
@@ -545,6 +610,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4503299880",
+    "title": "Marketing Automation Manager",
+    "company": "Patterson Companies, Inc.",
+    "location": "Minnesota, United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-automation-manager-at-patterson-companies-inc-4503299880",
+    "posted_at": "2026-12-17T01:49:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing automation"
+    ],
+    "found_at": "2026-12-17T14:49:47Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4500322059",
     "title": "Digital Marketing Manager",
     "company": "Specialized Recruiting Group - Charlotte, NC",
@@ -599,7 +684,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "crm marketing"
+      "crm marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-17T06:57:40Z",
     "apply_verified": true
@@ -1023,7 +1109,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-operations-manager-at-midwest-express-clinic-4491881636",
     "posted_at": "2026-12-16T20:15:25Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -1072,7 +1158,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "email marketing"
+      "email marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-17T06:55:39Z",
     "apply_verified": true
@@ -1192,7 +1279,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "martech"
+      "martech",
+      "marketing automation"
     ],
     "found_at": "2026-12-17T07:57:45Z",
     "apply_verified": true
@@ -1670,6 +1758,27 @@
     "apply_verified": true
   },
   {
+    "id": "li-4503214880",
+    "title": "CRM Manager – Ecommerce & Fashion Retail",
+    "company": "InfoStride",
+    "location": "Secaucus, NJ",
+    "url": "https://www.linkedin.com/jobs/view/crm-manager-%E2%80%93-ecommerce-fashion-retail-at-infostride-4503214880",
+    "posted_at": "2026-12-16T16:47:45Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing",
+      "retention marketing"
+    ],
+    "found_at": "2026-12-17T14:47:45Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503225375",
     "title": "Performance Marketing Specialist",
     "company": "LendingTree",
@@ -1911,7 +2020,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-marketing-manager-customer-lifecycle-marketing-at-solvo-global-4502130848",
     "posted_at": "2026-12-16T15:59:41Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -1980,7 +2089,8 @@
     "source": "linkedin",
     "keywords": [
       "marketing operations",
-      "hubspot marketing"
+      "hubspot marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-16T16:35:19Z",
     "apply_verified": true
@@ -2042,7 +2152,8 @@
     "source": "linkedin",
     "keywords": [
       "hubspot marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-16T16:37:22Z",
     "apply_verified": true
@@ -2122,9 +2233,31 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "crm marketing"
+      "crm marketing",
+      "lifecycle marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-17T06:57:40Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501486684",
+    "title": "Senior Marketing Operations Manager",
+    "company": "Field Nation",
+    "location": "Minneapolis, MN",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-operations-manager-at-field-nation-4501486684",
+    "posted_at": "2026-12-16T14:49:48Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-17T14:49:48Z",
     "apply_verified": true
   },
   {
@@ -2390,7 +2523,8 @@
     "keywords": [
       "email marketing",
       "crm marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-17T06:55:39Z",
     "apply_verified": true
@@ -2430,7 +2564,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "email marketing"
+      "email marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-16T15:42:25Z",
     "apply_verified": true
@@ -3149,7 +3284,8 @@
     "keywords": [
       "marketing automation"
     ],
-    "found_at": "2026-12-16T16:35:18Z"
+    "found_at": "2026-12-16T16:35:18Z",
+    "apply_verified": true
   },
   {
     "id": "li-4476042672",
@@ -3259,7 +3395,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-manager-of-lifecycle-marketing-at-jobgether-4501444940",
     "posted_at": "2026-12-16T06:59:41Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3370,7 +3506,8 @@
     "keywords": [
       "marketing automation"
     ],
-    "found_at": "2026-12-16T09:01:18Z"
+    "found_at": "2026-12-16T09:01:18Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502677078",
@@ -4091,7 +4228,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-talent-recruiting-professionals-4500794253",
     "posted_at": "2026-12-15T22:48:57Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -4873,7 +5010,8 @@
     "source": "linkedin",
     "keywords": [
       "crm marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-15T23:48:58Z",
     "apply_verified": true
@@ -5896,7 +6034,7 @@
     "url": "https://www.linkedin.com/jobs/view/email-marketing-specialist-at-westgate-resorts-4500726783",
     "posted_at": "2026-12-15T15:48:57Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6173,160 +6311,6 @@
       "meta ads"
     ],
     "found_at": "2026-12-15T16:07:29Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4493933689",
-    "title": "Senior Lifecycle Marketing Manager, Customer",
-    "company": "Brex",
-    "location": "Seattle, WA",
-    "url": "https://www.linkedin.com/jobs/view/senior-lifecycle-marketing-manager-customer-at-brex-4493933689",
-    "posted_at": "2026-12-15T14:48:59Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing",
-      "retention marketing"
-    ],
-    "found_at": "2026-12-15T23:48:59Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500303245",
-    "title": "Entry Level Marketing and Sales",
-    "company": "Pace Marketing Inc.",
-    "location": "Wilmington, DE",
-    "url": "https://www.linkedin.com/jobs/view/entry-level-marketing-and-sales-at-pace-marketing-inc-4500303245",
-    "posted_at": "2026-12-15T14:17:35Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance max"
-    ],
-    "found_at": "2026-12-16T04:17:35Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499989908",
-    "title": "Marketing Campaign Specialist -Entry Level",
-    "company": "Pace Marketing Inc.",
-    "location": "Newark, DE",
-    "url": "https://www.linkedin.com/jobs/view/marketing-campaign-specialist-entry-level-at-pace-marketing-inc-4499989908",
-    "posted_at": "2026-12-15T14:17:35Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance max"
-    ],
-    "found_at": "2026-12-16T04:17:35Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4404422155",
-    "title": "Principal Field Marketing Manager",
-    "company": "Denodo",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/principal-field-marketing-manager-at-denodo-4404422155",
-    "posted_at": "2026-12-15T14:12:50Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-15T22:12:50Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4478719297",
-    "title": "Growth Lead, SEM",
-    "company": "Rippling",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/growth-lead-sem-at-rippling-4478719297",
-    "posted_at": "2026-12-15T14:12:49Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "user acquisition"
-    ],
-    "found_at": "2026-12-15T22:12:49Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501477798",
-    "title": "Marketing Paid Search Manager",
-    "company": "Scratch Marketing + Media",
-    "location": "Massachusetts, United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-paid-search-manager-at-scratch-marketing-%2B-media-4501477798",
-    "posted_at": "2026-12-15T14:07:31Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search",
-      "search engine marketing",
-      "google ads",
-      "paid acquisition",
-      "ppc",
-      "google shopping"
-    ],
-    "found_at": "2026-12-15T16:07:31Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501475869",
-    "title": "Global Ads Marketing, Growth Marketing Specialist, Media",
-    "company": "Google",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/global-ads-marketing-growth-marketing-specialist-media-at-google-4501475869",
-    "posted_at": "2026-12-15T14:07:27Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "paid media",
-      "media buyer",
-      "google ads",
-      "paid acquisition",
-      "user acquisition",
-      "google shopping",
-      "digital advertising"
-    ],
-    "found_at": "2026-12-15T16:07:27Z",
     "apply_verified": true
   }
 ]
