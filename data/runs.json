@@ -1,45 +1,5 @@
 [
   {
-    "run_at": "2026-12-15T14:38:40Z",
-    "keywords": [
-      "martech",
-      "ai marketing",
-      "hubspot marketing",
-      "gohighlevel",
-      "manychat",
-      "fractional marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "martech": 0,
-      "ai marketing": 10,
-      "hubspot marketing": 0,
-      "gohighlevel": 10,
-      "manychat": 9,
-      "fractional marketing": 8
-    },
-    "new_jobs": 13,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 4,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 2,
-    "easy_apply_total": 93,
-    "total_jobs_tracked": 289,
-    "errors": [
-      "[martech p0] HTTP 429",
-      "[martech f_AL] HTTP 429",
-      "[ai marketing f_AL] HTTP 429",
-      "[hubspot marketing p0] HTTP 429",
-      "[hubspot marketing f_AL] HTTP 429",
-      "[gohighlevel f_AL] HTTP 429",
-      "[manychat f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-15T16:07:55Z",
     "keywords": [
       "performance marketing",
@@ -1883,6 +1843,44 @@
       "[digital performance f_AL] HTTP 429",
       "[digital marketing p0] HTTP 429",
       "[digital marketing f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-17T20:44:02Z",
+    "keywords": [
+      "demand generation",
+      "lead generation",
+      "growth marketing",
+      "customer acquisition",
+      "user acquisition",
+      "account-based marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "demand generation": 0,
+      "lead generation": 10,
+      "growth marketing": 10,
+      "customer acquisition": 10,
+      "user acquisition": 10,
+      "account-based marketing": 0
+    },
+    "new_jobs": 25,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 13,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 3,
+    "easy_apply_total": 126,
+    "total_jobs_tracked": 297,
+    "errors": [
+      "[demand generation p0] HTTP 429",
+      "[demand generation f_AL] HTTP 429",
+      "[lead generation f_AL] HTTP 429",
+      "[customer acquisition f_AL] HTTP 429",
+      "[account-based marketing p0] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }

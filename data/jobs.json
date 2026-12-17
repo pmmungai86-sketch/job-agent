@@ -1,5 +1,125 @@
 [
   {
+    "id": "li-4502458857",
+    "title": "Demand Generation Manager",
+    "company": "OmniTrust",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/demand-generation-manager-at-omnitrust-4502458857",
+    "posted_at": "2026-12-17T20:31:02Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-17T20:40:02Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502475326",
+    "title": "Director of Customer Acquisition",
+    "company": "Apex Advertisers",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/director-of-customer-acquisition-at-apex-advertisers-4502475326",
+    "posted_at": "2026-12-17T20:19:01Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "user acquisition"
+    ],
+    "found_at": "2026-12-17T20:38:01Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4500503647",
+    "title": "Technical Product Marketing Manager",
+    "company": "Lumafield",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/technical-product-marketing-manager-at-lumafield-4500503647",
+    "posted_at": "2026-12-17T19:40:02Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-17T20:40:02Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4489633211",
+    "title": "Senior Strategic Marketing Manager",
+    "company": "CyLogic",
+    "location": "Sterling, VA",
+    "url": "https://www.linkedin.com/jobs/view/senior-strategic-marketing-manager-at-cylogic-4489633211",
+    "posted_at": "2026-12-17T19:40:02Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-17T20:40:02Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503748917",
+    "title": "Paid Social Manager",
+    "company": "Talent Edge Recruiting",
+    "location": "Greater Houston",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-manager-at-talent-edge-recruiting-4503748917",
+    "posted_at": "2026-12-17T19:38:01Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "user acquisition"
+    ],
+    "found_at": "2026-12-17T20:38:01Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501272560",
+    "title": "Director of Growth Marketing",
+    "company": "HIRECLOUT",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/director-of-growth-marketing-at-hireclout-4501272560",
+    "posted_at": "2026-12-17T19:38:00Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "found_at": "2026-12-17T20:38:00Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503747594",
     "title": "Product Marketing Manager, Amazon Payments",
     "company": "Amazon",
@@ -74,7 +194,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid acquisition"
+      "paid acquisition",
+      "user acquisition"
     ],
     "found_at": "2026-12-17T19:42:27Z",
     "apply_verified": true
@@ -116,6 +237,46 @@
       "digital performance"
     ],
     "found_at": "2026-12-17T19:42:28Z"
+  },
+  {
+    "id": "li-4503743577",
+    "title": "Product Marketing Manager",
+    "company": "talentpluto",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-at-talentpluto-4503743577",
+    "posted_at": "2026-12-17T18:40:02Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-17T20:40:02Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4414725111",
+    "title": "Senior Manager, Digital Growth Marketing",
+    "company": "SBM Management Services, LP",
+    "location": "St Louis, MO",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-digital-growth-marketing-at-sbm-management-services-lp-4414725111",
+    "posted_at": "2026-12-17T18:37:59Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "found_at": "2026-12-17T20:37:59Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502017697",
@@ -260,6 +421,65 @@
     "apply_verified": true
   },
   {
+    "id": "li-4479943167",
+    "title": "Field Marketing Manager",
+    "company": "Quantum Machines",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-at-quantum-machines-4479943167",
+    "posted_at": "2026-12-17T16:40:02Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-17T20:40:02Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4492183656",
+    "title": "Director of Growth & E-Commerce",
+    "company": "FoodStory Brands",
+    "location": "Phoenix, AZ",
+    "url": "https://www.linkedin.com/jobs/view/director-of-growth-e-commerce-at-foodstory-brands-4492183656",
+    "posted_at": "2026-12-17T16:38:00Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "found_at": "2026-12-17T20:38:00Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4484288132",
+    "title": "Territory Manager, Patient Growth",
+    "company": "Hopscotch Primary Care",
+    "location": "Asheville, NC",
+    "url": "https://www.linkedin.com/jobs/view/territory-manager-patient-growth-at-hopscotch-primary-care-4484288132",
+    "posted_at": "2026-12-17T16:38:00Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "customer acquisition"
+    ],
+    "found_at": "2026-12-17T20:38:00Z"
+  },
+  {
     "id": "li-4502425947",
     "title": "Paid Media Manager",
     "company": "Trajectory Recruiting",
@@ -384,6 +604,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4469405534",
+    "title": "Demand Generation Manager",
+    "company": "Artera",
+    "location": "Santa Barbara, CA",
+    "url": "https://www.linkedin.com/jobs/view/demand-generation-manager-at-artera-4469405534",
+    "posted_at": "2026-12-17T15:38:00Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "found_at": "2026-12-17T20:38:00Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502440129",
     "title": "Senior Media Manager - Paid Media & Performance",
     "company": "Barkley&Co",
@@ -438,7 +678,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ai marketing"
+      "ai marketing",
+      "account-based marketing"
     ],
     "found_at": "2026-12-17T15:39:56Z",
     "apply_verified": true
@@ -550,6 +791,66 @@
     "apply_verified": true
   },
   {
+    "id": "li-4478706779",
+    "title": "Growth Lead, SEM",
+    "company": "Rippling",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/growth-lead-sem-at-rippling-4478706779",
+    "posted_at": "2026-12-17T14:38:01Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "user acquisition"
+    ],
+    "found_at": "2026-12-17T20:38:01Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503709229",
+    "title": "eCommerce Growth Specialist",
+    "company": "Keller Executive Search",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ecommerce-growth-specialist-at-keller-executive-search-4503709229",
+    "posted_at": "2026-12-17T14:38:00Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "found_at": "2026-12-17T20:38:00Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4487018806",
+    "title": "Senior Digital Marketing Strategist",
+    "company": "Gallagher",
+    "location": "Bradenton, FL",
+    "url": "https://www.linkedin.com/jobs/view/senior-digital-marketing-strategist-at-gallagher-4487018806",
+    "posted_at": "2026-12-17T14:37:59Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "found_at": "2026-12-17T20:37:59Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503712195",
     "title": "Head of Customer Growth & Retention",
     "company": "Manière De Voir",
@@ -608,6 +909,26 @@
       "linkedin ads"
     ],
     "found_at": "2026-12-17T18:38:53Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4487252468",
+    "title": "Growth Marketing Lead, Vertical (Hybrid)",
+    "company": "Rippling",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-lead-vertical-hybrid-at-rippling-4487252468",
+    "posted_at": "2026-12-17T13:37:59Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "found_at": "2026-12-17T20:37:59Z",
     "apply_verified": true
   },
   {
@@ -692,6 +1013,26 @@
       "paid acquisition"
     ],
     "found_at": "2026-12-17T16:38:38Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502360972",
+    "title": "Digital Marketing Director",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-director-at-haystack-4502360972",
+    "posted_at": "2026-12-17T12:38:01Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "user acquisition"
+    ],
+    "found_at": "2026-12-17T20:38:01Z",
     "apply_verified": true
   },
   {
@@ -801,7 +1142,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-communications-specialist-at-quantum-space-4496749809",
     "posted_at": "2026-12-17T10:56:00Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -1015,7 +1356,8 @@
     "keywords": [
       "paid media",
       "media buyer",
-      "paid acquisition"
+      "paid acquisition",
+      "user acquisition"
     ],
     "found_at": "2026-12-17T16:38:38Z",
     "apply_verified": true
@@ -1463,7 +1805,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "manychat"
+      "manychat",
+      "growth marketing",
+      "user acquisition"
     ],
     "found_at": "2026-12-17T15:41:59Z",
     "apply_verified": true
@@ -1577,7 +1921,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-amax-4502308377",
     "posted_at": "2026-12-16T23:48:03Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -1895,7 +2239,8 @@
     "keywords": [
       "ecommerce marketing",
       "performance marketing",
-      "digital performance"
+      "digital performance",
+      "user acquisition"
     ],
     "found_at": "2026-12-16T22:35:42Z",
     "apply_verified": true
@@ -1958,7 +2303,8 @@
       "performance marketing",
       "pinterest ads",
       "google ads",
-      "google shopping"
+      "google shopping",
+      "user acquisition"
     ],
     "found_at": "2026-12-17T01:32:11Z",
     "apply_verified": true
@@ -2276,7 +2622,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-demand-generation-marketing-manager-at-wrike-4494636185",
     "posted_at": "2026-12-16T18:41:37Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -2724,7 +3070,7 @@
     "url": "https://www.linkedin.com/jobs/view/head-of-growth-dtc-at-searchability%C2%AE-4503239151",
     "posted_at": "2026-12-16T17:35:42Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4047,7 +4393,8 @@
       "digital performance",
       "performance marketing",
       "digital advertising",
-      "paid media"
+      "paid media",
+      "user acquisition"
     ],
     "found_at": "2026-12-16T13:52:44Z",
     "apply_verified": true
@@ -4406,7 +4753,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-and-account-based-marketing-lead-at-tenth-revolution-group-4501147472",
     "posted_at": "2026-12-16T09:44:25Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4427,7 +4774,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-marketing-and-business-development-at-griffin-global-systems-inc-4443339759",
     "posted_at": "2026-12-16T09:44:25Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4935,7 +5282,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-marketing-at-omniva-4501870212",
     "posted_at": "2026-12-16T01:38:22Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5212,7 +5559,7 @@
     "url": "https://www.linkedin.com/jobs/view/app-growth-viral-marketing-manager-b2c-at-shopr-rewards-4502784841",
     "posted_at": "2026-12-15T23:49:30Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5310,7 +5657,8 @@
       "linkedin ads",
       "digital advertising",
       "paid media",
-      "paid acquisition"
+      "paid acquisition",
+      "user acquisition"
     ],
     "found_at": "2026-12-16T03:14:21Z",
     "apply_verified": true
@@ -5766,185 +6114,6 @@
       "ai marketing"
     ],
     "found_at": "2026-12-16T01:11:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501828338",
-    "title": "Paid Social & Growth Marketing Specialist (Meta / Facebook Ads)",
-    "company": "SurMarketing",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-growth-marketing-specialist-meta-facebook-ads-at-surmarketing-4501828338",
-    "posted_at": "2026-12-15T20:19:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "paid social",
-      "facebook ads"
-    ],
-    "found_at": "2026-12-16T04:19:37Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502738682",
-    "title": "Paid Media Manager",
-    "company": "CE Digital",
-    "location": "Nashville, TN",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-at-ce-digital-4502738682",
-    "posted_at": "2026-12-15T20:14:21Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ppc",
-      "media buyer",
-      "paid media"
-    ],
-    "found_at": "2026-12-16T03:14:21Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500763902",
-    "title": "Senior Paid Search Specialist",
-    "company": "Soft2Bet",
-    "location": "Fort Lee, NJ",
-    "url": "https://www.linkedin.com/jobs/view/senior-paid-search-specialist-at-soft2bet-4500763902",
-    "posted_at": "2026-12-15T20:12:50Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "user acquisition",
-      "paid search",
-      "google shopping",
-      "search engine marketing",
-      "google ads"
-    ],
-    "found_at": "2026-12-15T22:12:50Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501832247",
-    "title": "Digital Marketing Director",
-    "company": "Haystack",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-director-at-haystack-4501832247",
-    "posted_at": "2026-12-15T20:12:49Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "user acquisition",
-      "performance marketing",
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-15T22:12:49Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4488071153",
-    "title": "Senior Marketing Operations Specialist",
-    "company": "Cognex Corporation",
-    "location": "Natick, MA",
-    "url": "https://www.linkedin.com/jobs/view/senior-marketing-operations-specialist-at-cognex-corporation-4488071153",
-    "posted_at": "2026-12-15T20:07:09Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing automation",
-      "marketing operations"
-    ],
-    "found_at": "2026-12-16T01:07:09Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502742643",
-    "title": "Paid Media Specialist",
-    "company": "NAVEX",
-    "location": "Charlotte, NC",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-specialist-at-navex-4502742643",
-    "posted_at": "2026-12-15T20:01:14Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid acquisition",
-      "media buyer"
-    ],
-    "found_at": "2026-12-15T20:47:14Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500785209",
-    "title": "Paid Media Director",
-    "company": "Confidential",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-director-at-confidential-4500785209",
-    "posted_at": "2026-12-15T19:57:14Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid acquisition",
-      "digital performance",
-      "user acquisition",
-      "performance marketing",
-      "ppc",
-      "paid social",
-      "facebook ads",
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-15T20:47:14Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501822598",
-    "title": "Director, Product Marketing - Portfolio",
-    "company": "Outreach",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-product-marketing-portfolio-at-outreach-4501822598",
-    "posted_at": "2026-12-15T19:48:54Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-15T23:48:54Z",
     "apply_verified": true
   }
 ]
