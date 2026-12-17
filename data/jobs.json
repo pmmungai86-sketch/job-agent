@@ -1123,6 +1123,25 @@
     "apply_verified": true
   },
   {
+    "id": "li-4503234475",
+    "title": "Demand Generation Specialis",
+    "company": "AutoVitals",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/demand-generation-specialis-at-autovitals-4503234475",
+    "posted_at": "2026-12-16T17:42:37Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "microsoft ads"
+    ],
+    "found_at": "2026-12-17T10:42:37Z"
+  },
+  {
     "id": "li-4501609019",
     "title": "Growth Marketing Manager",
     "company": "Ladders",
@@ -1971,6 +1990,26 @@
       "lifecycle marketing"
     ],
     "found_at": "2026-12-17T06:55:39Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502136294",
+    "title": "Paid Media Strategist",
+    "company": "Insight Global",
+    "location": "Mason, OH",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-strategist-at-insight-global-4502136294",
+    "posted_at": "2026-12-16T13:44:38Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-17T10:44:38Z",
     "apply_verified": true
   },
   {
@@ -3043,7 +3082,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid social"
+      "paid social",
+      "meta ads",
+      "facebook ads"
     ],
     "found_at": "2026-12-16T05:15:15Z",
     "apply_verified": true
@@ -3878,7 +3919,8 @@
     "source": "linkedin",
     "keywords": [
       "growth marketing",
-      "demand generation"
+      "demand generation",
+      "meta ads"
     ],
     "found_at": "2026-12-15T22:12:47Z",
     "apply_verified": true
@@ -4643,7 +4685,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-paid-social-at-youer%C2%AE-4501830115",
     "posted_at": "2026-12-15T18:36:40Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -4653,7 +4695,8 @@
       "facebook ads",
       "paid social",
       "social media advertising",
-      "tiktok ads"
+      "tiktok ads",
+      "meta ads"
     ],
     "found_at": "2026-12-15T19:22:40Z",
     "apply_verified": true
@@ -4771,7 +4814,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-manager-b2c-at-winit-4500746826",
     "posted_at": "2026-12-15T18:12:19Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4783,7 +4826,8 @@
       "youtube ads",
       "tiktok ads",
       "pinterest ads",
-      "google ads"
+      "google ads",
+      "meta ads"
     ],
     "found_at": "2026-12-16T03:12:19Z",
     "apply_verified": true
@@ -4982,7 +5026,7 @@
     "url": "https://www.linkedin.com/jobs/view/acquisition-marketing-lead-at-sploot-veterinary-care-4488239548",
     "posted_at": "2026-12-15T17:47:13Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5346,7 +5390,8 @@
     "source": "linkedin",
     "keywords": [
       "facebook ads",
-      "linkedin ads"
+      "linkedin ads",
+      "meta ads"
     ],
     "found_at": "2026-12-15T19:22:40Z",
     "apply_verified": true
@@ -5367,7 +5412,8 @@
     "source": "linkedin",
     "keywords": [
       "user acquisition",
-      "pinterest ads"
+      "pinterest ads",
+      "meta ads"
     ],
     "found_at": "2026-12-15T22:12:50Z",
     "apply_verified": true
@@ -5526,7 +5572,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-associate-paid-search-at-stagwell-media-4491415576",
     "posted_at": "2026-12-15T15:37:30Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -5714,7 +5760,8 @@
       "facebook ads",
       "paid social",
       "social media advertising",
-      "tiktok ads"
+      "tiktok ads",
+      "meta ads"
     ],
     "found_at": "2026-12-15T16:07:29Z",
     "apply_verified": true
@@ -6322,179 +6369,6 @@
       "paid acquisition"
     ],
     "found_at": "2026-12-15T20:47:14Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4486404763",
-    "title": "Senior Specialist, Global Social & Content Marketing",
-    "company": "We. Communications",
-    "location": "Portland, OR",
-    "url": "https://www.linkedin.com/jobs/view/senior-specialist-global-social-content-marketing-at-we-communications-4486404763",
-    "posted_at": "2026-12-15T10:45:12Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "social media advertising"
-    ],
-    "found_at": "2026-12-15T20:45:12Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501446969",
-    "title": "Manager, Email & SMS Marketing",
-    "company": "Jobgether",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/manager-email-sms-marketing-at-jobgether-4501446969",
-    "posted_at": "2026-12-15T10:29:30Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "marketing automation",
-      "crm marketing"
-    ],
-    "found_at": "2026-12-15T12:29:30Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4475621228",
-    "title": "Senior Marketing Operations Specialist",
-    "company": "East West Bank",
-    "location": "Pasadena, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-marketing-operations-specialist-at-east-west-bank-4475621228",
-    "posted_at": "2026-12-15T10:29:30Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "marketing automation",
-      "marketing operations",
-      "crm marketing"
-    ],
-    "found_at": "2026-12-15T12:29:30Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4494095030",
-    "title": "Director, Paid Social",
-    "company": "PHD",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/director-paid-social-at-phd-4494095030",
-    "posted_at": "2026-12-15T10:22:39Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads"
-    ],
-    "found_at": "2026-12-15T19:22:39Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4459447139",
-    "title": "Senior Associate, Paid Search",
-    "company": "Omnicom Media",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/senior-associate-paid-search-at-omnicom-media-4459447139",
-    "posted_at": "2026-12-15T10:07:30Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "paid search",
-      "search engine marketing",
-      "paid acquisition",
-      "ppc"
-    ],
-    "found_at": "2026-12-15T16:07:30Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4486001124",
-    "title": "Digital Media Buyer",
-    "company": "BBDO Worldwide",
-    "location": "Minneapolis, MN",
-    "url": "https://www.linkedin.com/jobs/view/digital-media-buyer-at-bbdo-worldwide-4486001124",
-    "posted_at": "2026-12-15T10:07:29Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media",
-      "media buyer",
-      "paid acquisition",
-      "digital advertising"
-    ],
-    "found_at": "2026-12-15T16:07:29Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4468023535",
-    "title": "Associate Director, Addressable Investment (Paid Social)",
-    "company": "Omnicom Media",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/associate-director-addressable-investment-paid-social-at-omnicom-media-4468023535",
-    "posted_at": "2026-12-15T10:07:29Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media"
-    ],
-    "found_at": "2026-12-15T16:07:29Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4494006656",
-    "title": "Sr. Digital Marketing Specialist",
-    "company": "Mohawk Industries",
-    "location": "Dalton, GA",
-    "url": "https://www.linkedin.com/jobs/view/sr-digital-marketing-specialist-at-mohawk-industries-4494006656",
-    "posted_at": "2026-12-15T10:07:09Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing automation",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-16T01:07:09Z",
     "apply_verified": true
   }
 ]
