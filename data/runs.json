@@ -1,30 +1,5 @@
 [
   {
-    "run_at": "2026-12-14T14:58:43Z",
-    "keywords": [
-      "performance marketing",
-      "digital marketing",
-      "digital specialist"
-    ],
-    "location": "United States",
-    "results_seen": {
-      "performance marketing": 10,
-      "digital marketing": 10,
-      "digital specialist": 0
-    },
-    "new_jobs": 7,
-    "verified_this_run": 4,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 5,
-    "pruned_irrelevant": 0,
-    "total_jobs_tracked": 20,
-    "errors": [
-      "[digital specialist p0] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-14T15:12:13Z",
     "keywords": [
       "performance marketing",
@@ -1857,6 +1832,44 @@
       "[digital advertising p0] HTTP 429",
       "[paid acquisition p0] HTTP 429",
       "[paid acquisition f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-17T05:48:28Z",
+    "keywords": [
+      "demand generation",
+      "lead generation",
+      "growth marketing",
+      "customer acquisition",
+      "user acquisition",
+      "account-based marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "demand generation": 10,
+      "lead generation": 0,
+      "growth marketing": 10,
+      "customer acquisition": 0,
+      "user acquisition": 10,
+      "account-based marketing": 10
+    },
+    "new_jobs": 19,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 10,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 4,
+    "easy_apply_total": 123,
+    "total_jobs_tracked": 304,
+    "errors": [
+      "[demand generation f_AL] HTTP 429",
+      "[lead generation p0] HTTP 429",
+      "[lead generation f_AL] HTTP 429",
+      "[customer acquisition p0] HTTP 429",
+      "[user acquisition f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
