@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4503789559",
+    "title": "Marketing Operations Manager, Web & MarTech",
+    "company": "Kooth Digital Health",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-web-martech-at-kooth-digital-health-4503789559",
+    "posted_at": "2026-12-17T22:40:09Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "gohighlevel"
+    ],
+    "found_at": "2026-12-17T23:29:09Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503780273",
     "title": "Developer Marketing Manager, Agent Fabric",
     "company": "Salesforce",
@@ -10,7 +30,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -59,6 +79,25 @@
     "apply_verified": true
   },
   {
+    "id": "li-4331570366",
+    "title": "Senior Digital Media Buyer",
+    "company": "ReachMobi",
+    "location": "Bonita Springs, FL",
+    "url": "https://www.linkedin.com/jobs/view/senior-digital-media-buyer-at-reachmobi-4331570366",
+    "posted_at": "2026-12-17T21:33:12Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-17T23:33:12Z"
+  },
+  {
     "id": "li-4502036196",
     "title": "Email Marketing & Campaign Specialist",
     "company": "Find Great People | FGP",
@@ -77,6 +116,25 @@
     ],
     "found_at": "2026-12-17T21:36:47Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4503758897",
+    "title": "Events Marketing Manager",
+    "company": "Phaxis",
+    "location": "New Jersey, United States",
+    "url": "https://www.linkedin.com/jobs/view/events-marketing-manager-at-phaxis-4503758897",
+    "posted_at": "2026-12-17T20:31:11Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-17T23:31:11Z"
   },
   {
     "id": "li-4502458857",
@@ -217,6 +275,25 @@
     ],
     "found_at": "2026-12-17T21:36:46Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4468947851",
+    "title": "Manager, Paid Media",
+    "company": "Sony",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/manager-paid-media-at-sony-4468947851",
+    "posted_at": "2026-12-17T19:33:12Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-17T23:33:12Z"
   },
   {
     "id": "li-4502451848",
@@ -459,6 +536,26 @@
       "facebook ads"
     ],
     "found_at": "2026-12-17T18:38:52Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502472089",
+    "title": "Content Marketing Manager",
+    "company": "Evlo AI",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/content-marketing-manager-at-evlo-ai-4502472089",
+    "posted_at": "2026-12-17T18:29:09Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "gohighlevel"
+    ],
+    "found_at": "2026-12-17T23:29:09Z",
     "apply_verified": true
   },
   {
@@ -726,6 +823,25 @@
     ],
     "found_at": "2026-12-17T22:31:57Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4502425980",
+    "title": "Marketing Communications Specialist",
+    "company": "Aequor",
+    "location": "Rochester, MN",
+    "url": "https://www.linkedin.com/jobs/view/marketing-communications-specialist-at-aequor-4502425980",
+    "posted_at": "2026-12-17T16:31:11Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-17T23:31:11Z"
   },
   {
     "id": "li-4502425947",
@@ -3000,7 +3116,7 @@
     "url": "https://www.linkedin.com/jobs/view/gtm-engineer-marketing-revops-at-ilabor-4502180031",
     "posted_at": "2026-12-16T19:05:10Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3478,7 +3594,8 @@
     "keywords": [
       "gohighlevel"
     ],
-    "found_at": "2026-12-17T15:39:58Z"
+    "found_at": "2026-12-17T15:39:58Z",
+    "apply_verified": true
   },
   {
     "id": "li-4486307329",
@@ -3933,7 +4050,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-roylo-partners-4502147480",
     "posted_at": "2026-12-16T16:32:21Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6053,303 +6170,6 @@
       "marketing operations"
     ],
     "found_at": "2026-12-16T23:35:35Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502771847",
-    "title": "Growth Marketer",
-    "company": "Loot Labs, Inc",
-    "location": "Seattle, WA",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketer-at-loot-labs-inc-4502771847",
-    "posted_at": "2026-12-15T23:17:23Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing",
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-16T06:17:23Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502781446",
-    "title": "Demand Generation Marketing Manager",
-    "company": "Sherweb",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/demand-generation-marketing-manager-at-sherweb-4502781446",
-    "posted_at": "2026-12-15T23:15:22Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "found_at": "2026-12-16T06:15:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501849142",
-    "title": "Performance Marketing Manager or Specialist (Paid Media)",
-    "company": "Robert Half",
-    "location": "Denver, CO",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-or-specialist-paid-media-at-robert-half-4501849142",
-    "posted_at": "2026-12-15T23:14:21Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ppc",
-      "meta ads",
-      "paid social",
-      "digital performance",
-      "facebook ads",
-      "performance marketing",
-      "media buyer",
-      "linkedin ads",
-      "digital advertising",
-      "paid media",
-      "paid acquisition",
-      "user acquisition"
-    ],
-    "found_at": "2026-12-16T03:14:21Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4493519085",
-    "title": "Senior Technical Product Marketing Manager, AI & Data Intelligence",
-    "company": "Alation",
-    "location": "Redwood City, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-technical-product-marketing-manager-ai-data-intelligence-at-alation-4493519085",
-    "posted_at": "2026-12-15T23:11:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-16T01:11:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501850460",
-    "title": "Senior Manager, Amazon Growth",
-    "company": "LG H&H Co., Ltd.",
-    "location": "New York, United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-amazon-growth-at-lg-h-h-co-ltd-4501850460",
-    "posted_at": "2026-12-15T23:09:55Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-15T23:48:55Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500793163",
-    "title": "Marketing Manager - Medicare",
-    "company": "Blue Cross and Blue Shield of Minnesota",
-    "location": "Eagan, MN",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-medicare-at-blue-cross-and-blue-shield-of-minnesota-4500793163",
-    "posted_at": "2026-12-15T22:58:46Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-16T13:58:46Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502769824",
-    "title": "Casino Database Marketing Manager",
-    "company": "AN Hospitality",
-    "location": "Colorado, United States",
-    "url": "https://www.linkedin.com/jobs/view/casino-database-marketing-manager-at-an-hospitality-4502769824",
-    "posted_at": "2026-12-15T22:48:58Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing"
-    ],
-    "found_at": "2026-12-15T23:48:58Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501847266",
-    "title": "Retention Marketing Specialist",
-    "company": "Backcountry",
-    "location": "Cottonwood Heights, UT",
-    "url": "https://www.linkedin.com/jobs/view/retention-marketing-specialist-at-backcountry-4501847266",
-    "posted_at": "2026-12-15T22:48:57Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "lifecycle marketing",
-      "retention marketing"
-    ],
-    "found_at": "2026-12-15T23:48:57Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502774630",
-    "title": "Email Marketing & Automation Specialist",
-    "company": "PrestigePEO",
-    "location": "Melville, NY",
-    "url": "https://www.linkedin.com/jobs/view/email-marketing-automation-specialist-at-prestigepeo-4502774630",
-    "posted_at": "2026-12-15T22:48:57Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing"
-    ],
-    "found_at": "2026-12-15T23:48:57Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500794253",
-    "title": "Marketing Specialist",
-    "company": "Talent Recruiting Professionals",
-    "location": "Greater Birmingham, Alabama Area",
-    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-talent-recruiting-professionals-4500794253",
-    "posted_at": "2026-12-15T22:48:57Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "marketing automation"
-    ],
-    "found_at": "2026-12-15T23:48:57Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500791283",
-    "title": "Manager, Regional Marketing, Americas",
-    "company": "Abcam",
-    "location": "Waltham, MA",
-    "url": "https://www.linkedin.com/jobs/view/manager-regional-marketing-americas-at-abcam-4500791283",
-    "posted_at": "2026-12-15T22:48:54Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing",
-      "marketing manager"
-    ],
-    "found_at": "2026-12-15T23:48:54Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502235326",
-    "title": "DTC Marketing Manager",
-    "company": "Real Botanicals",
-    "location": "Charlotte, NC",
-    "url": "https://www.linkedin.com/jobs/view/dtc-marketing-manager-at-real-botanicals-4502235326",
-    "posted_at": "2026-12-15T22:35:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing",
-      "growth marketing"
-    ],
-    "found_at": "2026-12-16T22:35:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501281168",
-    "title": "Digital Marketing Lead",
-    "company": "Brinly-Hardy Company",
-    "location": "Jeffersonville, IN",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-lead-at-brinly-hardy-company-4501281168",
-    "posted_at": "2026-12-15T22:35:42Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-16T22:35:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503203500",
-    "title": "Operating Executive - Marketing - The Brydon Group",
-    "company": "The Brydon Group",
-    "location": "Washington, DC",
-    "url": "https://www.linkedin.com/jobs/view/operating-executive-marketing-the-brydon-group-at-the-brydon-group-4503203500",
-    "posted_at": "2026-12-15T22:32:21Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "gohighlevel"
-    ],
-    "found_at": "2026-12-16T17:32:21Z",
     "apply_verified": true
   }
 ]
