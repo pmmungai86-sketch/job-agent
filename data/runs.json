@@ -1,35 +1,5 @@
 [
   {
-    "run_at": "2026-12-14T09:40:44Z",
-    "keywords": [
-      "performance marketing",
-      "digital marketing",
-      "digital specialist"
-    ],
-    "location": "United States",
-    "results_seen": {
-      "performance marketing": 9,
-      "digital marketing": 10,
-      "digital specialist": 9
-    },
-    "new_jobs": 5,
-    "verified_this_run": 3,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 5,
-    "pruned_irrelevant": 0,
-    "total_jobs_tracked": 14,
-    "errors": [
-      "[performance marketing easy=False p0] HTTP 429",
-      "[digital marketing easy=True p0] HTTP 429",
-      "[digital specialist easy=False p0] HTTP 429",
-      "[verify] rate limited; waiting 90s (backoff 1/3)",
-      "[verify] rate limited; waiting 90s (backoff 2/3)",
-      "[verify] rate limited; waiting 90s (backoff 3/3)",
-      "[verify] rate limit persists; remaining jobs retry next run"
-    ]
-  },
-  {
     "run_at": "2026-12-14T11:10:02Z",
     "keywords": [
       "performance marketing",
@@ -1810,6 +1780,47 @@
     "errors": [
       "[martech f_AL] HTTP 429",
       "[fractional marketing p0] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-17T01:44:17Z",
+    "keywords": [
+      "performance marketing",
+      "paid media",
+      "media buyer",
+      "paid search",
+      "search engine marketing",
+      "sem"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "performance marketing": 10,
+      "paid media": 0,
+      "media buyer": 10,
+      "paid search": 0,
+      "search engine marketing": 10,
+      "sem": 0
+    },
+    "new_jobs": 15,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 21,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 6,
+    "easy_apply_total": 107,
+    "total_jobs_tracked": 285,
+    "errors": [
+      "[paid media p0] HTTP 429",
+      "[paid media f_AL] HTTP 429",
+      "[media buyer f_AL] HTTP 429",
+      "[paid search p0] HTTP 429",
+      "[paid search f_AL] HTTP 429",
+      "[search engine marketing f_AL] HTTP 429",
+      "[sem p0] HTTP 429",
+      "[sem f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
