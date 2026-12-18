@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4503923640",
+    "title": "Director of Ecommerce (DTC, Paid Media, High AOV, Wellness / Outdoor)",
+    "company": "Chameleon Collective",
+    "location": "Greater Sacramento",
+    "url": "https://www.linkedin.com/jobs/view/director-of-ecommerce-dtc-paid-media-high-aov-wellness-outdoor-at-chameleon-collective-4503923640",
+    "posted_at": "2026-12-18T04:48:07Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "manychat"
+    ],
+    "found_at": "2026-12-18T05:48:07Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502908718",
     "title": "Senior Manager, Lifecycle Marketing",
     "company": "See Kai Run",
@@ -34,7 +54,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "manychat"
     ],
     "found_at": "2026-12-18T04:48:10Z",
     "apply_verified": true
@@ -237,6 +258,25 @@
     ],
     "found_at": "2026-12-18T02:45:11Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4502483555",
+    "title": "Senior Manager of AI Sign Language Translation Marketing",
+    "company": "Sorenson Communications",
+    "location": "Salt Lake City, UT",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-of-ai-sign-language-translation-marketing-at-sorenson-communications-4502483555",
+    "posted_at": "2026-12-17T23:44:05Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-18T05:44:05Z"
   },
   {
     "id": "li-4503775701",
@@ -6542,66 +6582,6 @@
       "fractional marketing"
     ],
     "found_at": "2026-12-16T09:55:40Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4485726509",
-    "title": "Account-Based Marketing Manager",
-    "company": "CCS Fundraising",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-ccs-fundraising-4485726509",
-    "posted_at": "2026-12-16T05:44:25Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-17T05:44:25Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503026909",
-    "title": "Senior Growth Marketer",
-    "company": "WHS Inc.",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-growth-marketer-at-whs-inc-4503026909",
-    "posted_at": "2026-12-16T05:17:23Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "found_at": "2026-12-16T06:17:23Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503034235",
-    "title": "Marketing Automation & Lifecycle Specialist",
-    "company": "PrestigePEO",
-    "location": "Tampa, FL",
-    "url": "https://www.linkedin.com/jobs/view/marketing-automation-lifecycle-specialist-at-prestigepeo-4503034235",
-    "posted_at": "2026-12-16T05:01:18Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing automation"
-    ],
-    "found_at": "2026-12-16T09:01:18Z",
     "apply_verified": true
   }
 ]
