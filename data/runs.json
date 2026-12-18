@@ -1,38 +1,5 @@
 [
   {
-    "run_at": "2026-12-15T22:17:04Z",
-    "keywords": [
-      "demand generation",
-      "lead generation",
-      "growth marketing",
-      "customer acquisition",
-      "user acquisition",
-      "account-based marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "demand generation": 10,
-      "lead generation": 10,
-      "growth marketing": 10,
-      "customer acquisition": 10,
-      "user acquisition": 10,
-      "account-based marketing": 10
-    },
-    "new_jobs": 30,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 6,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 7,
-    "easy_apply_total": 118,
-    "total_jobs_tracked": 331,
-    "errors": [
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-15T23:53:15Z",
     "keywords": [
       "b2b marketing",
@@ -1887,6 +1854,43 @@
       "[google ads f_AL] HTTP 429",
       "[google shopping p0] HTTP 429",
       "[google shopping f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-18T01:04:53Z",
+    "keywords": [
+      "performance max",
+      "microsoft ads",
+      "youtube ads",
+      "meta ads",
+      "facebook ads",
+      "tiktok ads"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "performance max": 10,
+      "microsoft ads": 10,
+      "youtube ads": 0,
+      "meta ads": 10,
+      "facebook ads": 10,
+      "tiktok ads": 10
+    },
+    "new_jobs": 14,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 13,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 2,
+    "easy_apply_total": 127,
+    "total_jobs_tracked": 313,
+    "errors": [
+      "[performance max f_AL] HTTP 429",
+      "[microsoft ads f_AL] HTTP 429",
+      "[youtube ads p0] HTTP 429",
+      "[youtube ads f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
