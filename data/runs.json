@@ -1,42 +1,5 @@
 [
   {
-    "run_at": "2026-12-16T11:50:33Z",
-    "keywords": [
-      "ppc",
-      "google ads",
-      "google shopping",
-      "performance max",
-      "microsoft ads",
-      "youtube ads"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "ppc": 10,
-      "google ads": 10,
-      "google shopping": 10,
-      "performance max": 10,
-      "microsoft ads": 0,
-      "youtube ads": 10
-    },
-    "new_jobs": 15,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 11,
-    "pruned_irrelevant": 1,
-    "dupes_removed": 3,
-    "easy_apply_total": 123,
-    "total_jobs_tracked": 341,
-    "errors": [
-      "[ppc f_AL] HTTP 429",
-      "[performance max f_AL] HTTP 429",
-      "[microsoft ads p0] HTTP 429",
-      "[microsoft ads f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-16T12:59:02Z",
     "keywords": [
       "meta ads",
@@ -1891,6 +1854,42 @@
     "errors": [
       "[ecommerce marketing f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-18T12:54:45Z",
+    "keywords": [
+      "retention marketing",
+      "marketing automation",
+      "marketing operations",
+      "martech",
+      "ai marketing",
+      "hubspot marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "retention marketing": 10,
+      "marketing automation": 0,
+      "marketing operations": 10,
+      "martech": 10,
+      "ai marketing": 0,
+      "hubspot marketing": 10
+    },
+    "new_jobs": 25,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 14,
+    "pruned_irrelevant": 1,
+    "dupes_removed": 12,
+    "easy_apply_total": 126,
+    "total_jobs_tracked": 316,
+    "errors": [
+      "[marketing automation p0] HTTP 429",
+      "[marketing operations f_AL] HTTP 429",
+      "[ai marketing p0] HTTP 429",
+      "[ai marketing f_AL] HTTP 429"
     ]
   }
 ]

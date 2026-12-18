@@ -1,5 +1,64 @@
 [
   {
+    "id": "li-4469408022",
+    "title": "Marketing Technology Manager",
+    "company": "Husch Blackwell",
+    "location": "Providence, RI",
+    "url": "https://www.linkedin.com/jobs/view/marketing-technology-manager-at-husch-blackwell-4469408022",
+    "posted_at": "2026-12-18T12:09:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-18T12:50:23Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503986436",
+    "title": "Staff Marketing Manager, Lifecycle Marketing",
+    "company": "Intuit",
+    "location": "Atlanta, GA",
+    "url": "https://www.linkedin.com/jobs/view/staff-marketing-manager-lifecycle-marketing-at-intuit-4503986436",
+    "posted_at": "2026-12-18T11:56:20Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "found_at": "2026-12-18T12:46:20Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4473277339",
+    "title": "Senior Marketing Operations Manager",
+    "company": "Fieldwire by Hilti",
+    "location": "San Francisco Bay Area",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-operations-manager-at-fieldwire-by-hilti-4473277339",
+    "posted_at": "2026-12-18T11:51:21Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-18T12:48:21Z"
+  },
+  {
     "id": "li-4477046559",
     "title": "Lifecycle Marketing Specialist",
     "company": "Sony Interactive Entertainment",
@@ -10,13 +69,35 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "crm marketing"
+      "crm marketing",
+      "retention marketing",
+      "martech"
     ],
     "found_at": "2026-12-18T11:42:07Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4479231551",
+    "title": "MarTech Multi-Solution Lead Technical Architect",
+    "company": "Deloitte",
+    "location": "Miami, FL",
+    "url": "https://www.linkedin.com/jobs/view/martech-multi-solution-lead-technical-architect-at-deloitte-4479231551",
+    "posted_at": "2026-12-18T10:48:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-18T12:48:22Z",
     "apply_verified": true
   },
   {
@@ -30,7 +111,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -51,7 +132,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -71,11 +152,12 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-18T11:42:08Z",
     "apply_verified": true
@@ -138,6 +220,26 @@
       "ecommerce marketing"
     ],
     "found_at": "2026-12-18T11:38:04Z"
+  },
+  {
+    "id": "li-4502031949",
+    "title": "Marketing Analytics Manager [AQ-31484]",
+    "company": "Aquent",
+    "location": "Irvine, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-analytics-manager-aq-31484-at-aquent-4502031949",
+    "posted_at": "2026-12-18T06:48:22Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-18T12:48:22Z",
+    "apply_verified": true
   },
   {
     "id": "li-4478915292",
@@ -233,7 +335,8 @@
     "source": "linkedin",
     "keywords": [
       "lifecycle marketing",
-      "crm marketing"
+      "crm marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-18T04:48:10Z",
     "apply_verified": true
@@ -255,7 +358,8 @@
     "keywords": [
       "lifecycle marketing",
       "manychat",
-      "crm marketing"
+      "crm marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-18T04:48:10Z",
     "apply_verified": true
@@ -776,7 +880,8 @@
     "keywords": [
       "marketing automation"
     ],
-    "found_at": "2026-12-17T22:31:56Z"
+    "found_at": "2026-12-17T22:31:56Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502469853",
@@ -2162,6 +2267,46 @@
       "paid social"
     ],
     "found_at": "2026-12-17T16:38:38Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4492041711",
+    "title": "Marketing & Communications Specialist",
+    "company": "LeaderStat",
+    "location": "Powell, OH",
+    "url": "https://www.linkedin.com/jobs/view/marketing-communications-specialist-at-leaderstat-4492041711",
+    "posted_at": "2026-12-17T15:50:23Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-18T12:50:23Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4500729693",
+    "title": "Growth Marketing Specialist",
+    "company": "AppCard, Inc.",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-specialist-at-appcard-inc-4500729693",
+    "posted_at": "2026-12-17T15:46:20Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "found_at": "2026-12-18T12:46:20Z",
     "apply_verified": true
   },
   {
@@ -4109,7 +4254,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "email marketing"
+      "email marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-16T23:29:32Z",
     "apply_verified": true
@@ -5800,7 +5946,8 @@
     "keywords": [
       "marketing operations",
       "hubspot marketing",
-      "marketing automation"
+      "marketing automation",
+      "martech"
     ],
     "found_at": "2026-12-16T16:35:19Z",
     "apply_verified": true
@@ -5969,7 +6116,8 @@
       "lifecycle marketing",
       "marketing automation",
       "marketing operations",
-      "email marketing"
+      "email marketing",
+      "martech"
     ],
     "found_at": "2026-12-17T06:57:40Z",
     "apply_verified": true
@@ -6259,7 +6407,8 @@
       "email marketing",
       "crm marketing",
       "lifecycle marketing",
-      "marketing automation"
+      "marketing automation",
+      "retention marketing"
     ],
     "found_at": "2026-12-17T06:55:39Z",
     "apply_verified": true
@@ -6386,197 +6535,6 @@
       "crm marketing"
     ],
     "found_at": "2026-12-17T06:57:40Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4494474733",
-    "title": "Paid Media Manager (Search)",
-    "company": "PIM Brands",
-    "location": "Park Ridge, NJ",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-search-at-pim-brands-4494474733",
-    "posted_at": "2026-12-16T12:43:33Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ppc",
-      "retail media"
-    ],
-    "found_at": "2026-12-16T18:43:33Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4454945685",
-    "title": "Senior Paid Media Channel Manager",
-    "company": "Purpose Brands, LLC",
-    "location": "Boca Raton, FL",
-    "url": "https://www.linkedin.com/jobs/view/senior-paid-media-channel-manager-at-purpose-brands-llc-4454945685",
-    "posted_at": "2026-12-16T12:38:25Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media",
-      "performance marketing",
-      "meta ads"
-    ],
-    "found_at": "2026-12-16T17:38:25Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4494449292",
-    "title": "Director, Field Marketing",
-    "company": "Oscilar",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-field-marketing-at-oscilar-4494449292",
-    "posted_at": "2026-12-16T12:38:22Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-16T15:38:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4495428485",
-    "title": "Senior Field Marketing Manager",
-    "company": "Scout Global",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/senior-field-marketing-manager-at-scout-global-4495428485",
-    "posted_at": "2026-12-16T12:35:41Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing",
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-16T22:35:41Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4426583083",
-    "title": "Marketing Technologist (Remote)",
-    "company": "Kohl's",
-    "location": "Menomonee Falls, WI",
-    "url": "https://www.linkedin.com/jobs/view/marketing-technologist-remote-at-kohl-s-4426583083",
-    "posted_at": "2026-12-16T12:35:20Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech"
-    ],
-    "found_at": "2026-12-16T16:35:20Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4469400143",
-    "title": "Marketing Technology Manager",
-    "company": "Husch Blackwell",
-    "location": "Madison, WI",
-    "url": "https://www.linkedin.com/jobs/view/marketing-technology-manager-at-husch-blackwell-4469400143",
-    "posted_at": "2026-12-16T12:05:09Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing",
-      "marketing operations"
-    ],
-    "found_at": "2026-12-17T00:05:09Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4484382316",
-    "title": "Director of Digital Marketing",
-    "company": "Cloudinary",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-of-digital-marketing-at-cloudinary-4484382316",
-    "posted_at": "2026-12-16T11:54:45Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital performance"
-    ],
-    "found_at": "2026-12-16T13:54:45Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4485022714",
-    "title": "Field and ABM Manager, North America",
-    "company": "vCluster",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/field-and-abm-manager-north-america-at-vcluster-4485022714",
-    "posted_at": "2026-12-16T11:53:32Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-16T14:53:32Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4494329746",
-    "title": "Performance Marketing Lead JN -112026-183967",
-    "company": "Goodwin Recruiting",
-    "location": "Tarpon Springs, FL",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-lead-jn-112026-183967-at-goodwin-recruiting-4494329746",
-    "posted_at": "2026-12-16T11:52:44Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid acquisition",
-      "digital performance",
-      "performance marketing",
-      "digital advertising",
-      "paid media",
-      "user acquisition"
-    ],
-    "found_at": "2026-12-16T13:52:44Z",
     "apply_verified": true
   }
 ]
