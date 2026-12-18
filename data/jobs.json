@@ -1,5 +1,24 @@
 [
   {
+    "id": "li-4451483264",
+    "title": "Federal Field Marketing Manager - Americas (Washington, DC)",
+    "company": "Cohesity",
+    "location": "Arlington, VA",
+    "url": "https://www.linkedin.com/jobs/view/federal-field-marketing-manager-americas-washington-dc-at-cohesity-4451483264",
+    "posted_at": "2026-12-18T10:27:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-18T10:44:30Z"
+  },
+  {
     "id": "li-4478915292",
     "title": "Director, Search Engine Marketing",
     "company": "Horizon Media",
@@ -10,13 +29,32 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "search engine marketing"
     ],
     "found_at": "2026-12-18T06:56:17Z"
+  },
+  {
+    "id": "li-4503945162",
+    "title": "Head of Acquisition Growth & Profitability for Consumer and Small Business, Senior Vice President",
+    "company": "Citi",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/head-of-acquisition-growth-profitability-for-consumer-and-small-business-senior-vice-president-at-citi-4503945162",
+    "posted_at": "2026-12-18T05:42:28Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "customer acquisition"
+    ],
+    "found_at": "2026-12-18T10:42:28Z"
   },
   {
     "id": "li-4502068312",
@@ -215,7 +253,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "growth marketing"
+      "growth marketing",
+      "user acquisition"
     ],
     "found_at": "2026-12-18T02:45:13Z",
     "apply_verified": true
@@ -241,6 +280,44 @@
     ],
     "found_at": "2026-12-18T02:45:11Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4502049246",
+    "title": "Demand Generation Manager",
+    "company": "Remarcable",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/demand-generation-manager-at-remarcable-4502049246",
+    "posted_at": "2026-12-18T00:44:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-18T10:44:30Z"
+  },
+  {
+    "id": "li-4503910409",
+    "title": "Regional Marketing Director, North America",
+    "company": "Uniphore",
+    "location": "Palo Alto, CA",
+    "url": "https://www.linkedin.com/jobs/view/regional-marketing-director-north-america-at-uniphore-4503910409",
+    "posted_at": "2026-12-18T00:44:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-18T10:44:30Z"
   },
   {
     "id": "li-4503904352",
@@ -379,6 +456,25 @@
       "ai marketing"
     ],
     "found_at": "2026-12-18T05:44:05Z"
+  },
+  {
+    "id": "li-4503791385",
+    "title": "Strategic Growth Executive",
+    "company": "AffirmedRx, a Public Benefit Corporation",
+    "location": "Louisville, KY",
+    "url": "https://www.linkedin.com/jobs/view/strategic-growth-executive-at-affirmedrx-a-public-benefit-corporation-4503791385",
+    "posted_at": "2026-12-17T23:42:28Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "customer acquisition"
+    ],
+    "found_at": "2026-12-18T10:42:28Z"
   },
   {
     "id": "li-4502035417",
@@ -671,6 +767,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4058642392",
+    "title": "Digital Media Buyer",
+    "company": "ReachMobi",
+    "location": "Bonita Springs, FL",
+    "url": "https://www.linkedin.com/jobs/view/digital-media-buyer-at-reachmobi-4058642392",
+    "posted_at": "2026-12-17T21:44:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "user acquisition"
+    ],
+    "found_at": "2026-12-18T10:44:29Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4331570366",
     "title": "Senior Digital Media Buyer",
     "company": "ReachMobi",
@@ -686,7 +802,8 @@
     "source": "linkedin",
     "keywords": [
       "paid media",
-      "digital advertising"
+      "digital advertising",
+      "user acquisition"
     ],
     "found_at": "2026-12-17T23:33:12Z",
     "apply_verified": true
@@ -1333,7 +1450,7 @@
     "url": "https://www.linkedin.com/jobs/view/acquisition-marketing-director-at-method-recruiting-a-3x-inc-5000-company-4502476083",
     "posted_at": "2026-12-17T18:50:27Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2242,7 +2359,8 @@
     "source": "linkedin",
     "keywords": [
       "performance marketing",
-      "linkedin ads"
+      "linkedin ads",
+      "user acquisition"
     ],
     "found_at": "2026-12-17T16:38:37Z",
     "apply_verified": true
@@ -2740,6 +2858,25 @@
     ],
     "found_at": "2026-12-17T12:47:05Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4487056243",
+    "title": "Account Based Marketing Manager",
+    "company": "Cohesity",
+    "location": "Heathrow, FL",
+    "url": "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-cohesity-4487056243",
+    "posted_at": "2026-12-17T10:44:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-18T10:44:30Z"
   },
   {
     "id": "li-4441354846",
@@ -3389,7 +3526,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-growth-marketing-%E2%80%93-institutional-real-estate-fintech-platform-at-albert-cliff-limited-4500005086",
     "posted_at": "2026-12-17T02:45:13Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3416,7 +3553,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "demand generation"
+      "demand generation",
+      "growth marketing"
     ],
     "found_at": "2026-12-18T02:45:11Z",
     "apply_verified": true
@@ -6357,146 +6495,6 @@
       "search engine marketing"
     ],
     "found_at": "2026-12-17T09:45:02Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503074072",
-    "title": "Senior Manager-Base Marketing Loyalty Strategy",
-    "company": "Verizon",
-    "location": "Alpharetta, GA",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-base-marketing-loyalty-strategy-at-verizon-4503074072",
-    "posted_at": "2026-12-16T10:44:26Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing"
-    ],
-    "found_at": "2026-12-16T15:44:26Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501150542",
-    "title": "PPC Specialist (Remote)",
-    "company": "Puffy",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/ppc-specialist-remote-at-puffy-4501150542",
-    "posted_at": "2026-12-16T10:42:25Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ppc"
-    ],
-    "found_at": "2026-12-16T11:42:25Z"
-  },
-  {
-    "id": "li-4442406772",
-    "title": "Media Buyer, Emerging Channels - Growth Marketing",
-    "company": "AppLovin",
-    "location": "Santa Monica, CA",
-    "url": "https://www.linkedin.com/jobs/view/media-buyer-emerging-channels-growth-marketing-at-applovin-4442406772",
-    "posted_at": "2026-12-16T10:38:26Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "user acquisition"
-    ],
-    "found_at": "2026-12-16T17:38:26Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4485860795",
-    "title": "Paid Media Strategist | Google & Bing",
-    "company": "Lifeway Christian Resources",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-strategist-google-bing-at-lifeway-christian-resources-4485860795",
-    "posted_at": "2026-12-16T10:37:06Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads"
-    ],
-    "found_at": "2026-12-16T19:37:06Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4479227653",
-    "title": "MarTech Multi-Solution Lead Technical Architect",
-    "company": "Deloitte",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/martech-multi-solution-lead-technical-architect-at-deloitte-4479227653",
-    "posted_at": "2026-12-16T10:35:20Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech"
-    ],
-    "found_at": "2026-12-16T16:35:20Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4494186609",
-    "title": "VP, Product Marketing & Executive Thought Leadership",
-    "company": "Collibra",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/vp-product-marketing-executive-thought-leadership-at-collibra-4494186609",
-    "posted_at": "2026-12-16T10:05:08Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-17T00:05:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4494457058",
-    "title": "Principal Product Marketing Manager - AI",
-    "company": "Snowflake",
-    "location": "Menlo Park, CA",
-    "url": "https://www.linkedin.com/jobs/view/principal-product-marketing-manager-ai-at-snowflake-4494457058",
-    "posted_at": "2026-12-16T09:50:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-16T09:51:37Z",
     "apply_verified": true
   }
 ]
