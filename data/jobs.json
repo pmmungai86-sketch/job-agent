@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4503747340",
+    "title": "Manager, Paid Search",
+    "company": "DEPT®",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/manager-paid-search-at-dept%C2%AE-4503747340",
+    "posted_at": "2026-12-17T23:51:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-17T23:59:33Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503789559",
     "title": "Marketing Operations Manager, Web & MarTech",
     "company": "Kooth Digital Health",
@@ -10,7 +30,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -57,6 +77,67 @@
       "marketing automation"
     ],
     "found_at": "2026-12-17T22:31:56Z"
+  },
+  {
+    "id": "li-4503780100",
+    "title": "Principal Amazon PPC Manager",
+    "company": "Luminize",
+    "location": "San Diego, CA",
+    "url": "https://www.linkedin.com/jobs/view/principal-amazon-ppc-manager-at-luminize-4503780100",
+    "posted_at": "2026-12-17T21:59:33Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-17T23:59:33Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503786024",
+    "title": "Seo + PPC specialist",
+    "company": "Inch & Co.",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/seo-%2B-ppc-specialist-at-inch-co-4503786024",
+    "posted_at": "2026-12-17T21:59:33Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-17T23:59:33Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4432126126",
+    "title": "Paid Media Manager (SEM/PPC)",
+    "company": "YPM",
+    "location": "Irvine, CA",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-sem-ppc-at-ypm-4432126126",
+    "posted_at": "2026-12-17T21:59:32Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-17T23:59:32Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502474664",
@@ -174,6 +255,27 @@
       "user acquisition"
     ],
     "found_at": "2026-12-17T20:38:01Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503765527",
+    "title": "Manager, Paid Search",
+    "company": "KINESSO",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/manager-paid-search-at-kinesso-4503765527",
+    "posted_at": "2026-12-17T19:59:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-17T23:59:32Z",
     "apply_verified": true
   },
   {
@@ -354,6 +456,219 @@
     ],
     "found_at": "2026-12-17T19:44:29Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4503754273",
+    "title": "Search Engine Marketing Manager (Remote, Detroit)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-detroit-at-blacksmith-agency-4503754273",
+    "posted_at": "2026-12-17T19:03:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-18T00:03:35Z"
+  },
+  {
+    "id": "li-4503752534",
+    "title": "Search Marketing Manager (Remote, Washington)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-washington-at-blacksmith-agency-4503752534",
+    "posted_at": "2026-12-17T19:03:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-18T00:03:35Z"
+  },
+  {
+    "id": "li-4503752613",
+    "title": "Search Marketing Manager (Remote, Detroit)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-detroit-at-blacksmith-agency-4503752613",
+    "posted_at": "2026-12-17T19:03:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-18T00:03:35Z"
+  },
+  {
+    "id": "li-4503760033",
+    "title": "PPC Manager, Urgent Care (Remote, San Francisco)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-urgent-care-remote-san-francisco-at-blacksmith-agency-4503760033",
+    "posted_at": "2026-12-17T19:03:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-18T00:03:35Z"
+  },
+  {
+    "id": "li-4503755077",
+    "title": "Search Engine Marketing Manager (Remote, Washington)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-washington-at-blacksmith-agency-4503755077",
+    "posted_at": "2026-12-17T19:03:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-18T00:03:35Z"
+  },
+  {
+    "id": "li-4503739936",
+    "title": "Search Engine Marketing Manager (Remote, Boston)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-boston-at-blacksmith-agency-4503739936",
+    "posted_at": "2026-12-17T19:03:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-18T00:03:35Z"
+  },
+  {
+    "id": "li-4503751530",
+    "title": "Search Engine Marketing Manager (Remote, San Diego)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-san-diego-at-blacksmith-agency-4503751530",
+    "posted_at": "2026-12-17T19:03:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-18T00:03:35Z"
+  },
+  {
+    "id": "li-4503748407",
+    "title": "Search Engine Marketing Manager (Remote, Minneapolis)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-minneapolis-at-blacksmith-agency-4503748407",
+    "posted_at": "2026-12-17T18:59:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing",
+      "google ads"
+    ],
+    "found_at": "2026-12-17T23:59:33Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503760196",
+    "title": "Search Engine Marketing Manager (Remote, Salt Lake City)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-salt-lake-city-at-blacksmith-agency-4503760196",
+    "posted_at": "2026-12-17T18:59:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing",
+      "google ads"
+    ],
+    "found_at": "2026-12-17T23:59:33Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503760018",
+    "title": "PPC Manager, Urgent Care (Remote, Raleigh)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-urgent-care-remote-raleigh-at-blacksmith-agency-4503760018",
+    "posted_at": "2026-12-17T18:59:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "found_at": "2026-12-17T23:59:32Z"
+  },
+  {
+    "id": "li-4503760006",
+    "title": "PPC Manager, Urgent Care (Remote, Charlotte)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-urgent-care-remote-charlotte-at-blacksmith-agency-4503760006",
+    "posted_at": "2026-12-17T18:59:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "found_at": "2026-12-17T23:59:32Z"
   },
   {
     "id": "li-4503750781",
@@ -920,7 +1235,8 @@
     "keywords": [
       "paid search",
       "google shopping",
-      "paid acquisition"
+      "paid acquisition",
+      "search engine marketing"
     ],
     "found_at": "2026-12-17T16:42:40Z",
     "apply_verified": true
@@ -942,7 +1258,8 @@
     "keywords": [
       "paid search",
       "google shopping",
-      "paid acquisition"
+      "paid acquisition",
+      "search engine marketing"
     ],
     "found_at": "2026-12-17T16:42:40Z",
     "apply_verified": true
@@ -2468,6 +2785,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4476234746",
+    "title": "Senior Search Marketing Manager",
+    "company": "EF Educational Tours",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/senior-search-marketing-manager-at-ef-educational-tours-4476234746",
+    "posted_at": "2026-12-16T23:59:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-17T23:59:33Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502308377",
     "title": "Marketing Manager",
     "company": "AMAX",
@@ -3490,7 +3827,8 @@
       "google ads",
       "microsoft ads",
       "google shopping",
-      "paid search"
+      "paid search",
+      "search engine marketing"
     ],
     "found_at": "2026-12-16T18:45:34Z",
     "apply_verified": true
@@ -3894,7 +4232,7 @@
     "url": "https://www.linkedin.com/jobs/view/manager-paid-search-at-24-seven-talent-4502140930",
     "posted_at": "2026-12-16T16:41:32Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4234,7 +4572,7 @@
     "url": "https://www.linkedin.com/jobs/view/sr-associate-paid-search-at-careismatic-brands-4502134816",
     "posted_at": "2026-12-16T15:38:26Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5162,7 +5500,8 @@
     "keywords": [
       "search engine marketing"
     ],
-    "found_at": "2026-12-17T09:45:02Z"
+    "found_at": "2026-12-17T09:45:02Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503074072",
@@ -6110,66 +6449,6 @@
       "paid social"
     ],
     "found_at": "2026-12-17T00:07:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503004178",
-    "title": "Subscription Growth & Monetization Executive (B2C App)",
-    "company": "Shopr Rewards",
-    "location": "Orlando, FL",
-    "url": "https://www.linkedin.com/jobs/view/subscription-growth-monetization-executive-b2c-app-at-shopr-rewards-4503004178",
-    "posted_at": "2026-12-16T00:05:08Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retention marketing"
-    ],
-    "found_at": "2026-12-16T01:05:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502784841",
-    "title": "App Growth & Viral Marketing Manager (B2C)",
-    "company": "Shopr Rewards",
-    "location": "Orlando, FL",
-    "url": "https://www.linkedin.com/jobs/view/app-growth-viral-marketing-manager-b2c-at-shopr-rewards-4502784841",
-    "posted_at": "2026-12-15T23:49:30Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "found_at": "2026-12-16T14:49:30Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500719895",
-    "title": "Marketing Strategy Manager",
-    "company": "EHE Health",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/marketing-strategy-manager-at-ehe-health-4500719895",
-    "posted_at": "2026-12-15T23:35:35Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-16T23:35:35Z",
     "apply_verified": true
   }
 ]
