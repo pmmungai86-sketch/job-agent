@@ -10,13 +10,33 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "search engine marketing"
     ],
     "found_at": "2026-12-18T06:56:17Z"
+  },
+  {
+    "id": "li-4502068312",
+    "title": "Marketing Manager - Franchised Food Concepts",
+    "company": "Scandic Consultants",
+    "location": "Miami, FL",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-franchised-food-concepts-at-scandic-consultants-4502068312",
+    "posted_at": "2026-12-18T04:50:08Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-18T09:50:08Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503923640",
@@ -29,7 +49,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -159,6 +179,26 @@
       "marketing operations"
     ],
     "found_at": "2026-12-18T04:52:11Z"
+  },
+  {
+    "id": "li-4502917079",
+    "title": "Marketing Manager",
+    "company": "Granite Construction",
+    "location": "The Woodlands, TX",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-granite-construction-4502917079",
+    "posted_at": "2026-12-18T00:50:09Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-18T09:50:09Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503799503",
@@ -490,7 +530,7 @@
     "url": "https://www.linkedin.com/jobs/view/sr-manager-paid-social-at-phidel-digital-agency-4502479316",
     "posted_at": "2026-12-17T22:00:48Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -713,7 +753,8 @@
     "keywords": [
       "media buyer",
       "paid search",
-      "google ads"
+      "google ads",
+      "paid acquisition"
     ],
     "found_at": "2026-12-18T06:54:15Z",
     "apply_verified": true
@@ -1292,7 +1333,7 @@
     "url": "https://www.linkedin.com/jobs/view/acquisition-marketing-director-at-method-recruiting-a-3x-inc-5000-company-4502476083",
     "posted_at": "2026-12-17T18:50:27Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3819,7 +3860,7 @@
     "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-at-sentic-4502191397",
     "posted_at": "2026-12-16T22:38:13Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3946,7 +3987,7 @@
     "url": "https://www.linkedin.com/jobs/view/performance-marketing-analyst-at-cling-4502189500",
     "posted_at": "2026-12-16T21:35:42Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -4033,7 +4074,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-operations-manager-at-midwest-express-clinic-4491881636",
     "posted_at": "2026-12-16T20:15:25Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -4117,7 +4158,7 @@
     "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-at-avi-foodsystems-4430290975",
     "posted_at": "2026-12-16T19:44:29Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4486,7 +4527,7 @@
     "url": "https://www.linkedin.com/jobs/view/performance-marketing-content-manager-at-adept-hrm-solutions-4503211278",
     "posted_at": "2026-12-16T18:37:06Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -6456,169 +6497,6 @@
       "ai marketing"
     ],
     "found_at": "2026-12-16T09:51:37Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4494480731",
-    "title": "Paid Social Senior Associate",
-    "company": "JPMorganChase",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-senior-associate-at-jpmorganchase-4494480731",
-    "posted_at": "2026-12-16T09:48:56Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads",
-      "paid social"
-    ],
-    "found_at": "2026-12-16T12:48:56Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501147472",
-    "title": "Growth and Account Based Marketing Lead",
-    "company": "Tenth Revolution Group",
-    "location": "Philadelphia, PA",
-    "url": "https://www.linkedin.com/jobs/view/growth-and-account-based-marketing-lead-at-tenth-revolution-group-4501147472",
-    "posted_at": "2026-12-16T09:44:25Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-17T05:44:25Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4443339759",
-    "title": "Director of Marketing And Business Development",
-    "company": "Griffin Global Systems, Inc.",
-    "location": "Butte, MT",
-    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-and-business-development-at-griffin-global-systems-inc-4443339759",
-    "posted_at": "2026-12-16T09:44:25Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-17T05:44:25Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501149350",
-    "title": "Paid Social Strategist",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-strategist-at-talenthop-4501149350",
-    "posted_at": "2026-12-16T09:41:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-17T03:41:37Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4494601038",
-    "title": "Manager, Growth Marketing (Reactivations)",
-    "company": "HelloFresh",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/manager-growth-marketing-reactivations-at-hellofresh-4494601038",
-    "posted_at": "2026-12-16T09:40:23Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing",
-      "growth marketing"
-    ],
-    "found_at": "2026-12-16T15:40:23Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4468166487",
-    "title": "Marketing Lifecycle & Automation Manager",
-    "company": "Drake Software",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-lifecycle-automation-manager-at-drake-software-4468166487",
-    "posted_at": "2026-12-16T09:35:18Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing automation"
-    ],
-    "found_at": "2026-12-16T16:35:18Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4476042672",
-    "title": "Director, Sovereign AI Marketing",
-    "company": "AMD",
-    "location": "San Jose, CA",
-    "url": "https://www.linkedin.com/jobs/view/director-sovereign-ai-marketing-at-amd-4476042672",
-    "posted_at": "2026-12-16T09:34:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-16T09:51:37Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502112078",
-    "title": "Director, Product Marketing - Trust & Security",
-    "company": "Jobgether",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-product-marketing-trust-security-at-jobgether-4502112078",
-    "posted_at": "2026-12-16T09:05:08Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-17T00:05:08Z",
     "apply_verified": true
   }
 ]
