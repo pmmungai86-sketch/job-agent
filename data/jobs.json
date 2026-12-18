@@ -10,7 +10,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -114,7 +114,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid search"
+      "paid search",
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-18T06:56:16Z",
     "apply_verified": true
@@ -239,6 +241,26 @@
     ],
     "found_at": "2026-12-18T01:00:50Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4502490372",
+    "title": "Search Ads 360 Specialist, Google Customer Solutions",
+    "company": "Google",
+    "location": "Los Angeles, CA",
+    "url": "https://www.linkedin.com/jobs/view/search-ads-360-specialist-google-customer-solutions-at-google-4502490372",
+    "posted_at": "2026-12-17T23:59:41Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads",
+      "google shopping"
+    ],
+    "found_at": "2026-12-18T07:59:41Z"
   },
   {
     "id": "li-4502494203",
@@ -543,7 +565,8 @@
     "keywords": [
       "paid search",
       "search engine marketing",
-      "paid acquisition"
+      "paid acquisition",
+      "google ads"
     ],
     "found_at": "2026-12-17T23:59:32Z",
     "apply_verified": true
@@ -689,7 +712,8 @@
     "source": "linkedin",
     "keywords": [
       "media buyer",
-      "paid search"
+      "paid search",
+      "google ads"
     ],
     "found_at": "2026-12-18T06:54:15Z",
     "apply_verified": true
@@ -1135,6 +1159,25 @@
       "google ads"
     ],
     "found_at": "2026-12-18T00:03:35Z"
+  },
+  {
+    "id": "li-4502452812",
+    "title": "SEO / SEM Specialist",
+    "company": "Evlo AI",
+    "location": "Phoenix, AZ",
+    "url": "https://www.linkedin.com/jobs/view/seo-sem-specialist-at-evlo-ai-4502452812",
+    "posted_at": "2026-12-17T19:01:42Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "found_at": "2026-12-18T08:01:42Z"
   },
   {
     "id": "li-4503748407",
@@ -1611,7 +1654,8 @@
     "keywords": [
       "google shopping",
       "linkedin ads",
-      "media buyer"
+      "media buyer",
+      "google ads"
     ],
     "found_at": "2026-12-17T17:34:43Z",
     "apply_verified": true
@@ -1837,7 +1881,8 @@
       "paid search",
       "google shopping",
       "paid acquisition",
-      "search engine marketing"
+      "search engine marketing",
+      "google ads"
     ],
     "found_at": "2026-12-17T16:42:40Z",
     "apply_verified": true
@@ -1860,7 +1905,8 @@
       "paid search",
       "google shopping",
       "paid acquisition",
-      "search engine marketing"
+      "search engine marketing",
+      "google ads"
     ],
     "found_at": "2026-12-17T16:42:40Z",
     "apply_verified": true
@@ -6591,88 +6637,6 @@
       "hubspot marketing"
     ],
     "found_at": "2026-12-16T09:53:38Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501118876",
-    "title": "Senior Growth Manager",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-growth-manager-at-talenthop-4501118876",
-    "posted_at": "2026-12-16T07:41:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-17T03:41:37Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4496430522",
-    "title": "Growth Marketing Manager - Remote",
-    "company": "YO HR Consultancy",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-remote-at-yo-hr-consultancy-4496430522",
-    "posted_at": "2026-12-16T07:09:12Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-17T00:09:12Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501444940",
-    "title": "Senior Manager of Lifecycle Marketing",
-    "company": "Jobgether",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-of-lifecycle-marketing-at-jobgether-4501444940",
-    "posted_at": "2026-12-16T06:59:41Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing"
-    ],
-    "found_at": "2026-12-17T06:59:41Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501892326",
-    "title": "Director, CRM Lifecycle Marketing",
-    "company": "Expedia Group",
-    "location": "Seattle, WA",
-    "url": "https://www.linkedin.com/jobs/view/director-crm-lifecycle-marketing-at-expedia-group-4501892326",
-    "posted_at": "2026-12-16T06:59:17Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retention marketing",
-      "lifecycle marketing",
-      "crm marketing"
-    ],
-    "found_at": "2026-12-16T08:59:17Z",
     "apply_verified": true
   }
 ]
