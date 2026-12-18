@@ -1,5 +1,45 @@
 [
   {
+    "id": "li-4502963008",
+    "title": "Director, Demand Generation & Lead Management",
+    "company": "Big Joe Forklifts",
+    "location": "De Forest, WI",
+    "url": "https://www.linkedin.com/jobs/view/director-demand-generation-lead-management-at-big-joe-forklifts-4502963008",
+    "posted_at": "2026-12-18T16:20:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-18T16:33:39Z"
+  },
+  {
+    "id": "li-4502958089",
+    "title": "Digital Marketing Specialist",
+    "company": "My Senior Health Plan",
+    "location": "San Diego, CA",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-my-senior-health-plan-4502958089",
+    "posted_at": "2026-12-18T15:46:40Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "pinterest ads",
+      "digital advertising"
+    ],
+    "found_at": "2026-12-18T16:33:40Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504104691",
     "title": "Senior Media Buyer - Agency",
     "company": "Recruitr.io",
@@ -14,7 +54,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "facebook ads"
+      "facebook ads",
+      "paid social"
     ],
     "found_at": "2026-12-18T15:39:32Z",
     "apply_verified": true
@@ -40,6 +81,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504101550",
+    "title": "Paid Media Manager (Remote)",
+    "company": "Silverback Strategies",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-remote-at-silverback-strategies-4504101550",
+    "posted_at": "2026-12-18T14:33:41Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-18T16:33:41Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4479561286",
     "title": "Director, Digital Performance Marketing — Paid Media & Lead Generation",
     "company": "Window Nation",
@@ -56,10 +117,51 @@
     "keywords": [
       "ppc",
       "meta ads",
-      "facebook ads"
+      "facebook ads",
+      "pinterest ads",
+      "digital advertising",
+      "paid acquisition"
     ],
     "found_at": "2026-12-18T14:45:18Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4502935424",
+    "title": "VP, Paid Media",
+    "company": "Buyerlink",
+    "location": "Walnut Creek, CA",
+    "url": "https://www.linkedin.com/jobs/view/vp-paid-media-at-buyerlink-4502935424",
+    "posted_at": "2026-12-18T13:33:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-18T16:33:39Z"
+  },
+  {
+    "id": "li-4493668761",
+    "title": "Associate Director, Inside Sales, Lead Qualification & Marketing Conversion",
+    "company": "Link Logistics",
+    "location": "New York, United States",
+    "url": "https://www.linkedin.com/jobs/view/associate-director-inside-sales-lead-qualification-marketing-conversion-at-link-logistics-4493668761",
+    "posted_at": "2026-12-18T13:33:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-18T16:33:39Z"
   },
   {
     "id": "li-4479766934",
@@ -137,7 +239,10 @@
     "source": "linkedin",
     "keywords": [
       "paid media",
-      "facebook ads"
+      "facebook ads",
+      "linkedin ads",
+      "paid social",
+      "social media advertising"
     ],
     "found_at": "2026-12-18T13:53:11Z",
     "apply_verified": true
@@ -240,6 +345,26 @@
       "martech"
     ],
     "found_at": "2026-12-18T12:48:22Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4459909077",
+    "title": "Social Media Marketing Manager",
+    "company": "Priority1",
+    "location": "Little Rock, AR",
+    "url": "https://www.linkedin.com/jobs/view/social-media-marketing-manager-at-priority1-4459909077",
+    "posted_at": "2026-12-18T10:33:42Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "social media advertising"
+    ],
+    "found_at": "2026-12-18T16:33:42Z",
     "apply_verified": true
   },
   {
@@ -1238,7 +1363,8 @@
       "paid media",
       "ppc",
       "google shopping",
-      "youtube ads"
+      "youtube ads",
+      "pinterest ads"
     ],
     "found_at": "2026-12-17T23:59:32Z",
     "apply_verified": true
@@ -1261,7 +1387,8 @@
       "digital advertising",
       "performance marketing",
       "paid media",
-      "ppc"
+      "ppc",
+      "pinterest ads"
     ],
     "found_at": "2026-12-18T01:55:56Z",
     "apply_verified": true
@@ -1389,7 +1516,8 @@
       "tiktok ads",
       "paid social",
       "digital performance",
-      "media buyer"
+      "media buyer",
+      "pinterest ads"
     ],
     "found_at": "2026-12-18T01:00:48Z",
     "apply_verified": true
@@ -1435,6 +1563,26 @@
       "digital marketing"
     ],
     "found_at": "2026-12-18T02:43:10Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502468587",
+    "title": "Account Manager, Social Media & Influencer Marketing",
+    "company": "af&co.",
+    "location": "San Francisco Bay Area",
+    "url": "https://www.linkedin.com/jobs/view/account-manager-social-media-influencer-marketing-at-af-co-4502468587",
+    "posted_at": "2026-12-17T20:33:42Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "social media advertising"
+    ],
+    "found_at": "2026-12-18T16:33:42Z",
     "apply_verified": true
   },
   {
@@ -1512,7 +1660,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "facebook ads"
+      "facebook ads",
+      "pinterest ads",
+      "paid social"
     ],
     "found_at": "2026-12-18T01:00:49Z",
     "apply_verified": true
@@ -1990,7 +2140,8 @@
       "paid search",
       "paid media",
       "ppc",
-      "youtube ads"
+      "youtube ads",
+      "pinterest ads"
     ],
     "found_at": "2026-12-17T19:42:27Z",
     "apply_verified": true
@@ -2003,7 +2154,7 @@
     "url": "https://www.linkedin.com/jobs/view/acquisition-marketing-director-at-method-recruiting-a-3x-inc-5000-company-4502476083",
     "posted_at": "2026-12-17T18:50:27Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2239,7 +2390,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "facebook ads"
+      "facebook ads",
+      "paid social"
     ],
     "found_at": "2026-12-17T18:38:51Z",
     "apply_verified": true
@@ -2953,7 +3105,8 @@
       "facebook ads",
       "linkedin ads",
       "pinterest ads",
-      "paid social"
+      "paid social",
+      "social media advertising"
     ],
     "found_at": "2026-12-17T18:38:52Z",
     "apply_verified": true
@@ -2966,7 +3119,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-director-paid-social-at-wpromote-4494658333",
     "posted_at": "2026-12-17T14:38:52Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2988,7 +3141,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-marketing-manager-dtc-at-ac-lion-digital-executive-search-4503713161",
     "posted_at": "2026-12-17T14:38:52Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3320,7 +3473,7 @@
     "url": "https://www.linkedin.com/jobs/view/retail-media-trader-amazon-dsp-at-creative-circle-4476476525",
     "posted_at": "2026-12-17T12:58:02Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -4352,7 +4505,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-analyst-at-atra-4503245329",
     "posted_at": "2026-12-17T01:55:57Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4763,7 +4916,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-social-manager-at-hawksem-4503276152",
     "posted_at": "2026-12-16T22:41:40Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4771,7 +4924,8 @@
     "source": "linkedin",
     "keywords": [
       "paid social",
-      "facebook ads"
+      "facebook ads",
+      "social media advertising"
     ],
     "found_at": "2026-12-17T03:41:40Z",
     "apply_verified": true
@@ -4974,7 +5128,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-paid-media-at-3z-brands-4503267145",
     "posted_at": "2026-12-16T20:32:11Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4999,7 +5153,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-operations-manager-at-midwest-express-clinic-4491881636",
     "posted_at": "2026-12-16T20:15:25Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -5144,7 +5298,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-specialist-global-social-content-marketing-at-we-communications-4486199970",
     "posted_at": "2026-12-16T19:40:26Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5164,7 +5318,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-emg-solutions-4494695381",
     "posted_at": "2026-12-16T19:40:26Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5349,7 +5503,7 @@
     "url": "https://www.linkedin.com/jobs/view/account-executive-media-sales-digital-advertising-at-pursuit-4503008778",
     "posted_at": "2026-12-16T18:38:55Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5976,7 +6130,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-social-media-growth-strategist-%E2%80%93-personal-brand-at-well-society-4501193292",
     "posted_at": "2026-12-16T16:43:59Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6038,7 +6192,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-nsf-4503217540",
     "posted_at": "2026-12-16T16:41:25Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6147,7 +6301,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-carolina-handling-4501179773",
     "posted_at": "2026-12-16T16:36:24Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6162,148 +6316,6 @@
       "user acquisition"
     ],
     "found_at": "2026-12-16T17:36:24Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502147480",
-    "title": "Marketing Specialist",
-    "company": "Roylo Partners",
-    "location": "Columbus, OH",
-    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-roylo-partners-4502147480",
-    "posted_at": "2026-12-16T16:32:21Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "gohighlevel"
-    ],
-    "found_at": "2026-12-16T17:32:21Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503208806",
-    "title": "Marketing Associate",
-    "company": "Sapio Sciences",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-associate-at-sapio-sciences-4503208806",
-    "posted_at": "2026-12-16T16:20:22Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-16T16:37:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502712740",
-    "title": "Head of Product Marketing",
-    "company": "UnifyApps",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/head-of-product-marketing-at-unifyapps-4502712740",
-    "posted_at": "2026-12-16T16:05:08Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-17T00:05:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502130848",
-    "title": "Senior Marketing Manager, Customer/Lifecycle Marketing",
-    "company": "Solvo Global",
-    "location": "Chandler, AZ",
-    "url": "https://www.linkedin.com/jobs/view/senior-marketing-manager-customer-lifecycle-marketing-at-solvo-global-4502130848",
-    "posted_at": "2026-12-16T15:59:41Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing"
-    ],
-    "found_at": "2026-12-17T06:59:41Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502132729",
-    "title": "Digital Marketing Specialist",
-    "company": "Roylo Partners",
-    "location": "Miami, FL",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-roylo-partners-4502132729",
-    "posted_at": "2026-12-16T15:48:02Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "found_at": "2026-12-17T04:48:02Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503205655",
-    "title": "Fractional Chief Marketing Officer",
-    "company": "TalnFlo",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/fractional-chief-marketing-officer-at-talnflo-4503205655",
-    "posted_at": "2026-12-16T15:41:59Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-17T15:41:59Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503220096",
-    "title": "Associate Director, Paid Social",
-    "company": "Wpromote",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/associate-director-paid-social-at-wpromote-4503220096",
-    "posted_at": "2026-12-16T15:41:37Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads",
-      "paid social",
-      "pinterest ads"
-    ],
-    "found_at": "2026-12-17T03:41:37Z",
     "apply_verified": true
   }
 ]
