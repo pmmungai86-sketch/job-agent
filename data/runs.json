@@ -1,38 +1,5 @@
 [
   {
-    "run_at": "2026-12-15T23:53:15Z",
-    "keywords": [
-      "b2b marketing",
-      "ecommerce marketing",
-      "retail media",
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "b2b marketing": 10,
-      "ecommerce marketing": 10,
-      "retail media": 10,
-      "email marketing": 10,
-      "crm marketing": 10,
-      "lifecycle marketing": 10
-    },
-    "new_jobs": 33,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 20,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 4,
-    "easy_apply_total": 119,
-    "total_jobs_tracked": 340,
-    "errors": [
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-16T01:11:34Z",
     "keywords": [
       "retention marketing",
@@ -1891,6 +1858,41 @@
       "[microsoft ads f_AL] HTTP 429",
       "[youtube ads p0] HTTP 429",
       "[youtube ads f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-18T02:00:13Z",
+    "keywords": [
+      "linkedin ads",
+      "pinterest ads",
+      "paid social",
+      "social media advertising",
+      "digital advertising",
+      "paid acquisition"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "linkedin ads": 10,
+      "pinterest ads": 0,
+      "paid social": 10,
+      "social media advertising": 10,
+      "digital advertising": 10,
+      "paid acquisition": 10
+    },
+    "new_jobs": 15,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 9,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 6,
+    "easy_apply_total": 126,
+    "total_jobs_tracked": 313,
+    "errors": [
+      "[pinterest ads p0] HTTP 429",
+      "[pinterest ads f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }

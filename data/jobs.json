@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4503915349",
+    "title": "Digital Marketing & Paid Media Specialist",
+    "company": "Diasorin",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-paid-media-specialist-at-diasorin-4503915349",
+    "posted_at": "2026-12-18T00:55:56Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital advertising"
+    ],
+    "found_at": "2026-12-18T01:55:56Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503904352",
     "title": "Director, Paid Social",
     "company": "Tinuiti",
@@ -10,7 +30,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +50,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -50,7 +70,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -70,7 +90,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -90,7 +110,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -156,7 +176,9 @@
     "keywords": [
       "meta ads",
       "facebook ads",
-      "tiktok ads"
+      "tiktok ads",
+      "paid social",
+      "paid acquisition"
     ],
     "found_at": "2026-12-18T01:00:48Z",
     "apply_verified": true
@@ -176,7 +198,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "search engine marketing"
+      "search engine marketing",
+      "paid acquisition"
     ],
     "found_at": "2026-12-17T23:59:33Z",
     "apply_verified": true
@@ -217,9 +240,30 @@
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "paid acquisition"
     ],
     "found_at": "2026-12-17T23:59:32Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502480148",
+    "title": "Paid Media Client Manager",
+    "company": "Premier Online Marketing",
+    "location": "San Antonio, Texas Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-client-manager-at-premier-online-marketing-4502480148",
+    "posted_at": "2026-12-17T21:55:56Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital advertising"
+    ],
+    "found_at": "2026-12-18T01:55:56Z",
     "apply_verified": true
   },
   {
@@ -257,9 +301,11 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid media"
+      "paid media",
+      "digital advertising"
     ],
-    "found_at": "2026-12-17T23:33:12Z"
+    "found_at": "2026-12-17T23:33:12Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502036196",
@@ -298,7 +344,8 @@
     "keywords": [
       "meta ads",
       "facebook ads",
-      "tiktok ads"
+      "tiktok ads",
+      "paid social"
     ],
     "found_at": "2026-12-18T01:00:48Z",
     "apply_verified": true
@@ -460,7 +507,8 @@
     "keywords": [
       "user acquisition",
       "meta ads",
-      "facebook ads"
+      "facebook ads",
+      "paid social"
     ],
     "found_at": "2026-12-17T20:38:01Z",
     "apply_verified": true
@@ -502,7 +550,8 @@
     "keywords": [
       "retail media",
       "meta ads",
-      "facebook ads"
+      "facebook ads",
+      "paid social"
     ],
     "found_at": "2026-12-17T21:36:46Z",
     "apply_verified": true
@@ -814,7 +863,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid acquisition"
+      "paid acquisition",
+      "linkedin ads"
     ],
     "found_at": "2026-12-17T19:42:27Z",
     "apply_verified": true
@@ -827,7 +877,7 @@
     "url": "https://www.linkedin.com/jobs/view/acquisition-marketing-director-at-method-recruiting-a-3x-inc-5000-company-4502476083",
     "posted_at": "2026-12-17T18:50:27Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -1303,7 +1353,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid media"
+      "paid media",
+      "paid social"
     ],
     "found_at": "2026-12-17T16:38:38Z",
     "apply_verified": true
@@ -1577,7 +1628,8 @@
     "keywords": [
       "facebook ads",
       "linkedin ads",
-      "pinterest ads"
+      "pinterest ads",
+      "paid social"
     ],
     "found_at": "2026-12-17T18:38:52Z",
     "apply_verified": true
@@ -1590,7 +1642,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-director-paid-social-at-wpromote-4494658333",
     "posted_at": "2026-12-17T14:38:52Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -1598,7 +1650,8 @@
     "source": "linkedin",
     "keywords": [
       "facebook ads",
-      "pinterest ads"
+      "pinterest ads",
+      "paid social"
     ],
     "found_at": "2026-12-17T18:38:52Z",
     "apply_verified": true
@@ -1883,7 +1936,8 @@
     "source": "linkedin",
     "keywords": [
       "meta ads",
-      "facebook ads"
+      "facebook ads",
+      "linkedin ads"
     ],
     "found_at": "2026-12-18T01:00:48Z",
     "apply_verified": true
@@ -1947,7 +2001,8 @@
     "source": "linkedin",
     "keywords": [
       "paid media",
-      "paid acquisition"
+      "paid acquisition",
+      "digital advertising"
     ],
     "found_at": "2026-12-17T16:38:38Z",
     "apply_verified": true
@@ -2230,7 +2285,8 @@
     "source": "linkedin",
     "keywords": [
       "digital marketing",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "digital advertising"
     ],
     "found_at": "2026-12-17T12:47:05Z",
     "apply_verified": true
@@ -2772,6 +2828,46 @@
     "apply_verified": true
   },
   {
+    "id": "li-4503245329",
+    "title": "Senior Paid Media Analyst",
+    "company": "ATRA",
+    "location": "Tempe, AZ",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-media-analyst-at-atra-4503245329",
+    "posted_at": "2026-12-17T01:55:57Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid acquisition"
+    ],
+    "found_at": "2026-12-18T01:55:57Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4477936020",
+    "title": "Director, Paid Social",
+    "company": "Publicis Collective",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/director-paid-social-at-publicis-collective-4477936020",
+    "posted_at": "2026-12-17T01:55:55Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "social media advertising"
+    ],
+    "found_at": "2026-12-18T01:55:55Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503299880",
     "title": "Marketing Automation Manager",
     "company": "Patterson Companies, Inc.",
@@ -3133,7 +3229,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid social"
+      "paid social",
+      "social media advertising"
     ],
     "found_at": "2026-12-17T03:41:40Z",
     "apply_verified": true
@@ -3146,7 +3243,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-social-manager-at-hawksem-4503276152",
     "posted_at": "2026-12-16T22:41:40Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3167,7 +3264,7 @@
     "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-at-sentic-4502191397",
     "posted_at": "2026-12-16T22:38:13Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3484,7 +3581,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-%E2%80%93-social-media-content-creation-at-stu-s-home-improvement-outlet-4502169936",
     "posted_at": "2026-12-16T19:43:59Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3573,7 +3670,8 @@
     "keywords": [
       "social media advertising",
       "meta ads",
-      "facebook ads"
+      "facebook ads",
+      "paid social"
     ],
     "found_at": "2026-12-17T19:40:26Z",
     "apply_verified": true
@@ -3755,9 +3853,11 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid social"
+      "paid social",
+      "social media advertising"
     ],
-    "found_at": "2026-12-17T18:38:55Z"
+    "found_at": "2026-12-17T18:38:55Z",
+    "apply_verified": true
   },
   {
     "id": "li-4492440640",
@@ -3795,7 +3895,8 @@
     "source": "linkedin",
     "keywords": [
       "facebook ads",
-      "paid social"
+      "paid social",
+      "social media advertising"
     ],
     "found_at": "2026-12-17T18:38:51Z",
     "apply_verified": true
@@ -3836,7 +3937,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "youtube ads"
+      "youtube ads",
+      "digital advertising"
     ],
     "found_at": "2026-12-16T19:37:06Z",
     "apply_verified": true
@@ -4104,7 +4206,8 @@
     "source": "linkedin",
     "keywords": [
       "paid social",
-      "facebook ads"
+      "facebook ads",
+      "social media advertising"
     ],
     "found_at": "2026-12-16T20:39:23Z",
     "apply_verified": true
@@ -4407,7 +4510,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-nsf-4503217540",
     "posted_at": "2026-12-16T16:41:25Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6344,96 +6447,6 @@
       "marketing manager"
     ],
     "found_at": "2026-12-16T13:58:46Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501870212",
-    "title": "Director of Marketing",
-    "company": "Omniva",
-    "location": "Bellevue, WA",
-    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-at-omniva-4501870212",
-    "posted_at": "2026-12-16T01:38:22Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing",
-      "ai marketing",
-      "account-based marketing",
-      "demand generation"
-    ],
-    "found_at": "2026-12-16T15:38:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4494090114",
-    "title": "Manager, Paid Search",
-    "company": "Spark Foundry",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/manager-paid-search-at-spark-foundry-4494090114",
-    "posted_at": "2026-12-16T01:38:13Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing",
-      "ppc",
-      "paid search"
-    ],
-    "found_at": "2026-12-17T01:38:13Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500747056",
-    "title": "Senior Director - Performance Marketing (Remote)",
-    "company": "Puffy",
-    "location": "Miami, FL",
-    "url": "https://www.linkedin.com/jobs/view/senior-director-performance-marketing-remote-at-puffy-4500747056",
-    "posted_at": "2026-12-16T01:32:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "ppc",
-      "linkedin ads",
-      "pinterest ads",
-      "digital performance"
-    ],
-    "found_at": "2026-12-17T01:32:10Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501314584",
-    "title": "Principal Digital Marketing Manager",
-    "company": "Boston Scientific",
-    "location": "Arden Hills, MN",
-    "url": "https://www.linkedin.com/jobs/view/principal-digital-marketing-manager-at-boston-scientific-4501314584",
-    "posted_at": "2026-12-16T01:13:21Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing",
-      "digital advertising"
-    ],
-    "found_at": "2026-12-16T06:13:21Z",
     "apply_verified": true
   }
 ]
