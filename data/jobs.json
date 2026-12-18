@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4479766934",
+    "title": "Director of Growth Marketing (Levoit & Cosori)",
+    "company": "VeSync",
+    "location": "Tustin, CA",
+    "url": "https://www.linkedin.com/jobs/view/director-of-growth-marketing-levoit-cosori-at-vesync-4479766934",
+    "posted_at": "2026-12-18T12:53:10Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-18T13:53:10Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4469408022",
     "title": "Marketing Technology Manager",
     "company": "Husch Blackwell",
@@ -10,7 +30,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -40,6 +60,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4443978919",
+    "title": "Media Manager, Paid Social",
+    "company": "LeadingResponse",
+    "location": "Tampa, FL",
+    "url": "https://www.linkedin.com/jobs/view/media-manager-paid-social-at-leadingresponse-4443978919",
+    "posted_at": "2026-12-18T11:53:11Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-18T13:53:11Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4473277339",
     "title": "Senior Marketing Operations Manager",
     "company": "Fieldwire by Hilti",
@@ -57,6 +97,25 @@
       "marketing operations"
     ],
     "found_at": "2026-12-18T12:48:21Z"
+  },
+  {
+    "id": "li-4502512626",
+    "title": "Marketing Operations Manager, Web & MarTech",
+    "company": "TalentHop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-web-martech-at-talenthop-4502512626",
+    "posted_at": "2026-12-18T11:49:08Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "gohighlevel"
+    ],
+    "found_at": "2026-12-18T13:49:08Z"
   },
   {
     "id": "li-4477046559",
@@ -78,6 +137,26 @@
       "martech"
     ],
     "found_at": "2026-12-18T11:42:07Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4486918403",
+    "title": "Digital Media Buyer & Planner",
+    "company": "Newsmax Media, Inc.",
+    "location": "Boca Raton, FL",
+    "url": "https://www.linkedin.com/jobs/view/digital-media-buyer-planner-at-newsmax-media-inc-4486918403",
+    "posted_at": "2026-12-18T10:55:12Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "found_at": "2026-12-18T13:55:12Z",
     "apply_verified": true
   },
   {
@@ -424,6 +503,26 @@
       "digital advertising"
     ],
     "found_at": "2026-12-18T01:55:56Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4472217007",
+    "title": "Senior Manager, Performance Marketing",
+    "company": "Housecall Pro",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-performance-marketing-at-housecall-pro-4472217007",
+    "posted_at": "2026-12-18T00:53:10Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-18T13:53:10Z",
     "apply_verified": true
   },
   {
@@ -989,7 +1088,8 @@
       "paid search",
       "search engine marketing",
       "paid acquisition",
-      "google ads"
+      "google ads",
+      "paid media"
     ],
     "found_at": "2026-12-17T23:59:32Z",
     "apply_verified": true
@@ -1009,7 +1109,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital advertising"
+      "digital advertising",
+      "performance marketing",
+      "paid media"
     ],
     "found_at": "2026-12-18T01:55:56Z",
     "apply_verified": true
@@ -1031,7 +1133,8 @@
     "keywords": [
       "performance marketing"
     ],
-    "found_at": "2026-12-18T06:52:13Z"
+    "found_at": "2026-12-18T06:52:13Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502474664",
@@ -1068,7 +1171,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "user acquisition"
+      "user acquisition",
+      "media buyer"
     ],
     "found_at": "2026-12-18T10:44:29Z",
     "apply_verified": true
@@ -1123,7 +1227,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-associate-dtc-paid-media-performance-marketing-at-bayland-health-4502470590",
     "posted_at": "2026-12-17T21:00:48Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -1389,7 +1493,8 @@
       "meta ads",
       "facebook ads",
       "paid social",
-      "media buyer"
+      "media buyer",
+      "performance marketing"
     ],
     "found_at": "2026-12-17T21:36:46Z",
     "apply_verified": true
@@ -1411,7 +1516,8 @@
     "keywords": [
       "paid media"
     ],
-    "found_at": "2026-12-17T23:33:12Z"
+    "found_at": "2026-12-17T23:33:12Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502451848",
@@ -1725,7 +1831,8 @@
       "paid acquisition",
       "linkedin ads",
       "media buyer",
-      "paid search"
+      "paid search",
+      "paid media"
     ],
     "found_at": "2026-12-17T19:42:27Z",
     "apply_verified": true
@@ -1807,7 +1914,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital performance"
+      "digital performance",
+      "performance marketing"
     ],
     "found_at": "2026-12-17T19:42:28Z",
     "apply_verified": true
@@ -2392,7 +2500,8 @@
       "google shopping",
       "paid acquisition",
       "search engine marketing",
-      "google ads"
+      "google ads",
+      "media buyer"
     ],
     "found_at": "2026-12-17T16:42:40Z",
     "apply_verified": true
@@ -2837,6 +2946,46 @@
     "apply_verified": true
   },
   {
+    "id": "li-4486052711",
+    "title": "Digital Media Buyer - Corebridge Direct",
+    "company": "Corebridge Financial",
+    "location": "Davis County, UT",
+    "url": "https://www.linkedin.com/jobs/view/digital-media-buyer-corebridge-direct-at-corebridge-financial-4486052711",
+    "posted_at": "2026-12-17T13:55:12Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "found_at": "2026-12-18T13:55:12Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4442186574",
+    "title": "Manager, Growth Marketing",
+    "company": "Stepful",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/manager-growth-marketing-at-stepful-4442186574",
+    "posted_at": "2026-12-17T13:53:10Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-18T13:53:10Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4486088919",
     "title": "Paid Social Media Specialist",
     "company": "Connection",
@@ -3085,7 +3234,8 @@
     "source": "linkedin",
     "keywords": [
       "digital performance",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "performance marketing"
     ],
     "found_at": "2026-12-17T12:45:04Z",
     "apply_verified": true
@@ -4538,7 +4688,7 @@
     "url": "https://www.linkedin.com/jobs/view/performance-marketing-analyst-at-cling-4502189500",
     "posted_at": "2026-12-16T21:35:42Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -6411,130 +6561,6 @@
       "retention marketing"
     ],
     "found_at": "2026-12-17T06:55:39Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502136294",
-    "title": "Paid Media Strategist",
-    "company": "Insight Global",
-    "location": "Mason, OH",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-strategist-at-insight-global-4502136294",
-    "posted_at": "2026-12-16T13:44:38Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads"
-    ],
-    "found_at": "2026-12-17T10:44:38Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4494767808",
-    "title": "Email Marketing Lead",
-    "company": "EchoStar Corporation",
-    "location": "Englewood, CO",
-    "url": "https://www.linkedin.com/jobs/view/email-marketing-lead-at-echostar-corporation-4494767808",
-    "posted_at": "2026-12-16T13:42:25Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "marketing automation"
-    ],
-    "found_at": "2026-12-16T15:42:25Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4469781434",
-    "title": "Manager, B2B Marketing",
-    "company": "Betterment",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/manager-b2b-marketing-at-betterment-4469781434",
-    "posted_at": "2026-12-16T13:41:37Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "found_at": "2026-12-16T21:41:37Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4486049948",
-    "title": "Digital Media Buyer - Corebridge Direct",
-    "company": "Corebridge Financial",
-    "location": "Hennepin County, MN",
-    "url": "https://www.linkedin.com/jobs/view/digital-media-buyer-corebridge-direct-at-corebridge-financial-4486049948",
-    "posted_at": "2026-12-16T13:32:43Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital advertising",
-      "paid acquisition",
-      "paid media",
-      "media buyer"
-    ],
-    "found_at": "2026-12-16T13:52:43Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4494454320",
-    "title": "Manager, Brand Marketing- San Pellegrino (flavored)",
-    "company": "Nestlé",
-    "location": "Arlington, VA",
-    "url": "https://www.linkedin.com/jobs/view/manager-brand-marketing-san-pellegrino-flavored-at-nestl%C3%A9-4494454320",
-    "posted_at": "2026-12-16T12:58:46Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-16T13:58:46Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4493062370",
-    "title": "Lifecycle Marketing Manager",
-    "company": "Sony Interactive Entertainment",
-    "location": "San Mateo, CA",
-    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-at-sony-interactive-entertainment-4493062370",
-    "posted_at": "2026-12-16T12:57:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing"
-    ],
-    "found_at": "2026-12-17T06:57:40Z",
     "apply_verified": true
   }
 ]
