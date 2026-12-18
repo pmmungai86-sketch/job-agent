@@ -1459,7 +1459,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-growth-marketing-manager-at-subject-4502017697",
     "posted_at": "2026-12-17T18:32:52Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -2129,7 +2129,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-director-paid-social-at-wpromote-4494658333",
     "posted_at": "2026-12-17T14:38:52Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2425,7 +2425,8 @@
     "keywords": [
       "meta ads",
       "facebook ads",
-      "linkedin ads"
+      "linkedin ads",
+      "paid social"
     ],
     "found_at": "2026-12-18T01:00:48Z",
     "apply_verified": true
@@ -2511,7 +2512,8 @@
     "source": "linkedin",
     "keywords": [
       "user acquisition",
-      "performance marketing"
+      "performance marketing",
+      "linkedin ads"
     ],
     "found_at": "2026-12-17T20:38:01Z",
     "apply_verified": true
@@ -3796,7 +3798,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-social-manager-at-hawksem-4503276152",
     "posted_at": "2026-12-16T22:41:40Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4031,7 +4033,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-operations-manager-at-midwest-express-clinic-4491881636",
     "posted_at": "2026-12-16T20:15:25Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -6617,26 +6619,6 @@
       "ai marketing"
     ],
     "found_at": "2026-12-17T00:05:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4470388646",
-    "title": "Manager of Enrollment Communications and Digital Marketing",
-    "company": "Hult International Business School",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/manager-of-enrollment-communications-and-digital-marketing-at-hult-international-business-school-4470388646",
-    "posted_at": "2026-12-16T08:53:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-16T09:53:38Z",
     "apply_verified": true
   }
 ]
