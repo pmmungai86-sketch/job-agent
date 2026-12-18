@@ -1,40 +1,5 @@
 [
   {
-    "run_at": "2026-12-16T17:42:29Z",
-    "keywords": [
-      "gohighlevel",
-      "manychat",
-      "fractional marketing",
-      "performance marketing",
-      "paid media",
-      "media buyer"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "gohighlevel": 10,
-      "manychat": 10,
-      "fractional marketing": 0,
-      "performance marketing": 10,
-      "paid media": 10,
-      "media buyer": 10
-    },
-    "new_jobs": 24,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 19,
-    "pruned_irrelevant": 1,
-    "dupes_removed": 5,
-    "easy_apply_total": 119,
-    "total_jobs_tracked": 340,
-    "errors": [
-      "[fractional marketing p0] HTTP 429",
-      "[paid media f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-16T18:51:48Z",
     "keywords": [
       "paid search",
@@ -1877,6 +1842,41 @@
     "errors": [
       "[digital performance f_AL] HTTP 429",
       "[marketing manager f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-18T18:47:30Z",
+    "keywords": [
+      "customer acquisition",
+      "user acquisition",
+      "account-based marketing",
+      "b2b marketing",
+      "ecommerce marketing",
+      "retail media"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "customer acquisition": 10,
+      "user acquisition": 0,
+      "account-based marketing": 10,
+      "b2b marketing": 10,
+      "ecommerce marketing": 8,
+      "retail media": 10
+    },
+    "new_jobs": 24,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 28,
+    "pruned_irrelevant": 1,
+    "dupes_removed": 2,
+    "easy_apply_total": 114,
+    "total_jobs_tracked": 293,
+    "errors": [
+      "[user acquisition p0] HTTP 429",
+      "[user acquisition f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
