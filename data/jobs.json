@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4502552932",
+    "title": "Paid Search Manager",
+    "company": "ICON International, Inc.",
+    "location": "Fairfield County, CT",
+    "url": "https://www.linkedin.com/jobs/view/paid-search-manager-at-icon-international-inc-4502552932",
+    "posted_at": "2026-12-18T21:44:59Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "found_at": "2026-12-18T22:29:59Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4481933248",
     "title": "Head of Paid Media",
     "company": "Valuetainment",
@@ -10,12 +30,13 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "performance marketing",
-      "paid media"
+      "paid media",
+      "youtube ads"
     ],
     "found_at": "2026-12-18T21:31:48Z",
     "apply_verified": true
@@ -31,7 +52,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -55,7 +76,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "media buyer"
+      "media buyer",
+      "google ads",
+      "youtube ads"
     ],
     "found_at": "2026-12-18T21:33:50Z",
     "apply_verified": true
@@ -76,7 +99,8 @@
     "source": "linkedin",
     "keywords": [
       "paid media",
-      "media buyer"
+      "media buyer",
+      "ppc"
     ],
     "found_at": "2026-12-18T21:31:49Z",
     "apply_verified": true
@@ -99,6 +123,46 @@
       "fractional marketing"
     ],
     "found_at": "2026-12-18T20:33:08Z"
+  },
+  {
+    "id": "li-4502990146",
+    "title": "Video Content Marketing Specialist",
+    "company": "Lushin | Powered by Sandler",
+    "location": "Fishers, IN",
+    "url": "https://www.linkedin.com/jobs/view/video-content-marketing-specialist-at-lushin-powered-by-sandler-4502990146",
+    "posted_at": "2026-12-18T19:36:03Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-18T22:36:03Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504141409",
+    "title": "Area Manager- Print & Marketing",
+    "company": "Minuteman Press",
+    "location": "Houston, TX",
+    "url": "https://www.linkedin.com/jobs/view/area-manager-print-marketing-at-minuteman-press-4504141409",
+    "posted_at": "2026-12-18T19:32:01Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance max"
+    ],
+    "found_at": "2026-12-18T22:32:01Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502992187",
@@ -447,7 +511,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid media"
+      "paid media",
+      "ppc"
     ],
     "found_at": "2026-12-18T21:31:49Z",
     "apply_verified": true
@@ -675,7 +740,8 @@
     "keywords": [
       "pinterest ads",
       "digital advertising",
-      "digital marketing"
+      "digital marketing",
+      "youtube ads"
     ],
     "found_at": "2026-12-18T16:33:40Z",
     "apply_verified": true
@@ -1064,7 +1130,8 @@
       "digital advertising",
       "paid acquisition",
       "digital performance",
-      "performance marketing"
+      "performance marketing",
+      "google ads"
     ],
     "found_at": "2026-12-18T14:45:18Z",
     "apply_verified": true
@@ -1648,6 +1715,26 @@
       "meta ads"
     ],
     "found_at": "2026-12-18T15:39:30Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4479789522",
+    "title": "VP/D Marketing Strategy & Analytics - Credit Cards",
+    "company": "OneMain Financial",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/vp-d-marketing-strategy-analytics-credit-cards-at-onemain-financial-4479789522",
+    "posted_at": "2026-12-18T09:32:01Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance max"
+    ],
+    "found_at": "2026-12-18T22:32:01Z",
     "apply_verified": true
   },
   {
@@ -2547,6 +2634,65 @@
     "apply_verified": true
   },
   {
+    "id": "li-4484099428",
+    "title": "Marketing Automation Data Specialist",
+    "company": "mPulse",
+    "location": "Pennsylvania, United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-automation-data-specialist-at-mpulse-4484099428",
+    "posted_at": "2026-12-17T22:32:01Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance max"
+    ],
+    "found_at": "2026-12-18T22:32:01Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502444852",
+    "title": "Paid Media Specialist",
+    "company": "Insight Global",
+    "location": "Mason, OH",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-specialist-at-insight-global-4502444852",
+    "posted_at": "2026-12-17T22:32:00Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-18T22:32:00Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4485526027",
+    "title": "SEM Senior Lead",
+    "company": "PMG",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/sem-senior-lead-at-pmg-4485526027",
+    "posted_at": "2026-12-17T22:32:00Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "found_at": "2026-12-18T22:32:00Z"
+  },
+  {
     "id": "li-4503780273",
     "title": "Developer Marketing Manager, Agent Fabric",
     "company": "Salesforce",
@@ -2857,7 +3003,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-associate-dtc-paid-media-performance-marketing-at-bayland-health-4502470590",
     "posted_at": "2026-12-17T21:00:48Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2870,7 +3016,8 @@
       "paid social",
       "digital performance",
       "media buyer",
-      "pinterest ads"
+      "pinterest ads",
+      "youtube ads"
     ],
     "found_at": "2026-12-18T01:00:48Z",
     "apply_verified": true
@@ -3272,7 +3419,8 @@
     "keywords": [
       "google ads"
     ],
-    "found_at": "2026-12-18T00:03:35Z"
+    "found_at": "2026-12-18T00:03:35Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503752534",
@@ -3291,7 +3439,8 @@
     "keywords": [
       "google ads"
     ],
-    "found_at": "2026-12-18T00:03:35Z"
+    "found_at": "2026-12-18T00:03:35Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503752613",
@@ -3310,7 +3459,8 @@
     "keywords": [
       "google ads"
     ],
-    "found_at": "2026-12-18T00:03:35Z"
+    "found_at": "2026-12-18T00:03:35Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503760033",
@@ -3350,7 +3500,8 @@
     "keywords": [
       "google ads"
     ],
-    "found_at": "2026-12-18T00:03:35Z"
+    "found_at": "2026-12-18T00:03:35Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503739936",
@@ -3369,7 +3520,8 @@
     "keywords": [
       "google ads"
     ],
-    "found_at": "2026-12-18T00:03:35Z"
+    "found_at": "2026-12-18T00:03:35Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503751530",
@@ -3388,7 +3540,8 @@
     "keywords": [
       "google ads"
     ],
-    "found_at": "2026-12-18T00:03:35Z"
+    "found_at": "2026-12-18T00:03:35Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502452812",
@@ -3559,7 +3712,8 @@
     "keywords": [
       "google ads"
     ],
-    "found_at": "2026-12-18T14:45:18Z"
+    "found_at": "2026-12-18T14:45:18Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502455647",
@@ -3858,7 +4012,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-growth-marketing-manager-at-subject-4502017697",
     "posted_at": "2026-12-17T18:32:52Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -4132,7 +4286,7 @@
     "url": "https://www.linkedin.com/jobs/view/producer-viral-marketing-at-mrbeast-4423507513",
     "posted_at": "2026-12-17T16:39:30Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4519,7 +4673,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google shopping"
+      "google shopping",
+      "google ads"
     ],
     "found_at": "2026-12-17T17:34:43Z",
     "apply_verified": true
@@ -5405,7 +5560,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-associate-digital-marketing-manager-at-central-garden-pet-4503462252",
     "posted_at": "2026-12-17T09:47:05Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6460,7 +6615,7 @@
     "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-at-sentic-4502191397",
     "posted_at": "2026-12-16T22:38:13Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6475,171 +6630,6 @@
       "paid acquisition"
     ],
     "found_at": "2026-12-17T01:38:13Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4492723273",
-    "title": "Marketing Operations Analyst",
-    "company": "Frazier Industrial Company",
-    "location": "Long Valley, NJ",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-analyst-at-frazier-industrial-company-4492723273",
-    "posted_at": "2026-12-16T22:31:57Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-17T22:31:57Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503269648",
-    "title": "Manager, Digital Marketing - Retail Media (Amazon)",
-    "company": "The Wonderful Company",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/manager-digital-marketing-retail-media-amazon-at-the-wonderful-company-4503269648",
-    "posted_at": "2026-12-16T22:06:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-16T22:35:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4491330544",
-    "title": "Senior Product Marketing Manager - AI & B2B SaaS [84761]",
-    "company": "Onward Search",
-    "location": "San Francisco Bay Area",
-    "url": "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-ai-b2b-saas-84761-at-onward-search-4491330544",
-    "posted_at": "2026-12-16T22:05:08Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-17T00:05:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503277044",
-    "title": "Marketing Manager",
-    "company": "Ascendo Resources",
-    "location": "Metro Jacksonville",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-ascendo-resources-4503277044",
-    "posted_at": "2026-12-16T21:48:03Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-17T04:48:03Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501145243",
-    "title": "Founding Marketing Lead, Growth and Demand Generation",
-    "company": "Glide Identity",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/founding-marketing-lead-growth-and-demand-generation-at-glide-identity-4501145243",
-    "posted_at": "2026-12-16T21:44:25Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "ai marketing",
-      "growth marketing"
-    ],
-    "found_at": "2026-12-17T05:44:25Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502189500",
-    "title": "Performance Marketing Analyst",
-    "company": "Cling",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-analyst-at-cling-4502189500",
-    "posted_at": "2026-12-16T21:35:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing",
-      "performance marketing",
-      "digital performance",
-      "user acquisition"
-    ],
-    "found_at": "2026-12-16T22:35:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502193163",
-    "title": "Ecommerce Marketing Manager",
-    "company": "R2 Global",
-    "location": "Minneapolis, MN",
-    "url": "https://www.linkedin.com/jobs/view/ecommerce-marketing-manager-at-r2-global-4502193163",
-    "posted_at": "2026-12-16T21:35:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-16T22:35:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500058341",
-    "title": "Marketing Director - B2B Technology, Building Automation",
-    "company": "NexRev",
-    "location": "Plano, TX",
-    "url": "https://www.linkedin.com/jobs/view/marketing-director-b2b-technology-building-automation-at-nexrev-4500058341",
-    "posted_at": "2026-12-16T21:35:41Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-16T22:35:41Z",
     "apply_verified": true
   }
 ]
