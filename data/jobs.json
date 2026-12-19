@@ -10,12 +10,13 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "social media advertising",
-      "digital marketing"
+      "digital marketing",
+      "user acquisition"
     ],
     "found_at": "2026-12-19T13:37:09Z",
     "apply_verified": true
@@ -31,13 +32,32 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "marketing manager"
     ],
     "found_at": "2026-12-19T13:43:13Z"
+  },
+  {
+    "id": "li-4469338815",
+    "title": "Field Marketing Manager, BioPharma North America",
+    "company": "Beckman Coulter Life Sciences",
+    "location": "Indianapolis, IN",
+    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-biopharma-north-america-at-beckman-coulter-life-sciences-4469338815",
+    "posted_at": "2026-12-19T12:28:56Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-19T14:28:56Z"
   },
   {
     "id": "li-4454945685",
@@ -50,7 +70,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -70,7 +90,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -90,7 +110,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -138,7 +158,8 @@
     "keywords": [
       "google ads",
       "google shopping",
-      "linkedin ads"
+      "linkedin ads",
+      "user acquisition"
     ],
     "found_at": "2026-12-19T12:00:55Z",
     "apply_verified": true
@@ -242,6 +263,26 @@
       "marketing manager"
     ],
     "found_at": "2026-12-19T07:44:50Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504325206",
+    "title": "Senior Manager, Demand Generation",
+    "company": "ZoomInfo",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-demand-generation-at-zoominfo-4504325206",
+    "posted_at": "2026-12-19T06:28:52Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "found_at": "2026-12-19T14:28:52Z",
     "apply_verified": true
   },
   {
@@ -367,9 +408,30 @@
       "google shopping",
       "digital marketing",
       "user acquisition",
-      "search engine marketing"
+      "search engine marketing",
+      "growth marketing"
     ],
     "found_at": "2026-12-19T04:37:16Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503308889",
+    "title": "Digital Marketing Director",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-director-at-haystack-4503308889",
+    "posted_at": "2026-12-19T02:28:55Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "user acquisition"
+    ],
+    "found_at": "2026-12-19T14:28:55Z",
     "apply_verified": true
   },
   {
@@ -694,7 +756,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "account-based marketing"
+      "account-based marketing",
+      "demand generation"
     ],
     "found_at": "2026-12-19T00:57:25Z",
     "apply_verified": true
@@ -757,6 +820,26 @@
       "ai marketing"
     ],
     "found_at": "2026-12-19T02:42:42Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502560795",
+    "title": "Demand Generation Marketing Specialist",
+    "company": "Ingersoll Rand",
+    "location": "Houston, TX",
+    "url": "https://www.linkedin.com/jobs/view/demand-generation-marketing-specialist-at-ingersoll-rand-4502560795",
+    "posted_at": "2026-12-18T22:28:52Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "found_at": "2026-12-19T14:28:52Z",
     "apply_verified": true
   },
   {
@@ -998,7 +1081,8 @@
     "source": "linkedin",
     "keywords": [
       "digital performance",
-      "digital marketing"
+      "digital marketing",
+      "growth marketing"
     ],
     "found_at": "2026-12-18T23:58:22Z",
     "apply_verified": true
@@ -1537,6 +1621,26 @@
       "paid acquisition"
     ],
     "found_at": "2026-12-18T21:33:51Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4488495798",
+    "title": "Enterprise Demand Generation Manager",
+    "company": "Runway",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/enterprise-demand-generation-manager-at-runway-4488495798",
+    "posted_at": "2026-12-18T18:28:52Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "found_at": "2026-12-19T14:28:52Z",
     "apply_verified": true
   },
   {
@@ -2284,7 +2388,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-media-buyer-agency-at-recruitr-io-4504104691",
     "posted_at": "2026-12-18T15:07:32Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -2337,7 +2441,8 @@
     "source": "linkedin",
     "keywords": [
       "account-based marketing",
-      "b2b marketing"
+      "b2b marketing",
+      "demand generation"
     ],
     "found_at": "2026-12-18T18:43:23Z",
     "apply_verified": true
@@ -2610,6 +2715,26 @@
       "fractional marketing"
     ],
     "found_at": "2026-12-19T10:29:10Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502026044",
+    "title": "Lead Growth Marketer",
+    "company": "Ladders",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/lead-growth-marketer-at-ladders-4502026044",
+    "posted_at": "2026-12-18T14:28:54Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "found_at": "2026-12-19T14:28:54Z",
     "apply_verified": true
   },
   {
@@ -5525,7 +5650,7 @@
     "url": "https://www.linkedin.com/jobs/view/acquisition-marketing-director-at-method-recruiting-a-3x-inc-5000-company-4502476083",
     "posted_at": "2026-12-17T18:50:27Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5574,7 +5699,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "demand generation"
+      "demand generation",
+      "growth marketing",
+      "account-based marketing"
     ],
     "found_at": "2026-12-18T02:45:11Z",
     "apply_verified": true
@@ -5751,7 +5878,7 @@
     "url": "https://www.linkedin.com/jobs/view/strategic-growth-partner-at-compass-4486886931",
     "posted_at": "2026-12-17T18:41:22Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6747,7 +6874,7 @@
     "url": "https://www.linkedin.com/jobs/view/ecommerce-growth-specialist-at-keller-executive-search-4503709229",
     "posted_at": "2026-12-17T14:38:00Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6840,49 +6967,6 @@
       "retention marketing"
     ],
     "found_at": "2026-12-17T14:47:45Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4486052711",
-    "title": "Digital Media Buyer - Corebridge Direct",
-    "company": "Corebridge Financial",
-    "location": "Davis County, UT",
-    "url": "https://www.linkedin.com/jobs/view/digital-media-buyer-corebridge-direct-at-corebridge-financial-4486052711",
-    "posted_at": "2026-12-17T13:55:12Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "paid media",
-      "digital advertising"
-    ],
-    "found_at": "2026-12-18T13:55:12Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4442186574",
-    "title": "Manager, Growth Marketing",
-    "company": "Stepful",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/manager-growth-marketing-at-stepful-4442186574",
-    "posted_at": "2026-12-17T13:53:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "growth marketing"
-    ],
-    "found_at": "2026-12-18T13:53:10Z",
     "apply_verified": true
   }
 ]
