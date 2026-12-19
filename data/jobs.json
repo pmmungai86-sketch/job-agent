@@ -10,7 +10,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +30,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -51,13 +51,34 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid media"
+      "paid media",
+      "paid acquisition"
     ],
     "found_at": "2026-12-19T16:40:40Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4479167670",
+    "title": "Supervisor, Paid Social",
+    "company": "Publicis Groupe",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/supervisor-paid-social-at-publicis-groupe-4479167670",
+    "posted_at": "2026-12-19T15:39:57Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-19T18:39:57Z",
     "apply_verified": true
   },
   {
@@ -71,7 +92,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -91,7 +112,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -111,7 +132,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -130,7 +151,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -154,7 +175,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid media"
+      "paid media",
+      "digital advertising"
     ],
     "found_at": "2026-12-19T16:40:40Z",
     "apply_verified": true
@@ -216,7 +238,9 @@
     "keywords": [
       "social media advertising",
       "digital marketing",
-      "user acquisition"
+      "user acquisition",
+      "paid social",
+      "digital advertising"
     ],
     "found_at": "2026-12-19T13:37:09Z",
     "apply_verified": true
@@ -835,7 +859,8 @@
     "source": "linkedin",
     "keywords": [
       "meta ads",
-      "facebook ads"
+      "facebook ads",
+      "paid social"
     ],
     "found_at": "2026-12-19T17:57:44Z",
     "apply_verified": true
@@ -1278,7 +1303,7 @@
     "url": "https://www.linkedin.com/jobs/view/sr-paid-social-buyer-at-icon-international-inc-4502555917",
     "posted_at": "2026-12-18T22:13:04Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 3,
@@ -2034,6 +2059,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502028729",
+    "title": "Senior Performance Marketing Manager",
+    "company": "Independence Pet Group",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-performance-marketing-manager-at-independence-pet-group-4502028729",
+    "posted_at": "2026-12-18T18:39:56Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "pinterest ads"
+    ],
+    "found_at": "2026-12-19T18:39:56Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504153098",
     "title": "Search Engine Marketing Manager (Remote, Houston)",
     "company": "Blacksmith Agency",
@@ -2130,7 +2175,8 @@
     "source": "linkedin",
     "keywords": [
       "meta ads",
-      "facebook ads"
+      "facebook ads",
+      "paid social"
     ],
     "found_at": "2026-12-18T23:07:02Z",
     "apply_verified": true
@@ -2384,7 +2430,8 @@
       "social media advertising",
       "digital advertising",
       "paid acquisition",
-      "performance marketing"
+      "performance marketing",
+      "linkedin ads"
     ],
     "found_at": "2026-12-18T21:31:49Z",
     "apply_verified": true
@@ -3283,7 +3330,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-digital-performance-marketing-%E2%80%94-paid-media-lead-generation-at-window-nation-4479561286",
     "posted_at": "2026-12-18T14:32:18Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -5422,7 +5469,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-manager-sem-ppc-at-ypm-4432126126",
     "posted_at": "2026-12-17T21:59:32Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5763,7 +5810,8 @@
     "keywords": [
       "facebook ads",
       "pinterest ads",
-      "paid social"
+      "paid social",
+      "social media advertising"
     ],
     "found_at": "2026-12-18T01:00:49Z",
     "apply_verified": true
@@ -5906,7 +5954,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-associate-b2b-digital-marketing-retail-paid-media-at-bayland-health-4502469359",
     "posted_at": "2026-12-17T19:36:46Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6544,134 +6592,6 @@
       "ai marketing"
     ],
     "found_at": "2026-12-17T20:40:02Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4414725111",
-    "title": "Senior Manager, Digital Growth Marketing",
-    "company": "SBM Management Services, LP",
-    "location": "St Louis, MO",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-digital-growth-marketing-at-sbm-management-services-lp-4414725111",
-    "posted_at": "2026-12-17T18:37:59Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing",
-      "digital marketing"
-    ],
-    "found_at": "2026-12-17T20:37:59Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4486533808",
-    "title": "Sr. Marketing Automation Specialist (Hybrid)",
-    "company": "American Medical Association",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/sr-marketing-automation-specialist-hybrid-at-american-medical-association-4486533808",
-    "posted_at": "2026-12-17T18:36:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "marketing automation",
-      "martech"
-    ],
-    "found_at": "2026-12-17T21:36:48Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503752198",
-    "title": "Director, Product Marketing",
-    "company": "Xurrent",
-    "location": "Houston, TX",
-    "url": "https://www.linkedin.com/jobs/view/director-product-marketing-at-xurrent-4503752198",
-    "posted_at": "2026-12-17T18:34:45Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing",
-      "ai marketing"
-    ],
-    "found_at": "2026-12-17T21:34:45Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502017697",
-    "title": "Digital Growth Marketing Manager",
-    "company": "Subject",
-    "location": "Austin, Texas Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/digital-growth-marketing-manager-at-subject-4502017697",
-    "posted_at": "2026-12-17T18:32:52Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads",
-      "meta ads",
-      "youtube ads"
-    ],
-    "found_at": "2026-12-17T18:38:52Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502472089",
-    "title": "Content Marketing Manager",
-    "company": "Evlo AI",
-    "location": "Austin, TX",
-    "url": "https://www.linkedin.com/jobs/view/content-marketing-manager-at-evlo-ai-4502472089",
-    "posted_at": "2026-12-17T18:29:09Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "gohighlevel"
-    ],
-    "found_at": "2026-12-17T23:29:09Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4477939011",
-    "title": "Senior Analyst, Paid Social",
-    "company": "Publicis Collective",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/senior-analyst-paid-social-at-publicis-collective-4477939011",
-    "posted_at": "2026-12-17T17:59:51Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads",
-      "paid social",
-      "ppc"
-    ],
-    "found_at": "2026-12-17T18:38:51Z",
     "apply_verified": true
   }
 ]
