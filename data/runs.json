@@ -1,40 +1,5 @@
 [
   {
-    "run_at": "2026-12-17T00:13:12Z",
-    "keywords": [
-      "martech",
-      "ai marketing",
-      "hubspot marketing",
-      "gohighlevel",
-      "manychat",
-      "fractional marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "martech": 10,
-      "ai marketing": 10,
-      "hubspot marketing": 9,
-      "gohighlevel": 10,
-      "manychat": 10,
-      "fractional marketing": 0
-    },
-    "new_jobs": 23,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 18,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 2,
-    "easy_apply_total": 113,
-    "total_jobs_tracked": 297,
-    "errors": [
-      "[martech f_AL] HTTP 429",
-      "[fractional marketing p0] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-17T01:44:17Z",
     "keywords": [
       "performance marketing",
@@ -1848,6 +1813,41 @@
     "total_jobs_tracked": 330,
     "errors": [
       "[social media advertising f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-19T01:01:28Z",
+    "keywords": [
+      "demand generation",
+      "lead generation",
+      "growth marketing",
+      "customer acquisition",
+      "user acquisition",
+      "account-based marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "demand generation": 0,
+      "lead generation": 10,
+      "growth marketing": 10,
+      "customer acquisition": 10,
+      "user acquisition": 10,
+      "account-based marketing": 10
+    },
+    "new_jobs": 14,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 7,
+    "pruned_irrelevant": 1,
+    "dupes_removed": 1,
+    "easy_apply_total": 117,
+    "total_jobs_tracked": 335,
+    "errors": [
+      "[demand generation p0] HTTP 429",
+      "[demand generation f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
