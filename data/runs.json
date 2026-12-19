@@ -1,41 +1,5 @@
 [
   {
-    "run_at": "2026-12-17T03:45:43Z",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "tiktok ads",
-      "linkedin ads",
-      "pinterest ads",
-      "paid social"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "meta ads": 9,
-      "facebook ads": 0,
-      "tiktok ads": 10,
-      "linkedin ads": 10,
-      "pinterest ads": 10,
-      "paid social": 10
-    },
-    "new_jobs": 17,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 7,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 6,
-    "easy_apply_total": 108,
-    "total_jobs_tracked": 283,
-    "errors": [
-      "[meta ads f_AL] HTTP 429",
-      "[facebook ads p0] HTTP 429",
-      "[facebook ads f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-17T04:52:06Z",
     "keywords": [
       "social media advertising",
@@ -1837,6 +1801,44 @@
     "total_jobs_tracked": 345,
     "errors": [
       "[retention marketing p0] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-19T03:47:29Z",
+    "keywords": [
+      "gohighlevel",
+      "manychat",
+      "fractional marketing",
+      "performance marketing",
+      "paid media",
+      "media buyer"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "gohighlevel": 0,
+      "manychat": 10,
+      "fractional marketing": 0,
+      "performance marketing": 10,
+      "paid media": 10,
+      "media buyer": 10
+    },
+    "new_jobs": 11,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 8,
+    "pruned_irrelevant": 1,
+    "dupes_removed": 4,
+    "easy_apply_total": 118,
+    "total_jobs_tracked": 343,
+    "errors": [
+      "[gohighlevel p0] HTTP 429",
+      "[gohighlevel f_AL] HTTP 429",
+      "[manychat f_AL] HTTP 429",
+      "[fractional marketing p0] HTTP 429",
+      "[fractional marketing f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
