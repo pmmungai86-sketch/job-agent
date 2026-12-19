@@ -10,7 +10,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +30,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -51,7 +51,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -71,7 +71,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -91,7 +91,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -111,13 +111,33 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "marketing automation"
     ],
     "found_at": "2026-12-19T16:01:30Z"
+  },
+  {
+    "id": "li-4503372452",
+    "title": "Head of Growth",
+    "company": "Hunt Club",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/head-of-growth-at-hunt-club-4503372452",
+    "posted_at": "2026-12-19T14:57:47Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "tiktok ads"
+    ],
+    "found_at": "2026-12-19T17:57:47Z",
+    "apply_verified": true
   },
   {
     "id": "li-4482016294",
@@ -130,7 +150,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -549,6 +569,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4250802618",
+    "title": "Senior Media Buyer",
+    "company": "Elite CEOs",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-media-buyer-at-elite-ceos-4250802618",
+    "posted_at": "2026-12-19T08:57:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads"
+    ],
+    "found_at": "2026-12-19T17:57:45Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504336131",
     "title": "Senior Associate Consumer Marketing Manager",
     "company": "Domino's",
@@ -777,6 +817,27 @@
       "growth marketing"
     ],
     "found_at": "2026-12-19T04:37:16Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503310855",
+    "title": "Digital Marketing Manager",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-haystack-4503310855",
+    "posted_at": "2026-12-19T02:57:44Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "facebook ads"
+    ],
+    "found_at": "2026-12-19T17:57:44Z",
     "apply_verified": true
   },
   {
@@ -1217,7 +1278,7 @@
     "url": "https://www.linkedin.com/jobs/view/sr-paid-social-buyer-at-icon-international-inc-4502555917",
     "posted_at": "2026-12-18T22:13:04Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 3,
@@ -1590,7 +1651,8 @@
       "performance marketing",
       "meta ads",
       "paid search",
-      "google ads"
+      "google ads",
+      "microsoft ads"
     ],
     "found_at": "2026-12-18T21:31:49Z",
     "apply_verified": true
@@ -1819,6 +1881,26 @@
       "digital marketing"
     ],
     "found_at": "2026-12-18T23:58:22Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4500303245",
+    "title": "Entry Level Marketing and Sales",
+    "company": "Pace Marketing Inc.",
+    "location": "Wilmington, DE",
+    "url": "https://www.linkedin.com/jobs/view/entry-level-marketing-and-sales-at-pace-marketing-inc-4500303245",
+    "posted_at": "2026-12-18T18:57:42Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance max"
+    ],
+    "found_at": "2026-12-19T17:57:42Z",
     "apply_verified": true
   },
   {
@@ -2072,6 +2154,26 @@
       "growth marketing"
     ],
     "found_at": "2026-12-19T00:00:23Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503752510",
+    "title": "PPC Manager, HVAC (Remote, Seattle)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-hvac-remote-seattle-at-blacksmith-agency-4503752510",
+    "posted_at": "2026-12-18T17:57:42Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "microsoft ads"
+    ],
+    "found_at": "2026-12-19T17:57:42Z",
     "apply_verified": true
   },
   {
@@ -3181,7 +3283,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-digital-performance-marketing-%E2%80%94-paid-media-lead-generation-at-window-nation-4479561286",
     "posted_at": "2026-12-18T14:32:18Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -4729,7 +4831,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "tiktok ads"
+      "tiktok ads",
+      "meta ads"
     ],
     "found_at": "2026-12-18T01:00:50Z",
     "apply_verified": true
@@ -5358,7 +5461,8 @@
       "performance marketing",
       "paid media",
       "ppc",
-      "pinterest ads"
+      "pinterest ads",
+      "microsoft ads"
     ],
     "found_at": "2026-12-18T01:55:56Z",
     "apply_verified": true
@@ -6568,153 +6672,6 @@
       "ppc"
     ],
     "found_at": "2026-12-17T18:38:51Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502444890",
-    "title": "Sr. Paid Search Manager",
-    "company": "Constant Hire",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/sr-paid-search-manager-at-constant-hire-4502444890",
-    "posted_at": "2026-12-17T17:45:19Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google shopping",
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-18T14:45:19Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502451480",
-    "title": "Retail Marketing Manager",
-    "company": "PrincePerelson and Associates",
-    "location": "Salt Lake City, UT",
-    "url": "https://www.linkedin.com/jobs/view/retail-marketing-manager-at-princeperelson-and-associates-4502451480",
-    "posted_at": "2026-12-17T17:44:29Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager",
-      "digital marketing"
-    ],
-    "found_at": "2026-12-17T19:44:29Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4486534659",
-    "title": "Manager, Paid Seach (Retail Media Networks)",
-    "company": "Publicis Media",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/manager-paid-seach-retail-media-networks-at-publicis-media-4486534659",
-    "posted_at": "2026-12-17T17:38:54Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "pinterest ads",
-      "retail media"
-    ],
-    "found_at": "2026-12-17T18:38:54Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4486532707",
-    "title": "Senior Associate, Paid Search (Retail Media Networks)",
-    "company": "Publicis Media",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/senior-associate-paid-search-retail-media-networks-at-publicis-media-4486532707",
-    "posted_at": "2026-12-17T17:38:54Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "pinterest ads",
-      "retail media"
-    ],
-    "found_at": "2026-12-17T18:38:54Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4424612913",
-    "title": "Senior Analyst, Paid Social",
-    "company": "Spark Foundry",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/senior-analyst-paid-social-at-spark-foundry-4424612913",
-    "posted_at": "2026-12-17T17:38:51Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads",
-      "paid social"
-    ],
-    "found_at": "2026-12-17T18:38:51Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503745157",
-    "title": "CRM & Lifecycle Marketing Manager- Retail",
-    "company": "InfoStride",
-    "location": "New Jersey, United States",
-    "url": "https://www.linkedin.com/jobs/view/crm-lifecycle-marketing-manager-retail-at-infostride-4503745157",
-    "posted_at": "2026-12-17T17:36:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing"
-    ],
-    "found_at": "2026-12-17T21:36:48Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502448656",
-    "title": "Marketing Operations Sr Consultant",
-    "company": "Travelers",
-    "location": "Hartford, CT",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-sr-consultant-at-travelers-4502448656",
-    "posted_at": "2026-12-17T17:31:57Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-17T22:31:57Z",
     "apply_verified": true
   }
 ]
