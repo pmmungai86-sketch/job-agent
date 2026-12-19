@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4503350457",
+    "title": "Manager, Integrated Marketing (SeaWorld San Diego)",
+    "company": "SeaWorld Parks & Entertainment",
+    "location": "San Diego, CA",
+    "url": "https://www.linkedin.com/jobs/view/manager-integrated-marketing-seaworld-san-diego-at-seaworld-parks-entertainment-4503350457",
+    "posted_at": "2026-12-19T06:44:50Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-19T07:44:50Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503335462",
     "title": "Senior Google Ads Media Buyer",
     "company": "Innovative Metrics",
@@ -10,7 +30,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +50,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -50,7 +70,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -71,14 +91,15 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "paid search",
       "ppc",
       "google ads",
-      "google shopping"
+      "google shopping",
+      "digital marketing"
     ],
     "found_at": "2026-12-19T04:37:16Z",
     "apply_verified": true
@@ -94,7 +115,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -114,7 +135,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -134,7 +155,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -473,7 +494,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "demand generation"
     ],
     "found_at": "2026-12-19T01:52:30Z",
     "apply_verified": true
@@ -637,7 +659,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-director-growth-crm-digital-experience-at-proper-hospitality-4502982700",
     "posted_at": "2026-12-18T20:57:22Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -1224,6 +1246,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502957757",
+    "title": "Director, Demand Generation",
+    "company": "Boldr",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/director-demand-generation-at-boldr-4502957757",
+    "posted_at": "2026-12-18T17:46:51Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "found_at": "2026-12-19T07:46:51Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502553277",
     "title": "Assistant Analyst, Digital Marketing Operations - A&F Co.",
     "company": "Abercrombie & Fitch Co.",
@@ -1653,6 +1695,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502937697",
+    "title": "Senior Director, Demand & Growth Marketing",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-director-demand-growth-marketing-at-jobgether-4502937697",
+    "posted_at": "2026-12-18T15:46:51Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "found_at": "2026-12-19T07:46:51Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502958089",
     "title": "Digital Marketing Specialist",
     "company": "My Senior Health Plan",
@@ -1674,6 +1736,26 @@
       "meta ads"
     ],
     "found_at": "2026-12-18T16:33:40Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504105700",
+    "title": "Digital Marketing Specialist",
+    "company": "The Fellowship Family",
+    "location": "Valdosta, GA",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-the-fellowship-family-4504105700",
+    "posted_at": "2026-12-18T15:44:49Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-19T07:44:49Z",
     "apply_verified": true
   },
   {
@@ -2298,7 +2380,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-growth-marketing-levoit-cosori-at-vesync-4479766934",
     "posted_at": "2026-12-18T12:53:10Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -2775,6 +2857,26 @@
       "ppc"
     ],
     "found_at": "2026-12-18T14:45:18Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502487905",
+    "title": "Marketing Manager",
+    "company": "Travis Credit Union",
+    "location": "Vacaville, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-travis-credit-union-4502487905",
+    "posted_at": "2026-12-18T07:44:50Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-19T07:44:50Z",
     "apply_verified": true
   },
   {
@@ -6214,7 +6316,7 @@
     "url": "https://www.linkedin.com/jobs/view/ecommerce-growth-specialist-at-keller-executive-search-4503709229",
     "posted_at": "2026-12-17T14:38:00Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -7077,153 +7179,6 @@
       "martech"
     ],
     "found_at": "2026-12-17T22:31:58Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503435986",
-    "title": "Sr. Paid Search Marketing Manager (PPC)",
-    "company": "PlanetArt",
-    "location": "Pleasanton, CA",
-    "url": "https://www.linkedin.com/jobs/view/sr-paid-search-marketing-manager-ppc-at-planetart-4503435986",
-    "posted_at": "2026-12-17T07:45:01Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search",
-      "ppc",
-      "google ads",
-      "google shopping",
-      "pinterest ads",
-      "paid acquisition",
-      "user acquisition"
-    ],
-    "found_at": "2026-12-17T09:45:01Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502334792",
-    "title": "Director of Marketing & Intake",
-    "company": "Jobgether",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-intake-at-jobgether-4502334792",
-    "posted_at": "2026-12-17T07:34:45Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-17T11:34:45Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501663185",
-    "title": "Head of Product Marketing (East Coast US)",
-    "company": "n8n",
-    "location": "Florida, United States",
-    "url": "https://www.linkedin.com/jobs/view/head-of-product-marketing-east-coast-us-at-n8n-4501663185",
-    "posted_at": "2026-12-17T07:33:46Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-17T07:57:46Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503439510",
-    "title": "Marketing Operations Manager",
-    "company": "Todyl",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-todyl-4503439510",
-    "posted_at": "2026-12-17T06:57:44Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-17T07:57:44Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503435633",
-    "title": "Marketing Operations Specialist",
-    "company": "Trustwell",
-    "location": "Durham, NC",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-specialist-at-trustwell-4503435633",
-    "posted_at": "2026-12-17T06:57:44Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-17T07:57:44Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502341489",
-    "title": "Field Marketing Specialist 5",
-    "company": "Archer",
-    "location": "Nashville, TN",
-    "url": "https://www.linkedin.com/jobs/view/field-marketing-specialist-5-at-archer-4502341489",
-    "posted_at": "2026-12-17T06:55:59Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-17T13:55:59Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503433754",
-    "title": "Director of Demand Generation",
-    "company": "Todyl",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/director-of-demand-generation-at-todyl-4503433754",
-    "posted_at": "2026-12-17T06:49:07Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "found_at": "2026-12-17T12:49:07Z",
     "apply_verified": true
   }
 ]
