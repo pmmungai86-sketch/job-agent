@@ -10,7 +10,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,13 +30,93 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "digital marketing"
     ],
     "found_at": "2026-12-19T19:31:41Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4434175385",
+    "title": "Senior Analyst, Retail Media Strategy & Activation",
+    "company": "Kepler",
+    "location": "Philadelphia, PA",
+    "url": "https://www.linkedin.com/jobs/view/senior-analyst-retail-media-strategy-activation-at-kepler-4434175385",
+    "posted_at": "2026-12-19T18:29:27Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retail media"
+    ],
+    "found_at": "2026-12-19T20:29:27Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502589776",
+    "title": "Senior Paid Media Specialist, Google Ads",
+    "company": "Wing Assistant",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-media-specialist-google-ads-at-wing-assistant-4502589776",
+    "posted_at": "2026-12-19T18:29:24Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "user acquisition"
+    ],
+    "found_at": "2026-12-19T20:29:24Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4488021598",
+    "title": "Mgr, Retail Media Sales",
+    "company": "Tractor Supply Company",
+    "location": "Brentwood, TN",
+    "url": "https://www.linkedin.com/jobs/view/mgr-retail-media-sales-at-tractor-supply-company-4488021598",
+    "posted_at": "2026-12-19T17:29:27Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retail media"
+    ],
+    "found_at": "2026-12-19T20:29:27Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4487357435",
+    "title": "Senior Vice President, Retail Media",
+    "company": "Mars United Commerce",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-vice-president-retail-media-at-mars-united-commerce-4487357435",
+    "posted_at": "2026-12-19T17:29:27Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retail media"
+    ],
+    "found_at": "2026-12-19T20:29:27Z",
     "apply_verified": true
   },
   {
@@ -70,7 +150,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -91,7 +171,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -140,7 +220,8 @@
       "digital performance",
       "digital marketing",
       "demand generation",
-      "growth marketing"
+      "growth marketing",
+      "user acquisition"
     ],
     "found_at": "2026-12-19T16:38:39Z",
     "apply_verified": true
@@ -183,6 +264,46 @@
       "marketing manager"
     ],
     "found_at": "2026-12-19T19:33:42Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4477329963",
+    "title": "Sr. Product Marketing Specialist",
+    "company": "OpenText",
+    "location": "Lexington, KY",
+    "url": "https://www.linkedin.com/jobs/view/sr-product-marketing-specialist-at-opentext-4477329963",
+    "posted_at": "2026-12-19T15:29:25Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-19T20:29:25Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4425986485",
+    "title": "Performance Marketing Manager",
+    "company": "Vercel",
+    "location": "New York, United States",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-vercel-4425986485",
+    "posted_at": "2026-12-19T15:29:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "user acquisition"
+    ],
+    "found_at": "2026-12-19T20:29:23Z",
     "apply_verified": true
   },
   {
@@ -306,6 +427,47 @@
     "apply_verified": true
   },
   {
+    "id": "li-4487771612",
+    "title": "Director of Product Marketing",
+    "company": "PandaDoc",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/director-of-product-marketing-at-pandadoc-4487771612",
+    "posted_at": "2026-12-19T14:29:26Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-19T20:29:26Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503356986",
+    "title": "Field Marketing Manager – USA ( Cyber Security)-(East/Central/West)",
+    "company": "The Second Office",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-%E2%80%93-usa-cyber-security-east-central-west-at-the-second-office-4503356986",
+    "posted_at": "2026-12-19T14:29:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing",
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-19T20:29:25Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4495877562",
     "title": "Marketing Manager",
     "company": "Park Place Finance",
@@ -388,7 +550,8 @@
       "account-based marketing",
       "b2b marketing"
     ],
-    "found_at": "2026-12-19T14:28:56Z"
+    "found_at": "2026-12-19T14:28:56Z",
+    "apply_verified": true
   },
   {
     "id": "li-4488081455",
@@ -428,7 +591,8 @@
     "keywords": [
       "b2b marketing"
     ],
-    "found_at": "2026-12-19T15:02:13Z"
+    "found_at": "2026-12-19T15:02:13Z",
+    "apply_verified": true
   },
   {
     "id": "li-4454945685",
@@ -547,7 +711,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "hubspot marketing"
+      "hubspot marketing",
+      "account-based marketing"
     ],
     "found_at": "2026-12-19T10:29:08Z",
     "apply_verified": true
@@ -1181,6 +1346,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504191326",
+    "title": "Director of Marketing",
+    "company": "SPS",
+    "location": "Nashville, TN",
+    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-at-sps-4504191326",
+    "posted_at": "2026-12-19T00:29:26Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-19T20:29:26Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504197125",
     "title": "Principal, Product Marketing - Mid Market AI",
     "company": "Intuit",
@@ -1319,6 +1504,25 @@
     ],
     "found_at": "2026-12-19T19:33:42Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4504185194",
+    "title": "Vice President Strategic Growth",
+    "company": "AffirmedRx, a Public Benefit Corporation",
+    "location": "Louisville, KY",
+    "url": "https://www.linkedin.com/jobs/view/vice-president-strategic-growth-at-affirmedrx-a-public-benefit-corporation-4504185194",
+    "posted_at": "2026-12-18T23:29:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "customer acquisition"
+    ],
+    "found_at": "2026-12-19T20:29:22Z"
   },
   {
     "id": "li-4504161867",
@@ -1826,6 +2030,46 @@
       "microsoft ads"
     ],
     "found_at": "2026-12-18T21:31:49Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504106491",
+    "title": "Senior Product Marketing Manager (B2B SaaS)",
+    "company": "Searchability®",
+    "location": "New York City Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-b2b-saas-at-searchability%C2%AE-4504106491",
+    "posted_at": "2026-12-18T20:29:26Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-19T20:29:26Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4416967971",
+    "title": "Growth Lead, House of Atlas",
+    "company": "Athena Club",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/growth-lead-house-of-atlas-at-athena-club-4416967971",
+    "posted_at": "2026-12-18T20:29:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "found_at": "2026-12-19T20:29:26Z",
     "apply_verified": true
   },
   {
@@ -2931,7 +3175,9 @@
     "source": "linkedin",
     "keywords": [
       "linkedin ads",
-      "demand generation"
+      "demand generation",
+      "account-based marketing",
+      "b2b marketing"
     ],
     "found_at": "2026-12-18T16:33:39Z",
     "apply_verified": true
@@ -2951,7 +3197,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "hubspot marketing"
+      "hubspot marketing",
+      "b2b marketing"
     ],
     "found_at": "2026-12-19T16:05:35Z",
     "apply_verified": true
@@ -3173,7 +3420,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-media-buyer-agency-at-recruitr-io-4504104691",
     "posted_at": "2026-12-18T15:07:32Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -3226,7 +3473,8 @@
     "keywords": [
       "b2b marketing"
     ],
-    "found_at": "2026-12-19T15:02:13Z"
+    "found_at": "2026-12-19T15:02:13Z",
+    "apply_verified": true
   },
   {
     "id": "li-4492847630",
@@ -3245,7 +3493,8 @@
     "keywords": [
       "b2b marketing"
     ],
-    "found_at": "2026-12-19T15:02:13Z"
+    "found_at": "2026-12-19T15:02:13Z",
+    "apply_verified": true
   },
   {
     "id": "li-4283454859",
@@ -3385,7 +3634,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "demand generation"
+      "demand generation",
+      "account-based marketing"
     ],
     "found_at": "2026-12-18T17:35:10Z",
     "apply_verified": true
@@ -3656,7 +3906,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing manager"
+      "marketing manager",
+      "account-based marketing"
     ],
     "found_at": "2026-12-18T17:33:09Z",
     "apply_verified": true
@@ -4324,14 +4575,15 @@
     "url": "https://www.linkedin.com/jobs/view/senior-field-marketing-manager-mktg-325-at-jobgether-4502077763",
     "posted_at": "2026-12-18T07:38:04Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "account-based marketing"
     ],
     "found_at": "2026-12-18T11:38:04Z",
     "apply_verified": true
@@ -4571,7 +4823,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "manychat"
+      "manychat",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-18T05:48:07Z",
     "apply_verified": true
@@ -4716,7 +4969,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "demand generation"
+      "demand generation",
+      "account-based marketing"
     ],
     "found_at": "2026-12-18T02:45:11Z",
     "apply_verified": true
@@ -5373,7 +5627,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "media buyer"
+      "media buyer",
+      "retail media"
     ],
     "found_at": "2026-12-18T06:54:15Z",
     "apply_verified": true
@@ -5941,179 +6196,6 @@
       "demand generation"
     ],
     "found_at": "2026-12-17T20:40:02Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502475326",
-    "title": "Director of Customer Acquisition",
-    "company": "Apex Advertisers",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-of-customer-acquisition-at-apex-advertisers-4502475326",
-    "posted_at": "2026-12-17T20:19:01Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "user acquisition"
-    ],
-    "found_at": "2026-12-17T20:38:01Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503759784",
-    "title": "Senior Associate, Paid Social",
-    "company": "IPG Mediabrands",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/senior-associate-paid-social-at-ipg-mediabrands-4503759784",
-    "posted_at": "2026-12-17T20:00:49Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads",
-      "pinterest ads",
-      "paid social",
-      "social media advertising"
-    ],
-    "found_at": "2026-12-18T01:00:49Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503765527",
-    "title": "Manager, Paid Search",
-    "company": "KINESSO",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/manager-paid-search-at-kinesso-4503765527",
-    "posted_at": "2026-12-17T19:59:32Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search",
-      "search engine marketing",
-      "ppc"
-    ],
-    "found_at": "2026-12-17T23:59:32Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4487047939",
-    "title": "Sr. Retail Media Director",
-    "company": "Rakuten Advertising",
-    "location": "California, United States",
-    "url": "https://www.linkedin.com/jobs/view/sr-retail-media-director-at-rakuten-advertising-4487047939",
-    "posted_at": "2026-12-17T19:43:26Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retail media"
-    ],
-    "found_at": "2026-12-18T18:43:26Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500503647",
-    "title": "Technical Product Marketing Manager",
-    "company": "Lumafield",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/technical-product-marketing-manager-at-lumafield-4500503647",
-    "posted_at": "2026-12-17T19:40:02Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-17T20:40:02Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4489633211",
-    "title": "Senior Strategic Marketing Manager",
-    "company": "CyLogic",
-    "location": "Sterling, VA",
-    "url": "https://www.linkedin.com/jobs/view/senior-strategic-marketing-manager-at-cylogic-4489633211",
-    "posted_at": "2026-12-17T19:40:02Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-17T20:40:02Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503748917",
-    "title": "Paid Social Manager",
-    "company": "Talent Edge Recruiting",
-    "location": "Greater Houston",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-manager-at-talent-edge-recruiting-4503748917",
-    "posted_at": "2026-12-17T19:38:01Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "user acquisition",
-      "meta ads",
-      "facebook ads",
-      "paid social",
-      "media buyer",
-      "paid media"
-    ],
-    "found_at": "2026-12-17T20:38:01Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501272560",
-    "title": "Director of Growth Marketing",
-    "company": "HIRECLOUT",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/director-of-growth-marketing-at-hireclout-4501272560",
-    "posted_at": "2026-12-17T19:38:00Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing",
-      "demand generation",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-17T20:38:00Z",
     "apply_verified": true
   }
 ]
