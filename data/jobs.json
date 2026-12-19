@@ -1,5 +1,28 @@
 [
   {
+    "id": "li-4504301822",
+    "title": "Senior Digital Performance Marketing Manager",
+    "company": "ChargePoint",
+    "location": "Campbell, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-digital-performance-marketing-manager-at-chargepoint-4504301822",
+    "posted_at": "2026-12-19T04:23:16Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "ppc",
+      "google ads",
+      "google shopping"
+    ],
+    "found_at": "2026-12-19T04:37:16Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504306369",
     "title": "Product Marketing Manager",
     "company": "Within",
@@ -10,7 +33,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +53,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -50,7 +73,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -74,7 +97,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -95,7 +118,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -115,7 +138,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -135,7 +158,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -308,7 +331,9 @@
     "source": "linkedin",
     "keywords": [
       "ppc",
-      "paid acquisition"
+      "paid acquisition",
+      "paid search",
+      "search engine marketing"
     ],
     "found_at": "2026-12-18T22:29:59Z",
     "apply_verified": true
@@ -539,7 +564,8 @@
       "youtube ads",
       "paid acquisition",
       "digital performance",
-      "performance marketing"
+      "performance marketing",
+      "google shopping"
     ],
     "found_at": "2026-12-18T21:33:50Z",
     "apply_verified": true
@@ -904,6 +930,26 @@
       "martech"
     ],
     "found_at": "2026-12-18T19:40:35Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504153098",
+    "title": "Search Engine Marketing Manager (Remote, Houston)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-houston-at-blacksmith-agency-4504153098",
+    "posted_at": "2026-12-18T18:39:20Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-19T04:39:20Z",
     "apply_verified": true
   },
   {
@@ -3023,7 +3069,8 @@
     "keywords": [
       "paid search",
       "google ads",
-      "google shopping"
+      "google shopping",
+      "search engine marketing"
     ],
     "found_at": "2026-12-18T06:56:16Z",
     "apply_verified": true
@@ -3693,7 +3740,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-18T22:32:00Z",
     "apply_verified": true
@@ -3713,9 +3761,11 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google shopping"
+      "google shopping",
+      "search engine marketing"
     ],
-    "found_at": "2026-12-18T22:32:00Z"
+    "found_at": "2026-12-18T22:32:00Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503780273",
@@ -3811,7 +3861,7 @@
     "url": "https://www.linkedin.com/jobs/view/principal-amazon-ppc-manager-at-luminize-4503780100",
     "posted_at": "2026-12-17T21:59:33Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4068,7 +4118,8 @@
       "paid search",
       "google ads",
       "paid acquisition",
-      "search engine marketing"
+      "search engine marketing",
+      "google shopping"
     ],
     "found_at": "2026-12-18T06:54:15Z",
     "apply_verified": true
@@ -5702,7 +5753,10 @@
     "source": "linkedin",
     "keywords": [
       "google shopping",
-      "google ads"
+      "google ads",
+      "paid search",
+      "search engine marketing",
+      "ppc"
     ],
     "found_at": "2026-12-17T17:34:43Z",
     "apply_verified": true
@@ -7102,46 +7156,6 @@
       "demand generation"
     ],
     "found_at": "2026-12-17T05:40:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4496840782",
-    "title": "Sr. Integrated Marketing Manager - D2C",
-    "company": "PetPlace",
-    "location": "Saguaro Mountain, AZ",
-    "url": "https://www.linkedin.com/jobs/view/sr-integrated-marketing-manager-d2c-at-petplace-4496840782",
-    "posted_at": "2026-12-17T03:50:33Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-18T03:50:33Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503415498",
-    "title": "Digital Marketing Specialist",
-    "company": "Mix Tape Ventures",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-mix-tape-ventures-4503415498",
-    "posted_at": "2026-12-17T03:48:02Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "found_at": "2026-12-17T04:48:02Z",
     "apply_verified": true
   }
 ]

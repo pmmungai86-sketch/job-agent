@@ -1,42 +1,5 @@
 [
   {
-    "run_at": "2026-12-17T04:52:06Z",
-    "keywords": [
-      "social media advertising",
-      "digital advertising",
-      "paid acquisition",
-      "digital performance",
-      "digital marketing",
-      "marketing manager"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "social media advertising": 0,
-      "digital advertising": 0,
-      "paid acquisition": 0,
-      "digital performance": 10,
-      "digital marketing": 10,
-      "marketing manager": 10
-    },
-    "new_jobs": 24,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 6,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 2,
-    "easy_apply_total": 118,
-    "total_jobs_tracked": 299,
-    "errors": [
-      "[social media advertising p0] HTTP 429",
-      "[digital advertising p0] HTTP 429",
-      "[paid acquisition p0] HTTP 429",
-      "[paid acquisition f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-17T05:48:28Z",
     "keywords": [
       "demand generation",
@@ -1841,5 +1804,36 @@
       "[fractional marketing f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
+  },
+  {
+    "run_at": "2026-12-19T04:43:44Z",
+    "keywords": [
+      "paid search",
+      "search engine marketing",
+      "sem",
+      "ppc",
+      "google ads",
+      "google shopping"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "paid search": 10,
+      "search engine marketing": 10,
+      "sem": 10,
+      "ppc": 10,
+      "google ads": 10,
+      "google shopping": 10
+    },
+    "new_jobs": 10,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 7,
+    "pruned_irrelevant": 1,
+    "dupes_removed": 2,
+    "easy_apply_total": 120,
+    "total_jobs_tracked": 343,
+    "errors": []
   }
 ]
