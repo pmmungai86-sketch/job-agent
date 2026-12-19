@@ -1,5 +1,26 @@
 [
   {
+    "id": "li-4504391080",
+    "title": "PPC Specialist (Social Paid / Adwords)",
+    "company": "Bold+Beyond",
+    "location": "Los Angeles, CA",
+    "url": "https://www.linkedin.com/jobs/view/ppc-specialist-social-paid-adwords-at-bold%2Bbeyond-4504391080",
+    "posted_at": "2026-12-19T23:17:38Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads",
+      "paid social"
+    ],
+    "found_at": "2026-12-19T23:53:38Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503435986",
     "title": "Sr. Paid Search Marketing Manager (PPC)",
     "company": "PlanetArt",
@@ -10,13 +31,14 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "ppc",
       "google ads",
-      "google shopping"
+      "google shopping",
+      "pinterest ads"
     ],
     "found_at": "2026-12-19T23:24:35Z",
     "apply_verified": true
@@ -32,7 +54,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -53,7 +75,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -73,7 +95,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -97,7 +119,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing manager"
+      "marketing manager",
+      "tiktok ads"
     ],
     "found_at": "2026-12-19T19:33:42Z",
     "apply_verified": true
@@ -113,7 +136,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -134,7 +157,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -156,7 +179,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -745,7 +768,9 @@
       "digital marketing",
       "user acquisition",
       "paid social",
-      "digital advertising"
+      "digital advertising",
+      "meta ads",
+      "facebook ads"
     ],
     "found_at": "2026-12-19T13:37:09Z",
     "apply_verified": true
@@ -1345,7 +1370,8 @@
     "source": "linkedin",
     "keywords": [
       "paid acquisition",
-      "media buyer"
+      "media buyer",
+      "facebook ads"
     ],
     "found_at": "2026-12-19T06:48:18Z",
     "apply_verified": true
@@ -1436,7 +1462,8 @@
     "keywords": [
       "meta ads",
       "facebook ads",
-      "paid social"
+      "paid social",
+      "linkedin ads"
     ],
     "found_at": "2026-12-19T17:57:44Z",
     "apply_verified": true
@@ -1706,7 +1733,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "social media advertising"
+      "social media advertising",
+      "facebook ads"
     ],
     "found_at": "2026-12-19T06:46:16Z",
     "apply_verified": true
@@ -2060,7 +2088,8 @@
       "performance marketing",
       "ppc",
       "google ads",
-      "search engine marketing"
+      "search engine marketing",
+      "meta ads"
     ],
     "found_at": "2026-12-18T23:07:05Z",
     "apply_verified": true
@@ -2208,7 +2237,8 @@
       "paid social",
       "meta ads",
       "tiktok ads",
-      "social media advertising"
+      "social media advertising",
+      "facebook ads"
     ],
     "found_at": "2026-12-18T23:09:07Z",
     "apply_verified": true
@@ -3314,7 +3344,8 @@
       "digital advertising",
       "paid acquisition",
       "performance marketing",
-      "linkedin ads"
+      "linkedin ads",
+      "meta ads"
     ],
     "found_at": "2026-12-18T21:31:49Z",
     "apply_verified": true
@@ -3914,7 +3945,8 @@
       "paid media",
       "media buyer",
       "user acquisition",
-      "ppc"
+      "ppc",
+      "pinterest ads"
     ],
     "found_at": "2026-12-18T15:39:32Z",
     "apply_verified": true
@@ -4131,7 +4163,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-manager-remote-at-silverback-strategies-4504101550",
     "posted_at": "2026-12-18T14:33:41Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5879,166 +5911,6 @@
       "google shopping"
     ],
     "found_at": "2026-12-18T07:59:41Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502494203",
-    "title": "Marketing Operations Specialist, Heinz College",
-    "company": "Carnegie Mellon University",
-    "location": "Pittsburgh, PA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-specialist-heinz-college-at-carnegie-mellon-university-4502494203",
-    "posted_at": "2026-12-17T23:52:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-18T04:52:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503747340",
-    "title": "Manager, Paid Search",
-    "company": "DEPT®",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/manager-paid-search-at-dept%C2%AE-4503747340",
-    "posted_at": "2026-12-17T23:51:33Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-17T23:59:33Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503782916",
-    "title": "Director, Demand Generation",
-    "company": "Alkami Technology",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-demand-generation-at-alkami-technology-4503782916",
-    "posted_at": "2026-12-17T23:45:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "found_at": "2026-12-18T02:45:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502043249",
-    "title": "Marketing Operations Campaign Manager, Direct Mail",
-    "company": "Omada Health",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-campaign-manager-direct-mail-at-omada-health-4502043249",
-    "posted_at": "2026-12-17T23:44:40Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-18T19:44:40Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502483555",
-    "title": "Senior Manager of AI Sign Language Translation Marketing",
-    "company": "Sorenson Communications",
-    "location": "Salt Lake City, UT",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-of-ai-sign-language-translation-marketing-at-sorenson-communications-4502483555",
-    "posted_at": "2026-12-17T23:44:05Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-18T05:44:05Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503786528",
-    "title": "Director, Product Marketing – Managed Services",
-    "company": "Rimini Street",
-    "location": "Las Vegas, NV",
-    "url": "https://www.linkedin.com/jobs/view/director-product-marketing-%E2%80%93-managed-services-at-rimini-street-4503786528",
-    "posted_at": "2026-12-17T23:43:24Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-18T18:43:24Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503791385",
-    "title": "Strategic Growth Executive",
-    "company": "AffirmedRx, a Public Benefit Corporation",
-    "location": "Louisville, KY",
-    "url": "https://www.linkedin.com/jobs/view/strategic-growth-executive-at-affirmedrx-a-public-benefit-corporation-4503791385",
-    "posted_at": "2026-12-17T23:42:28Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "customer acquisition"
-    ],
-    "found_at": "2026-12-18T10:42:28Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4491498597",
-    "title": "GROWTH MARKETING MANAGER",
-    "company": "Title Nine",
-    "location": "Emeryville, CA",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-title-nine-4491498597",
-    "posted_at": "2026-12-17T23:38:04Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-18T11:38:04Z",
     "apply_verified": true
   }
 ]
