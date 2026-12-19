@@ -10,7 +10,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +30,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -50,7 +50,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -70,7 +70,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -90,7 +90,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -110,7 +110,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -150,7 +150,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -171,7 +171,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -327,6 +327,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504359372",
+    "title": "Email Marketing Specialist - Remote Opportunity",
+    "company": "Torentify",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/email-marketing-specialist-remote-opportunity-at-torentify-4504359372",
+    "posted_at": "2026-12-19T15:04:10Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-19T21:04:10Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503365829",
     "title": "Digital Marketing Manager, Email and Marketing Automation",
     "company": "Allegion US",
@@ -341,7 +361,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing automation"
+      "marketing automation",
+      "crm marketing"
     ],
     "found_at": "2026-12-19T16:01:30Z"
   },
@@ -569,7 +590,9 @@
     "source": "linkedin",
     "keywords": [
       "crm marketing",
-      "retention marketing"
+      "retention marketing",
+      "email marketing",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-19T15:06:16Z",
     "apply_verified": true
@@ -732,7 +755,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "crm marketing"
+      "crm marketing",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-19T15:06:16Z",
     "apply_verified": true
@@ -1002,7 +1026,8 @@
     "keywords": [
       "email marketing"
     ],
-    "found_at": "2026-12-19T15:04:15Z"
+    "found_at": "2026-12-19T15:04:15Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503335462",
@@ -1822,6 +1847,66 @@
       "pinterest ads"
     ],
     "found_at": "2026-12-18T23:07:04Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503777945",
+    "title": "Marketing Lead",
+    "company": "AIR Communities",
+    "location": "Denver, CO",
+    "url": "https://www.linkedin.com/jobs/view/marketing-lead-at-air-communities-4503777945",
+    "posted_at": "2026-12-18T21:06:15Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-19T21:06:15Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502951587",
+    "title": "Email Marketing Specialist",
+    "company": "Best Lawyers",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/email-marketing-specialist-at-best-lawyers-4502951587",
+    "posted_at": "2026-12-18T21:04:11Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-19T21:04:11Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503997878",
+    "title": "Lifecycle Marketing Specialist",
+    "company": "KellyOCG",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-specialist-at-kellyocg-4503997878",
+    "posted_at": "2026-12-18T21:04:11Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-19T21:04:11Z",
     "apply_verified": true
   },
   {
@@ -2742,7 +2827,7 @@
     "url": "https://www.linkedin.com/jobs/view/crm-manager-ecommerce-fashion-retail-at-infostride-4504129448",
     "posted_at": "2026-12-18T17:42:36Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2923,7 +3008,8 @@
     "keywords": [
       "email marketing"
     ],
-    "found_at": "2026-12-19T15:04:15Z"
+    "found_at": "2026-12-19T15:04:15Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502948776",
@@ -3454,7 +3540,8 @@
     "keywords": [
       "email marketing"
     ],
-    "found_at": "2026-12-19T15:04:15Z"
+    "found_at": "2026-12-19T15:04:15Z",
+    "apply_verified": true
   },
   {
     "id": "li-4488084048",
@@ -4259,7 +4346,8 @@
       "crm marketing",
       "retention marketing",
       "martech",
-      "email marketing"
+      "email marketing",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-18T11:42:07Z",
     "apply_verified": true
@@ -4886,7 +4974,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing automation"
+      "marketing automation",
+      "crm marketing"
     ],
     "found_at": "2026-12-19T02:42:38Z",
     "apply_verified": true
@@ -4919,7 +5008,7 @@
     "url": "https://www.linkedin.com/jobs/view/email-marketing-specialist-at-romph-pou-agency-4502451074",
     "posted_at": "2026-12-18T01:54:32Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6062,140 +6151,6 @@
       "performance marketing"
     ],
     "found_at": "2026-12-18T21:31:48Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502470590",
-    "title": "Senior Associate, DTC Paid Media & Performance Marketing",
-    "company": "Bayland Health",
-    "location": "California, United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-associate-dtc-paid-media-performance-marketing-at-bayland-health-4502470590",
-    "posted_at": "2026-12-17T21:00:48Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "tiktok ads",
-      "paid social",
-      "digital performance",
-      "media buyer",
-      "pinterest ads",
-      "youtube ads",
-      "performance marketing"
-    ],
-    "found_at": "2026-12-18T01:00:48Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502482017",
-    "title": "Paid Advertising Specialist",
-    "company": "ActOne Group",
-    "location": "Cherry Hill, NJ",
-    "url": "https://www.linkedin.com/jobs/view/paid-advertising-specialist-at-actone-group-4502482017",
-    "posted_at": "2026-12-17T20:54:15Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "paid search",
-      "google ads",
-      "paid acquisition",
-      "search engine marketing",
-      "google shopping"
-    ],
-    "found_at": "2026-12-18T06:54:15Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502475395",
-    "title": "Digital Marketing Manager",
-    "company": "Method Recruiting, a 3x Inc. 5000 company",
-    "location": "Greater Chicago Area",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-method-recruiting-a-3x-inc-5000-company-4502475395",
-    "posted_at": "2026-12-17T20:43:10Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "found_at": "2026-12-18T02:43:10Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502468587",
-    "title": "Account Manager, Social Media & Influencer Marketing",
-    "company": "af&co.",
-    "location": "San Francisco Bay Area",
-    "url": "https://www.linkedin.com/jobs/view/account-manager-social-media-influencer-marketing-at-af-co-4502468587",
-    "posted_at": "2026-12-17T20:33:42Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "social media advertising"
-    ],
-    "found_at": "2026-12-18T16:33:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503758897",
-    "title": "Events Marketing Manager",
-    "company": "Phaxis",
-    "location": "New Jersey, United States",
-    "url": "https://www.linkedin.com/jobs/view/events-marketing-manager-at-phaxis-4503758897",
-    "posted_at": "2026-12-17T20:31:11Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-17T23:31:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502458857",
-    "title": "Demand Generation Manager",
-    "company": "OmniTrust",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/demand-generation-manager-at-omnitrust-4502458857",
-    "posted_at": "2026-12-17T20:31:02Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "demand generation"
-    ],
-    "found_at": "2026-12-17T20:40:02Z",
     "apply_verified": true
   }
 ]

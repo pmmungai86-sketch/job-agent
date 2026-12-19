@@ -1,45 +1,5 @@
 [
   {
-    "run_at": "2026-12-18T00:09:41Z",
-    "keywords": [
-      "paid search",
-      "search engine marketing",
-      "sem",
-      "ppc",
-      "google ads",
-      "google shopping"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "paid search": 10,
-      "search engine marketing": 10,
-      "sem": 10,
-      "ppc": 0,
-      "google ads": 10,
-      "google shopping": 0
-    },
-    "new_jobs": 22,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 8,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 0,
-    "easy_apply_total": 129,
-    "total_jobs_tracked": 314,
-    "errors": [
-      "[paid search f_AL] HTTP 429",
-      "[sem f_AL] HTTP 429",
-      "[ppc p0] HTTP 429",
-      "[ppc f_AL] HTTP 429",
-      "[google ads f_AL] HTTP 429",
-      "[google shopping p0] HTTP 429",
-      "[google shopping f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-18T01:04:53Z",
     "keywords": [
       "performance max",
@@ -1770,6 +1730,40 @@
     "total_jobs_tracked": 297,
     "errors": [
       "[customer acquisition f_AL] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-19T21:10:37Z",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing automation",
+      "marketing operations"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "email marketing": 10,
+      "crm marketing": 10,
+      "lifecycle marketing": 10,
+      "retention marketing": 10,
+      "marketing automation": 10,
+      "marketing operations": 10
+    },
+    "new_jobs": 14,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 12,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 4,
+    "easy_apply_total": 101,
+    "total_jobs_tracked": 295,
+    "errors": [
+      "[crm marketing f_AL] HTTP 429",
+      "[marketing automation f_AL] HTTP 429"
     ]
   }
 ]
