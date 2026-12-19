@@ -1,42 +1,5 @@
 [
   {
-    "run_at": "2026-12-17T12:55:11Z",
-    "keywords": [
-      "digital performance",
-      "digital marketing",
-      "marketing manager",
-      "demand generation",
-      "lead generation",
-      "growth marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "digital performance": 10,
-      "digital marketing": 10,
-      "marketing manager": 10,
-      "demand generation": 10,
-      "lead generation": 10,
-      "growth marketing": 0
-    },
-    "new_jobs": 15,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 18,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 2,
-    "easy_apply_total": 128,
-    "total_jobs_tracked": 301,
-    "errors": [
-      "[digital performance f_AL] HTTP 429",
-      "[lead generation f_AL] HTTP 429",
-      "[growth marketing p0] HTTP 429",
-      "[growth marketing f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-17T14:02:05Z",
     "keywords": [
       "customer acquisition",
@@ -1804,6 +1767,39 @@
     "errors": [
       "[performance marketing f_AL] HTTP 429",
       "[verify li-4503335462] HTTP 404"
+    ]
+  },
+  {
+    "run_at": "2026-12-19T12:07:16Z",
+    "keywords": [
+      "ppc",
+      "google ads",
+      "google shopping",
+      "performance max",
+      "microsoft ads",
+      "youtube ads"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "ppc": 10,
+      "google ads": 10,
+      "google shopping": 10,
+      "performance max": 10,
+      "microsoft ads": 10,
+      "youtube ads": 10
+    },
+    "new_jobs": 10,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 13,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 2,
+    "easy_apply_total": 123,
+    "total_jobs_tracked": 336,
+    "errors": [
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
 ]
