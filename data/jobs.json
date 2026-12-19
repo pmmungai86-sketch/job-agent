@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4495423109",
+    "title": "(Senior) Marketing Manager",
+    "company": "Flagship Pioneering",
+    "location": "Cambridge, MA",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-manager-at-flagship-pioneering-4495423109",
+    "posted_at": "2026-12-19T10:28:08Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-19T10:29:08Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4485839970",
     "title": "Manager, Marketing Automation",
     "company": "Zelis",
@@ -10,13 +30,33 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "marketing automation"
     ],
     "found_at": "2026-12-19T09:38:23Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504336131",
+    "title": "Senior Associate Consumer Marketing Manager",
+    "company": "Domino's",
+    "location": "Ann Arbor, MI",
+    "url": "https://www.linkedin.com/jobs/view/senior-associate-consumer-marketing-manager-at-domino-s-4504336131",
+    "posted_at": "2026-12-19T07:29:06Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-19T10:29:06Z",
     "apply_verified": true
   },
   {
@@ -54,7 +94,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "ai marketing"
     ],
     "found_at": "2026-12-19T08:38:23Z",
     "apply_verified": true
@@ -348,6 +389,26 @@
       "b2b marketing"
     ],
     "found_at": "2026-12-19T08:38:23Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504197125",
+    "title": "Principal, Product Marketing - Mid Market AI",
+    "company": "Intuit",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/principal-product-marketing-mid-market-ai-at-intuit-4504197125",
+    "posted_at": "2026-12-19T00:29:06Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-19T10:29:06Z",
     "apply_verified": true
   },
   {
@@ -917,7 +978,7 @@
     "url": "https://www.linkedin.com/jobs/view/founding-gtm-marketing-partnerships-lead-health-tech-longevity-at-intellus-media-management-4504167081",
     "posted_at": "2026-12-18T20:29:08Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -926,7 +987,8 @@
     "keywords": [
       "fractional marketing"
     ],
-    "found_at": "2026-12-18T20:33:08Z"
+    "found_at": "2026-12-18T20:33:08Z",
+    "apply_verified": true
   },
   {
     "id": "li-4504151791",
@@ -1989,7 +2051,7 @@
     "url": "https://www.linkedin.com/jobs/view/head-of-growth-marketing-ai-lifecycle-sports-tech-at-gl-global-4502536486",
     "posted_at": "2026-12-18T15:31:05Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2263,7 +2325,8 @@
     "keywords": [
       "fractional marketing"
     ],
-    "found_at": "2026-12-18T20:33:08Z"
+    "found_at": "2026-12-18T20:33:08Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503996705",
@@ -2273,7 +2336,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-integration-international-inc-4503996705",
     "posted_at": "2026-12-18T14:33:08Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2282,7 +2345,8 @@
     "keywords": [
       "fractional marketing"
     ],
-    "found_at": "2026-12-18T20:33:08Z"
+    "found_at": "2026-12-18T20:33:08Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503997760",
@@ -2352,6 +2416,26 @@
       "martech"
     ],
     "found_at": "2026-12-18T20:31:03Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502944261",
+    "title": "Content Strategist / Digital Marketing Specialist",
+    "company": "ACL Digital",
+    "location": "Cambridge, MA",
+    "url": "https://www.linkedin.com/jobs/view/content-strategist-digital-marketing-specialist-at-acl-digital-4502944261",
+    "posted_at": "2026-12-18T14:29:10Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-19T10:29:10Z",
     "apply_verified": true
   },
   {
@@ -2442,7 +2526,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-private-practice-4503989885",
     "posted_at": "2026-12-18T13:33:08Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2451,7 +2535,8 @@
     "keywords": [
       "fractional marketing"
     ],
-    "found_at": "2026-12-18T20:33:08Z"
+    "found_at": "2026-12-18T20:33:08Z",
+    "apply_verified": true
   },
   {
     "id": "li-4501327188",
@@ -2861,7 +2946,8 @@
     "keywords": [
       "fractional marketing"
     ],
-    "found_at": "2026-12-18T20:33:08Z"
+    "found_at": "2026-12-18T20:33:08Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502926115",
@@ -2871,7 +2957,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-manager-%2440-hr-remote-at-crossing-hurdles-4502926115",
     "posted_at": "2026-12-18T10:33:08Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2880,7 +2966,8 @@
     "keywords": [
       "fractional marketing"
     ],
-    "found_at": "2026-12-18T20:33:08Z"
+    "found_at": "2026-12-18T20:33:08Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502907875",
@@ -2889,6 +2976,26 @@
     "location": "United States",
     "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-%2450-hr-remote-at-crossing-hurdles-4502907875",
     "posted_at": "2026-12-18T10:33:08Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-18T20:33:08Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502057959",
+    "title": "Email & Lifecycle Marketing Contractor, MyHealthTeam",
+    "company": "Swoop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/email-lifecycle-marketing-contractor-myhealthteam-at-swoop-4502057959",
+    "posted_at": "2026-12-18T10:29:10Z",
     "posted_date_only": false,
     "easy_apply": false,
     "remote": null,
@@ -2899,7 +3006,8 @@
     "keywords": [
       "fractional marketing"
     ],
-    "found_at": "2026-12-18T20:33:08Z"
+    "found_at": "2026-12-19T10:29:10Z",
+    "apply_verified": true
   },
   {
     "id": "li-4451483264",
@@ -4650,7 +4758,7 @@
     "url": "https://www.linkedin.com/jobs/view/events-marketing-manager-at-phaxis-4503758897",
     "posted_at": "2026-12-17T20:31:11Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4659,7 +4767,8 @@
     "keywords": [
       "fractional marketing"
     ],
-    "found_at": "2026-12-17T23:31:11Z"
+    "found_at": "2026-12-17T23:31:11Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502458857",
@@ -4848,7 +4957,8 @@
     "source": "linkedin",
     "keywords": [
       "growth marketing",
-      "demand generation"
+      "demand generation",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-17T20:38:00Z",
     "apply_verified": true
@@ -5484,7 +5594,7 @@
     "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-at-talentpluto-4503743577",
     "posted_at": "2026-12-17T18:40:02Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5945,7 +6055,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-communications-specialist-at-aequor-4502425980",
     "posted_at": "2026-12-17T16:31:11Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5954,7 +6064,8 @@
     "keywords": [
       "fractional marketing"
     ],
-    "found_at": "2026-12-17T23:31:11Z"
+    "found_at": "2026-12-17T23:31:11Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502425947",
@@ -7102,7 +7213,7 @@
     "url": "https://www.linkedin.com/jobs/view/sr-marketing-technology-manager-demand-systems-at-linkedin-4479027814",
     "posted_at": "2026-12-17T10:34:44Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -7113,115 +7224,6 @@
       "ai marketing"
     ],
     "found_at": "2026-12-17T11:34:44Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503462252",
-    "title": "Senior Associate Digital Marketing Manager",
-    "company": "Central Garden & Pet",
-    "location": "Franklin, WI",
-    "url": "https://www.linkedin.com/jobs/view/senior-associate-digital-marketing-manager-at-central-garden-pet-4503462252",
-    "posted_at": "2026-12-17T09:47:05Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing",
-      "ecommerce marketing",
-      "digital advertising",
-      "youtube ads"
-    ],
-    "found_at": "2026-12-17T12:47:05Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4485544162",
-    "title": "Sr. Associate, Dasher Retention Marketing",
-    "company": "DoorDash",
-    "location": "Seattle, WA",
-    "url": "https://www.linkedin.com/jobs/view/sr-associate-dasher-retention-marketing-at-doordash-4485544162",
-    "posted_at": "2026-12-17T09:45:44Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "crm marketing"
-    ],
-    "found_at": "2026-12-17T14:45:44Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4487010414",
-    "title": "Sr. Digital Marketing Manager II, Web Platform Optimization, SEO & AI Search",
-    "company": "LinkedIn",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/sr-digital-marketing-manager-ii-web-platform-optimization-seo-ai-search-at-linkedin-4487010414",
-    "posted_at": "2026-12-17T09:39:56Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-17T15:39:56Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4468170746",
-    "title": "Growth Marketing Manager, Paid Social",
-    "company": "Thumbtack",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-paid-social-at-thumbtack-4468170746",
-    "posted_at": "2026-12-17T09:38:52Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-17T18:38:52Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4434557973",
-    "title": "Sr. Paid Media Buyer",
-    "company": "Fisher Investments",
-    "location": "Plano, TX",
-    "url": "https://www.linkedin.com/jobs/view/sr-paid-media-buyer-at-fisher-investments-4434557973",
-    "posted_at": "2026-12-17T09:38:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media",
-      "media buyer",
-      "paid acquisition",
-      "user acquisition"
-    ],
-    "found_at": "2026-12-17T16:38:38Z",
     "apply_verified": true
   }
 ]
