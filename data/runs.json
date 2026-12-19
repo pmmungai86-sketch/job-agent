@@ -1,46 +1,5 @@
 [
   {
-    "run_at": "2026-12-17T01:44:17Z",
-    "keywords": [
-      "performance marketing",
-      "paid media",
-      "media buyer",
-      "paid search",
-      "search engine marketing",
-      "sem"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "performance marketing": 10,
-      "paid media": 0,
-      "media buyer": 10,
-      "paid search": 0,
-      "search engine marketing": 10,
-      "sem": 0
-    },
-    "new_jobs": 15,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 21,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 6,
-    "easy_apply_total": 107,
-    "total_jobs_tracked": 285,
-    "errors": [
-      "[paid media p0] HTTP 429",
-      "[paid media f_AL] HTTP 429",
-      "[media buyer f_AL] HTTP 429",
-      "[paid search p0] HTTP 429",
-      "[paid search f_AL] HTTP 429",
-      "[search engine marketing f_AL] HTTP 429",
-      "[sem p0] HTTP 429",
-      "[sem f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-17T02:50:52Z",
     "keywords": [
       "ppc",
@@ -1848,6 +1807,42 @@
     "errors": [
       "[demand generation p0] HTTP 429",
       "[demand generation f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-19T02:00:48Z",
+    "keywords": [
+      "b2b marketing",
+      "ecommerce marketing",
+      "retail media",
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "b2b marketing": 0,
+      "ecommerce marketing": 0,
+      "retail media": 10,
+      "email marketing": 10,
+      "crm marketing": 10,
+      "lifecycle marketing": 10
+    },
+    "new_jobs": 18,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 13,
+    "pruned_irrelevant": 1,
+    "dupes_removed": 5,
+    "easy_apply_total": 117,
+    "total_jobs_tracked": 334,
+    "errors": [
+      "[b2b marketing p0] HTTP 429",
+      "[ecommerce marketing p0] HTTP 429",
+      "[ecommerce marketing f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
