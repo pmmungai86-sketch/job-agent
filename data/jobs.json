@@ -1,5 +1,46 @@
 [
   {
+    "id": "li-4504388104",
+    "title": "Paid Search Manager",
+    "company": "Lamark",
+    "location": "Boca Raton, FL",
+    "url": "https://www.linkedin.com/jobs/view/paid-search-manager-at-lamark-4504388104",
+    "posted_at": "2026-12-19T22:22:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-19T22:36:32Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4461441428",
+    "title": "Orascoptic Sr. Manager, Digital Paid Marketing-Growth & Performance (Madison, WI)",
+    "company": "Nobel Biocare",
+    "location": "Madison, WI",
+    "url": "https://www.linkedin.com/jobs/view/orascoptic-sr-manager-digital-paid-marketing-growth-performance-madison-wi-at-nobel-biocare-4461441428",
+    "posted_at": "2026-12-19T20:32:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-19T22:32:29Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502586932",
     "title": "Head of Marketing",
     "company": "Ghost AI",
@@ -10,7 +51,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,13 +71,73 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "marketing manager"
     ],
     "found_at": "2026-12-19T19:33:42Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503376670",
+    "title": "SEO / SEM Specialist",
+    "company": "Evlo AI",
+    "location": "Phoenix, AZ",
+    "url": "https://www.linkedin.com/jobs/view/seo-sem-specialist-at-evlo-ai-4503376670",
+    "posted_at": "2026-12-19T18:36:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-19T22:36:33Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504366580",
+    "title": "PPC Manager, Urgent Care (Remote, Salt Lake City)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-urgent-care-remote-salt-lake-city-at-blacksmith-agency-4504366580",
+    "posted_at": "2026-12-19T18:36:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "found_at": "2026-12-19T22:36:32Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504373337",
+    "title": "PPC Manager, Urgent Care (Remote, Portland)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-urgent-care-remote-portland-at-blacksmith-agency-4504373337",
+    "posted_at": "2026-12-19T18:36:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "found_at": "2026-12-19T22:36:32Z",
     "apply_verified": true
   },
   {
@@ -87,7 +188,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-specialist-google-ads-at-wing-assistant-4502589776",
     "posted_at": "2026-12-19T18:29:24Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 3,
@@ -95,7 +196,10 @@
     "source": "linkedin",
     "keywords": [
       "user acquisition",
-      "gohighlevel"
+      "gohighlevel",
+      "paid search",
+      "search engine marketing",
+      "media buyer"
     ],
     "found_at": "2026-12-19T20:29:24Z",
     "apply_verified": true
@@ -944,7 +1048,8 @@
       "google ads",
       "google shopping",
       "linkedin ads",
-      "user acquisition"
+      "user acquisition",
+      "search engine marketing"
     ],
     "found_at": "2026-12-19T12:00:55Z",
     "apply_verified": true
@@ -1236,7 +1341,8 @@
       "digital marketing",
       "user acquisition",
       "search engine marketing",
-      "growth marketing"
+      "growth marketing",
+      "performance marketing"
     ],
     "found_at": "2026-12-19T04:37:16Z",
     "apply_verified": true
@@ -1733,6 +1839,66 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504152036",
+    "title": "Search Engine Marketing Manager (Remote, Sacramento)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-sacramento-at-blacksmith-agency-4504152036",
+    "posted_at": "2026-12-18T22:36:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-19T22:36:33Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4485511600",
+    "title": "SEM Senior Lead",
+    "company": "PMG",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/sem-senior-lead-at-pmg-4485511600",
+    "posted_at": "2026-12-18T22:36:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-19T22:36:33Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502962591",
+    "title": "Client Strategy Director, Paid Media – AI-Native B2B Advertising Platform",
+    "company": "Sales Talent Inc.",
+    "location": "Clearwater, FL",
+    "url": "https://www.linkedin.com/jobs/view/client-strategy-director-paid-media-%E2%80%93-ai-native-b2b-advertising-platform-at-sales-talent-inc-4502962591",
+    "posted_at": "2026-12-18T22:36:32Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "found_at": "2026-12-19T22:36:32Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504173454",
     "title": "Digital Marketing Manager",
     "company": "BayMark Health Services",
@@ -1818,7 +1984,8 @@
       "user acquisition",
       "performance marketing",
       "ppc",
-      "google ads"
+      "google ads",
+      "search engine marketing"
     ],
     "found_at": "2026-12-18T23:07:05Z",
     "apply_verified": true
@@ -1922,7 +2089,8 @@
       "ppc",
       "paid acquisition",
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "media buyer"
     ],
     "found_at": "2026-12-18T22:29:59Z",
     "apply_verified": true
@@ -2730,7 +2898,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google ads"
+      "google ads",
+      "search engine marketing"
     ],
     "found_at": "2026-12-19T04:39:20Z",
     "apply_verified": true
@@ -2751,7 +2920,8 @@
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "paid acquisition"
+      "paid acquisition",
+      "search engine marketing"
     ],
     "found_at": "2026-12-18T21:33:51Z",
     "apply_verified": true
@@ -3253,7 +3423,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "performance marketing"
     ],
     "found_at": "2026-12-18T18:43:25Z",
     "apply_verified": true
@@ -3339,7 +3510,9 @@
       "digital performance",
       "user acquisition",
       "performance marketing",
-      "paid acquisition"
+      "paid acquisition",
+      "paid media",
+      "media buyer"
     ],
     "found_at": "2026-12-18T17:35:12Z",
     "apply_verified": true
@@ -3650,7 +3823,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-media-buyer-agency-at-recruitr-io-4504104691",
     "posted_at": "2026-12-18T15:07:32Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -3879,14 +4052,15 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-manager-remote-at-silverback-strategies-4504101550",
     "posted_at": "2026-12-18T14:33:41Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid social"
+      "paid social",
+      "paid media"
     ],
     "found_at": "2026-12-18T16:33:41Z",
     "apply_verified": true
@@ -3997,7 +4171,9 @@
       "google ads",
       "linkedin ads",
       "user acquisition",
-      "paid media"
+      "paid media",
+      "paid search",
+      "search engine marketing"
     ],
     "found_at": "2026-12-18T14:45:18Z",
     "apply_verified": true
@@ -4231,7 +4407,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-growth-marketing-levoit-cosori-at-vesync-4479766934",
     "posted_at": "2026-12-18T12:53:10Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -4975,7 +5151,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "search engine marketing"
+      "search engine marketing",
+      "paid search"
     ],
     "found_at": "2026-12-18T14:45:16Z",
     "apply_verified": true
@@ -5861,7 +6038,8 @@
     "source": "linkedin",
     "keywords": [
       "media buyer",
-      "retail media"
+      "retail media",
+      "paid search"
     ],
     "found_at": "2026-12-18T06:54:15Z",
     "apply_verified": true
@@ -5926,225 +6104,6 @@
       "marketing operations"
     ],
     "found_at": "2026-12-17T23:29:09Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4484099428",
-    "title": "Marketing Automation Data Specialist",
-    "company": "mPulse",
-    "location": "Pennsylvania, United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-automation-data-specialist-at-mpulse-4484099428",
-    "posted_at": "2026-12-17T22:32:01Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance max"
-    ],
-    "found_at": "2026-12-18T22:32:01Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502444852",
-    "title": "Paid Media Specialist",
-    "company": "Insight Global",
-    "location": "Mason, OH",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-specialist-at-insight-global-4502444852",
-    "posted_at": "2026-12-17T22:32:00Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google ads",
-      "google shopping"
-    ],
-    "found_at": "2026-12-18T22:32:00Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4485526027",
-    "title": "SEM Senior Lead",
-    "company": "PMG",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/sem-senior-lead-at-pmg-4485526027",
-    "posted_at": "2026-12-17T22:32:00Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google shopping",
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-18T22:32:00Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503780273",
-    "title": "Developer Marketing Manager, Agent Fabric",
-    "company": "Salesforce",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/developer-marketing-manager-agent-fabric-at-salesforce-4503780273",
-    "posted_at": "2026-12-17T22:29:59Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-17T22:31:59Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502477619",
-    "title": "Senior Marketing Cloud and Automation Specialist",
-    "company": "Plymouth Rock Assurance",
-    "location": "Greater Boston",
-    "url": "https://www.linkedin.com/jobs/view/senior-marketing-cloud-and-automation-specialist-at-plymouth-rock-assurance-4502477619",
-    "posted_at": "2026-12-17T22:28:56Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing automation"
-    ],
-    "found_at": "2026-12-17T22:31:56Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502469853",
-    "title": "Performance Marketing Manager",
-    "company": "Magna Search Group",
-    "location": "New York City Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-magna-search-group-4502469853",
-    "posted_at": "2026-12-17T22:00:48Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "user acquisition"
-    ],
-    "found_at": "2026-12-18T01:00:48Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502479316",
-    "title": "Sr. Manager Paid Social",
-    "company": "phidel digital agency",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/sr-manager-paid-social-at-phidel-digital-agency-4502479316",
-    "posted_at": "2026-12-17T22:00:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "tiktok ads",
-      "paid social",
-      "paid acquisition"
-    ],
-    "found_at": "2026-12-18T01:00:48Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503780100",
-    "title": "Principal Amazon PPC Manager",
-    "company": "Luminize",
-    "location": "San Diego, CA",
-    "url": "https://www.linkedin.com/jobs/view/principal-amazon-ppc-manager-at-luminize-4503780100",
-    "posted_at": "2026-12-17T21:59:33Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing",
-      "paid acquisition",
-      "paid search",
-      "ppc"
-    ],
-    "found_at": "2026-12-17T23:59:33Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503786024",
-    "title": "Seo + PPC specialist",
-    "company": "Inch & Co.",
-    "location": "Charlotte, NC",
-    "url": "https://www.linkedin.com/jobs/view/seo-%2B-ppc-specialist-at-inch-co-4503786024",
-    "posted_at": "2026-12-17T21:59:33Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-17T23:59:33Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4432126126",
-    "title": "Paid Media Manager (SEM/PPC)",
-    "company": "YPM",
-    "location": "Irvine, CA",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-sem-ppc-at-ypm-4432126126",
-    "posted_at": "2026-12-17T21:59:32Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search",
-      "search engine marketing",
-      "paid acquisition",
-      "google ads",
-      "paid media",
-      "ppc",
-      "google shopping",
-      "youtube ads",
-      "pinterest ads"
-    ],
-    "found_at": "2026-12-17T23:59:32Z",
     "apply_verified": true
   }
 ]
