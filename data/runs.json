@@ -1,45 +1,5 @@
 [
   {
-    "run_at": "2026-12-17T02:50:52Z",
-    "keywords": [
-      "ppc",
-      "google ads",
-      "google shopping",
-      "performance max",
-      "microsoft ads",
-      "youtube ads"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "ppc": 10,
-      "google ads": 10,
-      "google shopping": 0,
-      "performance max": 10,
-      "microsoft ads": 0,
-      "youtube ads": 10
-    },
-    "new_jobs": 10,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 12,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 4,
-    "easy_apply_total": 105,
-    "total_jobs_tracked": 279,
-    "errors": [
-      "[ppc f_AL] HTTP 429",
-      "[google ads f_AL] HTTP 429",
-      "[google shopping p0] HTTP 429",
-      "[google shopping f_AL] HTTP 429",
-      "[performance max f_AL] HTTP 429",
-      "[microsoft ads p0] HTTP 429",
-      "[youtube ads f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-17T03:45:43Z",
     "keywords": [
       "meta ads",
@@ -1843,6 +1803,40 @@
       "[b2b marketing p0] HTTP 429",
       "[ecommerce marketing p0] HTTP 429",
       "[ecommerce marketing f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-19T02:46:43Z",
+    "keywords": [
+      "retention marketing",
+      "marketing automation",
+      "marketing operations",
+      "martech",
+      "ai marketing",
+      "hubspot marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "retention marketing": 0,
+      "marketing automation": 10,
+      "marketing operations": 10,
+      "martech": 10,
+      "ai marketing": 10,
+      "hubspot marketing": 10
+    },
+    "new_jobs": 28,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 5,
+    "pruned_irrelevant": 1,
+    "dupes_removed": 11,
+    "easy_apply_total": 115,
+    "total_jobs_tracked": 345,
+    "errors": [
+      "[retention marketing p0] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
