@@ -10,13 +10,74 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "ai marketing"
     ],
     "found_at": "2026-12-19T16:05:33Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504368005",
+    "title": "Paid Media Planner/Buyer",
+    "company": "Dagger",
+    "location": "Atlanta, GA",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-planner-buyer-at-dagger-4504368005",
+    "posted_at": "2026-12-19T15:40:40Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media",
+      "media buyer"
+    ],
+    "found_at": "2026-12-19T16:40:40Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4426554650",
+    "title": "Paid Media Lead (Remote US) - Future Opening",
+    "company": "Directive",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-lead-remote-us-future-opening-at-directive-4426554650",
+    "posted_at": "2026-12-19T15:40:40Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-19T16:40:40Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4443085353",
+    "title": "Director of Performance Marketing & Customer Growth",
+    "company": "Gateway Fiber",
+    "location": "Minneapolis, MN",
+    "url": "https://www.linkedin.com/jobs/view/director-of-performance-marketing-customer-growth-at-gateway-fiber-4443085353",
+    "posted_at": "2026-12-19T15:38:39Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-19T16:38:39Z",
     "apply_verified": true
   },
   {
@@ -30,7 +91,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -50,13 +111,53 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "marketing automation"
     ],
     "found_at": "2026-12-19T16:01:30Z"
+  },
+  {
+    "id": "li-4482016294",
+    "title": "Associate Director, Paid Media",
+    "company": "rEvolution",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/associate-director-paid-media-at-revolution-4482016294",
+    "posted_at": "2026-12-19T14:40:40Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-19T16:40:40Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4435171681",
+    "title": "Senior Paid Media Strategist (Remote US) - Future Opening",
+    "company": "Directive",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-media-strategist-remote-us-future-opening-at-directive-4435171681",
+    "posted_at": "2026-12-19T14:40:40Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-19T16:40:40Z",
+    "apply_verified": true
   },
   {
     "id": "li-4495877562",
@@ -194,7 +295,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "meta ads"
+      "meta ads",
+      "performance marketing",
+      "paid media"
     ],
     "found_at": "2026-12-19T12:44:55Z",
     "apply_verified": true
@@ -581,7 +684,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid acquisition"
+      "paid acquisition",
+      "media buyer"
     ],
     "found_at": "2026-12-19T06:48:18Z",
     "apply_verified": true
@@ -601,7 +705,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid acquisition"
+      "paid acquisition",
+      "media buyer"
     ],
     "found_at": "2026-12-19T06:48:18Z",
     "apply_verified": true
@@ -689,7 +794,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "user acquisition"
+      "user acquisition",
+      "performance marketing"
     ],
     "found_at": "2026-12-19T14:28:55Z",
     "apply_verified": true
@@ -2368,6 +2474,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504104478",
+    "title": "Senior Paid Media Manager (Remote)",
+    "company": "Silverback Strategies",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-media-manager-remote-at-silverback-strategies-4504104478",
+    "posted_at": "2026-12-18T16:40:40Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-19T16:40:40Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4488239548",
     "title": "Acquisition Marketing Lead",
     "company": "Sploot Veterinary Care",
@@ -2690,7 +2816,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-media-buyer-agency-at-recruitr-io-4504104691",
     "posted_at": "2026-12-18T15:07:32Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -3031,7 +3157,8 @@
       "performance marketing",
       "google ads",
       "linkedin ads",
-      "user acquisition"
+      "user acquisition",
+      "paid media"
     ],
     "found_at": "2026-12-18T14:45:18Z",
     "apply_verified": true
@@ -3264,7 +3391,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-growth-marketing-levoit-cosori-at-vesync-4479766934",
     "posted_at": "2026-12-18T12:53:10Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -5179,7 +5306,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-client-manager-at-premier-online-marketing-4502480148",
     "posted_at": "2026-12-17T21:55:56Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5356,7 +5483,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-advertising-specialist-at-actone-group-4502482017",
     "posted_at": "2026-12-17T20:54:15Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6587,149 +6714,6 @@
       "digital performance"
     ],
     "found_at": "2026-12-18T02:43:09Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4479943167",
-    "title": "Field Marketing Manager",
-    "company": "Quantum Machines",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-at-quantum-machines-4479943167",
-    "posted_at": "2026-12-17T16:40:02Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-17T20:40:02Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4423507513",
-    "title": "Producer, Viral Marketing",
-    "company": "MrBeast",
-    "location": "Greenville, NC",
-    "url": "https://www.linkedin.com/jobs/view/producer-viral-marketing-at-mrbeast-4423507513",
-    "posted_at": "2026-12-17T16:39:30Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads"
-    ],
-    "found_at": "2026-12-18T15:39:30Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4492183656",
-    "title": "Director of Growth & E-Commerce",
-    "company": "FoodStory Brands",
-    "location": "Phoenix, AZ",
-    "url": "https://www.linkedin.com/jobs/view/director-of-growth-e-commerce-at-foodstory-brands-4492183656",
-    "posted_at": "2026-12-17T16:38:00Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing",
-      "digital performance",
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-17T20:38:00Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4484288132",
-    "title": "Territory Manager, Patient Growth",
-    "company": "Hopscotch Primary Care",
-    "location": "Asheville, NC",
-    "url": "https://www.linkedin.com/jobs/view/territory-manager-patient-growth-at-hopscotch-primary-care-4484288132",
-    "posted_at": "2026-12-17T16:38:00Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "customer acquisition"
-    ],
-    "found_at": "2026-12-17T20:38:00Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4492122688",
-    "title": "Director of Marketing",
-    "company": "Marco Technologies",
-    "location": "Minnesota, United States",
-    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-at-marco-technologies-4492122688",
-    "posted_at": "2026-12-17T16:34:45Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-17T21:34:45Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503734179",
-    "title": "Marketing Operations Lead (Remote)",
-    "company": "Crewlia",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4503734179",
-    "posted_at": "2026-12-17T16:31:57Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-17T22:31:57Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502425980",
-    "title": "Marketing Communications Specialist",
-    "company": "Aequor",
-    "location": "Rochester, MN",
-    "url": "https://www.linkedin.com/jobs/view/marketing-communications-specialist-at-aequor-4502425980",
-    "posted_at": "2026-12-17T16:31:11Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-17T23:31:11Z",
     "apply_verified": true
   }
 ]
