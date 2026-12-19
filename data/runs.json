@@ -1,40 +1,5 @@
 [
   {
-    "run_at": "2026-12-18T02:49:16Z",
-    "keywords": [
-      "digital performance",
-      "digital marketing",
-      "marketing manager",
-      "demand generation",
-      "lead generation",
-      "growth marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "digital performance": 10,
-      "digital marketing": 10,
-      "marketing manager": 0,
-      "demand generation": 10,
-      "lead generation": 10,
-      "growth marketing": 10
-    },
-    "new_jobs": 20,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 7,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 3,
-    "easy_apply_total": 128,
-    "total_jobs_tracked": 323,
-    "errors": [
-      "[marketing manager p0] HTTP 429",
-      "[marketing manager f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-18T03:56:35Z",
     "keywords": [
       "customer acquisition",
@@ -1756,6 +1721,39 @@
     "total_jobs_tracked": 293,
     "errors": [
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-19T23:27:01Z",
+    "keywords": [
+      "ppc",
+      "google ads",
+      "google shopping",
+      "performance max",
+      "microsoft ads",
+      "youtube ads"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "ppc": 10,
+      "google ads": 10,
+      "google shopping": 10,
+      "performance max": 10,
+      "microsoft ads": 10,
+      "youtube ads": 10
+    },
+    "new_jobs": 13,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 13,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 4,
+    "easy_apply_total": 103,
+    "total_jobs_tracked": 289,
+    "errors": [
+      "[microsoft ads f_AL] HTTP 429"
     ]
   }
 ]
