@@ -10,13 +10,33 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "marketing manager"
     ],
     "found_at": "2026-12-19T07:44:50Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504323362",
+    "title": "Director of Product Marketing",
+    "company": "Sitecore",
+    "location": "Washington, DC",
+    "url": "https://www.linkedin.com/jobs/view/director-of-product-marketing-at-sitecore-4504323362",
+    "posted_at": "2026-12-19T05:38:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-19T08:38:23Z",
     "apply_verified": true
   },
   {
@@ -30,7 +50,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -50,7 +70,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -70,7 +90,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -91,7 +111,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -99,7 +119,8 @@
       "ppc",
       "google ads",
       "google shopping",
-      "digital marketing"
+      "digital marketing",
+      "user acquisition"
     ],
     "found_at": "2026-12-19T04:37:16Z",
     "apply_verified": true
@@ -115,7 +136,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -135,7 +156,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -251,6 +272,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504305042",
+    "title": "Director of Product Marketing, SaaS (M365)",
+    "company": "Rubrik",
+    "location": "Palo Alto, CA",
+    "url": "https://www.linkedin.com/jobs/view/director-of-product-marketing-saas-m365-at-rubrik-4504305042",
+    "posted_at": "2026-12-19T00:38:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-19T08:38:23Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502575273",
     "title": "Marketing & Brand Specialist / On-site",
     "company": "gpac",
@@ -308,6 +349,26 @@
       "marketing automation"
     ],
     "found_at": "2026-12-19T02:42:38Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503310379",
+    "title": "Global Marketing Director",
+    "company": "FlackTek™",
+    "location": "Louisville, CO",
+    "url": "https://www.linkedin.com/jobs/view/global-marketing-director-at-flacktek%E2%84%A2-4503310379",
+    "posted_at": "2026-12-18T23:38:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-19T08:38:23Z",
     "apply_verified": true
   },
   {
@@ -1553,7 +1614,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-shaka-wear-4502935853",
     "posted_at": "2026-12-18T16:43:25Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -1919,7 +1980,8 @@
       "facebook ads",
       "paid social",
       "paid media",
-      "media buyer"
+      "media buyer",
+      "user acquisition"
     ],
     "found_at": "2026-12-18T15:39:32Z",
     "apply_verified": true
@@ -3373,7 +3435,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-engineer-at-corgi-4503906354",
     "posted_at": "2026-12-18T00:57:22Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4651,7 +4713,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-strategic-marketing-manager-at-cylogic-4489633211",
     "posted_at": "2026-12-17T19:40:02Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4718,7 +4780,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-associate-b2b-digital-marketing-retail-paid-media-at-bayland-health-4502469359",
     "posted_at": "2026-12-17T19:36:46Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5095,7 +5157,7 @@
     "url": "https://www.linkedin.com/jobs/view/acquisition-marketing-director-at-method-recruiting-a-3x-inc-5000-company-4502476083",
     "posted_at": "2026-12-17T18:50:27Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5341,7 +5403,7 @@
     "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-at-talentpluto-4503743577",
     "posted_at": "2026-12-17T18:40:02Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5679,7 +5741,7 @@
     "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-at-quantum-machines-4479943167",
     "posted_at": "2026-12-17T16:40:02Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6567,7 +6629,7 @@
     "url": "https://www.linkedin.com/jobs/view/retail-media-trader-amazon-dsp-at-creative-circle-4476476525",
     "posted_at": "2026-12-17T12:58:02Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
