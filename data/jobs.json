@@ -1,5 +1,45 @@
 [
   {
+    "id": "li-4487774579",
+    "title": "Digital Marketing Associate (Remote)",
+    "company": "M3 USA",
+    "location": "Fort Washington, PA",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-associate-remote-at-m3-usa-4487774579",
+    "posted_at": "2026-12-19T13:08:09Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "social media advertising",
+      "digital marketing"
+    ],
+    "found_at": "2026-12-19T13:37:09Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4486965095",
+    "title": "Vibee - Marketing Manager",
+    "company": "Insomniac Events",
+    "location": "Las Vegas, NV",
+    "url": "https://www.linkedin.com/jobs/view/vibee-marketing-manager-at-insomniac-events-4486965095",
+    "posted_at": "2026-12-19T12:43:13Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-19T13:43:13Z"
+  },
+  {
     "id": "li-4454945685",
     "title": "Senior Paid Media Channel Manager",
     "company": "Purpose Brands, LLC",
@@ -10,7 +50,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +70,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -50,7 +90,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -74,9 +114,12 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "performance marketing",
+      "digital advertising",
+      "paid acquisition"
     ],
-    "found_at": "2026-12-19T11:02:31Z"
+    "found_at": "2026-12-19T11:02:31Z",
+    "apply_verified": true
   },
   {
     "id": "li-4504344070",
@@ -913,7 +956,8 @@
       "performance marketing",
       "paid media",
       "youtube ads",
-      "paid acquisition"
+      "paid acquisition",
+      "digital advertising"
     ],
     "found_at": "2026-12-18T21:31:48Z",
     "apply_verified": true
@@ -1489,7 +1533,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid search"
+      "paid search",
+      "paid acquisition"
     ],
     "found_at": "2026-12-18T21:33:51Z",
     "apply_verified": true
@@ -2270,7 +2315,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "digital advertising"
     ],
     "found_at": "2026-12-18T18:43:25Z",
     "apply_verified": true
@@ -4619,7 +4665,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-manager-sem-ppc-at-ypm-4432126126",
     "posted_at": "2026-12-17T21:59:32Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4647,7 +4693,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-client-manager-at-premier-online-marketing-4502480148",
     "posted_at": "2026-12-17T21:55:56Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4719,7 +4765,8 @@
     "source": "linkedin",
     "keywords": [
       "user acquisition",
-      "media buyer"
+      "media buyer",
+      "paid acquisition"
     ],
     "found_at": "2026-12-18T10:44:29Z",
     "apply_verified": true
@@ -4823,7 +4870,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-advertising-specialist-at-actone-group-4502482017",
     "posted_at": "2026-12-17T20:54:15Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5478,7 +5525,7 @@
     "url": "https://www.linkedin.com/jobs/view/acquisition-marketing-director-at-method-recruiting-a-3x-inc-5000-company-4502476083",
     "posted_at": "2026-12-17T18:50:27Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6836,155 +6883,6 @@
       "growth marketing"
     ],
     "found_at": "2026-12-18T13:53:10Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4486088919",
-    "title": "Paid Social Media Specialist",
-    "company": "Connection",
-    "location": "Hillsborough County, NH",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-media-specialist-at-connection-4486088919",
-    "posted_at": "2026-12-17T13:38:53Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-17T18:38:53Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4487252468",
-    "title": "Growth Marketing Lead, Vertical (Hybrid)",
-    "company": "Rippling",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketing-lead-vertical-hybrid-at-rippling-4487252468",
-    "posted_at": "2026-12-17T13:37:59Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "found_at": "2026-12-17T20:37:59Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503482708",
-    "title": "Email Marketing Manager, Nurture, AWS Integrated Demand Center",
-    "company": "Amazon Web Services (AWS)",
-    "location": "New York, United States",
-    "url": "https://www.linkedin.com/jobs/view/email-marketing-manager-nurture-aws-integrated-demand-center-at-amazon-web-services-aws-4503482708",
-    "posted_at": "2026-12-17T13:36:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "email marketing",
-      "lifecycle marketing"
-    ],
-    "found_at": "2026-12-17T21:36:48Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500303245",
-    "title": "Entry Level Marketing and Sales",
-    "company": "Pace Marketing Inc.",
-    "location": "Wilmington, DE",
-    "url": "https://www.linkedin.com/jobs/view/entry-level-marketing-and-sales-at-pace-marketing-inc-4500303245",
-    "posted_at": "2026-12-17T13:34:44Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance max"
-    ],
-    "found_at": "2026-12-17T17:34:44Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502397096",
-    "title": "Digital Marketing Manager",
-    "company": "Haystack",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-haystack-4502397096",
-    "posted_at": "2026-12-17T13:00:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "linkedin ads",
-      "paid social"
-    ],
-    "found_at": "2026-12-18T01:00:48Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4476476525",
-    "title": "Retail Media Trader - Amazon DSP",
-    "company": "Creative Circle",
-    "location": "Cincinnati, OH",
-    "url": "https://www.linkedin.com/jobs/view/retail-media-trader-amazon-dsp-at-creative-circle-4476476525",
-    "posted_at": "2026-12-17T12:58:02Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retail media",
-      "pinterest ads"
-    ],
-    "found_at": "2026-12-17T13:58:02Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4486839870",
-    "title": "Senior Media Buyer, RoadWarrior",
-    "company": "System1",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-media-buyer-roadwarrior-at-system1-4486839870",
-    "posted_at": "2026-12-17T12:56:58Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "user acquisition",
-      "media buyer",
-      "paid acquisition",
-      "google shopping"
-    ],
-    "found_at": "2026-12-17T13:55:58Z",
     "apply_verified": true
   }
 ]
