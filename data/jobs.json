@@ -10,7 +10,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -32,13 +32,35 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads",
+      "digital advertising",
+      "digital performance"
+    ],
+    "found_at": "2026-12-18T23:07:05Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504164365",
+    "title": "Marketing Manager",
+    "company": "AIAA",
+    "location": "Reston, VA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-aiaa-4504164365",
+    "posted_at": "2026-12-18T22:00:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
     "verify_attempts": 0,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "linkedin ads"
+      "marketing manager"
     ],
-    "found_at": "2026-12-18T23:07:05Z",
+    "found_at": "2026-12-19T00:00:25Z",
     "apply_verified": true
   },
   {
@@ -56,7 +78,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ppc"
+      "ppc",
+      "paid acquisition"
     ],
     "found_at": "2026-12-18T22:29:59Z",
     "apply_verified": true
@@ -119,9 +142,51 @@
     "keywords": [
       "performance marketing",
       "paid media",
-      "youtube ads"
+      "youtube ads",
+      "paid acquisition"
     ],
     "found_at": "2026-12-18T21:31:48Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504155701",
+    "title": "Digital Performance Media Manager",
+    "company": "Bluebeam",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/digital-performance-media-manager-at-bluebeam-4504155701",
+    "posted_at": "2026-12-18T20:58:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital performance"
+    ],
+    "found_at": "2026-12-18T23:58:22Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502561558",
+    "title": "Digital Marketing Manager",
+    "company": "JoyBridge Kids",
+    "location": "Brentwood, TN",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-joybridge-kids-4502561558",
+    "posted_at": "2026-12-18T20:58:22Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital performance",
+      "digital marketing"
+    ],
+    "found_at": "2026-12-18T23:58:22Z",
     "apply_verified": true
   },
   {
@@ -161,7 +226,9 @@
     "keywords": [
       "media buyer",
       "google ads",
-      "youtube ads"
+      "youtube ads",
+      "paid acquisition",
+      "digital performance"
     ],
     "found_at": "2026-12-18T21:33:50Z",
     "apply_verified": true
@@ -187,7 +254,9 @@
       "facebook ads",
       "linkedin ads",
       "pinterest ads",
-      "paid social"
+      "paid social",
+      "digital advertising",
+      "paid acquisition"
     ],
     "found_at": "2026-12-18T21:31:49Z",
     "apply_verified": true
@@ -331,6 +400,47 @@
       "marketing automation"
     ],
     "found_at": "2026-12-18T19:40:35Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502979065",
+    "title": "Manager, Brand Marketing (Foraging & Sprouts Brand)",
+    "company": "Sprouts Farmers Market",
+    "location": "Phoenix, AZ",
+    "url": "https://www.linkedin.com/jobs/view/manager-brand-marketing-foraging-sprouts-brand-at-sprouts-farmers-market-4502979065",
+    "posted_at": "2026-12-18T19:00:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-19T00:00:24Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502974912",
+    "title": "Digital Performance Manager",
+    "company": "Tiny Mighty Communications",
+    "location": "Nashville Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/digital-performance-manager-at-tiny-mighty-communications-4502974912",
+    "posted_at": "2026-12-18T18:58:22Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital performance",
+      "digital marketing"
+    ],
+    "found_at": "2026-12-18T23:58:22Z",
     "apply_verified": true
   },
   {
@@ -501,6 +611,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4481735453",
+    "title": "Director of Growth Marketing",
+    "company": "Leeds Professional Resources",
+    "location": "Fort Lauderdale, FL",
+    "url": "https://www.linkedin.com/jobs/view/director-of-growth-marketing-at-leeds-professional-resources-4481735453",
+    "posted_at": "2026-12-18T18:00:23Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-19T00:00:23Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502553277",
     "title": "Assistant Analyst, Digital Marketing Operations - A&F Co.",
     "company": "Abercrombie & Fitch Co.",
@@ -663,7 +793,10 @@
       "ppc",
       "facebook ads",
       "pinterest ads",
-      "paid social"
+      "paid social",
+      "social media advertising",
+      "digital advertising",
+      "paid acquisition"
     ],
     "found_at": "2026-12-18T21:31:49Z",
     "apply_verified": true
@@ -687,6 +820,26 @@
       "growth marketing"
     ],
     "found_at": "2026-12-18T17:35:11Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502948776",
+    "title": "Marketing Manager, Windows Category & Surface Marketing",
+    "company": "Qualcomm",
+    "location": "Washington, DC",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-windows-category-surface-marketing-at-qualcomm-4502948776",
+    "posted_at": "2026-12-18T17:00:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-19T00:00:24Z",
     "apply_verified": true
   },
   {
@@ -807,7 +960,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "growth marketing"
+      "growth marketing",
+      "digital advertising",
+      "digital performance"
     ],
     "found_at": "2026-12-18T17:35:12Z",
     "apply_verified": true
@@ -851,7 +1006,8 @@
     "keywords": [
       "marketing manager"
     ],
-    "found_at": "2026-12-18T17:33:09Z"
+    "found_at": "2026-12-18T17:33:09Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502963008",
@@ -882,7 +1038,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-my-senior-health-plan-4502958089",
     "posted_at": "2026-12-18T15:46:40Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -1190,7 +1346,7 @@
     "url": "https://www.linkedin.com/jobs/view/strategic-marketing-manager-at-epm-scientific-4504110316",
     "posted_at": "2026-12-18T14:33:09Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -1199,7 +1355,8 @@
     "keywords": [
       "marketing manager"
     ],
-    "found_at": "2026-12-18T17:33:09Z"
+    "found_at": "2026-12-18T17:33:09Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502950149",
@@ -1375,7 +1532,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-scientific-search-4476663764",
     "posted_at": "2026-12-18T13:33:09Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -1384,7 +1541,8 @@
     "keywords": [
       "marketing manager"
     ],
-    "found_at": "2026-12-18T17:33:09Z"
+    "found_at": "2026-12-18T17:33:09Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503989885",
@@ -1443,6 +1601,26 @@
       "ai marketing"
     ],
     "found_at": "2026-12-18T20:31:04Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4462080418",
+    "title": "Integrated Marketing Communications Manager",
+    "company": "VeSync",
+    "location": "Tustin, CA",
+    "url": "https://www.linkedin.com/jobs/view/integrated-marketing-communications-manager-at-vesync-4462080418",
+    "posted_at": "2026-12-18T13:00:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-19T00:00:25Z",
     "apply_verified": true
   },
   {
@@ -1585,6 +1763,26 @@
       "hubspot marketing"
     ],
     "found_at": "2026-12-18T12:50:23Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503469179",
+    "title": "Marketing Activations & Communication Manager",
+    "company": "La Bottega Collective",
+    "location": "New York City Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/marketing-activations-communication-manager-at-la-bottega-collective-4503469179",
+    "posted_at": "2026-12-18T12:00:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-19T00:00:25Z",
     "apply_verified": true
   },
   {
@@ -2139,7 +2337,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-manager-franchised-food-concepts-at-scandic-consultants-4502068312",
     "posted_at": "2026-12-18T04:50:08Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -2346,7 +2544,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-granite-construction-4502917079",
     "posted_at": "2026-12-18T00:50:09Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2397,7 +2595,8 @@
       "demand generation",
       "growth marketing",
       "performance marketing",
-      "digital performance"
+      "digital performance",
+      "digital marketing"
     ],
     "found_at": "2026-12-18T02:45:11Z",
     "apply_verified": true
@@ -2520,6 +2719,46 @@
       "tiktok ads"
     ],
     "found_at": "2026-12-18T01:00:50Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501683177",
+    "title": "Manager, Marketing - Nightlife",
+    "company": "Resorts World Las Vegas",
+    "location": "Las Vegas, NV",
+    "url": "https://www.linkedin.com/jobs/view/manager-marketing-nightlife-at-resorts-world-las-vegas-4501683177",
+    "posted_at": "2026-12-18T00:00:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-19T00:00:24Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503735212",
+    "title": "Marketing Manager",
+    "company": "Ascendo Resources",
+    "location": "Jacksonville, FL",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-ascendo-resources-4503735212",
+    "posted_at": "2026-12-18T00:00:24Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-19T00:00:24Z",
     "apply_verified": true
   },
   {
@@ -2739,7 +2978,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid social"
+      "paid social",
+      "social media advertising"
     ],
     "found_at": "2026-12-18T23:09:07Z",
     "apply_verified": true
@@ -3019,7 +3259,7 @@
     "url": "https://www.linkedin.com/jobs/view/principal-amazon-ppc-manager-at-luminize-4503780100",
     "posted_at": "2026-12-17T21:59:33Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3062,7 +3302,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-manager-sem-ppc-at-ypm-4432126126",
     "posted_at": "2026-12-17T21:59:32Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3090,7 +3330,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-client-manager-at-premier-online-marketing-4502480148",
     "posted_at": "2026-12-17T21:55:56Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3236,7 +3476,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-associate-dtc-paid-media-performance-marketing-at-bayland-health-4502470590",
     "posted_at": "2026-12-17T21:00:48Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3263,7 +3503,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-advertising-specialist-at-actone-group-4502482017",
     "posted_at": "2026-12-17T20:54:15Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3914,7 +4154,7 @@
     "url": "https://www.linkedin.com/jobs/view/acquisition-marketing-director-at-method-recruiting-a-3x-inc-5000-company-4502476083",
     "posted_at": "2026-12-17T18:50:27Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5243,7 +5483,8 @@
     "source": "linkedin",
     "keywords": [
       "media buyer",
-      "paid media"
+      "paid media",
+      "digital advertising"
     ],
     "found_at": "2026-12-18T13:55:12Z",
     "apply_verified": true
@@ -5424,7 +5665,7 @@
     "url": "https://www.linkedin.com/jobs/view/associate-director-of-paid-media-phoenix-at-creative-circle-4493459012",
     "posted_at": "2026-12-17T12:38:38Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5738,7 +5979,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid media"
+      "paid media",
+      "social media advertising"
     ],
     "found_at": "2026-12-17T16:38:38Z",
     "apply_verified": true
@@ -5793,7 +6035,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-associate-digital-marketing-manager-at-central-garden-pet-4503462252",
     "posted_at": "2026-12-17T09:47:05Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6002,7 +6244,7 @@
     "url": "https://www.linkedin.com/jobs/view/sr-paid-search-marketing-manager-ppc-at-planetart-4503435986",
     "posted_at": "2026-12-17T07:45:01Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -6611,109 +6853,6 @@
       "b2b marketing"
     ],
     "found_at": "2026-12-17T05:44:25Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4476234746",
-    "title": "Senior Search Marketing Manager",
-    "company": "EF Educational Tours",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/senior-search-marketing-manager-at-ef-educational-tours-4476234746",
-    "posted_at": "2026-12-16T23:59:33Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-17T23:59:33Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502308377",
-    "title": "Marketing Manager",
-    "company": "AMAX",
-    "location": "Fremont, CA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-amax-4502308377",
-    "posted_at": "2026-12-16T23:48:03Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager",
-      "account-based marketing",
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-17T04:48:03Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503278704",
-    "title": "Partner Marketing Contractor (Remote)",
-    "company": "Deloitte",
-    "location": "Illinois, United States",
-    "url": "https://www.linkedin.com/jobs/view/partner-marketing-contractor-remote-at-deloitte-4503278704",
-    "posted_at": "2026-12-16T23:41:59Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-17T15:41:59Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503274894",
-    "title": "Email Marketing Specialist",
-    "company": "Chester River Consulting",
-    "location": "Pensacola, FL",
-    "url": "https://www.linkedin.com/jobs/view/email-marketing-specialist-at-chester-river-consulting-4503274894",
-    "posted_at": "2026-12-16T23:21:32Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 4,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "marketing automation"
-    ],
-    "found_at": "2026-12-16T23:29:32Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501617672",
-    "title": "Marketing Manager",
-    "company": "Creative Circle",
-    "location": "Houston, TX",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-creative-circle-4501617672",
-    "posted_at": "2026-12-16T23:16:12Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-17T00:09:12Z",
     "apply_verified": true
   }
 ]
