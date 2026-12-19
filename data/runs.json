@@ -1,44 +1,5 @@
 [
   {
-    "run_at": "2026-12-17T19:48:32Z",
-    "keywords": [
-      "social media advertising",
-      "digital advertising",
-      "paid acquisition",
-      "digital performance",
-      "digital marketing",
-      "marketing manager"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "social media advertising": 0,
-      "digital advertising": 0,
-      "paid acquisition": 10,
-      "digital performance": 10,
-      "digital marketing": 0,
-      "marketing manager": 10
-    },
-    "new_jobs": 20,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 29,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 1,
-    "easy_apply_total": 125,
-    "total_jobs_tracked": 288,
-    "errors": [
-      "[social media advertising p0] HTTP 429",
-      "[digital advertising p0] HTTP 429",
-      "[digital advertising f_AL] HTTP 429",
-      "[digital performance f_AL] HTTP 429",
-      "[digital marketing p0] HTTP 429",
-      "[digital marketing f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-17T20:44:02Z",
     "keywords": [
       "demand generation",
@@ -1789,6 +1750,42 @@
     "total_jobs_tracked": 322,
     "errors": [
       "[gohighlevel f_AL] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-19T17:35:14Z",
+    "keywords": [
+      "paid search",
+      "search engine marketing",
+      "sem",
+      "ppc",
+      "google ads",
+      "google shopping"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "paid search": 10,
+      "search engine marketing": 10,
+      "sem": 10,
+      "ppc": 10,
+      "google ads": 0,
+      "google shopping": 10
+    },
+    "new_jobs": 10,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 8,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 2,
+    "easy_apply_total": 107,
+    "total_jobs_tracked": 322,
+    "errors": [
+      "[paid search f_AL] HTTP 429",
+      "[google ads p0] HTTP 429",
+      "[google shopping f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
 ]

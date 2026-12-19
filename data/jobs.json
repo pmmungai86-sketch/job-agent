@@ -10,7 +10,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1589,7 +1589,8 @@
       "user acquisition",
       "performance marketing",
       "meta ads",
-      "paid search"
+      "paid search",
+      "google ads"
     ],
     "found_at": "2026-12-18T21:31:49Z",
     "apply_verified": true
@@ -2287,6 +2288,44 @@
     "apply_verified": true
   },
   {
+    "id": "li-4503782337",
+    "title": "Paid Search Strategist",
+    "company": "829 Studios",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-search-strategist-at-829-studios-4503782337",
+    "posted_at": "2026-12-18T17:31:11Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "found_at": "2026-12-19T17:31:11Z"
+  },
+  {
+    "id": "li-4502919593",
+    "title": "Senior ML Software Engineer, Search Ads and Ads on Google Experience",
+    "company": "Google",
+    "location": "Mountain View, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-ml-software-engineer-search-ads-and-ads-on-google-experience-at-google-4502919593",
+    "posted_at": "2026-12-18T17:31:11Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "found_at": "2026-12-19T17:31:11Z"
+  },
+  {
     "id": "li-4502972220",
     "title": "Growth Marketing Manager",
     "company": "Radar",
@@ -2640,7 +2679,8 @@
       "digital advertising",
       "digital marketing",
       "youtube ads",
-      "meta ads"
+      "meta ads",
+      "google ads"
     ],
     "found_at": "2026-12-18T16:33:40Z",
     "apply_verified": true
@@ -2827,7 +2867,8 @@
       "paid social",
       "paid media",
       "media buyer",
-      "user acquisition"
+      "user acquisition",
+      "ppc"
     ],
     "found_at": "2026-12-18T15:39:32Z",
     "apply_verified": true
@@ -5107,7 +5148,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-specialist-at-insight-global-4502444852",
     "posted_at": "2026-12-17T22:32:00Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5774,7 +5815,8 @@
       "paid social",
       "media buyer",
       "performance marketing",
-      "youtube ads"
+      "youtube ads",
+      "google ads"
     ],
     "found_at": "2026-12-17T21:36:46Z",
     "apply_verified": true
@@ -6015,7 +6057,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google shopping"
+      "google shopping",
+      "search engine marketing"
     ],
     "found_at": "2026-12-18T08:01:42Z",
     "apply_verified": true
@@ -6521,7 +6564,8 @@
     "source": "linkedin",
     "keywords": [
       "facebook ads",
-      "paid social"
+      "paid social",
+      "ppc"
     ],
     "found_at": "2026-12-17T18:38:51Z",
     "apply_verified": true
@@ -6541,7 +6585,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google shopping"
+      "google shopping",
+      "search engine marketing"
     ],
     "found_at": "2026-12-18T14:45:19Z",
     "apply_verified": true
@@ -6670,50 +6715,6 @@
       "marketing operations"
     ],
     "found_at": "2026-12-17T22:31:57Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502460164",
-    "title": "Google Ads PPC Specialist",
-    "company": "The Limitless Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/google-ads-ppc-specialist-at-the-limitless-agency-4502460164",
-    "posted_at": "2026-12-17T17:20:43Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google shopping",
-      "linkedin ads",
-      "media buyer",
-      "google ads",
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-17T17:34:43Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502429591",
-    "title": "Director of Performance Marketing",
-    "company": "Craft & Communicate - Senior Living Marketing and Public Relations",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-of-performance-marketing-at-craft-communicate-senior-living-marketing-and-public-relations-4502429591",
-    "posted_at": "2026-12-17T16:43:09Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital performance"
-    ],
-    "found_at": "2026-12-18T02:43:09Z",
     "apply_verified": true
   }
 ]
