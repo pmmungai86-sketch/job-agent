@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4502586932",
+    "title": "Head of Marketing",
+    "company": "Ghost AI",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/head-of-marketing-at-ghost-ai-4502586932",
+    "posted_at": "2026-12-19T19:57:57Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-19T21:57:57Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503378636",
     "title": "TikTok Shop - B2B Marketing Manager",
     "company": "TikTok",
@@ -10,7 +30,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +50,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -50,7 +70,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -67,14 +87,15 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-specialist-google-ads-at-wing-assistant-4502589776",
     "posted_at": "2026-12-19T18:29:24Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "user acquisition"
+      "user acquisition",
+      "gohighlevel"
     ],
     "found_at": "2026-12-19T20:29:24Z",
     "apply_verified": true
@@ -90,7 +111,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -110,13 +131,33 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "retail media"
     ],
     "found_at": "2026-12-19T20:29:27Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504374009",
+    "title": "Chief Marketing Officer",
+    "company": "ZAKH INVESTMENT GROUP",
+    "location": "Texas, United States",
+    "url": "https://www.linkedin.com/jobs/view/chief-marketing-officer-at-zakh-investment-group-4504374009",
+    "posted_at": "2026-12-19T16:58:00Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-19T21:58:00Z",
     "apply_verified": true
   },
   {
@@ -462,7 +503,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "ai marketing"
     ],
     "found_at": "2026-12-19T20:29:26Z",
     "apply_verified": true
@@ -531,6 +573,26 @@
       "digital advertising"
     ],
     "found_at": "2026-12-19T13:37:09Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4479176476",
+    "title": "Marketing Generalist, BitGo Labs (Contract)",
+    "company": "BitGo",
+    "location": "Palo Alto, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-generalist-bitgo-labs-contract-at-bitgo-4479176476",
+    "posted_at": "2026-12-19T12:58:00Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-19T21:58:00Z",
     "apply_verified": true
   },
   {
@@ -615,6 +677,26 @@
       "b2b marketing"
     ],
     "found_at": "2026-12-19T15:02:13Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504340561",
+    "title": "Marketing Automation Specialist",
+    "company": "SalaryGuide",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-automation-specialist-at-salaryguide-4504340561",
+    "posted_at": "2026-12-19T11:57:58Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "gohighlevel"
+    ],
+    "found_at": "2026-12-19T21:57:58Z",
     "apply_verified": true
   },
   {
@@ -717,6 +799,26 @@
       "google shopping"
     ],
     "found_at": "2026-12-19T12:02:56Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502575657",
+    "title": "Head of Marketing",
+    "company": "Closr",
+    "location": "San Francisco Bay Area",
+    "url": "https://www.linkedin.com/jobs/view/head-of-marketing-at-closr-4502575657",
+    "posted_at": "2026-12-19T10:57:57Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-19T21:57:57Z",
     "apply_verified": true
   },
   {
@@ -1742,6 +1844,46 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502471812",
+    "title": "Senior Marketing Analyst",
+    "company": "Robert Half",
+    "location": "Houston, TX",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-analyst-at-robert-half-4502471812",
+    "posted_at": "2026-12-18T21:57:59Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "gohighlevel"
+    ],
+    "found_at": "2026-12-19T21:57:59Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4491664615",
+    "title": "Director, Partner Product Marketing - US",
+    "company": "Napster Corp.",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/director-partner-product-marketing-us-at-napster-corp-4491664615",
+    "posted_at": "2026-12-18T21:57:57Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-19T21:57:57Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502983933",
     "title": "Director of Marketing",
     "company": "AssureCare",
@@ -2165,7 +2307,7 @@
     "url": "https://www.linkedin.com/jobs/view/founding-gtm-marketing-partnerships-lead-health-tech-longevity-at-intellus-media-management-4504167081",
     "posted_at": "2026-12-18T20:29:08Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -3329,7 +3471,8 @@
       "digital marketing",
       "youtube ads",
       "meta ads",
-      "google ads"
+      "google ads",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-18T16:33:40Z",
     "apply_verified": true
@@ -3432,7 +3575,8 @@
     "source": "linkedin",
     "keywords": [
       "email marketing",
-      "marketing automation"
+      "marketing automation",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-18T19:40:35Z",
     "apply_verified": true
@@ -6001,156 +6145,6 @@
       "pinterest ads"
     ],
     "found_at": "2026-12-17T23:59:32Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502480148",
-    "title": "Paid Media Client Manager",
-    "company": "Premier Online Marketing",
-    "location": "San Antonio, Texas Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-client-manager-at-premier-online-marketing-4502480148",
-    "posted_at": "2026-12-17T21:55:56Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital advertising",
-      "performance marketing",
-      "paid media",
-      "ppc",
-      "pinterest ads",
-      "microsoft ads"
-    ],
-    "found_at": "2026-12-18T01:55:56Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503774386",
-    "title": "Performance Marketing Manager",
-    "company": "PhoenixAI (the original creator of the StarRocks Project)",
-    "location": "Menlo Park, CA",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-phoenixai-the-original-creator-of-the-starrocks-project-4503774386",
-    "posted_at": "2026-12-17T21:52:13Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing"
-    ],
-    "found_at": "2026-12-18T06:52:13Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502474664",
-    "title": "Salesforce Marketing Cloud (SFMC) Functional Consultant",
-    "company": "GAC Solutions",
-    "location": "New York, United States",
-    "url": "https://www.linkedin.com/jobs/view/salesforce-marketing-cloud-sfmc-functional-consultant-at-gac-solutions-4502474664",
-    "posted_at": "2026-12-17T21:51:58Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech"
-    ],
-    "found_at": "2026-12-17T22:31:58Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4058642392",
-    "title": "Digital Media Buyer",
-    "company": "ReachMobi",
-    "location": "Bonita Springs, FL",
-    "url": "https://www.linkedin.com/jobs/view/digital-media-buyer-at-reachmobi-4058642392",
-    "posted_at": "2026-12-17T21:44:29Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "user acquisition",
-      "media buyer",
-      "paid acquisition"
-    ],
-    "found_at": "2026-12-18T10:44:29Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4331570366",
-    "title": "Senior Digital Media Buyer",
-    "company": "ReachMobi",
-    "location": "Bonita Springs, FL",
-    "url": "https://www.linkedin.com/jobs/view/senior-digital-media-buyer-at-reachmobi-4331570366",
-    "posted_at": "2026-12-17T21:33:12Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media",
-      "digital advertising",
-      "user acquisition",
-      "media buyer"
-    ],
-    "found_at": "2026-12-17T23:33:12Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502036196",
-    "title": "Email Marketing & Campaign Specialist",
-    "company": "Find Great People | FGP",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/email-marketing-campaign-specialist-at-find-great-people-fgp-4502036196",
-    "posted_at": "2026-12-17T21:32:47Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing"
-    ],
-    "found_at": "2026-12-17T21:36:47Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4469278453",
-    "title": "Director of Performance Marketing & Growth",
-    "company": "Zinda Law Group, PLLC",
-    "location": "Austin, TX",
-    "url": "https://www.linkedin.com/jobs/view/director-of-performance-marketing-growth-at-zinda-law-group-pllc-4469278453",
-    "posted_at": "2026-12-17T21:31:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing"
-    ],
-    "found_at": "2026-12-18T21:31:48Z",
     "apply_verified": true
   }
 ]
