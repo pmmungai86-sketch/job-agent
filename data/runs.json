@@ -1,42 +1,5 @@
 [
   {
-    "run_at": "2026-12-17T09:53:12Z",
-    "keywords": [
-      "paid search",
-      "search engine marketing",
-      "sem",
-      "ppc",
-      "google ads",
-      "google shopping"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "paid search": 10,
-      "search engine marketing": 10,
-      "sem": 0,
-      "ppc": 10,
-      "google ads": 10,
-      "google shopping": 10
-    },
-    "new_jobs": 13,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 7,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 4,
-    "easy_apply_total": 129,
-    "total_jobs_tracked": 313,
-    "errors": [
-      "[paid search f_AL] HTTP 429",
-      "[search engine marketing f_AL] HTTP 429",
-      "[sem p0] HTTP 429",
-      "[ppc f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-17T10:50:41Z",
     "keywords": [
       "performance max",
@@ -1817,5 +1780,41 @@
     "easy_apply_total": 119,
     "total_jobs_tracked": 347,
     "errors": []
+  },
+  {
+    "run_at": "2026-12-19T09:40:46Z",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing automation",
+      "marketing operations"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "email marketing": 0,
+      "crm marketing": 10,
+      "lifecycle marketing": 10,
+      "retention marketing": 10,
+      "marketing automation": 10,
+      "marketing operations": 10
+    },
+    "new_jobs": 13,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 11,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 3,
+    "easy_apply_total": 115,
+    "total_jobs_tracked": 346,
+    "errors": [
+      "[email marketing p0] HTTP 429",
+      "[email marketing f_AL] HTTP 429",
+      "[lifecycle marketing f_AL] HTTP 429",
+      "[marketing operations f_AL] HTTP 429"
+    ]
   }
 ]

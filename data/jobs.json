@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4485839970",
+    "title": "Manager, Marketing Automation",
+    "company": "Zelis",
+    "location": "St. Petersburg, FL",
+    "url": "https://www.linkedin.com/jobs/view/manager-marketing-automation-at-zelis-4485839970",
+    "posted_at": "2026-12-19T09:15:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing automation"
+    ],
+    "found_at": "2026-12-19T09:38:23Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503350457",
     "title": "Manager, Integrated Marketing (SeaWorld San Diego)",
     "company": "SeaWorld Parks & Entertainment",
@@ -10,7 +30,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +50,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -50,7 +70,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -70,13 +90,33 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "paid acquisition"
     ],
     "found_at": "2026-12-19T06:48:18Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4499434955",
+    "title": "CRM Campaign Manager - Samsung",
+    "company": "Cheil USA",
+    "location": "Plano, TX",
+    "url": "https://www.linkedin.com/jobs/view/crm-campaign-manager-samsung-at-cheil-usa-4499434955",
+    "posted_at": "2026-12-19T04:36:20Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing"
+    ],
+    "found_at": "2026-12-19T09:36:20Z",
     "apply_verified": true
   },
   {
@@ -90,7 +130,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -111,7 +151,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -164,6 +204,25 @@
     ],
     "found_at": "2026-12-19T02:42:40Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4503417073",
+    "title": "EverPro - Marketing Operations Manager (US Remote)",
+    "company": "EverCommerce",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/everpro-marketing-operations-manager-us-remote-at-evercommerce-4503417073",
+    "posted_at": "2026-12-19T01:38:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-19T09:38:24Z"
   },
   {
     "id": "li-4502571782",
@@ -1110,7 +1169,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-18T19:42:37Z",
     "apply_verified": true
@@ -1428,6 +1488,25 @@
     ],
     "found_at": "2026-12-18T19:42:36Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4503795539",
+    "title": "Guest Marketing Strategy Operations Lead",
+    "company": "Target",
+    "location": "Minneapolis, MN",
+    "url": "https://www.linkedin.com/jobs/view/guest-marketing-strategy-operations-lead-at-target-4503795539",
+    "posted_at": "2026-12-18T17:38:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-19T09:38:24Z"
   },
   {
     "id": "li-4501336206",
@@ -2572,7 +2651,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "hubspot marketing"
+      "hubspot marketing",
+      "marketing operations"
     ],
     "found_at": "2026-12-18T12:50:23Z",
     "apply_verified": true
@@ -2612,7 +2692,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "retention marketing"
+      "retention marketing",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-18T12:46:20Z",
     "apply_verified": true
@@ -7141,106 +7222,6 @@
       "user acquisition"
     ],
     "found_at": "2026-12-17T16:38:38Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4476482832",
-    "title": "MarTech Senior Consultant, Technology Strategy",
-    "company": "Publicis Sapient",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/martech-senior-consultant-technology-strategy-at-publicis-sapient-4476482832",
-    "posted_at": "2026-12-17T09:37:55Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech"
-    ],
-    "found_at": "2026-12-17T15:37:55Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4495214473",
-    "title": "Industry Marketing Manager, Consumer & Industrial",
-    "company": "Oxford Global Resources",
-    "location": "Springfield, Massachusetts Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/industry-marketing-manager-consumer-industrial-at-oxford-global-resources-4495214473",
-    "posted_at": "2026-12-17T09:34:45Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-17T21:34:45Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4495216240",
-    "title": "VP, Marketing",
-    "company": "Oxford Global Resources",
-    "location": "Springfield, Massachusetts Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/vp-marketing-at-oxford-global-resources-4495216240",
-    "posted_at": "2026-12-17T09:34:45Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-17T21:34:45Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4487015422",
-    "title": "Principal Product Manager, Lead Generation",
-    "company": "LinkedIn",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/principal-product-manager-lead-generation-at-linkedin-4487015422",
-    "posted_at": "2026-12-17T09:34:44Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-17T11:34:44Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4486893353",
-    "title": "Engineering Manager, MarTech",
-    "company": "Petco",
-    "location": "San Antonio, TX",
-    "url": "https://www.linkedin.com/jobs/view/engineering-manager-martech-at-petco-4486893353",
-    "posted_at": "2026-12-17T09:31:58Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech"
-    ],
-    "found_at": "2026-12-17T22:31:58Z",
     "apply_verified": true
   }
 ]
