@@ -10,13 +10,33 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "demand generation"
     ],
     "found_at": "2026-12-20T01:43:40Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4496141841",
+    "title": "Digital Marketing & Sales Specialist",
+    "company": "MANCOMM",
+    "location": "Bastrop, TX",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-sales-specialist-at-mancomm-4496141841",
+    "posted_at": "2026-12-19T23:37:15Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "manychat"
+    ],
+    "found_at": "2026-12-20T04:37:15Z",
     "apply_verified": true
   },
   {
@@ -59,7 +79,8 @@
       "google ads",
       "google shopping",
       "pinterest ads",
-      "paid acquisition"
+      "paid acquisition",
+      "media buyer"
     ],
     "found_at": "2026-12-19T23:24:35Z",
     "apply_verified": true
@@ -82,6 +103,26 @@
       "ecommerce marketing"
     ],
     "found_at": "2026-12-20T02:37:27Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504301418",
+    "title": "Marketing Manager IV: 26-03807",
+    "company": "Akraya, Inc.",
+    "location": "San Diego, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-iv-26-03807-at-akraya-inc-4504301418",
+    "posted_at": "2026-12-19T22:37:16Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-20T04:37:16Z",
     "apply_verified": true
   },
   {
@@ -166,6 +207,26 @@
       "ecommerce marketing"
     ],
     "found_at": "2026-12-19T19:33:42Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503384364",
+    "title": "Content Marketing Manager",
+    "company": "Evlo AI",
+    "location": "Raleigh, NC",
+    "url": "https://www.linkedin.com/jobs/view/content-marketing-manager-at-evlo-ai-4503384364",
+    "posted_at": "2026-12-19T18:37:13Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "gohighlevel"
+    ],
+    "found_at": "2026-12-20T04:37:13Z",
     "apply_verified": true
   },
   {
@@ -283,7 +344,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-specialist-google-ads-at-wing-assistant-4502589776",
     "posted_at": "2026-12-19T18:29:24Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 4,
@@ -1608,6 +1669,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504155475",
+    "title": "Marketing Operations Manager, Web & MarTech",
+    "company": "Kooth Digital Health",
+    "location": "Washington, DC",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-web-martech-at-kooth-digital-health-4504155475",
+    "posted_at": "2026-12-19T04:37:13Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "gohighlevel"
+    ],
+    "found_at": "2026-12-20T04:37:13Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4499434955",
     "title": "CRM Campaign Manager - Samsung",
     "company": "Cheil USA",
@@ -2146,7 +2227,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid acquisition"
+      "paid acquisition",
+      "media buyer"
     ],
     "found_at": "2026-12-19T06:48:18Z",
     "apply_verified": true
@@ -2189,7 +2271,8 @@
     "source": "linkedin",
     "keywords": [
       "paid acquisition",
-      "digital performance"
+      "digital performance",
+      "media buyer"
     ],
     "found_at": "2026-12-20T00:44:49Z",
     "apply_verified": true
@@ -2703,7 +2786,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-marketing-analyst-at-robert-half-4502471812",
     "posted_at": "2026-12-18T21:57:59Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4082,7 +4165,8 @@
     "keywords": [
       "digital performance",
       "ecommerce marketing",
-      "digital advertising"
+      "digital advertising",
+      "performance marketing"
     ],
     "found_at": "2026-12-18T17:33:07Z",
     "apply_verified": true
@@ -4476,7 +4560,8 @@
     "source": "linkedin",
     "keywords": [
       "ai marketing",
-      "growth marketing"
+      "growth marketing",
+      "gohighlevel"
     ],
     "found_at": "2026-12-18T20:31:05Z",
     "apply_verified": true
@@ -4529,7 +4614,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-media-buyer-agency-at-recruitr-io-4504104691",
     "posted_at": "2026-12-18T15:07:32Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -5115,7 +5200,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-growth-marketing-levoit-cosori-at-vesync-4479766934",
     "posted_at": "2026-12-18T12:53:10Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -5934,7 +6019,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-ecommerce-dtc-paid-media-high-aov-wellness-outdoor-at-chameleon-collective-4503923640",
     "posted_at": "2026-12-18T04:48:07Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -5945,48 +6030,6 @@
       "ecommerce marketing"
     ],
     "found_at": "2026-12-18T05:48:07Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502049881",
-    "title": "Head of Demand Generation & Customer Growth",
-    "company": "Jobgether",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/head-of-demand-generation-customer-growth-at-jobgether-4502049881",
-    "posted_at": "2026-12-18T04:35:11Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "found_at": "2026-12-18T17:35:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502908718",
-    "title": "Senior Manager, Lifecycle Marketing",
-    "company": "See Kai Run",
-    "location": "Bothell, WA",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-lifecycle-marketing-at-see-kai-run-4502908718",
-    "posted_at": "2026-12-18T03:48:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing",
-      "crm marketing",
-      "retention marketing"
-    ],
-    "found_at": "2026-12-18T04:48:10Z",
     "apply_verified": true
   }
 ]

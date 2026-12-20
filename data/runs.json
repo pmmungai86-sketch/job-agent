@@ -1,47 +1,5 @@
 [
   {
-    "run_at": "2026-12-18T09:06:07Z",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "tiktok ads",
-      "linkedin ads",
-      "pinterest ads",
-      "paid social"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "meta ads": 0,
-      "facebook ads": 0,
-      "tiktok ads": 0,
-      "linkedin ads": 10,
-      "pinterest ads": 0,
-      "paid social": 10
-    },
-    "new_jobs": 10,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 6,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 5,
-    "easy_apply_total": 126,
-    "total_jobs_tracked": 320,
-    "errors": [
-      "[meta ads p0] HTTP 429",
-      "[meta ads f_AL] HTTP 429",
-      "[facebook ads p0] HTTP 429",
-      "[tiktok ads p0] HTTP 429",
-      "[tiktok ads f_AL] HTTP 429",
-      "[linkedin ads f_AL] HTTP 429",
-      "[pinterest ads p0] HTTP 429",
-      "[pinterest ads f_AL] HTTP 429",
-      "[paid social f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-18T09:54:17Z",
     "keywords": [
       "social media advertising",
@@ -1712,5 +1670,39 @@
     "easy_apply_total": 105,
     "total_jobs_tracked": 285,
     "errors": []
+  },
+  {
+    "run_at": "2026-12-20T04:41:21Z",
+    "keywords": [
+      "gohighlevel",
+      "manychat",
+      "fractional marketing",
+      "performance marketing",
+      "paid media",
+      "media buyer"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "gohighlevel": 10,
+      "manychat": 10,
+      "fractional marketing": 10,
+      "performance marketing": 10,
+      "paid media": 10,
+      "media buyer": 10
+    },
+    "new_jobs": 15,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 8,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 5,
+    "easy_apply_total": 103,
+    "total_jobs_tracked": 287,
+    "errors": [
+      "[paid media f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
   }
 ]
