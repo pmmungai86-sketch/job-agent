@@ -10,14 +10,39 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "meta ads",
-      "tiktok ads"
+      "tiktok ads",
+      "linkedin ads",
+      "pinterest ads",
+      "paid social",
+      "digital advertising",
+      "paid acquisition"
     ],
     "found_at": "2026-12-20T20:48:50Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4471964824",
+    "title": "Digital Marketing Growth Specialist II",
+    "company": "Schneider",
+    "location": "Green Bay, WI",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-growth-specialist-ii-at-schneider-4471964824",
+    "posted_at": "2026-12-20T18:48:19Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital advertising"
+    ],
+    "found_at": "2026-12-20T21:48:19Z",
     "apply_verified": true
   },
   {
@@ -103,6 +128,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4487360406",
+    "title": "Vice President, Paid Social (Entertainment Client)",
+    "company": "Zenith",
+    "location": "Burbank, CA",
+    "url": "https://www.linkedin.com/jobs/view/vice-president-paid-social-entertainment-client-at-zenith-4487360406",
+    "posted_at": "2026-12-20T17:44:17Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "pinterest ads"
+    ],
+    "found_at": "2026-12-20T21:44:17Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504511728",
     "title": "Lifecycle Marketing Manager",
     "company": "PlanHub",
@@ -144,7 +189,10 @@
       "search engine marketing",
       "google ads",
       "google shopping",
-      "microsoft ads"
+      "microsoft ads",
+      "linkedin ads",
+      "digital advertising",
+      "paid acquisition"
     ],
     "found_at": "2026-12-20T18:44:05Z",
     "apply_verified": true
@@ -166,7 +214,10 @@
     "keywords": [
       "paid media",
       "microsoft ads",
-      "youtube ads"
+      "youtube ads",
+      "paid social",
+      "digital advertising",
+      "paid acquisition"
     ],
     "found_at": "2026-12-20T18:44:04Z",
     "apply_verified": true
@@ -272,6 +323,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4398321507",
+    "title": "Paid Social Strategist (Remote US) -Future Opening",
+    "company": "Directive",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-strategist-remote-us-future-opening-at-directive-4398321507",
+    "posted_at": "2026-12-20T14:44:16Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-20T21:44:16Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4435165990",
     "title": "Paid Media Strategist (Remote US) - Future Opening",
     "company": "Directive",
@@ -286,7 +357,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid media"
+      "paid media",
+      "digital advertising"
     ],
     "found_at": "2026-12-20T18:44:04Z",
     "apply_verified": true
@@ -408,7 +480,8 @@
     "source": "linkedin",
     "keywords": [
       "paid social",
-      "social media advertising"
+      "social media advertising",
+      "linkedin ads"
     ],
     "found_at": "2026-12-20T13:54:00Z",
     "apply_verified": true
@@ -742,9 +815,30 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid social"
+      "paid social",
+      "social media advertising"
     ],
     "found_at": "2026-12-20T13:54:00Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4472050246",
+    "title": "Marketing Science Senior Strategist",
+    "company": "LinkedIn",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/marketing-science-senior-strategist-at-linkedin-4472050246",
+    "posted_at": "2026-12-20T09:44:16Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-20T21:44:16Z",
     "apply_verified": true
   },
   {
@@ -964,6 +1058,26 @@
       "google shopping"
     ],
     "found_at": "2026-12-19T22:36:32Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4480558939",
+    "title": "Sr. Associate Marketing Manager, Paid Media",
+    "company": "Polaris Inc.",
+    "location": "Plymouth, MN",
+    "url": "https://www.linkedin.com/jobs/view/sr-associate-marketing-manager-paid-media-at-polaris-inc-4480558939",
+    "posted_at": "2026-12-19T21:48:19Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital advertising"
+    ],
+    "found_at": "2026-12-20T21:48:19Z",
     "apply_verified": true
   },
   {
@@ -1226,7 +1340,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "performance marketing",
+      "digital advertising"
     ],
     "found_at": "2026-12-20T18:44:03Z",
     "apply_verified": true
@@ -1371,7 +1486,8 @@
     "keywords": [
       "paid search",
       "ppc",
-      "google ads"
+      "google ads",
+      "paid acquisition"
     ],
     "found_at": "2026-12-19T22:36:32Z",
     "apply_verified": true
@@ -1444,7 +1560,9 @@
       "youtube ads",
       "performance marketing",
       "ppc",
-      "microsoft ads"
+      "microsoft ads",
+      "paid social",
+      "paid acquisition"
     ],
     "found_at": "2026-12-19T20:29:24Z",
     "apply_verified": true
@@ -1971,7 +2089,8 @@
       "demand generation",
       "growth marketing",
       "user acquisition",
-      "retention marketing"
+      "retention marketing",
+      "digital advertising"
     ],
     "found_at": "2026-12-19T16:38:39Z",
     "apply_verified": true
@@ -2354,7 +2473,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid media"
+      "paid media",
+      "digital advertising"
     ],
     "found_at": "2026-12-19T16:40:40Z",
     "apply_verified": true
@@ -2559,7 +2679,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "digital advertising"
     ],
     "found_at": "2026-12-20T02:37:27Z",
     "apply_verified": true
@@ -2589,7 +2710,8 @@
       "growth marketing",
       "performance marketing",
       "microsoft ads",
-      "youtube ads"
+      "youtube ads",
+      "paid acquisition"
     ],
     "found_at": "2026-12-19T13:37:09Z",
     "apply_verified": true
@@ -3048,7 +3170,8 @@
     "source": "linkedin",
     "keywords": [
       "ecommerce marketing",
-      "retail media"
+      "retail media",
+      "digital advertising"
     ],
     "found_at": "2026-12-19T15:02:14Z",
     "apply_verified": true
@@ -3076,7 +3199,8 @@
       "demand generation",
       "media buyer",
       "paid search",
-      "meta ads"
+      "meta ads",
+      "paid acquisition"
     ],
     "found_at": "2026-12-19T12:00:55Z",
     "apply_verified": true
@@ -3573,7 +3697,9 @@
       "growth marketing",
       "performance marketing",
       "digital advertising",
-      "paid acquisition"
+      "paid acquisition",
+      "linkedin ads",
+      "pinterest ads"
     ],
     "found_at": "2026-12-19T04:37:16Z",
     "apply_verified": true
@@ -4010,7 +4136,8 @@
       "facebook ads",
       "performance marketing",
       "paid media",
-      "tiktok ads"
+      "tiktok ads",
+      "paid acquisition"
     ],
     "found_at": "2026-12-19T05:34:10Z",
     "apply_verified": true
@@ -4233,7 +4360,11 @@
       "facebook ads",
       "ppc",
       "youtube ads",
-      "meta ads"
+      "meta ads",
+      "linkedin ads",
+      "pinterest ads",
+      "paid social",
+      "digital advertising"
     ],
     "found_at": "2026-12-19T06:46:16Z",
     "apply_verified": true
@@ -4565,7 +4696,8 @@
       "media buyer",
       "social media advertising",
       "paid media",
-      "ppc"
+      "ppc",
+      "paid acquisition"
     ],
     "found_at": "2026-12-18T23:07:04Z",
     "apply_verified": true
@@ -4680,299 +4812,10 @@
     "source": "linkedin",
     "keywords": [
       "b2b marketing",
-      "demand generation"
+      "demand generation",
+      "digital advertising"
     ],
     "found_at": "2026-12-19T01:52:30Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502552932",
-    "title": "Paid Search Manager",
-    "company": "ICON International, Inc.",
-    "location": "Fairfield County, CT",
-    "url": "https://www.linkedin.com/jobs/view/paid-search-manager-at-icon-international-inc-4502552932",
-    "posted_at": "2026-12-18T21:44:59Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ppc",
-      "paid acquisition",
-      "paid search",
-      "search engine marketing",
-      "media buyer",
-      "paid media",
-      "google shopping"
-    ],
-    "found_at": "2026-12-18T22:29:59Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502978958",
-    "title": "Sr Marketing Manager",
-    "company": "AimHire",
-    "location": "Denver, CO",
-    "url": "https://www.linkedin.com/jobs/view/sr-marketing-manager-at-aimhire-4502978958",
-    "posted_at": "2026-12-18T21:42:43Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-19T02:42:43Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502995237",
-    "title": "Paid Social Specialist",
-    "company": "OPTYO",
-    "location": "San Diego, CA",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-specialist-at-optyo-4502995237",
-    "posted_at": "2026-12-18T21:09:07Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid social",
-      "meta ads",
-      "tiktok ads",
-      "social media advertising",
-      "facebook ads"
-    ],
-    "found_at": "2026-12-18T23:09:07Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502997103",
-    "title": "Director of Growth",
-    "company": "phidel digital agency",
-    "location": "New York City Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/director-of-growth-at-phidel-digital-agency-4502997103",
-    "posted_at": "2026-12-18T21:07:04Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads",
-      "pinterest ads",
-      "digital advertising",
-      "meta ads"
-    ],
-    "found_at": "2026-12-18T23:07:04Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503777945",
-    "title": "Marketing Lead",
-    "company": "AIR Communities",
-    "location": "Denver, CO",
-    "url": "https://www.linkedin.com/jobs/view/marketing-lead-at-air-communities-4503777945",
-    "posted_at": "2026-12-18T21:06:15Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-19T21:06:15Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502951587",
-    "title": "Email Marketing Specialist",
-    "company": "Best Lawyers",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/email-marketing-specialist-at-best-lawyers-4502951587",
-    "posted_at": "2026-12-18T21:04:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing"
-    ],
-    "found_at": "2026-12-19T21:04:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503997878",
-    "title": "Lifecycle Marketing Specialist",
-    "company": "KellyOCG",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-specialist-at-kellyocg-4503997878",
-    "posted_at": "2026-12-18T21:04:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing"
-    ],
-    "found_at": "2026-12-19T21:04:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4481933248",
-    "title": "Head of Paid Media",
-    "company": "Valuetainment",
-    "location": "Fort Lauderdale, FL",
-    "url": "https://www.linkedin.com/jobs/view/head-of-paid-media-at-valuetainment-4481933248",
-    "posted_at": "2026-12-18T21:02:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "paid media",
-      "youtube ads",
-      "paid acquisition",
-      "digital advertising",
-      "user acquisition"
-    ],
-    "found_at": "2026-12-18T21:31:48Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504155701",
-    "title": "Digital Performance Media Manager",
-    "company": "Bluebeam",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/digital-performance-media-manager-at-bluebeam-4504155701",
-    "posted_at": "2026-12-18T20:58:22Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital performance"
-    ],
-    "found_at": "2026-12-18T23:58:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502561558",
-    "title": "Digital Marketing Manager",
-    "company": "JoyBridge Kids",
-    "location": "Brentwood, TN",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-joybridge-kids-4502561558",
-    "posted_at": "2026-12-18T20:58:22Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital performance",
-      "digital marketing",
-      "growth marketing",
-      "digital advertising",
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-18T23:58:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502982700",
-    "title": "Senior Director, Growth, CRM & Digital Experience",
-    "company": "Proper Hospitality",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-director-growth-crm-digital-experience-at-proper-hospitality-4502982700",
-    "posted_at": "2026-12-18T20:57:22Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-19T00:57:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502557717",
-    "title": "Director of Member Experience & Loyalty (CRM & Lifecycle Marketing)",
-    "company": "ProActivate",
-    "location": "Greater Houston",
-    "url": "https://www.linkedin.com/jobs/view/director-of-member-experience-loyalty-crm-lifecycle-marketing-at-proactivate-4502557717",
-    "posted_at": "2026-12-18T20:56:34Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing",
-      "retention marketing",
-      "hubspot marketing",
-      "email marketing",
-      "crm marketing",
-      "marketing automation"
-    ],
-    "found_at": "2026-12-19T01:56:34Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502995326",
-    "title": "Marketing Automation Specialist (Remote)",
-    "company": "Remote Hunter",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-automation-specialist-remote-at-remote-hunter-4502995326",
-    "posted_at": "2026-12-18T20:54:32Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "marketing automation",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-19T01:54:32Z",
     "apply_verified": true
   }
 ]

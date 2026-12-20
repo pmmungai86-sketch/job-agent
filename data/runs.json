@@ -1,41 +1,5 @@
 [
   {
-    "run_at": "2026-12-19T02:00:48Z",
-    "keywords": [
-      "b2b marketing",
-      "ecommerce marketing",
-      "retail media",
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "b2b marketing": 0,
-      "ecommerce marketing": 0,
-      "retail media": 10,
-      "email marketing": 10,
-      "crm marketing": 10,
-      "lifecycle marketing": 10
-    },
-    "new_jobs": 18,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 13,
-    "pruned_irrelevant": 1,
-    "dupes_removed": 5,
-    "easy_apply_total": 117,
-    "total_jobs_tracked": 334,
-    "errors": [
-      "[b2b marketing p0] HTTP 429",
-      "[ecommerce marketing p0] HTTP 429",
-      "[ecommerce marketing f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-19T02:46:43Z",
     "keywords": [
       "retention marketing",
@@ -1682,6 +1646,41 @@
     "total_jobs_tracked": 236,
     "errors": [
       "[facebook ads f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-20T21:52:23Z",
+    "keywords": [
+      "linkedin ads",
+      "pinterest ads",
+      "paid social",
+      "social media advertising",
+      "digital advertising",
+      "paid acquisition"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "linkedin ads": 10,
+      "pinterest ads": 10,
+      "paid social": 0,
+      "social media advertising": 10,
+      "digital advertising": 10,
+      "paid acquisition": 10
+    },
+    "new_jobs": 19,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 20,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 7,
+    "easy_apply_total": 63,
+    "total_jobs_tracked": 228,
+    "errors": [
+      "[paid social p0] HTTP 429",
+      "[social media advertising f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
