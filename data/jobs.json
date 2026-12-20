@@ -10,7 +10,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -31,14 +31,15 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "ppc",
       "google ads",
       "google shopping",
-      "pinterest ads"
+      "pinterest ads",
+      "paid acquisition"
     ],
     "found_at": "2026-12-19T23:24:35Z",
     "apply_verified": true
@@ -54,7 +55,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -75,11 +76,12 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "performance marketing",
+      "digital performance"
     ],
     "found_at": "2026-12-19T22:32:29Z",
     "apply_verified": true
@@ -95,7 +97,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -136,7 +138,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -157,7 +159,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -179,7 +181,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1165,7 +1167,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid social"
+      "paid social",
+      "social media advertising"
     ],
     "found_at": "2026-12-19T12:45:00Z",
     "apply_verified": true
@@ -1635,6 +1638,47 @@
       "ppc"
     ],
     "found_at": "2026-12-19T06:48:18Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504158246",
+    "title": "Paid Media Analyst",
+    "company": "ATRA",
+    "location": "Tempe, AZ",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-analyst-at-atra-4504158246",
+    "posted_at": "2026-12-19T00:44:49Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid acquisition",
+      "digital performance"
+    ],
+    "found_at": "2026-12-20T00:44:49Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4485521223",
+    "title": "Paid Social Senior Associate",
+    "company": "PMG",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-senior-associate-at-pmg-4485521223",
+    "posted_at": "2026-12-19T00:44:46Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "social media advertising"
+    ],
+    "found_at": "2026-12-20T00:44:46Z",
     "apply_verified": true
   },
   {
@@ -2259,7 +2303,8 @@
     "source": "linkedin",
     "keywords": [
       "tiktok ads",
-      "pinterest ads"
+      "pinterest ads",
+      "digital advertising"
     ],
     "found_at": "2026-12-18T23:07:04Z",
     "apply_verified": true
@@ -3407,7 +3452,8 @@
     "keywords": [
       "lead generation",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "digital marketing"
     ],
     "found_at": "2026-12-18T17:35:11Z",
     "apply_verified": true
@@ -3635,7 +3681,7 @@
     "url": "https://www.linkedin.com/jobs/view/demand-generation-manager-at-togetherwork-4504115380",
     "posted_at": "2026-12-18T16:35:10Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -3755,7 +3801,8 @@
       "youtube ads",
       "meta ads",
       "google ads",
-      "hubspot marketing"
+      "hubspot marketing",
+      "digital performance"
     ],
     "found_at": "2026-12-18T16:33:40Z",
     "apply_verified": true
@@ -5317,7 +5364,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-manager-franchised-food-concepts-at-scandic-consultants-4502068312",
     "posted_at": "2026-12-18T04:50:08Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -5706,211 +5753,6 @@
       "digital marketing"
     ],
     "found_at": "2026-12-18T02:45:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502049246",
-    "title": "Demand Generation Manager",
-    "company": "Remarcable",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/demand-generation-manager-at-remarcable-4502049246",
-    "posted_at": "2026-12-18T00:44:30Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-18T10:44:30Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503910409",
-    "title": "Regional Marketing Director, North America",
-    "company": "Uniphore",
-    "location": "Palo Alto, CA",
-    "url": "https://www.linkedin.com/jobs/view/regional-marketing-director-north-america-at-uniphore-4503910409",
-    "posted_at": "2026-12-18T00:44:30Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-18T10:44:30Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503909190",
-    "title": "Staff Lifecycle Marketing Manager",
-    "company": "Intuit",
-    "location": "Charlotte, NC",
-    "url": "https://www.linkedin.com/jobs/view/staff-lifecycle-marketing-manager-at-intuit-4503909190",
-    "posted_at": "2026-12-18T00:42:08Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing"
-    ],
-    "found_at": "2026-12-18T11:42:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4482776795",
-    "title": "Lifecycle Marketing Technologist",
-    "company": "Housecall Pro",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-technologist-at-housecall-pro-4482776795",
-    "posted_at": "2026-12-18T00:42:06Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing"
-    ],
-    "found_at": "2026-12-18T11:42:06Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503904352",
-    "title": "Director, Paid Social",
-    "company": "Tinuiti",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/director-paid-social-at-tinuiti-4503904352",
-    "posted_at": "2026-12-18T00:41:50Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-18T01:00:50Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503793772",
-    "title": "Paid Social Strategist",
-    "company": "Tinuiti",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-strategist-at-tinuiti-4503793772",
-    "posted_at": "2026-12-18T00:00:50Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads",
-      "meta ads"
-    ],
-    "found_at": "2026-12-18T01:00:50Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501683177",
-    "title": "Manager, Marketing - Nightlife",
-    "company": "Resorts World Las Vegas",
-    "location": "Las Vegas, NV",
-    "url": "https://www.linkedin.com/jobs/view/manager-marketing-nightlife-at-resorts-world-las-vegas-4501683177",
-    "posted_at": "2026-12-18T00:00:24Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-19T00:00:24Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503735212",
-    "title": "Marketing Manager",
-    "company": "Ascendo Resources",
-    "location": "Jacksonville, FL",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-ascendo-resources-4503735212",
-    "posted_at": "2026-12-18T00:00:24Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-19T00:00:24Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4496951945",
-    "title": "Senior Manager, Consumer Marketing – Card & Loan Products",
-    "company": "Sunbit",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-consumer-marketing-%E2%80%93-card-loan-products-at-sunbit-4496951945",
-    "posted_at": "2026-12-18T00:00:00Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "growth marketing"
-    ],
-    "found_at": "2026-12-18T19:42:36Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502490372",
-    "title": "Search Ads 360 Specialist, Google Customer Solutions",
-    "company": "Google",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/search-ads-360-specialist-google-customer-solutions-at-google-4502490372",
-    "posted_at": "2026-12-17T23:59:41Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google ads",
-      "google shopping"
-    ],
-    "found_at": "2026-12-18T07:59:41Z",
     "apply_verified": true
   }
 ]

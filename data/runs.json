@@ -1,47 +1,5 @@
 [
   {
-    "run_at": "2026-12-18T04:56:14Z",
-    "keywords": [
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "marketing automation",
-      "marketing operations"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "email marketing": 0,
-      "crm marketing": 10,
-      "lifecycle marketing": 0,
-      "retention marketing": 0,
-      "marketing automation": 0,
-      "marketing operations": 10
-    },
-    "new_jobs": 12,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 11,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 3,
-    "easy_apply_total": 130,
-    "total_jobs_tracked": 320,
-    "errors": [
-      "[email marketing p0] HTTP 429",
-      "[email marketing f_AL] HTTP 429",
-      "[crm marketing f_AL] HTTP 429",
-      "[lifecycle marketing p0] HTTP 429",
-      "[retention marketing p0] HTTP 429",
-      "[retention marketing f_AL] HTTP 429",
-      "[marketing automation p0] HTTP 429",
-      "[marketing automation f_AL] HTTP 429",
-      "[marketing operations f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-18T05:54:09Z",
     "keywords": [
       "martech",
@@ -1748,5 +1706,36 @@
     "errors": [
       "[linkedin ads f_AL] HTTP 429"
     ]
+  },
+  {
+    "run_at": "2026-12-20T00:47:13Z",
+    "keywords": [
+      "social media advertising",
+      "digital advertising",
+      "paid acquisition",
+      "digital performance",
+      "digital marketing",
+      "marketing manager"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "social media advertising": 10,
+      "digital advertising": 10,
+      "paid acquisition": 10,
+      "digital performance": 10,
+      "digital marketing": 10,
+      "marketing manager": 10
+    },
+    "new_jobs": 12,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 16,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 4,
+    "easy_apply_total": 101,
+    "total_jobs_tracked": 274,
+    "errors": []
   }
 ]
