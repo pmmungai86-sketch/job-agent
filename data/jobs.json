@@ -1,5 +1,87 @@
 [
   {
+    "id": "li-4504520700",
+    "title": "Search Engine Marketing Manager (Remote, Panama City)",
+    "company": "Blacksmith Agency",
+    "location": "Pennsylvania, United States",
+    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-panama-city-at-blacksmith-agency-4504520700",
+    "posted_at": "2026-12-20T18:39:11Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "found_at": "2026-12-20T19:39:11Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504534135",
+    "title": "Search Engine Marketing Manager (Remote, Buenos Aires)",
+    "company": "Blacksmith Agency",
+    "location": "Arkansas, United States",
+    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-buenos-aires-at-blacksmith-agency-4504534135",
+    "posted_at": "2026-12-20T18:39:11Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "found_at": "2026-12-20T19:39:11Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504523658",
+    "title": "Search Engine Marketing Manager (Remote, Raleigh)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-raleigh-at-blacksmith-agency-4504523658",
+    "posted_at": "2026-12-20T18:37:07Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing",
+      "google ads"
+    ],
+    "found_at": "2026-12-20T19:37:07Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504517765",
+    "title": "Search Marketing Manager (Remote, Chicago)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-chicago-at-blacksmith-agency-4504517765",
+    "posted_at": "2026-12-20T18:37:07Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing",
+      "google ads"
+    ],
+    "found_at": "2026-12-20T19:37:07Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504511728",
     "title": "Lifecycle Marketing Manager",
     "company": "PlanHub",
@@ -10,7 +92,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -32,11 +114,15 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "media buyer"
+      "media buyer",
+      "paid search",
+      "search engine marketing",
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-20T18:44:05Z",
     "apply_verified": true
@@ -52,7 +138,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -878,6 +964,46 @@
     "apply_verified": true
   },
   {
+    "id": "li-4488021559",
+    "title": "Mgr, Digital Marketing Organic Search",
+    "company": "PDS Health",
+    "location": "Irving, TX",
+    "url": "https://www.linkedin.com/jobs/view/mgr-digital-marketing-organic-search-at-pds-health-4488021559",
+    "posted_at": "2026-12-19T19:39:12Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "found_at": "2026-12-20T19:39:12Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4487317415",
+    "title": "Marketing Specialist",
+    "company": "Fanatics",
+    "location": "Redwood City, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-fanatics-4487317415",
+    "posted_at": "2026-12-19T19:37:07Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-20T19:37:07Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503378636",
     "title": "TikTok Shop - B2B Marketing Manager",
     "company": "TikTok",
@@ -1210,7 +1336,8 @@
       "google ads",
       "google shopping",
       "youtube ads",
-      "performance marketing"
+      "performance marketing",
+      "ppc"
     ],
     "found_at": "2026-12-19T20:29:24Z",
     "apply_verified": true
@@ -2837,7 +2964,8 @@
       "user acquisition",
       "search engine marketing",
       "demand generation",
-      "media buyer"
+      "media buyer",
+      "paid search"
     ],
     "found_at": "2026-12-19T12:00:55Z",
     "apply_verified": true
@@ -3194,7 +3322,8 @@
     "source": "linkedin",
     "keywords": [
       "paid acquisition",
-      "media buyer"
+      "media buyer",
+      "google shopping"
     ],
     "found_at": "2026-12-19T06:48:18Z",
     "apply_verified": true
@@ -3986,7 +4115,8 @@
     "source": "linkedin",
     "keywords": [
       "social media advertising",
-      "facebook ads"
+      "facebook ads",
+      "ppc"
     ],
     "found_at": "2026-12-19T06:46:16Z",
     "apply_verified": true
@@ -4244,7 +4374,7 @@
     "url": "https://www.linkedin.com/jobs/view/client-strategy-director-paid-media-%E2%80%93-ai-native-b2b-advertising-platform-at-sales-talent-inc-4502962591",
     "posted_at": "2026-12-18T22:36:32Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4317,7 +4447,8 @@
       "paid social",
       "media buyer",
       "social media advertising",
-      "paid media"
+      "paid media",
+      "ppc"
     ],
     "found_at": "2026-12-18T23:07:04Z",
     "apply_verified": true
@@ -4349,7 +4480,8 @@
       "meta ads",
       "demand generation",
       "paid acquisition",
-      "paid media"
+      "paid media",
+      "paid search"
     ],
     "found_at": "2026-12-18T23:07:05Z",
     "apply_verified": true
@@ -4455,7 +4587,8 @@
       "paid search",
       "search engine marketing",
       "media buyer",
-      "paid media"
+      "paid media",
+      "google shopping"
     ],
     "found_at": "2026-12-18T22:29:59Z",
     "apply_verified": true
@@ -4649,7 +4782,8 @@
       "digital performance",
       "digital marketing",
       "growth marketing",
-      "digital advertising"
+      "digital advertising",
+      "search engine marketing"
     ],
     "found_at": "2026-12-18T23:58:22Z",
     "apply_verified": true
@@ -4801,7 +4935,8 @@
       "meta ads",
       "paid search",
       "google ads",
-      "microsoft ads"
+      "microsoft ads",
+      "search engine marketing"
     ],
     "found_at": "2026-12-18T21:31:49Z",
     "apply_verified": true
@@ -4885,234 +5020,6 @@
       "growth marketing"
     ],
     "found_at": "2026-12-19T00:57:24Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502990146",
-    "title": "Video Content Marketing Specialist",
-    "company": "Lushin | Powered by Sandler",
-    "location": "Fishers, IN",
-    "url": "https://www.linkedin.com/jobs/view/video-content-marketing-specialist-at-lushin-powered-by-sandler-4502990146",
-    "posted_at": "2026-12-18T19:36:03Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads"
-    ],
-    "found_at": "2026-12-18T22:36:03Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4444010565",
-    "title": "Brand Marketing Manager",
-    "company": "CRG",
-    "location": "Knoxville, TN",
-    "url": "https://www.linkedin.com/jobs/view/brand-marketing-manager-at-crg-4444010565",
-    "posted_at": "2026-12-18T19:33:42Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-19T19:33:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499989908",
-    "title": "Marketing Campaign Specialist -Entry Level",
-    "company": "Pace Marketing Inc.",
-    "location": "Newark, DE",
-    "url": "https://www.linkedin.com/jobs/view/marketing-campaign-specialist-entry-level-at-pace-marketing-inc-4499989908",
-    "posted_at": "2026-12-18T19:32:07Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance max"
-    ],
-    "found_at": "2026-12-19T05:32:07Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504141409",
-    "title": "Area Manager- Print & Marketing",
-    "company": "Minuteman Press",
-    "location": "Houston, TX",
-    "url": "https://www.linkedin.com/jobs/view/area-manager-print-marketing-at-minuteman-press-4504141409",
-    "posted_at": "2026-12-18T19:32:01Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance max"
-    ],
-    "found_at": "2026-12-18T22:32:01Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502992187",
-    "title": "Paid Media Manager",
-    "company": "Soni",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-at-soni-4502992187",
-    "posted_at": "2026-12-18T19:31:49Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media"
-    ],
-    "found_at": "2026-12-18T21:31:49Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4484756868",
-    "title": "Sr. Specialist, Integrated Creator Strategy & Paid Media",
-    "company": "Tinuiti",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/sr-specialist-integrated-creator-strategy-paid-media-at-tinuiti-4484756868",
-    "posted_at": "2026-12-18T19:07:04Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-18T23:07:04Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502554601",
-    "title": "Director, Paid Social",
-    "company": "Tombras",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/director-paid-social-at-tombras-4502554601",
-    "posted_at": "2026-12-18T19:07:02Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-18T23:07:02Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502280057",
-    "title": "Lifecycle Marketing Specialist",
-    "company": "Stanley 1913",
-    "location": "Seattle, WA",
-    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-specialist-at-stanley-1913-4502280057",
-    "posted_at": "2026-12-18T19:05:35Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing",
-      "marketing automation",
-      "martech",
-      "retention marketing",
-      "marketing operations"
-    ],
-    "found_at": "2026-12-18T19:40:35Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502979065",
-    "title": "Manager, Brand Marketing (Foraging & Sprouts Brand)",
-    "company": "Sprouts Farmers Market",
-    "location": "Phoenix, AZ",
-    "url": "https://www.linkedin.com/jobs/view/manager-brand-marketing-foraging-sprouts-brand-at-sprouts-farmers-market-4502979065",
-    "posted_at": "2026-12-18T19:00:24Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-19T00:00:24Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502974912",
-    "title": "Digital Performance Manager",
-    "company": "Tiny Mighty Communications",
-    "location": "Nashville Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/digital-performance-manager-at-tiny-mighty-communications-4502974912",
-    "posted_at": "2026-12-18T18:58:22Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital performance",
-      "digital marketing"
-    ],
-    "found_at": "2026-12-18T23:58:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500303245",
-    "title": "Entry Level Marketing and Sales",
-    "company": "Pace Marketing Inc.",
-    "location": "Wilmington, DE",
-    "url": "https://www.linkedin.com/jobs/view/entry-level-marketing-and-sales-at-pace-marketing-inc-4500303245",
-    "posted_at": "2026-12-18T18:57:42Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance max"
-    ],
-    "found_at": "2026-12-19T17:57:42Z",
     "apply_verified": true
   }
 ]
