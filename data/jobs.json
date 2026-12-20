@@ -10,7 +10,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -31,7 +31,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -51,7 +51,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -61,7 +61,9 @@
       "pinterest ads",
       "paid social",
       "digital advertising",
-      "paid acquisition"
+      "paid acquisition",
+      "user acquisition",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-20T20:48:50Z",
     "apply_verified": true
@@ -77,7 +79,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -99,7 +101,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -119,7 +121,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -251,6 +253,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4480819253",
+    "title": "Sr Marketing Manager, Amazon",
+    "company": "Samsonite Group APAC & Middle East",
+    "location": "New York City Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/sr-marketing-manager-amazon-at-samsonite-group-apac-middle-east-4480819253",
+    "posted_at": "2026-12-20T17:35:49Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "found_at": "2026-12-20T23:35:49Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504511728",
     "title": "Lifecycle Marketing Manager",
     "company": "PlanHub",
@@ -347,6 +369,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4385808396",
+    "title": "Head of Growth, New Business",
+    "company": "ad+one",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/head-of-growth-new-business-at-ad%2Bone-4385808396",
+    "posted_at": "2026-12-20T16:35:46Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "customer acquisition"
+    ],
+    "found_at": "2026-12-20T23:35:46Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503616331",
     "title": "Senior Lifecycle Marketing Manager",
     "company": "Remote Hunter",
@@ -384,6 +426,27 @@
       "growth marketing"
     ],
     "found_at": "2026-12-20T22:46:56Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503603778",
+    "title": "Head of Field Marketing",
+    "company": "Tenzai",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/head-of-field-marketing-at-tenzai-4503603778",
+    "posted_at": "2026-12-20T15:35:48Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing",
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-20T23:35:48Z",
     "apply_verified": true
   },
   {
@@ -526,6 +589,26 @@
       "user acquisition"
     ],
     "found_at": "2026-12-20T15:35:51Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4470061522",
+    "title": "Growth Marketer",
+    "company": "Method Recruiting, a 3x Inc. 5000 company",
+    "location": "Palo Alto, CA",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketer-at-method-recruiting-a-3x-inc-5000-company-4470061522",
+    "posted_at": "2026-12-20T14:35:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "user acquisition"
+    ],
+    "found_at": "2026-12-20T23:35:47Z",
     "apply_verified": true
   },
   {
@@ -732,7 +815,8 @@
       "crm marketing",
       "lifecycle marketing",
       "retention marketing",
-      "marketing automation"
+      "marketing automation",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-20T16:51:50Z",
     "apply_verified": true
@@ -1027,7 +1111,8 @@
       "account-based marketing",
       "ai marketing",
       "lead generation",
-      "b2b marketing"
+      "b2b marketing",
+      "user acquisition"
     ],
     "found_at": "2026-12-20T08:43:17Z",
     "apply_verified": true
@@ -1087,7 +1172,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "demand generation"
+      "demand generation",
+      "account-based marketing"
     ],
     "found_at": "2026-12-20T01:43:40Z",
     "apply_verified": true
@@ -1112,6 +1198,66 @@
       "microsoft ads"
     ],
     "found_at": "2026-12-20T04:37:15Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4452184346",
+    "title": "Account-Based Marketing Manager",
+    "company": "Gradial",
+    "location": "Seattle, WA",
+    "url": "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-gradial-4452184346",
+    "posted_at": "2026-12-19T23:35:48Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-20T23:35:48Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4483027592",
+    "title": "Senior Field Marketing Manager",
+    "company": "NiCE",
+    "location": "Richardson, TX",
+    "url": "https://www.linkedin.com/jobs/view/senior-field-marketing-manager-at-nice-4483027592",
+    "posted_at": "2026-12-19T23:35:48Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-20T23:35:48Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4486904159",
+    "title": "Senior Manager, Product Marketing - Events",
+    "company": "ParetoHealth",
+    "location": "Salt Lake City, UT",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-product-marketing-events-at-paretohealth-4486904159",
+    "posted_at": "2026-12-19T23:35:48Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-20T23:35:48Z",
     "apply_verified": true
   },
   {
@@ -1179,7 +1325,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "demand generation"
+      "demand generation",
+      "account-based marketing"
     ],
     "found_at": "2026-12-20T22:46:54Z",
     "apply_verified": true
@@ -1239,7 +1386,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-20T22:44:52Z",
     "apply_verified": true
@@ -1444,7 +1592,8 @@
     "source": "linkedin",
     "keywords": [
       "ai marketing",
-      "gohighlevel"
+      "gohighlevel",
+      "b2b marketing"
     ],
     "found_at": "2026-12-19T21:57:57Z",
     "apply_verified": true
@@ -2363,7 +2512,8 @@
       "growth marketing",
       "user acquisition",
       "retention marketing",
-      "digital advertising"
+      "digital advertising",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-19T16:38:39Z",
     "apply_verified": true
@@ -2544,7 +2694,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "tiktok ads"
+      "tiktok ads",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-19T17:57:47Z",
     "apply_verified": true
@@ -2768,7 +2919,8 @@
     "source": "linkedin",
     "keywords": [
       "ecommerce marketing",
-      "growth marketing"
+      "growth marketing",
+      "user acquisition"
     ],
     "found_at": "2026-12-20T02:37:27Z",
     "apply_verified": true
@@ -2989,7 +3141,8 @@
       "microsoft ads",
       "youtube ads",
       "paid acquisition",
-      "digital performance"
+      "digital performance",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-19T13:37:09Z",
     "apply_verified": true
@@ -3431,7 +3584,8 @@
     "keywords": [
       "performance marketing",
       "digital advertising",
-      "paid acquisition"
+      "paid acquisition",
+      "user acquisition"
     ],
     "found_at": "2026-12-19T11:02:31Z",
     "apply_verified": true
@@ -3457,7 +3611,8 @@
       "digital performance",
       "digital marketing",
       "marketing manager",
-      "growth marketing"
+      "growth marketing",
+      "user acquisition"
     ],
     "found_at": "2026-12-19T15:02:14Z",
     "apply_verified": true
@@ -3544,7 +3699,7 @@
     "url": "https://www.linkedin.com/jobs/view/head-of-ecommerce-paid-media-at-emerson-zane-4502565326",
     "posted_at": "2026-12-19T09:35:33Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3990,7 +4145,8 @@
       "linkedin ads",
       "pinterest ads",
       "digital performance",
-      "demand generation"
+      "demand generation",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-19T04:37:16Z",
     "apply_verified": true
@@ -4721,109 +4877,6 @@
       "b2b marketing"
     ],
     "found_at": "2026-12-19T08:38:23Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502568712",
-    "title": "Account Manager - Digital Marketing (East Coast)",
-    "company": "Channel Factory",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/account-manager-digital-marketing-east-coast-at-channel-factory-4502568712",
-    "posted_at": "2026-12-18T23:34:08Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads"
-    ],
-    "found_at": "2026-12-19T05:34:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503309166",
-    "title": "Marketing Manager",
-    "company": "Mack & Associates, Ltd.",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-mack-associates-ltd-4503309166",
-    "posted_at": "2026-12-18T23:33:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-19T19:33:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504185194",
-    "title": "Vice President Strategic Growth",
-    "company": "AffirmedRx, a Public Benefit Corporation",
-    "location": "Louisville, KY",
-    "url": "https://www.linkedin.com/jobs/view/vice-president-strategic-growth-at-affirmedrx-a-public-benefit-corporation-4504185194",
-    "posted_at": "2026-12-18T23:29:22Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "customer acquisition"
-    ],
-    "found_at": "2026-12-19T20:29:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504161867",
-    "title": "Revenue Marketing Manager",
-    "company": "QAD",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/revenue-marketing-manager-at-qad-4504161867",
-    "posted_at": "2026-12-18T22:57:25Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "demand generation",
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-19T00:57:25Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502992561",
-    "title": "Senior Director, Customer Marketing",
-    "company": "GEICO",
-    "location": "Bethesda, MD",
-    "url": "https://www.linkedin.com/jobs/view/senior-director-customer-marketing-at-geico-4502992561",
-    "posted_at": "2026-12-18T22:56:34Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing",
-      "crm marketing"
-    ],
-    "found_at": "2026-12-19T01:56:34Z",
     "apply_verified": true
   }
 ]
