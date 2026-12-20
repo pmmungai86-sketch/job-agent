@@ -1,5 +1,45 @@
 [
   {
+    "id": "li-4398325189",
+    "title": "Senior Social Media Advertising Strategist (Remote US) -Future Opening",
+    "company": "Directive",
+    "location": "Irvine, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-social-media-advertising-strategist-remote-us-future-opening-at-directive-4398325189",
+    "posted_at": "2026-12-20T12:54:00Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-20T13:54:00Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4398321510",
+    "title": "Paid Social Manager (Remote US) - Future Opening",
+    "company": "Directive",
+    "location": "Irvine, CA",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-manager-remote-us-future-opening-at-directive-4398321510",
+    "posted_at": "2026-12-20T12:54:00Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-20T13:54:00Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4469619301",
     "title": "Media Buyer, Digital Investments",
     "company": "Omnicom Media",
@@ -10,7 +50,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -29,7 +69,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -49,7 +89,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -69,7 +109,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -78,6 +118,26 @@
       "ppc"
     ],
     "found_at": "2026-12-20T11:58:58Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4479189089",
+    "title": "Manager, Paid Social",
+    "company": "PHD",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/manager-paid-social-at-phd-4479189089",
+    "posted_at": "2026-12-20T09:54:00Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-20T13:54:00Z",
     "apply_verified": true
   },
   {
@@ -1088,6 +1148,46 @@
     "apply_verified": true
   },
   {
+    "id": "li-4492751137",
+    "title": "Associate Director, Inside Sales, Lead Qualification & Marketing Conversion",
+    "company": "Link Logistics",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/associate-director-inside-sales-lead-qualification-marketing-conversion-at-link-logistics-4492751137",
+    "posted_at": "2026-12-19T13:51:58Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-20T13:51:58Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4467898941",
+    "title": "Senior Director of Performance Marketing",
+    "company": "EF Ultimate Break",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/senior-director-of-performance-marketing-at-ef-ultimate-break-4467898941",
+    "posted_at": "2026-12-19T13:51:55Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads"
+    ],
+    "found_at": "2026-12-20T13:51:55Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4488447029",
     "title": "Associate Marketing Manager, CRM",
     "company": "Fox News Media",
@@ -1613,7 +1713,7 @@
     "url": "https://www.linkedin.com/jobs/view/demand-generation-marketer-at-digivance-solutions-4504344070",
     "posted_at": "2026-12-19T10:00:55Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -2357,7 +2457,8 @@
     "source": "linkedin",
     "keywords": [
       "user acquisition",
-      "performance marketing"
+      "performance marketing",
+      "linkedin ads"
     ],
     "found_at": "2026-12-19T14:28:55Z",
     "apply_verified": true
@@ -2585,7 +2686,10 @@
     "keywords": [
       "paid acquisition",
       "media buyer",
-      "ppc"
+      "ppc",
+      "meta ads",
+      "facebook ads",
+      "linkedin ads"
     ],
     "found_at": "2026-12-19T06:48:18Z",
     "apply_verified": true
@@ -4185,7 +4289,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "demand generation"
+      "demand generation",
+      "linkedin ads"
     ],
     "found_at": "2026-12-19T07:46:51Z",
     "apply_verified": true
@@ -4770,7 +4875,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "demand generation"
+      "demand generation",
+      "linkedin ads"
     ],
     "found_at": "2026-12-19T07:46:51Z",
     "apply_verified": true
@@ -5210,7 +5316,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-manager-remote-at-silverback-strategies-4504101550",
     "posted_at": "2026-12-18T14:33:41Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5397,190 +5503,6 @@
       "growth marketing"
     ],
     "found_at": "2026-12-19T14:28:54Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4486538735",
-    "title": "Sr. Associate, Global Engagement Marketing",
-    "company": "Mammoth Brands",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/sr-associate-global-engagement-marketing-at-mammoth-brands-4486538735",
-    "posted_at": "2026-12-18T13:40:35Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing"
-    ],
-    "found_at": "2026-12-18T19:40:35Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502935424",
-    "title": "VP, Paid Media",
-    "company": "Buyerlink",
-    "location": "Walnut Creek, CA",
-    "url": "https://www.linkedin.com/jobs/view/vp-paid-media-at-buyerlink-4502935424",
-    "posted_at": "2026-12-18T13:33:39Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-18T16:33:39Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4493668761",
-    "title": "Associate Director, Inside Sales, Lead Qualification & Marketing Conversion",
-    "company": "Link Logistics",
-    "location": "New York, United States",
-    "url": "https://www.linkedin.com/jobs/view/associate-director-inside-sales-lead-qualification-marketing-conversion-at-link-logistics-4493668761",
-    "posted_at": "2026-12-18T13:33:39Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-18T16:33:39Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4476663764",
-    "title": "Marketing Manager",
-    "company": "Scientific Search",
-    "location": "Pennington, NJ",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-scientific-search-4476663764",
-    "posted_at": "2026-12-18T13:33:09Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager",
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-18T17:33:09Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503989885",
-    "title": "Marketing Manager",
-    "company": "Private Practice",
-    "location": "New York City Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-private-practice-4503989885",
-    "posted_at": "2026-12-18T13:33:08Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-18T20:33:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501327188",
-    "title": "Principal Digital Marketing Manager",
-    "company": "Boston Scientific",
-    "location": "Maple Grove, MN",
-    "url": "https://www.linkedin.com/jobs/view/principal-digital-marketing-manager-at-boston-scientific-4501327188",
-    "posted_at": "2026-12-18T13:33:08Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "found_at": "2026-12-18T17:33:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503948321",
-    "title": "Senior Technical Product Marketing Manager, NVIDIA Dynamo",
-    "company": "NVIDIA",
-    "location": "Santa Clara, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-technical-product-marketing-manager-nvidia-dynamo-at-nvidia-4503948321",
-    "posted_at": "2026-12-18T13:31:04Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-18T20:31:04Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4462080418",
-    "title": "Integrated Marketing Communications Manager",
-    "company": "VeSync",
-    "location": "Tustin, CA",
-    "url": "https://www.linkedin.com/jobs/view/integrated-marketing-communications-manager-at-vesync-4462080418",
-    "posted_at": "2026-12-18T13:00:25Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-19T00:00:25Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4479766934",
-    "title": "Director of Growth Marketing (Levoit & Cosori)",
-    "company": "VeSync",
-    "location": "Tustin, CA",
-    "url": "https://www.linkedin.com/jobs/view/director-of-growth-marketing-levoit-cosori-at-vesync-4479766934",
-    "posted_at": "2026-12-18T12:53:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "growth marketing",
-      "ecommerce marketing",
-      "user acquisition"
-    ],
-    "found_at": "2026-12-18T13:53:10Z",
     "apply_verified": true
   }
 ]
