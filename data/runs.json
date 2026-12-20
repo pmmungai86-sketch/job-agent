@@ -1,45 +1,5 @@
 [
   {
-    "run_at": "2026-12-18T05:54:09Z",
-    "keywords": [
-      "martech",
-      "ai marketing",
-      "hubspot marketing",
-      "gohighlevel",
-      "manychat",
-      "fractional marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "martech": 0,
-      "ai marketing": 10,
-      "hubspot marketing": 0,
-      "gohighlevel": 0,
-      "manychat": 10,
-      "fractional marketing": 10
-    },
-    "new_jobs": 9,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 8,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 2,
-    "easy_apply_total": 131,
-    "total_jobs_tracked": 319,
-    "errors": [
-      "[martech p0] HTTP 429",
-      "[martech f_AL] HTTP 429",
-      "[ai marketing f_AL] HTTP 429",
-      "[hubspot marketing p0] HTTP 429",
-      "[gohighlevel p0] HTTP 429",
-      "[gohighlevel f_AL] HTTP 429",
-      "[fractional marketing f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-18T07:02:20Z",
     "keywords": [
       "performance marketing",
@@ -1735,6 +1695,37 @@
     "pruned_irrelevant": 0,
     "dupes_removed": 4,
     "easy_apply_total": 101,
+    "total_jobs_tracked": 274,
+    "errors": []
+  },
+  {
+    "run_at": "2026-12-20T01:46:06Z",
+    "keywords": [
+      "demand generation",
+      "lead generation",
+      "growth marketing",
+      "customer acquisition",
+      "user acquisition",
+      "account-based marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "demand generation": 10,
+      "lead generation": 10,
+      "growth marketing": 10,
+      "customer acquisition": 10,
+      "user acquisition": 10,
+      "account-based marketing": 10
+    },
+    "new_jobs": 18,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 16,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 2,
+    "easy_apply_total": 103,
     "total_jobs_tracked": 274,
     "errors": []
   }
