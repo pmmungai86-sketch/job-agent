@@ -30,7 +30,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -55,7 +55,8 @@
     "source": "linkedin",
     "keywords": [
       "facebook ads",
-      "paid social"
+      "paid social",
+      "linkedin ads"
     ],
     "found_at": "2026-12-19T23:53:38Z",
     "apply_verified": true
@@ -98,7 +99,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -118,7 +119,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -223,7 +224,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -330,7 +331,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -350,7 +351,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -544,7 +545,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid social"
+      "paid social",
+      "pinterest ads"
     ],
     "found_at": "2026-12-19T18:39:57Z",
     "apply_verified": true
@@ -1464,6 +1466,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502095393",
+    "title": "Paid Social Strategist",
+    "company": "TalentHop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-strategist-at-talenthop-4502095393",
+    "posted_at": "2026-12-19T07:47:04Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-20T07:47:04Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504336131",
     "title": "Senior Associate Consumer Marketing Manager",
     "company": "Domino's",
@@ -1788,7 +1810,8 @@
     "source": "linkedin",
     "keywords": [
       "meta ads",
-      "facebook ads"
+      "facebook ads",
+      "paid social"
     ],
     "found_at": "2026-12-19T05:34:09Z",
     "apply_verified": true
@@ -2724,7 +2747,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid search"
+      "paid search",
+      "digital advertising"
     ],
     "found_at": "2026-12-19T22:36:32Z",
     "apply_verified": true
@@ -5359,7 +5383,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "digital advertising"
     ],
     "found_at": "2026-12-18T17:33:09Z",
     "apply_verified": true
@@ -5775,128 +5800,6 @@
       "ppc"
     ],
     "found_at": "2026-12-18T14:45:18Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502487905",
-    "title": "Marketing Manager",
-    "company": "Travis Credit Union",
-    "location": "Vacaville, CA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-travis-credit-union-4502487905",
-    "posted_at": "2026-12-18T07:44:50Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-19T07:44:50Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502083753",
-    "title": "Lifecycle Marketing Lead",
-    "company": "Embedding VC",
-    "location": "San Carlos, CA",
-    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-lead-at-embedding-vc-4502083753",
-    "posted_at": "2026-12-18T07:42:08Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing",
-      "retention marketing"
-    ],
-    "found_at": "2026-12-18T11:42:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503948443",
-    "title": "Email Marketing Specialist - Remote",
-    "company": "Torentify",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/email-marketing-specialist-remote-at-torentify-4503948443",
-    "posted_at": "2026-12-18T07:42:06Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing"
-    ],
-    "found_at": "2026-12-18T11:42:06Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502077763",
-    "title": "Senior Field Marketing Manager (Mktg 325)",
-    "company": "Jobgether",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-field-marketing-manager-mktg-325-at-jobgether-4502077763",
-    "posted_at": "2026-12-18T07:38:04Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing",
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-18T11:38:04Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503942762",
-    "title": "Manager, Channel Marketing, Digital Retail & Marketplace",
-    "company": "Watkins Wellness",
-    "location": "Vista, CA",
-    "url": "https://www.linkedin.com/jobs/view/manager-channel-marketing-digital-retail-marketplace-at-watkins-wellness-4503942762",
-    "posted_at": "2026-12-18T07:38:04Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-18T11:38:04Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502095150",
-    "title": "Senior Growth Manager",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-growth-manager-at-talenthop-4502095150",
-    "posted_at": "2026-12-18T07:07:04Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-18T23:07:04Z",
     "apply_verified": true
   }
 ]
