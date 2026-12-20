@@ -10,7 +10,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +30,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -51,7 +51,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -75,7 +75,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -222,7 +222,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -244,12 +244,13 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "digital marketing",
-      "growth marketing"
+      "growth marketing",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-19T19:31:41Z",
     "apply_verified": true
@@ -265,7 +266,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -285,7 +286,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -834,6 +835,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4488447029",
+    "title": "Associate Marketing Manager, CRM",
+    "company": "Fox News Media",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/associate-marketing-manager-crm-at-fox-news-media-4488447029",
+    "posted_at": "2026-12-19T13:37:38Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "found_at": "2026-12-20T03:37:38Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4435368558",
     "title": "Digital Advertising Strategist- Marketplaces",
     "company": "Pattern",
@@ -958,7 +979,8 @@
       "crm marketing",
       "retention marketing",
       "email marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-19T15:06:16Z",
     "apply_verified": true
@@ -1202,7 +1224,8 @@
     "source": "linkedin",
     "keywords": [
       "crm marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-19T15:06:16Z",
     "apply_verified": true
@@ -1317,6 +1340,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4478820428",
+    "title": "Marketing Communications Operations Specialist",
+    "company": "LifeNet Health",
+    "location": "Virginia Beach, VA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-communications-operations-specialist-at-lifenet-health-4478820428",
+    "posted_at": "2026-12-19T09:37:41Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-20T03:37:41Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4485839970",
     "title": "Manager, Marketing Automation",
     "company": "Zelis",
@@ -1372,7 +1415,8 @@
     "source": "linkedin",
     "keywords": [
       "martech",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-19T10:29:06Z",
     "apply_verified": true
@@ -1633,6 +1677,128 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504162392",
+    "title": "Integrated Marketing Manager (Enterprise)",
+    "company": "Momentive Software",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/integrated-marketing-manager-enterprise-at-momentive-software-4504162392",
+    "posted_at": "2026-12-19T03:37:43Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-20T03:37:43Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4464145258",
+    "title": "Assistant Director, Digital Marketing & Communications",
+    "company": "Cardozo School of Law",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/assistant-director-digital-marketing-communications-at-cardozo-school-of-law-4464145258",
+    "posted_at": "2026-12-19T03:37:43Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-20T03:37:43Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4470388646",
+    "title": "Manager of Enrollment Communications and Digital Marketing",
+    "company": "Hult International Business School",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/manager-of-enrollment-communications-and-digital-marketing-at-hult-international-business-school-4470388646",
+    "posted_at": "2026-12-19T03:37:43Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-20T03:37:43Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502540305",
+    "title": "Marketing Operations Manager (AI & Automation) - Sports Tech",
+    "company": "GL Global",
+    "location": "Alabama, United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-ai-automation-sports-tech-at-gl-global-4502540305",
+    "posted_at": "2026-12-19T03:37:40Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing automation",
+      "marketing operations"
+    ],
+    "found_at": "2026-12-20T03:37:40Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502043435",
+    "title": "Marketing Operations Manager",
+    "company": "Remarcable",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-remarcable-4502043435",
+    "posted_at": "2026-12-19T03:37:40Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations",
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-20T03:37:40Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4474995224",
+    "title": "Marketing Technology Specialist II",
+    "company": "Schneider",
+    "location": "Green Bay, WI",
+    "url": "https://www.linkedin.com/jobs/view/marketing-technology-specialist-ii-at-schneider-4474995224",
+    "posted_at": "2026-12-19T03:37:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing automation"
+    ],
+    "found_at": "2026-12-20T03:37:39Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503310855",
     "title": "Digital Marketing Manager",
     "company": "Haystack",
@@ -1672,7 +1838,8 @@
     "source": "linkedin",
     "keywords": [
       "crm marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-20T02:39:30Z",
     "apply_verified": true
@@ -2687,7 +2854,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-lead-at-air-communities-4503777945",
     "posted_at": "2026-12-18T21:06:15Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2863,7 +3030,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "email marketing"
+      "email marketing",
+      "marketing automation",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-19T01:54:32Z",
     "apply_verified": true
@@ -3191,7 +3360,8 @@
       "crm marketing",
       "lifecycle marketing",
       "marketing automation",
-      "martech"
+      "martech",
+      "retention marketing"
     ],
     "found_at": "2026-12-18T19:40:35Z",
     "apply_verified": true
@@ -3272,7 +3442,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing automation"
+      "marketing automation",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-19T02:42:38Z",
     "apply_verified": true
@@ -3673,7 +3844,8 @@
     "source": "linkedin",
     "keywords": [
       "crm marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-18T19:42:36Z",
     "apply_verified": true
@@ -4296,7 +4468,7 @@
     "url": "https://www.linkedin.com/jobs/view/head-of-growth-marketing-ai-lifecycle-sports-tech-at-gl-global-4502536486",
     "posted_at": "2026-12-18T15:31:05Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5803,7 +5975,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-manager-lifecycle-marketing-at-see-kai-run-4502908718",
     "posted_at": "2026-12-18T03:48:10Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -5815,27 +5987,6 @@
       "retention marketing"
     ],
     "found_at": "2026-12-18T04:48:10Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503911008",
-    "title": "Digital Marketing Manager, Email and Marketing Automation",
-    "company": "Allegion",
-    "location": "Carmel, IN",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-email-and-marketing-automation-at-allegion-4503911008",
-    "posted_at": "2026-12-18T02:42:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing automation",
-      "crm marketing"
-    ],
-    "found_at": "2026-12-19T02:42:38Z",
     "apply_verified": true
   }
 ]
