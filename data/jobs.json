@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4488191441",
+    "title": "Senior Field Marketing Manager - Government",
+    "company": "Siteimprove",
+    "location": "Minneapolis, MN",
+    "url": "https://www.linkedin.com/jobs/view/senior-field-marketing-manager-government-at-siteimprove-4488191441",
+    "posted_at": "2026-12-20T10:02:38Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-20T11:02:38Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504391954",
     "title": "Email Marketing Coordinator",
     "company": "Torentify",
@@ -10,7 +30,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,13 +50,14 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "demand generation",
       "growth marketing",
-      "account-based marketing"
+      "account-based marketing",
+      "ai marketing"
     ],
     "found_at": "2026-12-20T08:43:17Z",
     "apply_verified": true
@@ -72,7 +93,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -357,7 +378,8 @@
     "keywords": [
       "digital marketing",
       "growth marketing",
-      "hubspot marketing"
+      "hubspot marketing",
+      "gohighlevel"
     ],
     "found_at": "2026-12-19T19:31:41Z",
     "apply_verified": true
@@ -390,7 +412,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-specialist-google-ads-at-wing-assistant-4502589776",
     "posted_at": "2026-12-19T18:29:24Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 6,
@@ -1239,6 +1261,25 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504147395",
+    "title": "Marketing Manager",
+    "company": "swipejobs",
+    "location": "Valhalla, NY",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-swipejobs-4504147395",
+    "posted_at": "2026-12-19T11:04:40Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-20T11:04:40Z"
+  },
+  {
     "id": "li-4503366203",
     "title": "Senior Marketing Operations Manager",
     "company": "Field Nation",
@@ -1277,6 +1318,25 @@
     ],
     "found_at": "2026-12-19T12:02:56Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4479779641",
+    "title": "MarTech Salesforce Tech Lead, SC- Functional Transformation",
+    "company": "Deloitte",
+    "location": "Miami, FL",
+    "url": "https://www.linkedin.com/jobs/view/martech-salesforce-tech-lead-sc-functional-transformation-at-deloitte-4479779641",
+    "posted_at": "2026-12-19T11:02:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-20T11:02:36Z"
   },
   {
     "id": "li-4502575657",
@@ -4730,7 +4790,7 @@
     "url": "https://www.linkedin.com/jobs/view/head-of-growth-marketing-ai-lifecycle-sports-tech-at-gl-global-4502536486",
     "posted_at": "2026-12-18T15:31:05Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5645,127 +5705,6 @@
       "lifecycle marketing"
     ],
     "found_at": "2026-12-18T11:42:07Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4486918403",
-    "title": "Digital Media Buyer & Planner",
-    "company": "Newsmax Media, Inc.",
-    "location": "Boca Raton, FL",
-    "url": "https://www.linkedin.com/jobs/view/digital-media-buyer-planner-at-newsmax-media-inc-4486918403",
-    "posted_at": "2026-12-18T10:55:12Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "performance max"
-    ],
-    "found_at": "2026-12-18T13:55:12Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4479231551",
-    "title": "MarTech Multi-Solution Lead Technical Architect",
-    "company": "Deloitte",
-    "location": "Miami, FL",
-    "url": "https://www.linkedin.com/jobs/view/martech-multi-solution-lead-technical-architect-at-deloitte-4479231551",
-    "posted_at": "2026-12-18T10:48:22Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech"
-    ],
-    "found_at": "2026-12-18T12:48:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4459909077",
-    "title": "Social Media Marketing Manager",
-    "company": "Priority1",
-    "location": "Little Rock, AR",
-    "url": "https://www.linkedin.com/jobs/view/social-media-marketing-manager-at-priority1-4459909077",
-    "posted_at": "2026-12-18T10:33:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "social media advertising"
-    ],
-    "found_at": "2026-12-18T16:33:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502505621",
-    "title": "Client Engagement & Marketing Specialist Remote",
-    "company": "Wholehearted Lifestyle",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/client-engagement-marketing-specialist-remote-at-wholehearted-lifestyle-4502505621",
-    "posted_at": "2026-12-18T10:33:08Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-18T20:33:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502926115",
-    "title": "Marketing Manager | $40/hr Remote",
-    "company": "Crossing Hurdles",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-%2440-hr-remote-at-crossing-hurdles-4502926115",
-    "posted_at": "2026-12-18T10:33:08Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-18T20:33:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502907875",
-    "title": "Product Marketing Manager | $50/hr Remote",
-    "company": "Crossing Hurdles",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-%2450-hr-remote-at-crossing-hurdles-4502907875",
-    "posted_at": "2026-12-18T10:33:08Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-18T20:33:08Z",
     "apply_verified": true
   }
 ]

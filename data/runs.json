@@ -1,42 +1,5 @@
 [
   {
-    "run_at": "2026-12-18T15:45:38Z",
-    "keywords": [
-      "performance max",
-      "microsoft ads",
-      "youtube ads",
-      "meta ads",
-      "facebook ads",
-      "tiktok ads"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "performance max": 0,
-      "microsoft ads": 10,
-      "youtube ads": 0,
-      "meta ads": 10,
-      "facebook ads": 10,
-      "tiktok ads": 0
-    },
-    "new_jobs": 12,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 15,
-    "pruned_irrelevant": 1,
-    "dupes_removed": 1,
-    "easy_apply_total": 121,
-    "total_jobs_tracked": 304,
-    "errors": [
-      "[performance max p0] HTTP 429",
-      "[youtube ads p0] HTTP 429",
-      "[tiktok ads p0] HTTP 429",
-      "[tiktok ads f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-18T16:39:50Z",
     "keywords": [
       "linkedin ads",
@@ -1699,6 +1662,42 @@
       "[crm marketing f_AL] HTTP 429",
       "[marketing automation p0] HTTP 429",
       "[marketing operations f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-20T11:08:51Z",
+    "keywords": [
+      "martech",
+      "ai marketing",
+      "hubspot marketing",
+      "gohighlevel",
+      "manychat",
+      "fractional marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "martech": 10,
+      "ai marketing": 10,
+      "hubspot marketing": 10,
+      "gohighlevel": 10,
+      "manychat": 0,
+      "fractional marketing": 10
+    },
+    "new_jobs": 12,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 12,
+    "pruned_irrelevant": 1,
+    "dupes_removed": 2,
+    "easy_apply_total": 98,
+    "total_jobs_tracked": 270,
+    "errors": [
+      "[martech f_AL] HTTP 429",
+      "[manychat p0] HTTP 429",
+      "[fractional marketing f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
