@@ -1,5 +1,26 @@
 [
   {
+    "id": "li-4504528758",
+    "title": "Head of Paid Media (Patriotic American-Made DTC Brand)",
+    "company": "ecom.jobs",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/head-of-paid-media-patriotic-american-made-dtc-brand-at-ecom-jobs-4504528758",
+    "posted_at": "2026-12-20T20:33:50Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "tiktok ads"
+    ],
+    "found_at": "2026-12-20T20:48:50Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504520700",
     "title": "Search Engine Marketing Manager (Remote, Panama City)",
     "company": "Blacksmith Agency",
@@ -10,7 +31,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +51,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -50,7 +71,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -71,7 +92,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -92,7 +113,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -122,7 +143,8 @@
       "paid search",
       "search engine marketing",
       "google ads",
-      "google shopping"
+      "google shopping",
+      "microsoft ads"
     ],
     "found_at": "2026-12-20T18:44:05Z",
     "apply_verified": true
@@ -142,7 +164,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid media"
+      "paid media",
+      "microsoft ads",
+      "youtube ads"
     ],
     "found_at": "2026-12-20T18:44:04Z",
     "apply_verified": true
@@ -495,6 +519,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4470001414",
+    "title": "Demand Generation Manager",
+    "company": "Audiohook",
+    "location": "Eden, UT",
+    "url": "https://www.linkedin.com/jobs/view/demand-generation-manager-at-audiohook-4470001414",
+    "posted_at": "2026-12-20T11:48:49Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-20T20:48:49Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4442916128",
     "title": "Director of Demand Generation",
     "company": "Voxel",
@@ -804,7 +848,8 @@
     "source": "linkedin",
     "keywords": [
       "manychat",
-      "email marketing"
+      "email marketing",
+      "microsoft ads"
     ],
     "found_at": "2026-12-20T04:37:15Z",
     "apply_verified": true
@@ -919,6 +964,67 @@
       "google shopping"
     ],
     "found_at": "2026-12-19T22:36:32Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4488093766",
+    "title": "MANAGER CRO PAID MEDIA",
+    "company": "CosmoProf Beauty",
+    "location": "Plano, TX",
+    "url": "https://www.linkedin.com/jobs/view/manager-cro-paid-media-at-cosmoprof-beauty-4488093766",
+    "posted_at": "2026-12-19T20:48:51Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "tiktok ads"
+    ],
+    "found_at": "2026-12-20T20:48:51Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4488077794",
+    "title": "Senior SMC Marketing Specialist (Paid Media)",
+    "company": "Snap Inc.",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-smc-marketing-specialist-paid-media-at-snap-inc-4488077794",
+    "posted_at": "2026-12-19T20:48:49Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "facebook ads"
+    ],
+    "found_at": "2026-12-20T20:48:49Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4488064583",
+    "title": "Senior Performance Marketing Manager, Paid Social",
+    "company": "Gusto",
+    "location": "Scottsdale, AZ",
+    "url": "https://www.linkedin.com/jobs/view/senior-performance-marketing-manager-paid-social-at-gusto-4488064583",
+    "posted_at": "2026-12-19T20:48:49Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads"
+    ],
+    "found_at": "2026-12-20T20:48:49Z",
     "apply_verified": true
   },
   {
@@ -1337,7 +1443,8 @@
       "google shopping",
       "youtube ads",
       "performance marketing",
-      "ppc"
+      "ppc",
+      "microsoft ads"
     ],
     "found_at": "2026-12-19T20:29:24Z",
     "apply_verified": true
@@ -2480,7 +2587,9 @@
       "meta ads",
       "facebook ads",
       "growth marketing",
-      "performance marketing"
+      "performance marketing",
+      "microsoft ads",
+      "youtube ads"
     ],
     "found_at": "2026-12-19T13:37:09Z",
     "apply_verified": true
@@ -2651,7 +2760,8 @@
     "keywords": [
       "meta ads",
       "performance marketing",
-      "paid media"
+      "paid media",
+      "youtube ads"
     ],
     "found_at": "2026-12-19T12:44:55Z",
     "apply_verified": true
@@ -2965,7 +3075,8 @@
       "search engine marketing",
       "demand generation",
       "media buyer",
-      "paid search"
+      "paid search",
+      "meta ads"
     ],
     "found_at": "2026-12-19T12:00:55Z",
     "apply_verified": true
@@ -2986,7 +3097,8 @@
     "source": "linkedin",
     "keywords": [
       "paid social",
-      "social media advertising"
+      "social media advertising",
+      "facebook ads"
     ],
     "found_at": "2026-12-19T12:45:00Z",
     "apply_verified": true
@@ -3323,7 +3435,8 @@
     "keywords": [
       "paid acquisition",
       "media buyer",
-      "google shopping"
+      "google shopping",
+      "youtube ads"
     ],
     "found_at": "2026-12-19T06:48:18Z",
     "apply_verified": true
@@ -3896,7 +4009,8 @@
       "paid social",
       "facebook ads",
       "performance marketing",
-      "paid media"
+      "paid media",
+      "tiktok ads"
     ],
     "found_at": "2026-12-19T05:34:10Z",
     "apply_verified": true
@@ -3969,7 +4083,8 @@
       "paid media",
       "ppc",
       "media buyer",
-      "digital performance"
+      "digital performance",
+      "meta ads"
     ],
     "found_at": "2026-12-19T06:48:18Z",
     "apply_verified": true
@@ -4116,7 +4231,9 @@
     "keywords": [
       "social media advertising",
       "facebook ads",
-      "ppc"
+      "ppc",
+      "youtube ads",
+      "meta ads"
     ],
     "found_at": "2026-12-19T06:46:16Z",
     "apply_verified": true
@@ -4481,7 +4598,8 @@
       "demand generation",
       "paid acquisition",
       "paid media",
-      "paid search"
+      "paid search",
+      "microsoft ads"
     ],
     "found_at": "2026-12-18T23:07:05Z",
     "apply_verified": true
@@ -4621,7 +4739,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-social-specialist-at-optyo-4502995237",
     "posted_at": "2026-12-18T21:09:07Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4645,7 +4763,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-growth-at-phidel-digital-agency-4502997103",
     "posted_at": "2026-12-18T21:07:04Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4654,7 +4772,8 @@
     "keywords": [
       "tiktok ads",
       "pinterest ads",
-      "digital advertising"
+      "digital advertising",
+      "meta ads"
     ],
     "found_at": "2026-12-18T23:07:04Z",
     "apply_verified": true
@@ -4854,172 +4973,6 @@
       "hubspot marketing"
     ],
     "found_at": "2026-12-19T01:54:32Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502998165",
-    "title": "Senior Paid Media Buyer",
-    "company": "Prosana",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-paid-media-buyer-at-prosana-4502998165",
-    "posted_at": "2026-12-18T20:33:50Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer"
-    ],
-    "found_at": "2026-12-18T21:33:50Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502992065",
-    "title": "Paid Advertising Specialist",
-    "company": "OPTYO",
-    "location": "San Diego, CA",
-    "url": "https://www.linkedin.com/jobs/view/paid-advertising-specialist-at-optyo-4502992065",
-    "posted_at": "2026-12-18T20:33:50Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "google ads",
-      "youtube ads",
-      "paid acquisition",
-      "digital performance",
-      "performance marketing",
-      "google shopping",
-      "ppc",
-      "ecommerce marketing",
-      "paid search",
-      "paid media"
-    ],
-    "found_at": "2026-12-18T21:33:50Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502994311",
-    "title": "Media Buyer",
-    "company": "Nuvia Dental Implant Center",
-    "location": "Salt Lake City, UT",
-    "url": "https://www.linkedin.com/jobs/view/media-buyer-at-nuvia-dental-implant-center-4502994311",
-    "posted_at": "2026-12-18T20:33:49Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media",
-      "media buyer",
-      "ppc",
-      "facebook ads",
-      "linkedin ads",
-      "pinterest ads",
-      "paid social",
-      "digital advertising",
-      "paid acquisition",
-      "user acquisition",
-      "performance marketing",
-      "meta ads",
-      "paid search",
-      "google ads",
-      "microsoft ads",
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-18T21:31:49Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504106491",
-    "title": "Senior Product Marketing Manager (B2B SaaS)",
-    "company": "Searchability®",
-    "location": "New York City Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-b2b-saas-at-searchability%C2%AE-4504106491",
-    "posted_at": "2026-12-18T20:29:26Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-19T20:29:26Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4416967971",
-    "title": "Growth Lead, House of Atlas",
-    "company": "Athena Club",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/growth-lead-house-of-atlas-at-athena-club-4416967971",
-    "posted_at": "2026-12-18T20:29:26Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-19T20:29:26Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504167081",
-    "title": "Founding GTM Marketing & Partnerships Lead | Health-Tech & Longevity",
-    "company": "INTELLUS MEDIA & MANAGEMENT",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/founding-gtm-marketing-partnerships-lead-health-tech-longevity-at-intellus-media-management-4504167081",
-    "posted_at": "2026-12-18T20:29:08Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-18T20:33:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504151791",
-    "title": "Performance Marketing Lead",
-    "company": "Neighbor",
-    "location": "Utah, United States",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-lead-at-neighbor-4504151791",
-    "posted_at": "2026-12-18T19:57:24Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "user acquisition",
-      "growth marketing"
-    ],
-    "found_at": "2026-12-19T00:57:24Z",
     "apply_verified": true
   }
 ]
