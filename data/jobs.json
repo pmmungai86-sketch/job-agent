@@ -1,5 +1,24 @@
 [
   {
+    "id": "li-4469619301",
+    "title": "Media Buyer, Digital Investments",
+    "company": "Omnicom Media",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/media-buyer-digital-investments-at-omnicom-media-4469619301",
+    "posted_at": "2026-12-20T10:58:57Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "found_at": "2026-12-20T11:58:57Z"
+  },
+  {
     "id": "li-4488191441",
     "title": "Senior Field Marketing Manager - Government",
     "company": "Siteimprove",
@@ -10,13 +29,34 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "hubspot marketing"
     ],
     "found_at": "2026-12-20T11:02:38Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4453201893",
+    "title": "Manager, Paid Search",
+    "company": "Omnicom Media",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/manager-paid-search-at-omnicom-media-4453201893",
+    "posted_at": "2026-12-20T09:58:58Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-20T11:58:58Z",
     "apply_verified": true
   },
   {
@@ -30,7 +70,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -50,7 +90,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -182,7 +222,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -287,7 +327,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -412,7 +452,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-specialist-google-ads-at-wing-assistant-4502589776",
     "posted_at": "2026-12-19T18:29:24Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 6,
@@ -442,7 +482,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2483,7 +2523,8 @@
     "keywords": [
       "paid acquisition",
       "paid media",
-      "ppc"
+      "ppc",
+      "media buyer"
     ],
     "found_at": "2026-12-19T06:48:18Z",
     "apply_verified": true
@@ -2496,7 +2537,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-analyst-at-atra-4504158246",
     "posted_at": "2026-12-19T00:44:49Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4256,7 +4297,8 @@
       "paid acquisition",
       "performance marketing",
       "linkedin ads",
-      "meta ads"
+      "meta ads",
+      "paid search"
     ],
     "found_at": "2026-12-18T21:31:49Z",
     "apply_verified": true
@@ -5083,7 +5125,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-manager-remote-at-silverback-strategies-4504101550",
     "posted_at": "2026-12-18T14:33:41Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5441,7 +5483,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-growth-marketing-levoit-cosori-at-vesync-4479766934",
     "posted_at": "2026-12-18T12:53:10Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -5596,115 +5638,6 @@
       "marketing manager"
     ],
     "found_at": "2026-12-19T00:00:25Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503986436",
-    "title": "Staff Marketing Manager, Lifecycle Marketing",
-    "company": "Intuit",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/staff-marketing-manager-lifecycle-marketing-at-intuit-4503986436",
-    "posted_at": "2026-12-18T11:56:20Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retention marketing",
-      "lifecycle marketing"
-    ],
-    "found_at": "2026-12-18T12:46:20Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4443978919",
-    "title": "Media Manager, Paid Social",
-    "company": "LeadingResponse",
-    "location": "Tampa, FL",
-    "url": "https://www.linkedin.com/jobs/view/media-manager-paid-social-at-leadingresponse-4443978919",
-    "posted_at": "2026-12-18T11:53:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media",
-      "facebook ads",
-      "linkedin ads",
-      "paid social",
-      "social media advertising"
-    ],
-    "found_at": "2026-12-18T13:53:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4473277339",
-    "title": "Senior Marketing Operations Manager",
-    "company": "Fieldwire by Hilti",
-    "location": "San Francisco Bay Area",
-    "url": "https://www.linkedin.com/jobs/view/senior-marketing-operations-manager-at-fieldwire-by-hilti-4473277339",
-    "posted_at": "2026-12-18T11:51:21Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-18T12:48:21Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502512626",
-    "title": "Marketing Operations Manager, Web & MarTech",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-web-martech-at-talenthop-4502512626",
-    "posted_at": "2026-12-18T11:49:08Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "gohighlevel"
-    ],
-    "found_at": "2026-12-18T13:49:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4477046559",
-    "title": "Lifecycle Marketing Specialist",
-    "company": "Sony Interactive Entertainment",
-    "location": "San Mateo, CA",
-    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-specialist-at-sony-interactive-entertainment-4477046559",
-    "posted_at": "2026-12-18T11:11:07Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "retention marketing",
-      "martech",
-      "email marketing",
-      "lifecycle marketing"
-    ],
-    "found_at": "2026-12-18T11:42:07Z",
     "apply_verified": true
   }
 ]
