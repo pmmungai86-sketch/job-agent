@@ -10,14 +10,75 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "retention marketing",
-      "hubspot marketing"
+      "hubspot marketing",
+      "gohighlevel"
     ],
     "found_at": "2026-12-20T17:48:03Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4469468997",
+    "title": "Paid Media Specialist",
+    "company": "Schneider",
+    "location": "Green Bay, WI",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-specialist-at-schneider-4469468997",
+    "posted_at": "2026-12-20T16:44:05Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "found_at": "2026-12-20T18:44:05Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504519451",
+    "title": "Senior Paid Media & Digital Account Manager",
+    "company": "Sloane Strategy",
+    "location": "Washington, DC",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-media-digital-account-manager-at-sloane-strategy-4504519451",
+    "posted_at": "2026-12-20T16:44:04Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-20T18:44:04Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502950899",
+    "title": "Product Marketing Manager( B2B SaaS) Remote",
+    "company": "TCWGlobal",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-b2b-saas-remote-at-tcwglobal-4502950899",
+    "posted_at": "2026-12-20T16:44:03Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-20T18:44:03Z",
     "apply_verified": true
   },
   {
@@ -31,7 +92,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -51,7 +112,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -98,6 +159,26 @@
       "email marketing"
     ],
     "found_at": "2026-12-20T16:51:50Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4435165990",
+    "title": "Paid Media Strategist (Remote US) - Future Opening",
+    "company": "Directive",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-strategist-remote-us-future-opening-at-directive-4435165990",
+    "posted_at": "2026-12-20T14:44:04Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-20T18:44:04Z",
     "apply_verified": true
   },
   {
@@ -159,6 +240,26 @@
       "ecommerce marketing"
     ],
     "found_at": "2026-12-20T14:47:23Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4435171685",
+    "title": "Senior Account Strategist, Paid Media (Remote US) - Future Opening",
+    "company": "Directive",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/senior-account-strategist-paid-media-remote-us-future-opening-at-directive-4435171685",
+    "posted_at": "2026-12-20T13:44:04Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-20T18:44:04Z",
     "apply_verified": true
   },
   {
@@ -368,7 +469,8 @@
     "keywords": [
       "media buyer"
     ],
-    "found_at": "2026-12-20T11:58:57Z"
+    "found_at": "2026-12-20T11:58:57Z",
+    "apply_verified": true
   },
   {
     "id": "li-4435359977",
@@ -561,6 +663,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4503381744",
+    "title": "Growth Lead, Global Channels (Mandarin/English)",
+    "company": "MK Group",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/growth-lead-global-channels-mandarin-english-at-mk-group-4503381744",
+    "posted_at": "2026-12-20T01:44:03Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-20T18:44:03Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503379823",
     "title": "Principal Demand Generation Manager",
     "company": "Cloud Software Group",
@@ -749,7 +871,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ai marketing"
+      "ai marketing",
+      "gohighlevel"
     ],
     "found_at": "2026-12-19T21:57:57Z",
     "apply_verified": true
@@ -834,6 +957,106 @@
       "google ads"
     ],
     "found_at": "2026-12-20T12:48:46Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502564919",
+    "title": "Paid Media Specialist",
+    "company": "Cetera Financial Group",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-specialist-at-cetera-financial-group-4502564919",
+    "posted_at": "2026-12-19T18:44:05Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "found_at": "2026-12-20T18:44:05Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4490996750",
+    "title": "Digital Paid Media Director",
+    "company": "The Academies of Math and Science",
+    "location": "Tempe, AZ",
+    "url": "https://www.linkedin.com/jobs/view/digital-paid-media-director-at-the-academies-of-math-and-science-4490996750",
+    "posted_at": "2026-12-19T18:44:03Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-20T18:44:03Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502984528",
+    "title": "Sr. Manager, Marketing Communications & Digital Content",
+    "company": "Robert Half",
+    "location": "Hartford, CT",
+    "url": "https://www.linkedin.com/jobs/view/sr-manager-marketing-communications-digital-content-at-robert-half-4502984528",
+    "posted_at": "2026-12-19T18:44:02Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-20T18:44:02Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504178105",
+    "title": "Intern - Consumer Segment Marketing",
+    "company": "Valley Bank",
+    "location": "Morristown, NJ",
+    "url": "https://www.linkedin.com/jobs/view/intern-consumer-segment-marketing-at-valley-bank-4504178105",
+    "posted_at": "2026-12-19T18:44:02Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-20T18:44:02Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502560393",
+    "title": "Marketing Coordinator, Confidential Construction Company backed by Two National Builders",
+    "company": "Growth Operators",
+    "location": "Atlanta Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/marketing-coordinator-confidential-construction-company-backed-by-two-national-builders-at-growth-operators-4502560393",
+    "posted_at": "2026-12-19T18:44:01Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "gohighlevel"
+    ],
+    "found_at": "2026-12-20T18:44:01Z",
     "apply_verified": true
   },
   {
@@ -972,7 +1195,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-specialist-google-ads-at-wing-assistant-4502589776",
     "posted_at": "2026-12-19T18:29:24Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 6,
@@ -986,7 +1209,8 @@
       "media buyer",
       "google ads",
       "google shopping",
-      "youtube ads"
+      "youtube ads",
+      "performance marketing"
     ],
     "found_at": "2026-12-19T20:29:24Z",
     "apply_verified": true
@@ -2128,7 +2352,8 @@
       "digital advertising",
       "meta ads",
       "facebook ads",
-      "growth marketing"
+      "growth marketing",
+      "performance marketing"
     ],
     "found_at": "2026-12-19T13:37:09Z",
     "apply_verified": true
@@ -2382,7 +2607,8 @@
     "keywords": [
       "fractional marketing"
     ],
-    "found_at": "2026-12-20T11:04:40Z"
+    "found_at": "2026-12-20T11:04:40Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503366203",
@@ -2610,7 +2836,8 @@
       "linkedin ads",
       "user acquisition",
       "search engine marketing",
-      "demand generation"
+      "demand generation",
+      "media buyer"
     ],
     "found_at": "2026-12-19T12:00:55Z",
     "apply_verified": true
@@ -2990,7 +3217,8 @@
       "paid acquisition",
       "media buyer",
       "facebook ads",
-      "meta ads"
+      "meta ads",
+      "paid media"
     ],
     "found_at": "2026-12-19T06:48:18Z",
     "apply_verified": true
@@ -3537,7 +3765,9 @@
     "keywords": [
       "meta ads",
       "paid social",
-      "facebook ads"
+      "facebook ads",
+      "performance marketing",
+      "paid media"
     ],
     "found_at": "2026-12-19T05:34:10Z",
     "apply_verified": true
@@ -4086,7 +4316,8 @@
       "pinterest ads",
       "paid social",
       "media buyer",
-      "social media advertising"
+      "social media advertising",
+      "paid media"
     ],
     "found_at": "2026-12-18T23:07:04Z",
     "apply_verified": true
@@ -4117,7 +4348,8 @@
       "search engine marketing",
       "meta ads",
       "demand generation",
-      "paid acquisition"
+      "paid acquisition",
+      "paid media"
     ],
     "found_at": "2026-12-18T23:07:05Z",
     "apply_verified": true
@@ -4222,7 +4454,8 @@
       "paid acquisition",
       "paid search",
       "search engine marketing",
-      "media buyer"
+      "media buyer",
+      "paid media"
     ],
     "found_at": "2026-12-18T22:29:59Z",
     "apply_verified": true
@@ -4533,7 +4766,8 @@
       "google shopping",
       "ppc",
       "ecommerce marketing",
-      "paid search"
+      "paid search",
+      "paid media"
     ],
     "found_at": "2026-12-18T21:33:50Z",
     "apply_verified": true
@@ -4877,306 +5111,6 @@
     "source": "linkedin",
     "keywords": [
       "performance max"
-    ],
-    "found_at": "2026-12-19T17:57:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504144612",
-    "title": "Marketing Automation Specialist (Remote)",
-    "company": "Inductive Automation",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-automation-specialist-remote-at-inductive-automation-4504144612",
-    "posted_at": "2026-12-18T18:42:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing automation",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-19T02:42:38Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4443709381",
-    "title": "Senior Manager, Lifecycle & Email Marketing | The Points Guy",
-    "company": "The Points Guy",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-lifecycle-email-marketing-the-points-guy-at-the-points-guy-4443709381",
-    "posted_at": "2026-12-18T18:42:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing",
-      "retention marketing"
-    ],
-    "found_at": "2026-12-18T19:42:37Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502566190",
-    "title": "Email Marketing Specialist",
-    "company": "GlobalJobFeed",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/email-marketing-specialist-at-globaljobfeed-4502566190",
-    "posted_at": "2026-12-18T18:40:35Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing"
-    ],
-    "found_at": "2026-12-18T19:40:35Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499069403",
-    "title": "Marketing Campaign Developer",
-    "company": "Grand Circle Corporation",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-campaign-developer-at-grand-circle-corporation-4499069403",
-    "posted_at": "2026-12-18T18:40:35Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "marketing automation",
-      "crm marketing"
-    ],
-    "found_at": "2026-12-18T19:40:35Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502965848",
-    "title": "Sr. Specialist, CRM & Lifecycle Marketing",
-    "company": "Canyon Bicycles US",
-    "location": "Carlsbad, CA",
-    "url": "https://www.linkedin.com/jobs/view/sr-specialist-crm-lifecycle-marketing-at-canyon-bicycles-us-4502965848",
-    "posted_at": "2026-12-18T18:40:35Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing",
-      "marketing automation",
-      "retention marketing"
-    ],
-    "found_at": "2026-12-18T19:40:35Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4498692877",
-    "title": "Lifecycle Production Coordinator (Email & SMS Marketing)",
-    "company": "Milan Laser Hair Removal",
-    "location": "Omaha Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/lifecycle-production-coordinator-email-sms-marketing-at-milan-laser-hair-removal-4498692877",
-    "posted_at": "2026-12-18T18:40:35Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "crm marketing",
-      "marketing automation",
-      "marketing operations",
-      "martech",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-18T19:40:35Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502028729",
-    "title": "Senior Performance Marketing Manager",
-    "company": "Independence Pet Group",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/senior-performance-marketing-manager-at-independence-pet-group-4502028729",
-    "posted_at": "2026-12-18T18:39:56Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "pinterest ads"
-    ],
-    "found_at": "2026-12-19T18:39:56Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504153098",
-    "title": "Search Engine Marketing Manager (Remote, Houston)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-houston-at-blacksmith-agency-4504153098",
-    "posted_at": "2026-12-18T18:39:20Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google ads",
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-19T04:39:20Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4485504993",
-    "title": "Paid Search Senior Associate (SEM)",
-    "company": "PMG",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/paid-search-senior-associate-sem-at-pmg-4485504993",
-    "posted_at": "2026-12-18T18:33:51Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search",
-      "paid acquisition",
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-18T21:33:51Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4488495798",
-    "title": "Enterprise Demand Generation Manager",
-    "company": "Runway",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/enterprise-demand-generation-manager-at-runway-4488495798",
-    "posted_at": "2026-12-18T18:28:52Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation",
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-19T14:28:52Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502537650",
-    "title": "Director of Marketing",
-    "company": "Milvian AI",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-at-milvian-ai-4502537650",
-    "posted_at": "2026-12-18T18:14:24Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-18T18:43:24Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4488075823",
-    "title": "Senior SMC Marketing Specialist (Paid Media)",
-    "company": "Snap Inc.",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/senior-smc-marketing-specialist-paid-media-at-snap-inc-4488075823",
-    "posted_at": "2026-12-18T18:07:02Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "paid social"
-    ],
-    "found_at": "2026-12-18T23:07:02Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4481735453",
-    "title": "Director of Growth Marketing",
-    "company": "Leeds Professional Resources",
-    "location": "Fort Lauderdale, FL",
-    "url": "https://www.linkedin.com/jobs/view/director-of-growth-marketing-at-leeds-professional-resources-4481735453",
-    "posted_at": "2026-12-18T18:00:23Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing",
-      "growth marketing"
-    ],
-    "found_at": "2026-12-19T00:00:23Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503752510",
-    "title": "PPC Manager, HVAC (Remote, Seattle)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/ppc-manager-hvac-remote-seattle-at-blacksmith-agency-4503752510",
-    "posted_at": "2026-12-18T17:57:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "microsoft ads"
     ],
     "found_at": "2026-12-19T17:57:42Z",
     "apply_verified": true
