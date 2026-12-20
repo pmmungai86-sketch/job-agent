@@ -1,41 +1,5 @@
 [
   {
-    "run_at": "2026-12-18T12:54:45Z",
-    "keywords": [
-      "retention marketing",
-      "marketing automation",
-      "marketing operations",
-      "martech",
-      "ai marketing",
-      "hubspot marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "retention marketing": 10,
-      "marketing automation": 0,
-      "marketing operations": 10,
-      "martech": 10,
-      "ai marketing": 0,
-      "hubspot marketing": 10
-    },
-    "new_jobs": 25,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 14,
-    "pruned_irrelevant": 1,
-    "dupes_removed": 12,
-    "easy_apply_total": 126,
-    "total_jobs_tracked": 316,
-    "errors": [
-      "[marketing automation p0] HTTP 429",
-      "[marketing operations f_AL] HTTP 429",
-      "[ai marketing p0] HTTP 429",
-      "[ai marketing f_AL] HTTP 429"
-    ]
-  },
-  {
     "run_at": "2026-12-18T13:59:18Z",
     "keywords": [
       "gohighlevel",
@@ -1700,6 +1664,43 @@
       "[linkedin ads f_AL] HTTP 429",
       "[digital advertising p0] HTTP 429",
       "[paid acquisition f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-20T08:47:22Z",
+    "keywords": [
+      "digital performance",
+      "digital marketing",
+      "marketing manager",
+      "demand generation",
+      "lead generation",
+      "growth marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "digital performance": 0,
+      "digital marketing": 0,
+      "marketing manager": 10,
+      "demand generation": 10,
+      "lead generation": 10,
+      "growth marketing": 10
+    },
+    "new_jobs": 8,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 6,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 1,
+    "easy_apply_total": 99,
+    "total_jobs_tracked": 276,
+    "errors": [
+      "[digital performance p0] HTTP 429",
+      "[digital performance f_AL] HTTP 429",
+      "[digital marketing p0] HTTP 429",
+      "[lead generation f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
