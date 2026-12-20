@@ -1,5 +1,45 @@
 [
   {
+    "id": "li-4488431750",
+    "title": "Group Demand Generation Manager",
+    "company": "Parker Hannifin",
+    "location": "Cleveland, OH",
+    "url": "https://www.linkedin.com/jobs/view/group-demand-generation-manager-at-parker-hannifin-4488431750",
+    "posted_at": "2026-12-20T13:56:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-20T14:47:23Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4460614079",
+    "title": "TikTok Growth and Social E-Commerce Manager- Perry Ellis",
+    "company": "Perry Ellis International",
+    "location": "Miami-Fort Lauderdale Area",
+    "url": "https://www.linkedin.com/jobs/view/tiktok-growth-and-social-e-commerce-manager-perry-ellis-at-perry-ellis-international-4460614079",
+    "posted_at": "2026-12-20T13:47:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-20T14:47:23Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4398325189",
     "title": "Senior Social Media Advertising Strategist (Remote US) -Future Opening",
     "company": "Directive",
@@ -10,11 +50,12 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid social"
+      "paid social",
+      "social media advertising"
     ],
     "found_at": "2026-12-20T13:54:00Z",
     "apply_verified": true
@@ -30,11 +71,12 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid social"
+      "paid social",
+      "social media advertising"
     ],
     "found_at": "2026-12-20T13:54:00Z",
     "apply_verified": true
@@ -50,7 +92,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -69,13 +111,33 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "youtube ads"
     ],
     "found_at": "2026-12-20T12:48:49Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4461139844",
+    "title": "Manager, Channel Marketing",
+    "company": "Shiseido",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/manager-channel-marketing-at-shiseido-4461139844",
+    "posted_at": "2026-12-20T10:47:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-20T14:47:24Z",
     "apply_verified": true
   },
   {
@@ -89,7 +151,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -983,6 +1045,166 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502989932",
+    "title": "Marketing Manager",
+    "company": "PaleBlueDot AI",
+    "location": "Palo Alto, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-palebluedot-ai-4502989932",
+    "posted_at": "2026-12-19T14:47:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-20T14:47:25Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4499030104",
+    "title": "Marketing Manager (Mediserin)",
+    "company": "Spigen Inc",
+    "location": "Irvine, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-mediserin-at-spigen-inc-4499030104",
+    "posted_at": "2026-12-19T14:47:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-20T14:47:25Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4463122859",
+    "title": "Brand Growth Manager Compression - 2494",
+    "company": "FloodGate Medical",
+    "location": "Fort Worth, TX",
+    "url": "https://www.linkedin.com/jobs/view/brand-growth-manager-compression-2494-at-floodgate-medical-4463122859",
+    "posted_at": "2026-12-19T14:47:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-20T14:47:25Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4482778239",
+    "title": "Marketing Manager-Houston or Dallas (Commercial Real Estate)",
+    "company": "The Edge Group",
+    "location": "Houston, TX",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-houston-or-dallas-commercial-real-estate-at-the-edge-group-4482778239",
+    "posted_at": "2026-12-19T14:47:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-20T14:47:25Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502950299",
+    "title": "Digital Marketing Specialist",
+    "company": "Roylo Partners",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-roylo-partners-4502950299",
+    "posted_at": "2026-12-19T14:47:24Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-20T14:47:24Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502947592",
+    "title": "Digial Marketing Specialist",
+    "company": "Roylo Partners",
+    "location": "Atlanta, GA",
+    "url": "https://www.linkedin.com/jobs/view/digial-marketing-specialist-at-roylo-partners-4502947592",
+    "posted_at": "2026-12-19T14:47:24Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-20T14:47:24Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4488095861",
+    "title": "Marketing Manager - Early Detection",
+    "company": "Caris Life Sciences",
+    "location": "Tempe, AZ",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-early-detection-at-caris-life-sciences-4488095861",
+    "posted_at": "2026-12-19T14:47:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-20T14:47:24Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502567999",
+    "title": "Sr. Digital Marketing Manager",
+    "company": "Triad Financial Services, Inc.",
+    "location": "Knoxville, TN",
+    "url": "https://www.linkedin.com/jobs/view/sr-digital-marketing-manager-at-triad-financial-services-inc-4502567999",
+    "posted_at": "2026-12-19T14:47:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-20T14:47:23Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4482016294",
     "title": "Associate Director, Paid Media",
     "company": "rEvolution",
@@ -998,7 +1220,8 @@
     "source": "linkedin",
     "keywords": [
       "paid media",
-      "digital advertising"
+      "digital advertising",
+      "social media advertising"
     ],
     "found_at": "2026-12-19T16:40:40Z",
     "apply_verified": true
@@ -2207,7 +2430,9 @@
       "user acquisition",
       "search engine marketing",
       "growth marketing",
-      "performance marketing"
+      "performance marketing",
+      "digital advertising",
+      "paid acquisition"
     ],
     "found_at": "2026-12-19T04:37:16Z",
     "apply_verified": true
@@ -2712,7 +2937,8 @@
       "paid acquisition",
       "paid media",
       "ppc",
-      "media buyer"
+      "media buyer",
+      "digital performance"
     ],
     "found_at": "2026-12-19T06:48:18Z",
     "apply_verified": true
@@ -3217,7 +3443,8 @@
       "google ads",
       "search engine marketing",
       "meta ads",
-      "demand generation"
+      "demand generation",
+      "paid acquisition"
     ],
     "found_at": "2026-12-18T23:07:05Z",
     "apply_verified": true
@@ -3379,7 +3606,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-growth-at-phidel-digital-agency-4502997103",
     "posted_at": "2026-12-18T21:07:04Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3515,7 +3742,8 @@
     "keywords": [
       "digital performance",
       "digital marketing",
-      "growth marketing"
+      "growth marketing",
+      "digital advertising"
     ],
     "found_at": "2026-12-18T23:58:22Z",
     "apply_verified": true
@@ -5098,7 +5326,8 @@
       "media buyer",
       "user acquisition",
       "ppc",
-      "pinterest ads"
+      "pinterest ads",
+      "paid acquisition"
     ],
     "found_at": "2026-12-18T15:39:32Z",
     "apply_verified": true
@@ -5161,348 +5390,6 @@
       "b2b marketing"
     ],
     "found_at": "2026-12-19T15:02:13Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4283454859",
-    "title": "Digital Marketing Manager",
-    "company": "Pattern",
-    "location": "Lehi, UT",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-pattern-4283454859",
-    "posted_at": "2026-12-18T14:43:25Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing",
-      "digital advertising"
-    ],
-    "found_at": "2026-12-18T18:43:25Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504105266",
-    "title": "Senior Field Marketing Manager, US",
-    "company": "Wrike",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/senior-field-marketing-manager-us-at-wrike-4504105266",
-    "posted_at": "2026-12-18T14:43:23Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "b2b marketing",
-      "demand generation"
-    ],
-    "found_at": "2026-12-18T18:43:23Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504108317",
-    "title": "Demand Generation Manager (B2B Tech)",
-    "company": "Searchability®",
-    "location": "New York City Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/demand-generation-manager-b2b-tech-at-searchability%C2%AE-4504108317",
-    "posted_at": "2026-12-18T14:42:43Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-19T02:42:43Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4485836872",
-    "title": "Lifecycle Marketing Lead, Payer",
-    "company": "Spring Health",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-lead-payer-at-spring-health-4485836872",
-    "posted_at": "2026-12-18T14:42:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retention marketing",
-      "lifecycle marketing"
-    ],
-    "found_at": "2026-12-18T19:42:38Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503999634",
-    "title": "Growth Marketer - Remote",
-    "company": "Torentify",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketer-remote-at-torentify-4503999634",
-    "posted_at": "2026-12-18T14:39:30Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads"
-    ],
-    "found_at": "2026-12-18T15:39:30Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4487555848",
-    "title": "Senior Principal Demand Generation - Expansion",
-    "company": "ZoomInfo",
-    "location": "Waltham, MA",
-    "url": "https://www.linkedin.com/jobs/view/senior-principal-demand-generation-expansion-at-zoominfo-4487555848",
-    "posted_at": "2026-12-18T14:35:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "found_at": "2026-12-18T17:35:10Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502539089",
-    "title": "Marketing Manager, Lead & Demand Generation",
-    "company": "MHC",
-    "location": "Burnsville, MN",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-lead-demand-generation-at-mhc-4502539089",
-    "posted_at": "2026-12-18T14:35:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation",
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-18T17:35:10Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504101550",
-    "title": "Paid Media Manager (Remote)",
-    "company": "Silverback Strategies",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-remote-at-silverback-strategies-4504101550",
-    "posted_at": "2026-12-18T14:33:41Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid social",
-      "paid media"
-    ],
-    "found_at": "2026-12-18T16:33:41Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504110316",
-    "title": "Strategic Marketing Manager",
-    "company": "EPM Scientific",
-    "location": "Nashville, TN",
-    "url": "https://www.linkedin.com/jobs/view/strategic-marketing-manager-at-epm-scientific-4504110316",
-    "posted_at": "2026-12-18T14:33:09Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-18T17:33:09Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502950149",
-    "title": "Digital Marketing Coordinator",
-    "company": "RV/MH Heritage Foundation Inc.",
-    "location": "Elkhart, IN",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-coordinator-at-rv-mh-heritage-foundation-inc-4502950149",
-    "posted_at": "2026-12-18T14:33:08Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-18T20:33:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503996705",
-    "title": "Digital Marketing Specialist",
-    "company": "Integration International Inc.",
-    "location": "Cambridge, MA",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-integration-international-inc-4503996705",
-    "posted_at": "2026-12-18T14:33:08Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-18T20:33:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503997760",
-    "title": "Digital Marketing Manager",
-    "company": "WealthPlus",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-wealthplus-4503997760",
-    "posted_at": "2026-12-18T14:33:08Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "found_at": "2026-12-18T17:33:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4479561286",
-    "title": "Director, Digital Performance Marketing — Paid Media & Lead Generation",
-    "company": "Window Nation",
-    "location": "Howard County, MD",
-    "url": "https://www.linkedin.com/jobs/view/director-digital-performance-marketing-%E2%80%94-paid-media-lead-generation-at-window-nation-4479561286",
-    "posted_at": "2026-12-18T14:32:18Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ppc",
-      "meta ads",
-      "facebook ads",
-      "pinterest ads",
-      "digital advertising",
-      "paid acquisition",
-      "digital performance",
-      "performance marketing",
-      "google ads",
-      "linkedin ads",
-      "user acquisition",
-      "paid media",
-      "paid search",
-      "search engine marketing",
-      "google shopping",
-      "microsoft ads",
-      "youtube ads"
-    ],
-    "found_at": "2026-12-18T14:45:18Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4443070021",
-    "title": "Manager, Marketing Technology",
-    "company": "ALO",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/manager-marketing-technology-at-alo-4443070021",
-    "posted_at": "2026-12-18T14:31:03Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech"
-    ],
-    "found_at": "2026-12-18T20:31:03Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502944261",
-    "title": "Content Strategist / Digital Marketing Specialist",
-    "company": "ACL Digital",
-    "location": "Cambridge, MA",
-    "url": "https://www.linkedin.com/jobs/view/content-strategist-digital-marketing-specialist-at-acl-digital-4502944261",
-    "posted_at": "2026-12-18T14:29:10Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-19T10:29:10Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502026044",
-    "title": "Lead Growth Marketer",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/lead-growth-marketer-at-ladders-4502026044",
-    "posted_at": "2026-12-18T14:28:54Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "found_at": "2026-12-19T14:28:54Z",
     "apply_verified": true
   }
 ]
