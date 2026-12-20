@@ -1,41 +1,5 @@
 [
   {
-    "run_at": "2026-12-18T20:37:16Z",
-    "keywords": [
-      "martech",
-      "ai marketing",
-      "hubspot marketing",
-      "gohighlevel",
-      "manychat",
-      "fractional marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "martech": 10,
-      "ai marketing": 10,
-      "hubspot marketing": 10,
-      "gohighlevel": 10,
-      "manychat": 10,
-      "fractional marketing": 10
-    },
-    "new_jobs": 29,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 10,
-    "pruned_irrelevant": 1,
-    "dupes_removed": 10,
-    "easy_apply_total": 117,
-    "total_jobs_tracked": 311,
-    "errors": [
-      "[martech f_AL] HTTP 429",
-      "[hubspot marketing f_AL] HTTP 429",
-      "[fractional marketing f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-18T21:38:04Z",
     "keywords": [
       "performance marketing",
@@ -1696,5 +1660,36 @@
       "[digital advertising p0] HTTP 429",
       "[digital performance f_AL] HTTP 429"
     ]
+  },
+  {
+    "run_at": "2026-12-20T15:38:14Z",
+    "keywords": [
+      "demand generation",
+      "lead generation",
+      "growth marketing",
+      "customer acquisition",
+      "user acquisition",
+      "account-based marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "demand generation": 10,
+      "lead generation": 10,
+      "growth marketing": 10,
+      "customer acquisition": 10,
+      "user acquisition": 10,
+      "account-based marketing": 10
+    },
+    "new_jobs": 21,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 13,
+    "pruned_irrelevant": 1,
+    "dupes_removed": 4,
+    "easy_apply_total": 85,
+    "total_jobs_tracked": 258,
+    "errors": []
   }
 ]
