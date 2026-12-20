@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4504391954",
+    "title": "Email Marketing Coordinator",
+    "company": "Torentify",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/email-marketing-coordinator-at-torentify-4504391954",
+    "posted_at": "2026-12-20T08:29:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-20T10:29:24Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502592287",
     "title": "Senior Demand Generation Manager [AQ-31659]",
     "company": "Aquent",
@@ -10,7 +30,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -52,7 +72,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -121,7 +141,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -141,7 +161,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -246,7 +266,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -939,7 +959,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "retention marketing"
+      "retention marketing",
+      "crm marketing"
     ],
     "found_at": "2026-12-20T03:37:38Z",
     "apply_verified": true
@@ -1029,6 +1050,25 @@
     ],
     "found_at": "2026-12-19T13:43:13Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4498621497",
+    "title": "CRM Marketing Specialist",
+    "company": "Purpose Brands, LLC",
+    "location": "Boca Raton, FL",
+    "url": "https://www.linkedin.com/jobs/view/crm-marketing-specialist-at-purpose-brands-llc-4498621497",
+    "posted_at": "2026-12-19T12:29:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing"
+    ],
+    "found_at": "2026-12-20T10:29:24Z"
   },
   {
     "id": "li-4469338815",
@@ -4653,7 +4693,8 @@
       "email marketing",
       "marketing automation",
       "retention marketing",
-      "crm marketing"
+      "crm marketing",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-18T19:40:35Z",
     "apply_verified": true
@@ -4907,7 +4948,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "retention marketing"
+      "retention marketing",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-18T19:42:38Z",
     "apply_verified": true
@@ -5724,88 +5766,6 @@
       "fractional marketing"
     ],
     "found_at": "2026-12-18T20:33:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502057959",
-    "title": "Email & Lifecycle Marketing Contractor, MyHealthTeam",
-    "company": "Swoop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/email-lifecycle-marketing-contractor-myhealthteam-at-swoop-4502057959",
-    "posted_at": "2026-12-18T10:29:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-19T10:29:10Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4451483264",
-    "title": "Federal Field Marketing Manager - Americas (Washington, DC)",
-    "company": "Cohesity",
-    "location": "Arlington, VA",
-    "url": "https://www.linkedin.com/jobs/view/federal-field-marketing-manager-americas-washington-dc-at-cohesity-4451483264",
-    "posted_at": "2026-12-18T10:27:30Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-18T10:44:30Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503960488",
-    "title": "Manager, Retail Media, Pet Health & Wellness brands",
-    "company": "Central Garden & Pet",
-    "location": "Phoenix, AZ",
-    "url": "https://www.linkedin.com/jobs/view/manager-retail-media-pet-health-wellness-brands-at-central-garden-pet-4503960488",
-    "posted_at": "2026-12-18T09:40:05Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retail media",
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-18T11:40:05Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4488069354",
-    "title": "Senior Performance Marketing Manager, Paid Social",
-    "company": "Gusto",
-    "location": "New York City Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/senior-performance-marketing-manager-paid-social-at-gusto-4488069354",
-    "posted_at": "2026-12-18T09:39:30Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads"
-    ],
-    "found_at": "2026-12-18T15:39:30Z",
     "apply_verified": true
   }
 ]
