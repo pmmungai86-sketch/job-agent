@@ -10,7 +10,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +30,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -98,7 +98,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -118,7 +118,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -223,7 +223,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -330,7 +330,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -350,7 +350,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -377,7 +377,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1509,6 +1509,45 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502944968",
+    "title": "VP of Growth",
+    "company": "Pact",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/vp-of-growth-at-pact-4502944968",
+    "posted_at": "2026-12-19T06:54:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "tiktok ads"
+    ],
+    "found_at": "2026-12-20T06:54:35Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504187220",
+    "title": "Director, Marketing Analytics & Insights",
+    "company": "AssetMark",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/director-marketing-analytics-insights-at-assetmark-4504187220",
+    "posted_at": "2026-12-19T06:46:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance max"
+    ],
+    "found_at": "2026-12-20T06:46:30Z"
+  },
+  {
     "id": "li-4503350457",
     "title": "Manager, Integrated Marketing (SeaWorld San Diego)",
     "company": "SeaWorld Parks & Entertainment",
@@ -1667,7 +1706,8 @@
     "keywords": [
       "paid acquisition",
       "media buyer",
-      "facebook ads"
+      "facebook ads",
+      "meta ads"
     ],
     "found_at": "2026-12-19T06:48:18Z",
     "apply_verified": true
@@ -4325,7 +4365,8 @@
       "performance marketing",
       "paid acquisition",
       "paid media",
-      "media buyer"
+      "media buyer",
+      "youtube ads"
     ],
     "found_at": "2026-12-18T17:35:12Z",
     "apply_verified": true
@@ -4445,7 +4486,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-my-senior-health-plan-4502958089",
     "posted_at": "2026-12-18T15:46:40Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -4992,7 +5033,9 @@
       "paid media",
       "paid search",
       "search engine marketing",
-      "google shopping"
+      "google shopping",
+      "microsoft ads",
+      "youtube ads"
     ],
     "found_at": "2026-12-18T14:45:18Z",
     "apply_verified": true
@@ -5854,147 +5897,6 @@
       "tiktok ads"
     ],
     "found_at": "2026-12-18T23:07:04Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502031949",
-    "title": "Marketing Analytics Manager [AQ-31484]",
-    "company": "Aquent",
-    "location": "Irvine, CA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-analytics-manager-aq-31484-at-aquent-4502031949",
-    "posted_at": "2026-12-18T06:48:22Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech"
-    ],
-    "found_at": "2026-12-18T12:48:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4478411086",
-    "title": "Director, Paid Social",
-    "company": "Publicis Collective",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/director-paid-social-at-publicis-collective-4478411086",
-    "posted_at": "2026-12-18T06:46:16Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "social media advertising"
-    ],
-    "found_at": "2026-12-19T06:46:16Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500523824",
-    "title": "Marketing Specialist II, Direct Marketing Solicitations",
-    "company": "Southern Methodist University",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-ii-direct-marketing-solicitations-at-southern-methodist-university-4500523824",
-    "posted_at": "2026-12-18T06:42:36Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing"
-    ],
-    "found_at": "2026-12-18T19:42:36Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502079471",
-    "title": "Paid Social Media Sr. Coordinator",
-    "company": "Go Fish Digital",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-media-sr-coordinator-at-go-fish-digital-4502079471",
-    "posted_at": "2026-12-18T06:39:32Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads"
-    ],
-    "found_at": "2026-12-18T15:39:32Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4478915292",
-    "title": "Director, Search Engine Marketing",
-    "company": "Horizon Media",
-    "location": "New York City Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/director-search-engine-marketing-at-horizon-media-4478915292",
-    "posted_at": "2026-12-18T06:29:17Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 4,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-18T06:56:17Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502076220",
-    "title": "Senior Account Manager, SEM",
-    "company": "Jobgether",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-account-manager-sem-at-jobgether-4502076220",
-    "posted_at": "2026-12-18T05:45:16Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing",
-      "paid search"
-    ],
-    "found_at": "2026-12-18T14:45:16Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503945162",
-    "title": "Head of Acquisition Growth & Profitability for Consumer and Small Business, Senior Vice President",
-    "company": "Citi",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/head-of-acquisition-growth-profitability-for-consumer-and-small-business-senior-vice-president-at-citi-4503945162",
-    "posted_at": "2026-12-18T05:42:28Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "customer acquisition"
-    ],
-    "found_at": "2026-12-18T10:42:28Z",
     "apply_verified": true
   }
 ]
