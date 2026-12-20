@@ -10,7 +10,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +30,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -51,7 +51,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -65,6 +65,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4503388418",
+    "title": "Amazon Marketing Specialist - Americas",
+    "company": "Sonos, Inc.",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/amazon-marketing-specialist-americas-at-sonos-inc-4503388418",
+    "posted_at": "2026-12-19T22:37:27Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "found_at": "2026-12-20T02:37:27Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504388104",
     "title": "Paid Search Manager",
     "company": "Lamark",
@@ -75,7 +95,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -96,7 +116,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -142,7 +162,8 @@
     "source": "linkedin",
     "keywords": [
       "marketing manager",
-      "tiktok ads"
+      "tiktok ads",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-19T19:33:42Z",
     "apply_verified": true
@@ -158,7 +179,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -179,7 +200,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -626,7 +647,8 @@
       "marketing automation",
       "crm marketing"
     ],
-    "found_at": "2026-12-19T16:01:30Z"
+    "found_at": "2026-12-19T16:01:30Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503372452",
@@ -688,6 +710,45 @@
     ],
     "found_at": "2026-12-19T16:40:40Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4487360482",
+    "title": "International Growth Marketing Manager",
+    "company": "Faire",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/international-growth-marketing-manager-at-faire-4487360482",
+    "posted_at": "2026-12-19T14:37:27Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "found_at": "2026-12-20T02:37:27Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4450745497",
+    "title": "North America Senior Field Marketing Manager",
+    "company": "RSA Security",
+    "location": "Burlington, MA",
+    "url": "https://www.linkedin.com/jobs/view/north-america-senior-field-marketing-manager-at-rsa-security-4450745497",
+    "posted_at": "2026-12-19T14:37:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-20T02:37:26Z"
   },
   {
     "id": "li-4488094795",
@@ -770,6 +831,26 @@
       "digital marketing"
     ],
     "found_at": "2026-12-19T16:05:35Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4435368558",
+    "title": "Digital Advertising Strategist- Marketplaces",
+    "company": "Pattern",
+    "location": "Lehi, UT",
+    "url": "https://www.linkedin.com/jobs/view/digital-advertising-strategist-marketplaces-at-pattern-4435368558",
+    "posted_at": "2026-12-19T13:37:27Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "found_at": "2026-12-20T02:37:27Z",
     "apply_verified": true
   },
   {
@@ -1290,7 +1371,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "martech"
+      "martech",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-19T10:29:06Z",
     "apply_verified": true
@@ -1572,6 +1654,87 @@
       "user acquisition"
     ],
     "found_at": "2026-12-19T17:57:44Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4496951945",
+    "title": "Senior Manager, Consumer Marketing – Card & Loan Products",
+    "company": "Sunbit",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-consumer-marketing-%E2%80%93-card-loan-products-at-sunbit-4496951945",
+    "posted_at": "2026-12-19T02:39:30Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing",
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-20T02:39:30Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502542589",
+    "title": "Digital Marketing Specialist",
+    "company": "TALENT Software Services",
+    "location": "Cambridge, MA",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-talent-software-services-4502542589",
+    "posted_at": "2026-12-19T02:39:29Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-20T02:39:29Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4449663073",
+    "title": "Media Coordinator - Retail Media (Amazon)",
+    "company": "Chamberlain Group",
+    "location": "Oak Brook, IL",
+    "url": "https://www.linkedin.com/jobs/view/media-coordinator-retail-media-amazon-at-chamberlain-group-4449663073",
+    "posted_at": "2026-12-19T02:39:28Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retail media"
+    ],
+    "found_at": "2026-12-20T02:39:28Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504156660",
+    "title": "Marketing Delivery Channel Growth Manager",
+    "company": "Scooter's Coffee",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-delivery-channel-growth-manager-at-scooter-s-coffee-4504156660",
+    "posted_at": "2026-12-19T02:39:28Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retail media"
+    ],
+    "found_at": "2026-12-20T02:39:28Z",
     "apply_verified": true
   },
   {
@@ -2122,7 +2285,8 @@
     "source": "linkedin",
     "keywords": [
       "account-based marketing",
-      "demand generation"
+      "demand generation",
+      "b2b marketing"
     ],
     "found_at": "2026-12-19T00:57:25Z",
     "apply_verified": true
@@ -2142,7 +2306,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "crm marketing"
     ],
     "found_at": "2026-12-19T01:56:34Z",
     "apply_verified": true
@@ -2745,7 +2910,8 @@
       "digital performance",
       "performance marketing",
       "google shopping",
-      "ppc"
+      "ppc",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-18T21:33:50Z",
     "apply_verified": true
@@ -3168,7 +3334,8 @@
     "source": "linkedin",
     "keywords": [
       "email marketing",
-      "marketing automation"
+      "marketing automation",
+      "crm marketing"
     ],
     "found_at": "2026-12-18T19:40:35Z",
     "apply_verified": true
@@ -3181,7 +3348,7 @@
     "url": "https://www.linkedin.com/jobs/view/sr-specialist-crm-lifecycle-marketing-at-canyon-bicycles-us-4502965848",
     "posted_at": "2026-12-18T18:40:35Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4092,7 +4259,8 @@
     "keywords": [
       "email marketing",
       "marketing automation",
-      "retention marketing"
+      "retention marketing",
+      "crm marketing"
     ],
     "found_at": "2026-12-18T19:40:35Z",
     "apply_verified": true
@@ -4114,7 +4282,8 @@
     "keywords": [
       "email marketing",
       "marketing automation",
-      "hubspot marketing"
+      "hubspot marketing",
+      "crm marketing"
     ],
     "found_at": "2026-12-18T19:40:35Z",
     "apply_verified": true
@@ -5216,7 +5385,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "retail media"
+      "retail media",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-18T11:40:05Z",
     "apply_verified": true
@@ -5666,90 +5836,6 @@
       "crm marketing"
     ],
     "found_at": "2026-12-19T02:42:38Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4498621497",
-    "title": "CRM Marketing Specialist",
-    "company": "Purpose Brands, LLC",
-    "location": "Boca Raton, FL",
-    "url": "https://www.linkedin.com/jobs/view/crm-marketing-specialist-at-purpose-brands-llc-4498621497",
-    "posted_at": "2026-12-18T01:54:33Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing"
-    ],
-    "found_at": "2026-12-19T01:54:33Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502451074",
-    "title": "Email Marketing Specialist",
-    "company": "Romph & Pou Agency",
-    "location": "Shreveport, LA",
-    "url": "https://www.linkedin.com/jobs/view/email-marketing-specialist-at-romph-pou-agency-4502451074",
-    "posted_at": "2026-12-18T01:54:32Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing"
-    ],
-    "found_at": "2026-12-19T01:54:32Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4492846458",
-    "title": "CRM & Lifecycle Marketing Lead – Chinese Market",
-    "company": "Yami",
-    "location": "Brea, CA",
-    "url": "https://www.linkedin.com/jobs/view/crm-lifecycle-marketing-lead-%E2%80%93-chinese-market-at-yami-4492846458",
-    "posted_at": "2026-12-18T01:48:10Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing",
-      "manychat",
-      "crm marketing",
-      "retention marketing"
-    ],
-    "found_at": "2026-12-18T04:48:10Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4482780335",
-    "title": "Senior Digital Marketing Manager",
-    "company": "BlastX Consulting",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-digital-marketing-manager-at-blastx-consulting-4482780335",
-    "posted_at": "2026-12-18T01:45:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation",
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-18T02:45:11Z",
     "apply_verified": true
   }
 ]
