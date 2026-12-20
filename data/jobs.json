@@ -10,12 +10,13 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "demand generation",
-      "growth marketing"
+      "growth marketing",
+      "account-based marketing"
     ],
     "found_at": "2026-12-20T08:43:17Z",
     "apply_verified": true
@@ -51,7 +52,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -836,7 +837,8 @@
     "keywords": [
       "b2b marketing"
     ],
-    "found_at": "2026-12-20T02:37:26Z"
+    "found_at": "2026-12-20T02:37:26Z",
+    "apply_verified": true
   },
   {
     "id": "li-4488094795",
@@ -1150,7 +1152,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "account-based marketing"
+      "account-based marketing",
+      "b2b marketing"
     ],
     "found_at": "2026-12-20T01:43:45Z",
     "apply_verified": true
@@ -1445,6 +1448,26 @@
       "marketing operations"
     ],
     "found_at": "2026-12-20T03:37:41Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502565326",
+    "title": "Head of eCommerce & Paid Media",
+    "company": "Emerson Zane",
+    "location": "Washington DC-Baltimore Area",
+    "url": "https://www.linkedin.com/jobs/view/head-of-ecommerce-paid-media-at-emerson-zane-4502565326",
+    "posted_at": "2026-12-19T09:35:33Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retail media"
+    ],
+    "found_at": "2026-12-20T09:35:33Z",
     "apply_verified": true
   },
   {
@@ -5752,7 +5775,7 @@
     "url": "https://www.linkedin.com/jobs/view/manager-retail-media-pet-health-wellness-brands-at-central-garden-pet-4503960488",
     "posted_at": "2026-12-18T09:40:05Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -5783,46 +5806,6 @@
       "meta ads"
     ],
     "found_at": "2026-12-18T15:39:30Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4479789522",
-    "title": "VP/D Marketing Strategy & Analytics - Credit Cards",
-    "company": "OneMain Financial",
-    "location": "Charlotte, NC",
-    "url": "https://www.linkedin.com/jobs/view/vp-d-marketing-strategy-analytics-credit-cards-at-onemain-financial-4479789522",
-    "posted_at": "2026-12-18T09:32:01Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance max"
-    ],
-    "found_at": "2026-12-18T22:32:01Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502081890",
-    "title": "Paid Acquisition Manager",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-acquisition-manager-at-talenthop-4502081890",
-    "posted_at": "2026-12-18T08:45:18Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ppc"
-    ],
-    "found_at": "2026-12-18T14:45:18Z",
     "apply_verified": true
   }
 ]
