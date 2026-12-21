@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4454342603",
+    "title": "Product Marketing Manager, Consumer Growth Marketing",
+    "company": "Yelp",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-consumer-growth-marketing-at-yelp-4454342603",
+    "posted_at": "2026-12-21T09:49:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "found_at": "2026-12-21T10:49:23Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503650894",
     "title": "Performance Marketing Growth lead",
     "company": "Naked Sundays SPF",
@@ -10,7 +30,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -34,7 +54,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-21T09:54:26Z",
     "apply_verified": true
@@ -158,7 +179,10 @@
       "retail media",
       "email marketing",
       "crm marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing operations",
+      "martech"
     ],
     "found_at": "2026-12-21T09:56:27Z",
     "apply_verified": true
@@ -199,7 +223,8 @@
     "source": "linkedin",
     "keywords": [
       "account-based marketing",
-      "b2b marketing"
+      "b2b marketing",
+      "ai marketing"
     ],
     "found_at": "2026-12-21T08:42:59Z",
     "apply_verified": true
@@ -266,7 +291,9 @@
       "lead generation",
       "growth marketing",
       "account-based marketing",
-      "crm marketing"
+      "crm marketing",
+      "ai marketing",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-21T08:40:55Z",
     "apply_verified": true
@@ -382,7 +409,8 @@
     "source": "linkedin",
     "keywords": [
       "demand generation",
-      "growth marketing"
+      "growth marketing",
+      "ai marketing"
     ],
     "found_at": "2026-12-21T08:40:55Z",
     "apply_verified": true
@@ -404,7 +432,8 @@
     "keywords": [
       "email marketing",
       "crm marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-21T09:56:29Z",
     "apply_verified": true
@@ -533,7 +562,8 @@
       "digital marketing",
       "marketing manager",
       "paid social",
-      "digital advertising"
+      "digital advertising",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-20T22:44:52Z",
     "apply_verified": true
@@ -1819,7 +1849,8 @@
       "retention marketing",
       "marketing automation",
       "ecommerce marketing",
-      "hubspot marketing"
+      "hubspot marketing",
+      "marketing operations"
     ],
     "found_at": "2026-12-20T16:51:50Z",
     "apply_verified": true
@@ -1907,6 +1938,107 @@
       "media buyer"
     ],
     "found_at": "2026-12-20T11:58:57Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4469408747",
+    "title": "Growth Architect, United States – BCG X",
+    "company": "BCG X",
+    "location": "Miami, FL",
+    "url": "https://www.linkedin.com/jobs/view/growth-architect-united-states-%E2%80%93-bcg-x-at-bcg-x-4469408747",
+    "posted_at": "2026-12-20T10:51:27Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-21T10:51:27Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4463145035",
+    "title": "Staff Technical Product Marketing Manager",
+    "company": "DigitalOcean",
+    "location": "Seattle, WA",
+    "url": "https://www.linkedin.com/jobs/view/staff-technical-product-marketing-manager-at-digitalocean-4463145035",
+    "posted_at": "2026-12-20T10:51:27Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-21T10:51:27Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4487359089",
+    "title": "Marketing Technology Director",
+    "company": "University of Iowa Center for Advancement",
+    "location": "Iowa City, IA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-technology-director-at-university-of-iowa-center-for-advancement-4487359089",
+    "posted_at": "2026-12-20T10:51:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-21T10:51:26Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501643035",
+    "title": "Marketing and Patient Experience Strategy Lead - Clinical Research",
+    "company": "Alcanza Clinical Research",
+    "location": "Lake Mary, FL",
+    "url": "https://www.linkedin.com/jobs/view/marketing-and-patient-experience-strategy-lead-clinical-research-at-alcanza-clinical-research-4501643035",
+    "posted_at": "2026-12-20T10:51:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-21T10:51:25Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4486759645",
+    "title": "HubSpot Administrator-Marketing",
+    "company": "Homecare Homebase",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/hubspot-administrator-marketing-at-homecare-homebase-4486759645",
+    "posted_at": "2026-12-20T10:49:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing automation",
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-21T10:49:24Z",
     "apply_verified": true
   },
   {
@@ -2439,7 +2571,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-marketing-science-analytics-commercial-intelligence-customer-engagement-team-at-analytic-partners-4304286454",
     "posted_at": "2026-12-20T02:32:21Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2526,7 +2658,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing operations"
+      "marketing operations",
+      "marketing automation",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-21T01:21:51Z",
     "apply_verified": true
@@ -3031,7 +3165,7 @@
     "url": "https://www.linkedin.com/jobs/view/head-of-marketing-at-ghost-ai-4502586932",
     "posted_at": "2026-12-19T19:57:57Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 6,
@@ -3493,7 +3627,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "crm marketing"
+      "crm marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-20T16:53:51Z",
     "apply_verified": true
@@ -4686,7 +4821,8 @@
       "crm marketing",
       "email marketing",
       "lifecycle marketing",
-      "retention marketing"
+      "retention marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-20T10:29:24Z",
     "apply_verified": true
@@ -4973,179 +5109,6 @@
       "user acquisition"
     ],
     "found_at": "2026-12-19T21:57:57Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504348150",
-    "title": "Senior Manager, Growth Marketing",
-    "company": "Wellth",
-    "location": "Santa Monica, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-growth-marketing-at-wellth-4504348150",
-    "posted_at": "2026-12-19T10:43:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "found_at": "2026-12-20T01:43:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4495423109",
-    "title": "(Senior) Marketing Manager",
-    "company": "Flagship Pioneering",
-    "location": "Cambridge, MA",
-    "url": "https://www.linkedin.com/jobs/view/senior-marketing-manager-at-flagship-pioneering-4495423109",
-    "posted_at": "2026-12-19T10:28:08Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing",
-      "account-based marketing",
-      "demand generation",
-      "email marketing",
-      "crm marketing",
-      "marketing automation"
-    ],
-    "found_at": "2026-12-19T10:29:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4480347220",
-    "title": "Vice President, Lifecycle Marketing Strategy",
-    "company": "JPMorganChase",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/vice-president-lifecycle-marketing-strategy-at-jpmorganchase-4480347220",
-    "posted_at": "2026-12-19T10:06:16Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing"
-    ],
-    "found_at": "2026-12-19T15:06:16Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4488054853",
-    "title": "Manager, Marketing Technology & Operations",
-    "company": "Icertis",
-    "location": "Reston, VA",
-    "url": "https://www.linkedin.com/jobs/view/manager-marketing-technology-operations-at-icertis-4488054853",
-    "posted_at": "2026-12-19T10:03:31Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations",
-      "marketing automation"
-    ],
-    "found_at": "2026-12-19T16:03:31Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4488025532",
-    "title": "Director, Performance Marketing",
-    "company": "HelloFresh",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/director-performance-marketing-at-hellofresh-4488025532",
-    "posted_at": "2026-12-19T10:02:31Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "digital advertising",
-      "paid acquisition",
-      "user acquisition"
-    ],
-    "found_at": "2026-12-19T11:02:31Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4485830636",
-    "title": "Ecommerce Marketing Manager - North America",
-    "company": "Cricut",
-    "location": "South Jordan, UT",
-    "url": "https://www.linkedin.com/jobs/view/ecommerce-marketing-manager-north-america-at-cricut-4485830636",
-    "posted_at": "2026-12-19T10:02:14Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing",
-      "retail media",
-      "digital advertising",
-      "digital performance",
-      "digital marketing",
-      "marketing manager",
-      "growth marketing",
-      "user acquisition",
-      "media buyer",
-      "paid search"
-    ],
-    "found_at": "2026-12-19T15:02:14Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504344070",
-    "title": "Demand Generation Marketer",
-    "company": "Digivance Solutions",
-    "location": "San Francisco Bay Area",
-    "url": "https://www.linkedin.com/jobs/view/demand-generation-marketer-at-digivance-solutions-4504344070",
-    "posted_at": "2026-12-19T10:00:55Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google ads",
-      "google shopping",
-      "linkedin ads",
-      "user acquisition",
-      "search engine marketing",
-      "demand generation",
-      "media buyer",
-      "paid search",
-      "meta ads",
-      "paid acquisition",
-      "growth marketing",
-      "facebook ads",
-      "paid social",
-      "digital performance"
-    ],
-    "found_at": "2026-12-19T12:00:55Z",
     "apply_verified": true
   }
 ]
