@@ -1,5 +1,46 @@
 [
   {
+    "id": "li-4503642257",
+    "title": "Senior Paid Media Strategist",
+    "company": "elk Marketing",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-media-strategist-at-elk-marketing-4503642257",
+    "posted_at": "2026-12-21T04:27:36Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads",
+      "google shopping"
+    ],
+    "found_at": "2026-12-21T04:56:36Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501602701",
+    "title": "Senior Media Buyer (Meta)",
+    "company": "Sight Talents",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-media-buyer-meta-at-sight-talents-4501602701",
+    "posted_at": "2026-12-21T03:56:36Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-21T04:56:36Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504538663",
     "title": "Director of Marketing",
     "company": "Versique Executive, Professional & Interim Recruiting",
@@ -10,7 +51,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -213,7 +254,8 @@
       "ecommerce marketing",
       "paid media",
       "media buyer",
-      "paid search"
+      "paid search",
+      "google ads"
     ],
     "found_at": "2026-12-20T20:48:50Z",
     "apply_verified": true
@@ -529,6 +571,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4486603305",
+    "title": "Senior Director, Paid Media & Analytics",
+    "company": "Horizon Media",
+    "location": "Los Angeles Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/senior-director-paid-media-analytics-at-horizon-media-4486603305",
+    "posted_at": "2026-12-20T17:58:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-21T04:58:39Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503628060",
     "title": "Digital Marketing Director",
     "company": "Haystack",
@@ -703,7 +765,8 @@
       "paid acquisition",
       "digital performance",
       "media buyer",
-      "paid search"
+      "paid search",
+      "google ads"
     ],
     "found_at": "2026-12-20T18:44:04Z",
     "apply_verified": true
@@ -1074,6 +1137,26 @@
       "growth marketing"
     ],
     "found_at": "2026-12-20T15:35:49Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4443876165",
+    "title": "Customer Growth Associate, Google Customer Solutions (English)",
+    "company": "Google",
+    "location": "New York, United States",
+    "url": "https://www.linkedin.com/jobs/view/customer-growth-associate-google-customer-solutions-english-at-google-4443876165",
+    "posted_at": "2026-12-20T12:58:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-21T04:58:39Z",
     "apply_verified": true
   },
   {
@@ -1542,6 +1625,27 @@
       "user acquisition"
     ],
     "found_at": "2026-12-20T08:43:17Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503379204",
+    "title": "Senior Google Ads Media Buyer",
+    "company": "Innovative Metrics",
+    "location": "Beverly Hills, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-google-ads-media-buyer-at-innovative-metrics-4503379204",
+    "posted_at": "2026-12-20T04:56:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc",
+      "youtube ads"
+    ],
+    "found_at": "2026-12-21T04:56:35Z",
     "apply_verified": true
   },
   {
@@ -3260,7 +3364,8 @@
       "lifecycle marketing",
       "marketing operations",
       "paid media",
-      "paid search"
+      "paid search",
+      "google ads"
     ],
     "found_at": "2026-12-19T16:38:39Z",
     "apply_verified": true
@@ -3361,7 +3466,8 @@
     "source": "linkedin",
     "keywords": [
       "user acquisition",
-      "performance marketing"
+      "performance marketing",
+      "ppc"
     ],
     "found_at": "2026-12-19T20:29:23Z",
     "apply_verified": true
@@ -3443,7 +3549,8 @@
     "source": "linkedin",
     "keywords": [
       "tiktok ads",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "youtube ads"
     ],
     "found_at": "2026-12-19T17:57:47Z",
     "apply_verified": true
@@ -4758,176 +4865,6 @@
       "email marketing"
     ],
     "found_at": "2026-12-19T15:04:15Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503335462",
-    "title": "Senior Google Ads Media Buyer",
-    "company": "Innovative Metrics",
-    "location": "Beverly Hills, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-google-ads-media-buyer-at-innovative-metrics-4503335462",
-    "posted_at": "2026-12-19T04:48:18Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 5,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid acquisition",
-      "media buyer",
-      "google shopping",
-      "youtube ads",
-      "paid media",
-      "paid search",
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-19T06:48:18Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503333501",
-    "title": "Senior Media Buyer - Paid Social, Display & Native",
-    "company": "Innovative Metrics",
-    "location": "Beverly Hills, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-media-buyer-paid-social-display-native-at-innovative-metrics-4503333501",
-    "posted_at": "2026-12-19T04:48:18Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 4,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid acquisition",
-      "media buyer",
-      "facebook ads",
-      "meta ads",
-      "paid media"
-    ],
-    "found_at": "2026-12-19T06:48:18Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503324997",
-    "title": "Growth Marketing Manager, CrewCenter",
-    "company": "Fieldwire by Hilti",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-crewcenter-at-fieldwire-by-hilti-4503324997",
-    "posted_at": "2026-12-19T04:43:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing",
-      "digital marketing"
-    ],
-    "found_at": "2026-12-20T01:43:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504155475",
-    "title": "Marketing Operations Manager, Web & MarTech",
-    "company": "Kooth Digital Health",
-    "location": "Washington, DC",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-web-martech-at-kooth-digital-health-4504155475",
-    "posted_at": "2026-12-19T04:37:13Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "gohighlevel"
-    ],
-    "found_at": "2026-12-20T04:37:13Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499434955",
-    "title": "CRM Campaign Manager - Samsung",
-    "company": "Cheil USA",
-    "location": "Plano, TX",
-    "url": "https://www.linkedin.com/jobs/view/crm-campaign-manager-samsung-at-cheil-usa-4499434955",
-    "posted_at": "2026-12-19T04:36:20Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "marketing automation",
-      "lifecycle marketing"
-    ],
-    "found_at": "2026-12-19T09:36:20Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503334497",
-    "title": "Senior Paid Social Media Buyer - Lead Generation",
-    "company": "Innovative Metrics",
-    "location": "Beverly Hills, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-paid-social-media-buyer-lead-generation-at-innovative-metrics-4503334497",
-    "posted_at": "2026-12-19T04:34:09Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 5,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "paid social"
-    ],
-    "found_at": "2026-12-19T05:34:09Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504301822",
-    "title": "Senior Digital Performance Marketing Manager",
-    "company": "ChargePoint",
-    "location": "Campbell, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-digital-performance-marketing-manager-at-chargepoint-4504301822",
-    "posted_at": "2026-12-19T04:23:16Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 5,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search",
-      "ppc",
-      "google ads",
-      "google shopping",
-      "digital marketing",
-      "user acquisition",
-      "search engine marketing",
-      "growth marketing",
-      "performance marketing",
-      "digital advertising",
-      "paid acquisition",
-      "linkedin ads",
-      "pinterest ads",
-      "digital performance",
-      "demand generation",
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-19T04:37:16Z",
     "apply_verified": true
   }
 ]
