@@ -1,5 +1,65 @@
 [
   {
+    "id": "li-4503650894",
+    "title": "Performance Marketing Growth lead",
+    "company": "Naked Sundays SPF",
+    "location": "Los Angeles, CA",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-growth-lead-at-naked-sundays-spf-4503650894",
+    "posted_at": "2026-12-21T09:30:27Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "found_at": "2026-12-21T09:56:27Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503653723",
+    "title": "Marketing Director (Demand Generation + Event)",
+    "company": "Quantium",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/marketing-director-demand-generation-%2B-event-at-quantium-4503653723",
+    "posted_at": "2026-12-21T08:54:26Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-21T09:54:26Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504559770",
+    "title": "Email Marketing Specialist",
+    "company": "Torentify",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/email-marketing-specialist-at-torentify-4504559770",
+    "posted_at": "2026-12-21T07:56:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-21T09:56:29Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502859394",
     "title": "Senior Growth Manager",
     "company": "TalentHop",
@@ -10,7 +70,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +90,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -50,13 +110,77 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "marketing manager"
     ],
     "found_at": "2026-12-21T07:25:59Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502824380",
+    "title": "Lifecycle Marketing / CRM Campaign Operations [AQ-31812]",
+    "company": "Aquent",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-crm-campaign-operations-aq-31812-at-aquent-4502824380",
+    "posted_at": "2026-12-21T06:56:29Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-21T09:56:29Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504336131",
+    "title": "Senior Associate Consumer Marketing Manager",
+    "company": "Domino's",
+    "location": "Ann Arbor, MI",
+    "url": "https://www.linkedin.com/jobs/view/senior-associate-consumer-marketing-manager-at-domino-s-4504336131",
+    "posted_at": "2026-12-21T06:56:27Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing",
+      "retail media",
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-21T09:56:27Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503632960",
+    "title": "Senior Product Marketing Manager",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-jobgether-4503632960",
+    "posted_at": "2026-12-21T06:54:26Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-21T09:54:26Z",
     "apply_verified": true
   },
   {
@@ -74,7 +198,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "account-based marketing"
+      "account-based marketing",
+      "b2b marketing"
     ],
     "found_at": "2026-12-21T08:42:59Z",
     "apply_verified": true
@@ -140,7 +265,8 @@
       "demand generation",
       "lead generation",
       "growth marketing",
-      "account-based marketing"
+      "account-based marketing",
+      "crm marketing"
     ],
     "found_at": "2026-12-21T08:40:55Z",
     "apply_verified": true
@@ -186,7 +312,9 @@
       "paid social",
       "digital advertising",
       "paid acquisition",
-      "digital performance"
+      "digital performance",
+      "ecommerce marketing",
+      "retail media"
     ],
     "found_at": "2026-12-21T04:56:36Z",
     "apply_verified": true
@@ -260,6 +388,28 @@
     "apply_verified": true
   },
   {
+    "id": "li-4503621903",
+    "title": "Senior Lifecycle Marketing & Retention Manager",
+    "company": "Wellbel",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-lifecycle-marketing-retention-manager-at-wellbel-4503621903",
+    "posted_at": "2026-12-21T02:56:29Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-21T09:56:29Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504538663",
     "title": "Director of Marketing",
     "company": "Versique Executive, Professional & Interim Recruiting",
@@ -318,7 +468,8 @@
       "crm marketing",
       "marketing automation",
       "marketing operations",
-      "martech"
+      "martech",
+      "email marketing"
     ],
     "found_at": "2026-12-21T01:15:47Z",
     "apply_verified": true
@@ -486,7 +637,8 @@
       "paid search",
       "google ads",
       "facebook ads",
-      "digital performance"
+      "digital performance",
+      "retail media"
     ],
     "found_at": "2026-12-20T20:48:50Z",
     "apply_verified": true
@@ -949,6 +1101,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4503607711",
+    "title": "Director of Marketing",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-at-haystack-4503607711",
+    "posted_at": "2026-12-20T16:54:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-21T09:54:26Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504511728",
     "title": "Lifecycle Marketing Manager",
     "company": "PlanHub",
@@ -1111,6 +1283,26 @@
       "marketing manager"
     ],
     "found_at": "2026-12-21T07:25:59Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4480530064",
+    "title": "Director, Product Marketing",
+    "company": "F5",
+    "location": "San Jose, CA",
+    "url": "https://www.linkedin.com/jobs/view/director-product-marketing-at-f5-4480530064",
+    "posted_at": "2026-12-20T15:54:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-21T09:54:26Z",
     "apply_verified": true
   },
   {
@@ -2067,7 +2259,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-ebony-ivory-coffee-4503392461",
     "posted_at": "2026-12-20T04:17:48Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2398,7 +2590,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "email marketing"
+      "email marketing",
+      "crm marketing"
     ],
     "found_at": "2026-12-21T01:15:46Z",
     "apply_verified": true
@@ -2419,7 +2612,8 @@
     "source": "linkedin",
     "keywords": [
       "demand generation",
-      "account-based marketing"
+      "account-based marketing",
+      "b2b marketing"
     ],
     "found_at": "2026-12-20T01:43:40Z",
     "apply_verified": true
@@ -2481,7 +2675,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "account-based marketing"
+      "account-based marketing",
+      "b2b marketing"
     ],
     "found_at": "2026-12-20T23:35:48Z",
     "apply_verified": true
@@ -2836,7 +3031,7 @@
     "url": "https://www.linkedin.com/jobs/view/head-of-marketing-at-ghost-ai-4502586932",
     "posted_at": "2026-12-19T19:57:57Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 6,
@@ -3311,7 +3506,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-marketing-manager-health-tech-at-tsv-consulting-llc-4502030538",
     "posted_at": "2026-12-19T17:50:07Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4368,7 +4563,8 @@
     "keywords": [
       "retention marketing",
       "crm marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "email marketing"
     ],
     "found_at": "2026-12-20T03:37:38Z",
     "apply_verified": true
@@ -4699,7 +4895,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-marketing-operations-manager-at-field-nation-4503366203",
     "posted_at": "2026-12-19T11:03:31Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4898,7 +5094,7 @@
     "url": "https://www.linkedin.com/jobs/view/ecommerce-marketing-manager-north-america-at-cricut-4485830636",
     "posted_at": "2026-12-19T10:02:14Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4950,114 +5146,6 @@
       "digital performance"
     ],
     "found_at": "2026-12-19T12:00:55Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4495091334",
-    "title": "Senior Paid Social Manager",
-    "company": "Scribd, Inc.",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/senior-paid-social-manager-at-scribd-inc-4495091334",
-    "posted_at": "2026-12-19T09:45:00Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid social",
-      "social media advertising",
-      "facebook ads",
-      "meta ads"
-    ],
-    "found_at": "2026-12-19T12:45:00Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4478820428",
-    "title": "Marketing Communications Operations Specialist",
-    "company": "LifeNet Health",
-    "location": "Virginia Beach, VA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-communications-operations-specialist-at-lifenet-health-4478820428",
-    "posted_at": "2026-12-19T09:37:41Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations",
-      "email marketing",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-20T03:37:41Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502565326",
-    "title": "Head of eCommerce & Paid Media",
-    "company": "Emerson Zane",
-    "location": "Washington DC-Baltimore Area",
-    "url": "https://www.linkedin.com/jobs/view/head-of-ecommerce-paid-media-at-emerson-zane-4502565326",
-    "posted_at": "2026-12-19T09:35:33Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retail media",
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-20T09:35:33Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4485839970",
-    "title": "Manager, Marketing Automation",
-    "company": "Zelis",
-    "location": "St. Petersburg, FL",
-    "url": "https://www.linkedin.com/jobs/view/manager-marketing-automation-at-zelis-4485839970",
-    "posted_at": "2026-12-19T09:15:23Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 5,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing automation",
-      "crm marketing"
-    ],
-    "found_at": "2026-12-19T09:38:23Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4250802618",
-    "title": "Senior Media Buyer",
-    "company": "Elite CEOs",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-media-buyer-at-elite-ceos-4250802618",
-    "posted_at": "2026-12-19T08:57:45Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads",
-      "media buyer"
-    ],
-    "found_at": "2026-12-19T17:57:45Z",
     "apply_verified": true
   }
 ]

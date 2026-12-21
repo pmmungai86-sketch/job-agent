@@ -1,39 +1,5 @@
 [
   {
-    "run_at": "2026-12-19T11:12:58Z",
-    "keywords": [
-      "performance marketing",
-      "paid media",
-      "media buyer",
-      "paid search",
-      "search engine marketing",
-      "sem"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "performance marketing": 10,
-      "paid media": 10,
-      "media buyer": 10,
-      "paid search": 10,
-      "search engine marketing": 10,
-      "sem": 10
-    },
-    "new_jobs": 10,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 13,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 2,
-    "easy_apply_total": 124,
-    "total_jobs_tracked": 341,
-    "errors": [
-      "[performance marketing f_AL] HTTP 429",
-      "[verify li-4503335462] HTTP 404"
-    ]
-  },
-  {
     "run_at": "2026-12-19T12:07:16Z",
     "keywords": [
       "ppc",
@@ -1676,6 +1642,39 @@
     "errors": [
       "[growth marketing p0] HTTP 429",
       "[customer acquisition f_AL] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-21T09:58:53Z",
+    "keywords": [
+      "b2b marketing",
+      "ecommerce marketing",
+      "retail media",
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "b2b marketing": 10,
+      "ecommerce marketing": 0,
+      "retail media": 10,
+      "email marketing": 10,
+      "crm marketing": 10,
+      "lifecycle marketing": 10
+    },
+    "new_jobs": 18,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 12,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 2,
+    "easy_apply_total": 62,
+    "total_jobs_tracked": 240,
+    "errors": [
+      "[ecommerce marketing p0] HTTP 429"
     ]
   }
 ]
