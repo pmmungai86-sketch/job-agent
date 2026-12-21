@@ -1,38 +1,5 @@
 [
   {
-    "run_at": "2026-12-19T20:31:49Z",
-    "keywords": [
-      "customer acquisition",
-      "user acquisition",
-      "account-based marketing",
-      "b2b marketing",
-      "ecommerce marketing",
-      "retail media"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "customer acquisition": 10,
-      "user acquisition": 10,
-      "account-based marketing": 10,
-      "b2b marketing": 10,
-      "ecommerce marketing": 8,
-      "retail media": 10
-    },
-    "new_jobs": 19,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 14,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 1,
-    "easy_apply_total": 104,
-    "total_jobs_tracked": 297,
-    "errors": [
-      "[customer acquisition f_AL] HTTP 429"
-    ]
-  },
-  {
     "run_at": "2026-12-19T21:10:37Z",
     "keywords": [
       "email marketing",
@@ -1674,5 +1641,40 @@
     "easy_apply_total": 77,
     "total_jobs_tracked": 286,
     "errors": []
+  },
+  {
+    "run_at": "2026-12-21T21:43:35Z",
+    "keywords": [
+      "meta ads",
+      "facebook ads",
+      "tiktok ads",
+      "linkedin ads",
+      "pinterest ads",
+      "paid social"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "meta ads": 10,
+      "facebook ads": 0,
+      "tiktok ads": 10,
+      "linkedin ads": 10,
+      "pinterest ads": 10,
+      "paid social": 10
+    },
+    "new_jobs": 17,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 9,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 2,
+    "easy_apply_total": 84,
+    "total_jobs_tracked": 292,
+    "errors": [
+      "[facebook ads p0] HTTP 429",
+      "[facebook ads f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
   }
 ]
