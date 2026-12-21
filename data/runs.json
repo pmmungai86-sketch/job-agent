@@ -1,43 +1,5 @@
 [
   {
-    "run_at": "2026-12-19T15:12:33Z",
-    "keywords": [
-      "b2b marketing",
-      "ecommerce marketing",
-      "retail media",
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "b2b marketing": 10,
-      "ecommerce marketing": 8,
-      "retail media": 0,
-      "email marketing": 10,
-      "crm marketing": 10,
-      "lifecycle marketing": 0
-    },
-    "new_jobs": 15,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 20,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 0,
-    "easy_apply_total": 111,
-    "total_jobs_tracked": 328,
-    "errors": [
-      "[b2b marketing f_AL] HTTP 429",
-      "[retail media p0] HTTP 429",
-      "[email marketing f_AL] HTTP 429",
-      "[lifecycle marketing p0] HTTP 429",
-      "[lifecycle marketing f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-19T16:07:56Z",
     "keywords": [
       "retention marketing",
@@ -1678,5 +1640,36 @@
       "[microsoft ads f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
+  },
+  {
+    "run_at": "2026-12-21T14:59:02Z",
+    "keywords": [
+      "linkedin ads",
+      "pinterest ads",
+      "paid social",
+      "social media advertising",
+      "digital advertising",
+      "paid acquisition"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "linkedin ads": 10,
+      "pinterest ads": 10,
+      "paid social": 10,
+      "social media advertising": 10,
+      "digital advertising": 10,
+      "paid acquisition": 10
+    },
+    "new_jobs": 23,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 23,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 7,
+    "easy_apply_total": 59,
+    "total_jobs_tracked": 232,
+    "errors": []
   }
 ]
