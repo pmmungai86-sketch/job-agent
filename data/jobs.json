@@ -1,5 +1,46 @@
 [
   {
+    "id": "li-4500718714",
+    "title": "Junior Marketing Rep - Entry Level",
+    "company": "Modementum",
+    "location": "Shoreline, WA",
+    "url": "https://www.linkedin.com/jobs/view/junior-marketing-rep-entry-level-at-modementum-4500718714",
+    "posted_at": "2026-12-21T13:19:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance max"
+    ],
+    "found_at": "2026-12-21T13:57:39Z"
+  },
+  {
+    "id": "li-4503691203",
+    "title": "Senior Paid Social Manager",
+    "company": "We Are Stellar",
+    "location": "Denver, CO",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-social-manager-at-we-are-stellar-4503691203",
+    "posted_at": "2026-12-21T12:57:42Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "facebook ads",
+      "tiktok ads"
+    ],
+    "found_at": "2026-12-21T13:57:42Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503665931",
     "title": "Senior Paid Search Manager",
     "company": "We Are Stellar",
@@ -10,7 +51,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -20,6 +61,47 @@
       "google shopping"
     ],
     "found_at": "2026-12-21T12:55:13Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502882246",
+    "title": "Paid Social Lead",
+    "company": "Ladders",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-lead-at-ladders-4502882246",
+    "posted_at": "2026-12-21T11:57:42Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "facebook ads"
+    ],
+    "found_at": "2026-12-21T13:57:42Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502872760",
+    "title": "Sr. Copywriter, Paid Media",
+    "company": "Ladders",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/sr-copywriter-paid-media-at-ladders-4502872760",
+    "posted_at": "2026-12-21T11:57:42Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads"
+    ],
+    "found_at": "2026-12-21T13:57:42Z",
     "apply_verified": true
   },
   {
@@ -105,6 +187,27 @@
       "media buyer"
     ],
     "found_at": "2026-12-21T11:46:03Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4480554562",
+    "title": "Senior Director of Performance Marketing",
+    "company": "Duolingo",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-director-of-performance-marketing-at-duolingo-4480554562",
+    "posted_at": "2026-12-21T10:57:42Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "tiktok ads"
+    ],
+    "found_at": "2026-12-21T13:57:42Z",
     "apply_verified": true
   },
   {
@@ -272,6 +375,27 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502854805",
+    "title": "Paid Social Strategist",
+    "company": "TalentHop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-strategist-at-talenthop-4502854805",
+    "posted_at": "2026-12-21T08:57:43Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads",
+      "tiktok ads"
+    ],
+    "found_at": "2026-12-21T13:57:43Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503653723",
     "title": "Marketing Director (Demand Generation + Event)",
     "company": "Quantium",
@@ -327,7 +451,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "user acquisition"
+      "user acquisition",
+      "tiktok ads"
     ],
     "found_at": "2026-12-21T08:42:58Z",
     "apply_verified": true
@@ -521,7 +646,8 @@
     "keywords": [
       "social media advertising",
       "digital advertising",
-      "digital marketing"
+      "digital marketing",
+      "youtube ads"
     ],
     "found_at": "2026-12-21T07:19:54Z",
     "apply_verified": true
@@ -846,7 +972,8 @@
       "marketing manager",
       "paid social",
       "digital advertising",
-      "hubspot marketing"
+      "hubspot marketing",
+      "meta ads"
     ],
     "found_at": "2026-12-20T22:44:52Z",
     "apply_verified": true
@@ -1120,7 +1247,8 @@
       "digital advertising",
       "digital performance",
       "digital marketing",
-      "performance marketing"
+      "performance marketing",
+      "microsoft ads"
     ],
     "found_at": "2026-12-20T21:48:19Z",
     "apply_verified": true
@@ -1391,7 +1519,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "pinterest ads"
+      "pinterest ads",
+      "youtube ads"
     ],
     "found_at": "2026-12-20T21:44:17Z",
     "apply_verified": true
@@ -1864,7 +1993,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "user acquisition"
+      "user acquisition",
+      "youtube ads"
     ],
     "found_at": "2026-12-20T15:35:51Z",
     "apply_verified": true
@@ -1885,9 +2015,30 @@
     "source": "linkedin",
     "keywords": [
       "user acquisition",
-      "meta ads"
+      "meta ads",
+      "youtube ads"
     ],
     "found_at": "2026-12-20T23:35:47Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504357498",
+    "title": "Online Marketing",
+    "company": "Nexaxis Technology Solutions",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/online-marketing-at-nexaxis-technology-solutions-4504357498",
+    "posted_at": "2026-12-20T13:57:43Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads"
+    ],
+    "found_at": "2026-12-21T13:57:43Z",
     "apply_verified": true
   },
   {
@@ -3884,7 +4035,9 @@
       "paid acquisition",
       "growth marketing",
       "digital performance",
-      "paid media"
+      "paid media",
+      "meta ads",
+      "facebook ads"
     ],
     "found_at": "2026-12-19T20:29:24Z",
     "apply_verified": true
@@ -4429,7 +4582,8 @@
       "paid media",
       "paid search",
       "google ads",
-      "paid acquisition"
+      "paid acquisition",
+      "meta ads"
     ],
     "found_at": "2026-12-19T16:38:39Z",
     "apply_verified": true
@@ -4615,7 +4769,8 @@
       "tiktok ads",
       "ecommerce marketing",
       "youtube ads",
-      "meta ads"
+      "meta ads",
+      "facebook ads"
     ],
     "found_at": "2026-12-19T17:57:47Z",
     "apply_verified": true
@@ -4937,7 +5092,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-park-place-finance-4495877562",
     "posted_at": "2026-12-19T14:05:35Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -4956,128 +5111,6 @@
       "facebook ads"
     ],
     "found_at": "2026-12-19T16:05:35Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4492751137",
-    "title": "Associate Director, Inside Sales, Lead Qualification & Marketing Conversion",
-    "company": "Link Logistics",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/associate-director-inside-sales-lead-qualification-marketing-conversion-at-link-logistics-4492751137",
-    "posted_at": "2026-12-19T13:51:58Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-20T13:51:58Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4467898941",
-    "title": "Senior Director of Performance Marketing",
-    "company": "EF Ultimate Break",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/senior-director-of-performance-marketing-at-ef-ultimate-break-4467898941",
-    "posted_at": "2026-12-19T13:51:55Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads"
-    ],
-    "found_at": "2026-12-20T13:51:55Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4488447029",
-    "title": "Associate Marketing Manager, CRM",
-    "company": "Fox News Media",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/associate-marketing-manager-crm-at-fox-news-media-4488447029",
-    "posted_at": "2026-12-19T13:37:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retention marketing",
-      "crm marketing",
-      "lifecycle marketing",
-      "email marketing"
-    ],
-    "found_at": "2026-12-20T03:37:38Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4435368558",
-    "title": "Digital Advertising Strategist- Marketplaces",
-    "company": "Pattern",
-    "location": "Lehi, UT",
-    "url": "https://www.linkedin.com/jobs/view/digital-advertising-strategist-marketplaces-at-pattern-4435368558",
-    "posted_at": "2026-12-19T13:37:27Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing",
-      "digital advertising",
-      "digital performance"
-    ],
-    "found_at": "2026-12-20T02:37:27Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4487774579",
-    "title": "Digital Marketing Associate (Remote)",
-    "company": "M3 USA",
-    "location": "Fort Washington, PA",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-associate-remote-at-m3-usa-4487774579",
-    "posted_at": "2026-12-19T13:08:09Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 4,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "social media advertising",
-      "digital marketing",
-      "user acquisition",
-      "paid social",
-      "digital advertising",
-      "meta ads",
-      "facebook ads",
-      "growth marketing",
-      "performance marketing",
-      "microsoft ads",
-      "youtube ads",
-      "paid acquisition",
-      "digital performance",
-      "ecommerce marketing",
-      "paid media",
-      "media buyer",
-      "paid search",
-      "pinterest ads"
-    ],
-    "found_at": "2026-12-19T13:37:09Z",
     "apply_verified": true
   }
 ]
