@@ -1,40 +1,5 @@
 [
   {
-    "run_at": "2026-12-19T05:40:15Z",
-    "keywords": [
-      "performance max",
-      "microsoft ads",
-      "youtube ads",
-      "meta ads",
-      "facebook ads",
-      "tiktok ads"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "performance max": 10,
-      "microsoft ads": 0,
-      "youtube ads": 10,
-      "meta ads": 10,
-      "facebook ads": 10,
-      "tiktok ads": 10
-    },
-    "new_jobs": 14,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 12,
-    "pruned_irrelevant": 1,
-    "dupes_removed": 3,
-    "easy_apply_total": 121,
-    "total_jobs_tracked": 341,
-    "errors": [
-      "[microsoft ads p0] HTTP 429",
-      "[facebook ads f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-19T06:52:30Z",
     "keywords": [
       "linkedin ads",
@@ -1675,6 +1640,37 @@
     "dupes_removed": 0,
     "easy_apply_total": 56,
     "total_jobs_tracked": 230,
+    "errors": []
+  },
+  {
+    "run_at": "2026-12-21T02:36:46Z",
+    "keywords": [
+      "martech",
+      "ai marketing",
+      "hubspot marketing",
+      "gohighlevel",
+      "manychat",
+      "fractional marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "martech": 10,
+      "ai marketing": 10,
+      "hubspot marketing": 10,
+      "gohighlevel": 10,
+      "manychat": 10,
+      "fractional marketing": 9
+    },
+    "new_jobs": 26,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 17,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 2,
+    "easy_apply_total": 58,
+    "total_jobs_tracked": 237,
     "errors": []
   }
 ]

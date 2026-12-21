@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4504538663",
+    "title": "Director of Marketing",
+    "company": "Versique Executive, Professional & Interim Recruiting",
+    "location": "Minneapolis, MN",
+    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-at-versique-executive-professional-interim-recruiting-4504538663",
+    "posted_at": "2026-12-21T01:32:22Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-21T02:32:22Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503639028",
     "title": "Director II Marketing Operations & Technology",
     "company": "American Medical Association",
@@ -10,11 +30,12 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing operations"
+      "marketing operations",
+      "martech"
     ],
     "found_at": "2026-12-21T01:21:51Z",
     "apply_verified": true
@@ -30,13 +51,14 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "crm marketing",
       "marketing automation",
-      "marketing operations"
+      "marketing operations",
+      "martech"
     ],
     "found_at": "2026-12-21T01:15:47Z",
     "apply_verified": true
@@ -52,7 +74,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -60,6 +82,26 @@
       "marketing automation"
     ],
     "found_at": "2026-12-21T01:15:47Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504530867",
+    "title": "Marketing Strategist",
+    "company": "Torentify",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-strategist-at-torentify-4504530867",
+    "posted_at": "2026-12-20T23:32:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-21T02:32:22Z",
     "apply_verified": true
   },
   {
@@ -73,7 +115,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -81,6 +123,26 @@
       "marketing manager"
     ],
     "found_at": "2026-12-20T22:44:52Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503623612",
+    "title": "Digital Marketing Technologist (Mid or Senior Level)",
+    "company": "Carnegie",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-technologist-mid-or-senior-level-at-carnegie-4503623612",
+    "posted_at": "2026-12-20T22:32:20Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-21T02:32:20Z",
     "apply_verified": true
   },
   {
@@ -94,7 +156,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -132,6 +194,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4503624402",
+    "title": "Event Marketing Specialist",
+    "company": "Chasepro",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/event-marketing-specialist-at-chasepro-4503624402",
+    "posted_at": "2026-12-20T20:32:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-21T02:32:25Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504523905",
     "title": "Lifecycle Marketing/CRM Specialist",
     "company": "MyDigitalWork",
@@ -149,6 +231,26 @@
       "retention marketing"
     ],
     "found_at": "2026-12-21T01:17:49Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503607888",
+    "title": "Head of Fundraising and Marketing",
+    "company": "Volunteer Optometric Services to Humanity (VOSH)/International",
+    "location": "Atlanta, GA",
+    "url": "https://www.linkedin.com/jobs/view/head-of-fundraising-and-marketing-at-volunteer-optometric-services-to-humanity-vosh-international-4503607888",
+    "posted_at": "2026-12-20T19:32:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-21T02:32:25Z",
     "apply_verified": true
   },
   {
@@ -353,7 +455,8 @@
     "source": "linkedin",
     "keywords": [
       "email marketing",
-      "marketing automation"
+      "marketing automation",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-21T01:15:46Z",
     "apply_verified": true
@@ -554,6 +657,26 @@
       "customer acquisition"
     ],
     "found_at": "2026-12-20T23:35:46Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4487635439",
+    "title": "Senior Product Marketing Manager, AI Infrastructure",
+    "company": "NVIDIA",
+    "location": "Santa Clara, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-ai-infrastructure-at-nvidia-4487635439",
+    "posted_at": "2026-12-20T16:32:21Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-21T02:32:21Z",
     "apply_verified": true
   },
   {
@@ -968,6 +1091,46 @@
     "apply_verified": true
   },
   {
+    "id": "li-4486624040",
+    "title": "Head of Marketing",
+    "company": "David AI",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/head-of-marketing-at-david-ai-4486624040",
+    "posted_at": "2026-12-20T12:32:21Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-21T02:32:21Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4477828182",
+    "title": "Product Marketing Manager, AI Infrastructure & Software Ecosystem",
+    "company": "Cisco",
+    "location": "San Jose, CA",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-ai-infrastructure-software-ecosystem-at-cisco-4477828182",
+    "posted_at": "2026-12-20T12:32:21Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-21T02:32:21Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4488159758",
     "title": "Retention Marketing Manager",
     "company": "BRUNT Workwear",
@@ -987,7 +1150,8 @@
       "lifecycle marketing",
       "retention marketing",
       "marketing automation",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-20T16:51:50Z",
     "apply_verified": true
@@ -1051,7 +1215,8 @@
       "demand generation",
       "account-based marketing",
       "b2b marketing",
-      "hubspot marketing"
+      "hubspot marketing",
+      "ai marketing"
     ],
     "found_at": "2026-12-20T15:33:47Z",
     "apply_verified": true
@@ -1331,6 +1496,186 @@
     "apply_verified": true
   },
   {
+    "id": "li-4503352770",
+    "title": "Segment B2B Marketing Strategist",
+    "company": "Cella",
+    "location": "Houston, TX",
+    "url": "https://www.linkedin.com/jobs/view/segment-b2b-marketing-strategist-at-cella-4503352770",
+    "posted_at": "2026-12-20T02:32:25Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-21T02:32:25Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4469355191",
+    "title": "Marketing Manager",
+    "company": "Creative Circle",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-creative-circle-4469355191",
+    "posted_at": "2026-12-20T02:32:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-21T02:32:25Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4479894184",
+    "title": "Data Engineer-Marketing Technology",
+    "company": "Foxit",
+    "location": "Alpharetta, GA",
+    "url": "https://www.linkedin.com/jobs/view/data-engineer-marketing-technology-at-foxit-4479894184",
+    "posted_at": "2026-12-20T02:32:21Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-21T02:32:21Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4478461159",
+    "title": "Senior Data Marketing Analyst",
+    "company": "Zip Co",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-data-marketing-analyst-at-zip-co-4478461159",
+    "posted_at": "2026-12-20T02:32:21Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-21T02:32:21Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4487758094",
+    "title": "Sr Product Marketing Manager-US",
+    "company": "Certinia",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/sr-product-marketing-manager-us-at-certinia-4487758094",
+    "posted_at": "2026-12-20T02:32:21Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-21T02:32:21Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4447729354",
+    "title": "Senior Product Marketing Manager, Enterprise AI",
+    "company": "Handshake",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-enterprise-ai-at-handshake-4447729354",
+    "posted_at": "2026-12-20T02:32:21Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-21T02:32:21Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4304286454",
+    "title": "Director of Marketing Science Analytics & Commercial Intelligence (Customer Engagement Team)",
+    "company": "Analytic Partners",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-science-analytics-commercial-intelligence-customer-engagement-team-at-analytic-partners-4304286454",
+    "posted_at": "2026-12-20T02:32:21Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-21T02:32:21Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504190350",
+    "title": "Sr. Marketing Operations Technologist",
+    "company": "MERGE",
+    "location": "Raleigh, NC",
+    "url": "https://www.linkedin.com/jobs/view/sr-marketing-operations-technologist-at-merge-4504190350",
+    "posted_at": "2026-12-20T02:32:20Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-21T02:32:20Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504363475",
+    "title": "Channel Marketing Senior Associate-Audience Management Strategy & Enablement",
+    "company": "JPMorganChase",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/channel-marketing-senior-associate-audience-management-strategy-enablement-at-jpmorganchase-4504363475",
+    "posted_at": "2026-12-20T02:32:20Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-21T02:32:20Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503381744",
     "title": "Growth Lead, Global Channels (Mandarin/English)",
     "company": "MK Group",
@@ -1338,7 +1683,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-lead-global-channels-mandarin-english-at-mk-group-4503381744",
     "posted_at": "2026-12-20T01:44:03Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -1870,7 +2215,8 @@
     "keywords": [
       "ai marketing",
       "gohighlevel",
-      "b2b marketing"
+      "b2b marketing",
+      "manychat"
     ],
     "found_at": "2026-12-19T21:57:57Z",
     "apply_verified": true
@@ -2048,7 +2394,7 @@
     "url": "https://www.linkedin.com/jobs/view/sr-manager-marketing-communications-digital-content-at-robert-half-4502984528",
     "posted_at": "2026-12-19T18:44:02Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2088,7 +2434,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-coordinator-confidential-construction-company-backed-by-two-national-builders-at-growth-operators-4502560393",
     "posted_at": "2026-12-19T18:44:01Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2238,7 +2584,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-specialist-google-ads-at-wing-assistant-4502589776",
     "posted_at": "2026-12-19T18:29:24Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 6,
@@ -2403,7 +2749,8 @@
     "keywords": [
       "martech"
     ],
-    "found_at": "2026-12-20T17:48:06Z"
+    "found_at": "2026-12-20T17:48:06Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503318107",
@@ -2422,7 +2769,8 @@
     "keywords": [
       "martech"
     ],
-    "found_at": "2026-12-20T17:48:06Z"
+    "found_at": "2026-12-20T17:48:06Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502571411",
@@ -2441,7 +2789,8 @@
     "keywords": [
       "martech"
     ],
-    "found_at": "2026-12-20T17:48:06Z"
+    "found_at": "2026-12-20T17:48:06Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503310672",
@@ -2460,7 +2809,8 @@
     "keywords": [
       "martech"
     ],
-    "found_at": "2026-12-20T17:48:06Z"
+    "found_at": "2026-12-20T17:48:06Z",
+    "apply_verified": true
   },
   {
     "id": "li-4469094366",
@@ -2498,7 +2848,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing operations"
+      "marketing operations",
+      "martech"
     ],
     "found_at": "2026-12-20T17:48:05Z",
     "apply_verified": true
@@ -3537,7 +3888,8 @@
       "retention marketing",
       "email marketing",
       "lifecycle marketing",
-      "marketing automation"
+      "marketing automation",
+      "martech"
     ],
     "found_at": "2026-12-19T15:06:16Z",
     "apply_verified": true
@@ -3625,7 +3977,8 @@
     "source": "linkedin",
     "keywords": [
       "account-based marketing",
-      "b2b marketing"
+      "b2b marketing",
+      "ai marketing"
     ],
     "found_at": "2026-12-20T01:43:45Z",
     "apply_verified": true
@@ -3707,7 +4060,9 @@
     "keywords": [
       "marketing operations",
       "crm marketing",
-      "marketing automation"
+      "marketing automation",
+      "martech",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-19T16:03:31Z",
     "apply_verified": true
@@ -3749,7 +4104,8 @@
     "keywords": [
       "martech"
     ],
-    "found_at": "2026-12-20T11:02:36Z"
+    "found_at": "2026-12-20T11:02:36Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502575657",
@@ -3768,7 +4124,8 @@
     "keywords": [
       "ai marketing",
       "demand generation",
-      "growth marketing"
+      "growth marketing",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-19T21:57:57Z",
     "apply_verified": true
@@ -4675,216 +5032,6 @@
       "retail media"
     ],
     "found_at": "2026-12-20T02:39:28Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503308889",
-    "title": "Digital Marketing Director",
-    "company": "Haystack",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-director-at-haystack-4503308889",
-    "posted_at": "2026-12-19T02:28:55Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "user acquisition",
-      "performance marketing",
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-19T14:28:55Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502937552",
-    "title": "Sales Marketing Manager",
-    "company": "Uniglobe Travel Center",
-    "location": "California, United States",
-    "url": "https://www.linkedin.com/jobs/view/sales-marketing-manager-at-uniglobe-travel-center-4502937552",
-    "posted_at": "2026-12-19T01:43:45Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-20T01:43:45Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504140773",
-    "title": "Integrated Marketing Manager",
-    "company": "Industrial Scientific",
-    "location": "Pittsburgh, PA",
-    "url": "https://www.linkedin.com/jobs/view/integrated-marketing-manager-at-industrial-scientific-4504140773",
-    "posted_at": "2026-12-19T01:43:44Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-20T01:43:44Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504185156",
-    "title": "Senior Growth Marketing Manager",
-    "company": "Inscribe AI",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-growth-marketing-manager-at-inscribe-ai-4504185156",
-    "posted_at": "2026-12-19T01:43:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "found_at": "2026-12-20T01:43:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503949141",
-    "title": "Founding Growth Marketer ($110K - $160K + Equity) AI Platform for Precision Outbound",
-    "company": "CoffeeSpace",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/founding-growth-marketer-%24110k-%24160k-%2B-equity-ai-platform-for-precision-outbound-at-coffeespace-4503949141",
-    "posted_at": "2026-12-19T01:43:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "found_at": "2026-12-20T01:43:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503773742",
-    "title": "Sr Demand Generation Manager - Flow",
-    "company": "ServiceNow",
-    "location": "San Diego, CA",
-    "url": "https://www.linkedin.com/jobs/view/sr-demand-generation-manager-flow-at-servicenow-4503773742",
-    "posted_at": "2026-12-19T01:43:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "found_at": "2026-12-20T01:43:40Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504306369",
-    "title": "Product Marketing Manager",
-    "company": "Within",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-at-within-4504306369",
-    "posted_at": "2026-12-19T01:42:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 4,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-19T02:42:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503319401",
-    "title": "Regional Director of Marketing Operations",
-    "company": "Vertex Service Partners",
-    "location": "Charlotte, NC",
-    "url": "https://www.linkedin.com/jobs/view/regional-director-of-marketing-operations-at-vertex-service-partners-4503319401",
-    "posted_at": "2026-12-19T01:42:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 4,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations",
-      "digital performance"
-    ],
-    "found_at": "2026-12-19T02:42:40Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503417073",
-    "title": "EverPro - Marketing Operations Manager (US Remote)",
-    "company": "EverCommerce",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/everpro-marketing-operations-manager-us-remote-at-evercommerce-4503417073",
-    "posted_at": "2026-12-19T01:38:24Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-19T09:38:24Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502571782",
-    "title": "Head of Paid Social (Meta/Facebook)",
-    "company": "10th St. Talent",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/head-of-paid-social-meta-facebook-at-10th-st-talent-4502571782",
-    "posted_at": "2026-12-19T01:34:10Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "paid social",
-      "facebook ads",
-      "performance marketing",
-      "paid media",
-      "tiktok ads",
-      "paid acquisition",
-      "digital performance"
-    ],
-    "found_at": "2026-12-19T05:34:10Z",
     "apply_verified": true
   }
 ]
