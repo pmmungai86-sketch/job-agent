@@ -1,5 +1,45 @@
 [
   {
+    "id": "li-4502859394",
+    "title": "Senior Growth Manager",
+    "company": "TalentHop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-growth-manager-at-talenthop-4502859394",
+    "posted_at": "2026-12-21T07:42:58Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "user acquisition"
+    ],
+    "found_at": "2026-12-21T08:42:58Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503659067",
+    "title": "VP, Performance Marketing",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/vp-performance-marketing-at-jobgether-4503659067",
+    "posted_at": "2026-12-21T07:40:55Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "found_at": "2026-12-21T08:40:55Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504564521",
     "title": "Product & Retail Marketing Manager",
     "company": "SKYWORTH",
@@ -10,13 +50,33 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "marketing manager"
     ],
     "found_at": "2026-12-21T07:25:59Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503639649",
+    "title": "Marketing Manager",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-jobgether-4503639649",
+    "posted_at": "2026-12-21T06:42:59Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-21T08:42:59Z",
     "apply_verified": true
   },
   {
@@ -30,11 +90,12 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing manager"
+      "marketing manager",
+      "account-based marketing"
     ],
     "found_at": "2026-12-21T07:25:59Z",
     "apply_verified": true
@@ -50,7 +111,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -59,6 +120,49 @@
       "digital marketing"
     ],
     "found_at": "2026-12-21T07:19:54Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504545995",
+    "title": "Manager of Demand Generation",
+    "company": "CharityEngine",
+    "location": "Washington, DC",
+    "url": "https://www.linkedin.com/jobs/view/manager-of-demand-generation-at-charityengine-4504545995",
+    "posted_at": "2026-12-21T05:40:55Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation",
+      "lead generation",
+      "growth marketing",
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-21T08:40:55Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503625926",
+    "title": "Head of Marketing-Demand Gen & Growth",
+    "company": "Innovative Systems, Inc.",
+    "location": "Pittsburgh, PA",
+    "url": "https://www.linkedin.com/jobs/view/head-of-marketing-demand-gen-growth-at-innovative-systems-inc-4503625926",
+    "posted_at": "2026-12-21T05:40:55Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "found_at": "2026-12-21T08:40:55Z",
     "apply_verified": true
   },
   {
@@ -128,9 +232,31 @@
       "tiktok ads",
       "pinterest ads",
       "paid social",
-      "paid acquisition"
+      "paid acquisition",
+      "user acquisition"
     ],
     "found_at": "2026-12-21T04:56:36Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503639260",
+    "title": "Head of Marketing",
+    "company": "Digital Waffle",
+    "location": "San Francisco Bay Area",
+    "url": "https://www.linkedin.com/jobs/view/head-of-marketing-at-digital-waffle-4503639260",
+    "posted_at": "2026-12-21T03:40:55Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation",
+      "growth marketing"
+    ],
+    "found_at": "2026-12-21T08:40:55Z",
     "apply_verified": true
   },
   {
@@ -463,7 +589,8 @@
       "meta ads",
       "facebook ads",
       "linkedin ads",
-      "paid social"
+      "paid social",
+      "user acquisition"
     ],
     "found_at": "2026-12-21T05:57:22Z",
     "apply_verified": true
@@ -735,7 +862,8 @@
     "keywords": [
       "performance marketing",
       "linkedin ads",
-      "digital performance"
+      "digital performance",
+      "user acquisition"
     ],
     "found_at": "2026-12-21T03:52:30Z",
     "apply_verified": true
@@ -1014,7 +1142,7 @@
     "url": "https://www.linkedin.com/jobs/view/brand-growth-marketing-lead-at-julia-ai-4500719724",
     "posted_at": "2026-12-20T15:46:56Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -1170,6 +1298,26 @@
       "digital advertising"
     ],
     "found_at": "2026-12-20T18:44:04Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4487384500",
+    "title": "Senior Demand Marketing Manager, Velocity",
+    "company": "Envoy",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-demand-marketing-manager-velocity-at-envoy-4487384500",
+    "posted_at": "2026-12-20T14:40:55Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "found_at": "2026-12-21T08:40:55Z",
     "apply_verified": true
   },
   {
@@ -2346,7 +2494,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-manager-product-marketing-events-at-paretohealth-4486904159",
     "posted_at": "2026-12-19T23:35:48Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2653,7 +2801,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "meta ads"
+      "meta ads",
+      "user acquisition"
     ],
     "found_at": "2026-12-20T20:48:49Z",
     "apply_verified": true
@@ -3067,7 +3216,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-specialist-google-ads-at-wing-assistant-4502589776",
     "posted_at": "2026-12-19T18:29:24Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 6,
@@ -4624,7 +4773,8 @@
       "ai marketing",
       "demand generation",
       "growth marketing",
-      "hubspot marketing"
+      "hubspot marketing",
+      "user acquisition"
     ],
     "found_at": "2026-12-19T21:57:57Z",
     "apply_verified": true
@@ -4908,54 +5058,6 @@
       "media buyer"
     ],
     "found_at": "2026-12-19T17:57:45Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502095393",
-    "title": "Paid Social Strategist",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-strategist-at-talenthop-4502095393",
-    "posted_at": "2026-12-19T07:47:04Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid social"
-    ],
-    "found_at": "2026-12-20T07:47:04Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504336131",
-    "title": "Senior Associate Consumer Marketing Manager",
-    "company": "Domino's",
-    "location": "Ann Arbor, MI",
-    "url": "https://www.linkedin.com/jobs/view/senior-associate-consumer-marketing-manager-at-domino-s-4504336131",
-    "posted_at": "2026-12-19T07:29:06Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 4,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech",
-      "lifecycle marketing",
-      "retention marketing",
-      "ecommerce marketing",
-      "email marketing",
-      "crm marketing",
-      "marketing automation",
-      "growth marketing",
-      "marketing operations"
-    ],
-    "found_at": "2026-12-19T10:29:06Z",
     "apply_verified": true
   }
 ]
