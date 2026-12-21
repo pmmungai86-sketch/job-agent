@@ -1,5 +1,93 @@
 [
   {
+    "id": "li-4503665931",
+    "title": "Senior Paid Search Manager",
+    "company": "We Are Stellar",
+    "location": "Denver, CO",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-search-manager-at-we-are-stellar-4503665931",
+    "posted_at": "2026-12-21T12:06:13Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "search engine marketing",
+      "google ads",
+      "google shopping"
+    ],
+    "found_at": "2026-12-21T12:55:13Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502882277",
+    "title": "Senior Manager, PPC & SEM",
+    "company": "Ladders",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-ppc-sem-at-ladders-4502882277",
+    "posted_at": "2026-12-21T11:55:14Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing",
+      "google shopping"
+    ],
+    "found_at": "2026-12-21T12:55:14Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502870691",
+    "title": "Senior Manager, Paid Search @ Hyper-Growth Performance Marketing Agency",
+    "company": "Grey Matter Recruitment",
+    "location": "New York, United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-paid-search-%40-hyper-growth-performance-marketing-agency-at-grey-matter-recruitment-4502870691",
+    "posted_at": "2026-12-21T11:55:13Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "search engine marketing",
+      "google ads",
+      "google shopping"
+    ],
+    "found_at": "2026-12-21T12:55:13Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502883289",
+    "title": "Paid Media Manager",
+    "company": "Ladders",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-at-ladders-4502883289",
+    "posted_at": "2026-12-21T11:55:13Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-21T12:55:13Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502869849",
     "title": "Senior Digital Media Buyer",
     "company": "Ladders",
@@ -10,7 +98,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +118,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -55,7 +143,8 @@
     "source": "linkedin",
     "keywords": [
       "performance marketing",
-      "paid media"
+      "paid media",
+      "paid search"
     ],
     "found_at": "2026-12-21T11:46:00Z",
     "apply_verified": true
@@ -258,7 +347,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "demand generation"
+      "demand generation",
+      "search engine marketing",
+      "google ads"
     ],
     "found_at": "2026-12-21T08:40:55Z",
     "apply_verified": true
@@ -456,7 +547,8 @@
       "account-based marketing",
       "crm marketing",
       "ai marketing",
-      "hubspot marketing"
+      "hubspot marketing",
+      "search engine marketing"
     ],
     "found_at": "2026-12-21T08:40:55Z",
     "apply_verified": true
@@ -507,7 +599,9 @@
       "retail media",
       "performance marketing",
       "paid media",
-      "media buyer"
+      "media buyer",
+      "paid search",
+      "search engine marketing"
     ],
     "found_at": "2026-12-21T04:56:36Z",
     "apply_verified": true
@@ -540,7 +634,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-media-buyer-meta-at-sight-talents-4501602701",
     "posted_at": "2026-12-21T03:56:36Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 3,
@@ -605,6 +699,26 @@
       "retention marketing"
     ],
     "found_at": "2026-12-21T09:56:29Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504541795",
+    "title": "Senior Strategist, Paid Media (Search)",
+    "company": "The Global Institute for Health and Human Rights",
+    "location": "Direct, TX",
+    "url": "https://www.linkedin.com/jobs/view/senior-strategist-paid-media-search-at-the-global-institute-for-health-and-human-rights-4504541795",
+    "posted_at": "2026-12-21T02:01:17Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "found_at": "2026-12-21T13:01:17Z",
     "apply_verified": true
   },
   {
@@ -1422,7 +1536,8 @@
       "google ads",
       "meta ads",
       "facebook ads",
-      "pinterest ads"
+      "pinterest ads",
+      "search engine marketing"
     ],
     "found_at": "2026-12-20T18:44:04Z",
     "apply_verified": true
@@ -2485,7 +2600,8 @@
       "lead generation",
       "b2b marketing",
       "user acquisition",
-      "digital marketing"
+      "digital marketing",
+      "search engine marketing"
     ],
     "found_at": "2026-12-20T08:43:17Z",
     "apply_verified": true
@@ -3393,7 +3509,8 @@
     "source": "linkedin",
     "keywords": [
       "google shopping",
-      "digital marketing"
+      "digital marketing",
+      "search engine marketing"
     ],
     "found_at": "2026-12-20T19:39:12Z",
     "apply_verified": true
@@ -3456,7 +3573,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "microsoft ads"
+      "microsoft ads",
+      "google shopping"
     ],
     "found_at": "2026-12-20T12:48:48Z",
     "apply_verified": true
@@ -3476,7 +3594,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-20T12:48:46Z",
     "apply_verified": true
@@ -3685,7 +3804,8 @@
       "paid search",
       "ppc",
       "google ads",
-      "paid acquisition"
+      "paid acquisition",
+      "google shopping"
     ],
     "found_at": "2026-12-19T22:36:32Z",
     "apply_verified": true
@@ -4958,159 +5078,6 @@
       "pinterest ads"
     ],
     "found_at": "2026-12-19T13:37:09Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4479176476",
-    "title": "Marketing Generalist, BitGo Labs (Contract)",
-    "company": "BitGo",
-    "location": "Palo Alto, CA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-generalist-bitgo-labs-contract-at-bitgo-4479176476",
-    "posted_at": "2026-12-19T12:58:00Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-19T21:58:00Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4486965095",
-    "title": "Vibee - Marketing Manager",
-    "company": "Insomniac Events",
-    "location": "Las Vegas, NV",
-    "url": "https://www.linkedin.com/jobs/view/vibee-marketing-manager-at-insomniac-events-4486965095",
-    "posted_at": "2026-12-19T12:43:13Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 4,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-19T13:43:13Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4498621497",
-    "title": "CRM Marketing Specialist",
-    "company": "Purpose Brands, LLC",
-    "location": "Boca Raton, FL",
-    "url": "https://www.linkedin.com/jobs/view/crm-marketing-specialist-at-purpose-brands-llc-4498621497",
-    "posted_at": "2026-12-19T12:29:24Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "email marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "marketing automation"
-    ],
-    "found_at": "2026-12-20T10:29:24Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4469338815",
-    "title": "Field Marketing Manager, BioPharma North America",
-    "company": "Beckman Coulter Life Sciences",
-    "location": "Indianapolis, IN",
-    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-biopharma-north-america-at-beckman-coulter-life-sciences-4469338815",
-    "posted_at": "2026-12-19T12:28:56Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-19T14:28:56Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4488081455",
-    "title": "Lifecycle Marketing Manager",
-    "company": "VeSync",
-    "location": "Tustin, CA",
-    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-at-vesync-4488081455",
-    "posted_at": "2026-12-19T12:06:16Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "retention marketing",
-      "email marketing",
-      "lifecycle marketing",
-      "marketing automation",
-      "martech"
-    ],
-    "found_at": "2026-12-19T15:06:16Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4459956916",
-    "title": "Director, Product Marketing Management - United States",
-    "company": "JumpCloud",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/director-product-marketing-management-united-states-at-jumpcloud-4459956916",
-    "posted_at": "2026-12-19T12:02:13Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-19T15:02:13Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504340561",
-    "title": "Marketing Automation Specialist",
-    "company": "SalaryGuide",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-automation-specialist-at-salaryguide-4504340561",
-    "posted_at": "2026-12-19T11:57:58Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "gohighlevel",
-      "email marketing",
-      "marketing automation",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-19T21:57:58Z",
     "apply_verified": true
   }
 ]
