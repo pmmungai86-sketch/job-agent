@@ -1,5 +1,106 @@
 [
   {
+    "id": "li-4504055242",
+    "title": "Marketing Ops & Transformation Lead",
+    "company": "GTX Solutions, A CourtAvenue Company",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/marketing-ops-transformation-lead-at-gtx-solutions-a-courtavenue-company-4504055242",
+    "posted_at": "2026-12-21T17:35:52Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-21T17:40:52Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504832611",
+    "title": "Marketing Automation Campaign Delivery Manager, Salesforce Marketing Cloud",
+    "company": "TD",
+    "location": "Mount Laurel, NJ",
+    "url": "https://www.linkedin.com/jobs/view/marketing-automation-campaign-delivery-manager-salesforce-marketing-cloud-at-td-4504832611",
+    "posted_at": "2026-12-21T17:34:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "marketing automation"
+    ],
+    "found_at": "2026-12-21T17:38:47Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504849062",
+    "title": "Director, Database Marketing",
+    "company": "Hard Rock International",
+    "location": "Las Vegas, NV",
+    "url": "https://www.linkedin.com/jobs/view/director-database-marketing-at-hard-rock-international-4504849062",
+    "posted_at": "2026-12-21T17:27:48Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing"
+    ],
+    "found_at": "2026-12-21T17:38:48Z"
+  },
+  {
+    "id": "li-4504054101",
+    "title": "Senior Director of Sales and Marketing Operations - $150K to $185K Base - The CRO's Right-Hand Analytical Partner",
+    "company": "RevsUp",
+    "location": "Florida, United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-director-of-sales-and-marketing-operations-%24150k-to-%24185k-base-the-cro-s-right-hand-analytical-partner-at-revsup-4504054101",
+    "posted_at": "2026-12-21T17:10:53Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-21T17:40:53Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504029922",
+    "title": "Marketing Operations Manager",
+    "company": "Energy Exemplar",
+    "location": "Salt Lake City, UT",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-energy-exemplar-4504029922",
+    "posted_at": "2026-12-21T16:55:52Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-21T17:40:52Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504034604",
     "title": "Search Marketing Manager",
     "company": "Sentic",
@@ -17,6 +118,51 @@
       "user acquisition"
     ],
     "found_at": "2026-12-21T16:44:15Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503102551",
+    "title": "Database Marketing Specialist - Adobe Campaign Required",
+    "company": "Alderson Loop",
+    "location": "Owings Mills, MD",
+    "url": "https://www.linkedin.com/jobs/view/database-marketing-specialist-adobe-campaign-required-at-alderson-loop-4503102551",
+    "posted_at": "2026-12-21T16:38:48Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing operations"
+    ],
+    "found_at": "2026-12-21T17:38:48Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504034413",
+    "title": "Engagement Marketing Manager",
+    "company": "Hi Marley",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/engagement-marketing-manager-at-hi-marley-4504034413",
+    "posted_at": "2026-12-21T16:38:48Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing",
+      "lifecycle marketing",
+      "retention marketing"
+    ],
+    "found_at": "2026-12-21T17:38:48Z",
     "apply_verified": true
   },
   {
@@ -256,9 +402,77 @@
     "source": "linkedin",
     "keywords": [
       "digital marketing",
-      "growth marketing"
+      "growth marketing",
+      "email marketing",
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-21T15:47:57Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504015762",
+    "title": "Senior Director, Lifecycle Marketing",
+    "company": "Lola Blankets",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-director-lifecycle-marketing-at-lola-blankets-4504015762",
+    "posted_at": "2026-12-21T15:38:49Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-21T17:38:49Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504023648",
+    "title": "CRM & Lifecycle Marketing Manager",
+    "company": "LHH",
+    "location": "Dallas-Fort Worth Metroplex",
+    "url": "https://www.linkedin.com/jobs/view/crm-lifecycle-marketing-manager-at-lhh-4504023648",
+    "posted_at": "2026-12-21T15:38:48Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing automation",
+      "marketing operations"
+    ],
+    "found_at": "2026-12-21T17:38:48Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502961539",
+    "title": "Email Marketing Designer",
+    "company": "Adecco",
+    "location": "Parsippany, NJ",
+    "url": "https://www.linkedin.com/jobs/view/email-marketing-designer-at-adecco-4502961539",
+    "posted_at": "2026-12-21T15:38:48Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-21T17:38:48Z",
     "apply_verified": true
   },
   {
@@ -360,6 +574,130 @@
       "account-based marketing"
     ],
     "found_at": "2026-12-21T15:49:58Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504813273",
+    "title": "Senior Director, Marketing Automation & Technology",
+    "company": "Informa TechTarget",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-director-marketing-automation-technology-at-informa-techtarget-4504813273",
+    "posted_at": "2026-12-21T14:40:53Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-21T17:40:53Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501036595",
+    "title": "Direct Marketing Project Manager",
+    "company": "Boyd Gaming",
+    "location": "Las Vegas, NV",
+    "url": "https://www.linkedin.com/jobs/view/direct-marketing-project-manager-at-boyd-gaming-4501036595",
+    "posted_at": "2026-12-21T14:40:53Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-21T17:40:53Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501380746",
+    "title": "Direct Marketing Account Coordinator",
+    "company": "Boyd Gaming",
+    "location": "Las Vegas, NV",
+    "url": "https://www.linkedin.com/jobs/view/direct-marketing-account-coordinator-at-boyd-gaming-4501380746",
+    "posted_at": "2026-12-21T14:40:53Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-21T17:40:53Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504024170",
+    "title": "Marketing Operations Manager, Web & MarTech",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-web-martech-at-jobgether-4504024170",
+    "posted_at": "2026-12-21T14:40:52Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-21T17:40:52Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4468671871",
+    "title": "Mobile Marketing Specialist",
+    "company": "Boyd Gaming",
+    "location": "Las Vegas, NV",
+    "url": "https://www.linkedin.com/jobs/view/mobile-marketing-specialist-at-boyd-gaming-4468671871",
+    "posted_at": "2026-12-21T14:38:49Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing",
+      "retention marketing"
+    ],
+    "found_at": "2026-12-21T17:38:49Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504016455",
+    "title": "Email Marketing Specialist",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/email-marketing-specialist-at-jobgether-4504016455",
+    "posted_at": "2026-12-21T14:38:47Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing automation"
+    ],
+    "found_at": "2026-12-21T17:38:47Z",
     "apply_verified": true
   },
   {
@@ -507,7 +845,11 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "growth marketing"
+      "growth marketing",
+      "email marketing",
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing operations"
     ],
     "found_at": "2026-12-21T15:50:01Z",
     "apply_verified": true
@@ -531,6 +873,25 @@
     ],
     "found_at": "2026-12-21T16:44:17Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4502871820",
+    "title": "Senior Manager, Marketing Automation and Revenue Activation",
+    "company": "Ladders",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-marketing-automation-and-revenue-activation-at-ladders-4502871820",
+    "posted_at": "2026-12-21T12:38:51Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing automation"
+    ],
+    "found_at": "2026-12-21T17:38:51Z"
   },
   {
     "id": "li-4503665931",
@@ -848,6 +1209,46 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502878538",
+    "title": "Senior Marketing Operations Manager",
+    "company": "Ladders",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-operations-manager-at-ladders-4502878538",
+    "posted_at": "2026-12-21T11:40:52Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-21T17:40:52Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502878535",
+    "title": "Marketing Systems",
+    "company": "Ladders",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-systems-at-ladders-4502878535",
+    "posted_at": "2026-12-21T11:40:52Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-21T17:40:52Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502869849",
     "title": "Senior Digital Media Buyer",
     "company": "Ladders",
@@ -866,6 +1267,26 @@
       "linkedin ads"
     ],
     "found_at": "2026-12-21T11:46:03Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504598010",
+    "title": "D2C Marketing Strategist, Loyalty",
+    "company": "Carhartt",
+    "location": "Dearborn, MI",
+    "url": "https://www.linkedin.com/jobs/view/d2c-marketing-strategist-loyalty-at-carhartt-4504598010",
+    "posted_at": "2026-12-21T11:38:50Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "found_at": "2026-12-21T17:38:50Z",
     "apply_verified": true
   },
   {
@@ -1095,7 +1516,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "gohighlevel"
+      "gohighlevel",
+      "marketing operations"
     ],
     "found_at": "2026-12-21T11:45:58Z",
     "apply_verified": true
@@ -1319,7 +1741,7 @@
     "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-crm-campaign-operations-aq-31812-at-aquent-4502824380",
     "posted_at": "2026-12-21T06:56:29Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -1339,7 +1761,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-associate-consumer-marketing-manager-at-domino-s-4504336131",
     "posted_at": "2026-12-21T06:56:27Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -1551,6 +1973,26 @@
       "demand generation"
     ],
     "found_at": "2026-12-21T08:40:55Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503641308",
+    "title": "Director, Marketing Operations",
+    "company": "Zenas BioPharma",
+    "location": "Waltham, MA",
+    "url": "https://www.linkedin.com/jobs/view/director-marketing-operations-at-zenas-biopharma-4503641308",
+    "posted_at": "2026-12-21T04:40:52Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-21T17:40:52Z",
     "apply_verified": true
   },
   {
@@ -2233,6 +2675,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4488189086",
+    "title": "Senior Associate, Marketing Strategist (In-App Marketing) | Retail Bank",
+    "company": "Capital One",
+    "location": "McLean, VA",
+    "url": "https://www.linkedin.com/jobs/view/senior-associate-marketing-strategist-in-app-marketing-retail-bank-at-capital-one-4488189086",
+    "posted_at": "2026-12-20T18:38:49Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-21T17:38:49Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504523658",
     "title": "Search Engine Marketing Manager (Remote, Raleigh)",
     "company": "Blacksmith Agency",
@@ -2430,7 +2892,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-communications-specialist-at-national-dcp-llc-4503620330",
     "posted_at": "2026-12-20T17:15:46Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3446,7 +3908,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-and-patient-experience-strategy-lead-clinical-research-at-alcanza-clinical-research-4501643035",
     "posted_at": "2026-12-20T10:51:25Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4116,7 +4578,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-growth-manager-free-trial-at-okta-4485874108",
     "posted_at": "2026-12-20T01:17:48Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4138,7 +4600,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-activation-specialist-at-esri-4479544905",
     "posted_at": "2026-12-20T01:15:47Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4204,7 +4666,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-sales-specialist-at-mancomm-4496141841",
     "posted_at": "2026-12-19T23:37:15Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 6,
@@ -5349,106 +5811,6 @@
       "growth marketing"
     ],
     "found_at": "2026-12-20T17:48:03Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4488021598",
-    "title": "Mgr, Retail Media Sales",
-    "company": "Tractor Supply Company",
-    "location": "Brentwood, TN",
-    "url": "https://www.linkedin.com/jobs/view/mgr-retail-media-sales-at-tractor-supply-company-4488021598",
-    "posted_at": "2026-12-19T17:29:27Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retail media"
-    ],
-    "found_at": "2026-12-19T20:29:27Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4487357435",
-    "title": "Senior Vice President, Retail Media",
-    "company": "Mars United Commerce",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/senior-vice-president-retail-media-at-mars-united-commerce-4487357435",
-    "posted_at": "2026-12-19T17:29:27Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retail media"
-    ],
-    "found_at": "2026-12-19T20:29:27Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504374009",
-    "title": "Chief Marketing Officer",
-    "company": "ZAKH INVESTMENT GROUP",
-    "location": "Texas, United States",
-    "url": "https://www.linkedin.com/jobs/view/chief-marketing-officer-at-zakh-investment-group-4504374009",
-    "posted_at": "2026-12-19T16:58:00Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-19T21:58:00Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4496028052",
-    "title": "Amazon & Ecommerce Manager, Partner Marketing",
-    "company": "HH Global",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/amazon-ecommerce-manager-partner-marketing-at-hh-global-4496028052",
-    "posted_at": "2026-12-19T16:51:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-20T16:51:48Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503307763",
-    "title": "Marketing Director",
-    "company": "Haystack",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-director-at-haystack-4503307763",
-    "posted_at": "2026-12-19T16:51:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-20T16:51:48Z",
     "apply_verified": true
   }
 ]
