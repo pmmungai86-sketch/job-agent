@@ -10,12 +10,14 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "google ads",
-      "google shopping"
+      "google shopping",
+      "facebook ads",
+      "paid social"
     ],
     "found_at": "2026-12-21T04:56:36Z",
     "apply_verified": true
@@ -31,11 +33,16 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google ads"
+      "google ads",
+      "meta ads",
+      "facebook ads",
+      "tiktok ads",
+      "pinterest ads",
+      "paid social"
     ],
     "found_at": "2026-12-21T04:56:36Z",
     "apply_verified": true
@@ -51,7 +58,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -161,7 +168,8 @@
     "source": "linkedin",
     "keywords": [
       "digital marketing",
-      "marketing manager"
+      "marketing manager",
+      "paid social"
     ],
     "found_at": "2026-12-20T22:44:52Z",
     "apply_verified": true
@@ -203,7 +211,12 @@
     "keywords": [
       "digital performance",
       "paid media",
-      "media buyer"
+      "media buyer",
+      "meta ads",
+      "facebook ads",
+      "tiktok ads",
+      "pinterest ads",
+      "paid social"
     ],
     "found_at": "2026-12-20T22:44:51Z",
     "apply_verified": true
@@ -255,7 +268,8 @@
       "paid media",
       "media buyer",
       "paid search",
-      "google ads"
+      "google ads",
+      "facebook ads"
     ],
     "found_at": "2026-12-20T20:48:50Z",
     "apply_verified": true
@@ -338,6 +352,29 @@
       "email marketing"
     ],
     "found_at": "2026-12-21T01:15:46Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503608966",
+    "title": "Digital Marketing Manager",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-haystack-4503608966",
+    "posted_at": "2026-12-20T18:57:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "facebook ads",
+      "linkedin ads",
+      "paid social"
+    ],
+    "found_at": "2026-12-21T05:57:22Z",
     "apply_verified": true
   },
   {
@@ -605,7 +642,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "performance marketing",
+      "linkedin ads"
     ],
     "found_at": "2026-12-21T03:52:30Z"
   },
@@ -766,7 +804,10 @@
       "digital performance",
       "media buyer",
       "paid search",
-      "google ads"
+      "google ads",
+      "meta ads",
+      "facebook ads",
+      "pinterest ads"
     ],
     "found_at": "2026-12-20T18:44:04Z",
     "apply_verified": true
@@ -991,7 +1032,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "linkedin ads"
+      "linkedin ads",
+      "paid social"
     ],
     "found_at": "2026-12-20T21:44:16Z",
     "apply_verified": true
@@ -1052,7 +1094,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "user acquisition"
+      "user acquisition",
+      "meta ads"
     ],
     "found_at": "2026-12-20T23:35:47Z",
     "apply_verified": true
@@ -1556,7 +1599,8 @@
     "source": "linkedin",
     "keywords": [
       "paid social",
-      "social media advertising"
+      "social media advertising",
+      "facebook ads"
     ],
     "found_at": "2026-12-20T13:54:00Z",
     "apply_verified": true
@@ -1625,6 +1669,68 @@
       "user acquisition"
     ],
     "found_at": "2026-12-20T08:43:17Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503371599",
+    "title": "Senior Paid Social Media Buyer - Lead Generation",
+    "company": "Innovative Metrics",
+    "location": "Beverly Hills, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-social-media-buyer-lead-generation-at-innovative-metrics-4503371599",
+    "posted_at": "2026-12-20T05:57:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "facebook ads"
+    ],
+    "found_at": "2026-12-21T05:57:22Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503370669",
+    "title": "Senior Media Buyer - Paid Social, Display & Native",
+    "company": "Innovative Metrics",
+    "location": "Beverly Hills, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-media-buyer-paid-social-display-native-at-innovative-metrics-4503370669",
+    "posted_at": "2026-12-20T05:57:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "facebook ads"
+    ],
+    "found_at": "2026-12-21T05:57:22Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504342559",
+    "title": "Global Paid Media Specialist",
+    "company": "Realwings LLC",
+    "location": "Indiana, United States",
+    "url": "https://www.linkedin.com/jobs/view/global-paid-media-specialist-at-realwings-llc-4504342559",
+    "posted_at": "2026-12-20T05:57:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads"
+    ],
+    "found_at": "2026-12-21T05:57:22Z",
     "apply_verified": true
   },
   {
@@ -2368,7 +2474,8 @@
       "meta ads",
       "facebook ads",
       "performance marketing",
-      "media buyer"
+      "media buyer",
+      "paid social"
     ],
     "found_at": "2026-12-20T20:48:49Z",
     "apply_verified": true
@@ -3550,7 +3657,8 @@
     "keywords": [
       "tiktok ads",
       "ecommerce marketing",
-      "youtube ads"
+      "youtube ads",
+      "meta ads"
     ],
     "found_at": "2026-12-19T17:57:47Z",
     "apply_verified": true
@@ -3886,7 +3994,9 @@
       "crm marketing",
       "lifecycle marketing",
       "retention marketing",
-      "marketing automation"
+      "marketing automation",
+      "meta ads",
+      "facebook ads"
     ],
     "found_at": "2026-12-19T16:05:35Z",
     "apply_verified": true
@@ -4006,7 +4116,8 @@
       "ecommerce marketing",
       "paid media",
       "media buyer",
-      "paid search"
+      "paid search",
+      "pinterest ads"
     ],
     "found_at": "2026-12-19T13:37:09Z",
     "apply_verified": true
@@ -4522,7 +4633,9 @@
       "paid search",
       "meta ads",
       "paid acquisition",
-      "growth marketing"
+      "growth marketing",
+      "facebook ads",
+      "paid social"
     ],
     "found_at": "2026-12-19T12:00:55Z",
     "apply_verified": true
@@ -4544,7 +4657,8 @@
     "keywords": [
       "paid social",
       "social media advertising",
-      "facebook ads"
+      "facebook ads",
+      "meta ads"
     ],
     "found_at": "2026-12-19T12:45:00Z",
     "apply_verified": true
@@ -4783,88 +4897,6 @@
       "demand generation"
     ],
     "found_at": "2026-12-19T14:28:52Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4494465278",
-    "title": "Product Marketing Manager",
-    "company": "Umbra",
-    "location": "Arlington, VA",
-    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-at-umbra-4494465278",
-    "posted_at": "2026-12-19T05:43:45Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-20T01:43:45Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504323362",
-    "title": "Director of Product Marketing",
-    "company": "Sitecore",
-    "location": "Washington, DC",
-    "url": "https://www.linkedin.com/jobs/view/director-of-product-marketing-at-sitecore-4504323362",
-    "posted_at": "2026-12-19T05:38:23Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing",
-      "ai marketing"
-    ],
-    "found_at": "2026-12-19T08:38:23Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504143337",
-    "title": "Google Ads Specialist (Remote, Salt Lake City)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/google-ads-specialist-remote-salt-lake-city-at-blacksmith-agency-4504143337",
-    "posted_at": "2026-12-19T05:36:12Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google shopping",
-      "google ads"
-    ],
-    "found_at": "2026-12-20T05:36:12Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503335361",
-    "title": "Digital Marketing Sr. Analyst - AMER",
-    "company": "Salesforce",
-    "location": "Indianapolis, IN",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-sr-analyst-amer-at-salesforce-4503335361",
-    "posted_at": "2026-12-19T05:04:15Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing"
-    ],
-    "found_at": "2026-12-19T15:04:15Z",
     "apply_verified": true
   }
 ]
