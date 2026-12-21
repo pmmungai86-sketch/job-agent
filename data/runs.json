@@ -1,36 +1,5 @@
 [
   {
-    "run_at": "2026-12-19T04:43:44Z",
-    "keywords": [
-      "paid search",
-      "search engine marketing",
-      "sem",
-      "ppc",
-      "google ads",
-      "google shopping"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "paid search": 10,
-      "search engine marketing": 10,
-      "sem": 10,
-      "ppc": 10,
-      "google ads": 10,
-      "google shopping": 10
-    },
-    "new_jobs": 10,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 7,
-    "pruned_irrelevant": 1,
-    "dupes_removed": 2,
-    "easy_apply_total": 120,
-    "total_jobs_tracked": 343,
-    "errors": []
-  },
-  {
     "run_at": "2026-12-19T05:40:15Z",
     "keywords": [
       "performance max",
@@ -1676,5 +1645,36 @@
       "[retail media f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
+  },
+  {
+    "run_at": "2026-12-21T01:26:13Z",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing automation",
+      "marketing operations"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "email marketing": 10,
+      "crm marketing": 10,
+      "lifecycle marketing": 10,
+      "retention marketing": 10,
+      "marketing automation": 10,
+      "marketing operations": 10
+    },
+    "new_jobs": 20,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 20,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 0,
+    "easy_apply_total": 56,
+    "total_jobs_tracked": 230,
+    "errors": []
   }
 ]
