@@ -1,39 +1,5 @@
 [
   {
-    "run_at": "2026-12-19T06:52:30Z",
-    "keywords": [
-      "linkedin ads",
-      "pinterest ads",
-      "paid social",
-      "social media advertising",
-      "digital advertising",
-      "paid acquisition"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "linkedin ads": 10,
-      "pinterest ads": 0,
-      "paid social": 10,
-      "social media advertising": 10,
-      "digital advertising": 10,
-      "paid acquisition": 10
-    },
-    "new_jobs": 16,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 6,
-    "pruned_irrelevant": 1,
-    "dupes_removed": 4,
-    "easy_apply_total": 114,
-    "total_jobs_tracked": 346,
-    "errors": [
-      "[pinterest ads p0] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-19T07:47:15Z",
     "keywords": [
       "digital performance",
@@ -1672,5 +1638,39 @@
     "easy_apply_total": 58,
     "total_jobs_tracked": 237,
     "errors": []
+  },
+  {
+    "run_at": "2026-12-21T03:52:55Z",
+    "keywords": [
+      "performance marketing",
+      "paid media",
+      "media buyer",
+      "paid search",
+      "search engine marketing",
+      "sem"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "performance marketing": 10,
+      "paid media": 10,
+      "media buyer": 10,
+      "paid search": 10,
+      "search engine marketing": 10,
+      "sem": 10
+    },
+    "new_jobs": 17,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 18,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 5,
+    "easy_apply_total": 60,
+    "total_jobs_tracked": 231,
+    "errors": [
+      "[performance marketing f_AL] HTTP 429",
+      "[search engine marketing f_AL] HTTP 429"
+    ]
   }
 ]

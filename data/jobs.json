@@ -10,7 +10,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +30,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -51,7 +51,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -74,7 +74,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -95,7 +95,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -115,7 +115,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -136,7 +136,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -156,13 +156,35 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital performance"
+      "digital performance",
+      "paid media",
+      "media buyer"
     ],
     "found_at": "2026-12-20T22:44:51Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502824920",
+    "title": "Entry Level Marketing Campaign Specialist",
+    "company": "Social Standard Inc.",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/entry-level-marketing-campaign-specialist-at-social-standard-inc-4502824920",
+    "posted_at": "2026-12-20T21:52:34Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "sem"
+    ],
+    "found_at": "2026-12-21T03:52:34Z",
     "apply_verified": true
   },
   {
@@ -188,7 +210,10 @@
       "digital advertising",
       "paid acquisition",
       "user acquisition",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "paid media",
+      "media buyer",
+      "paid search"
     ],
     "found_at": "2026-12-20T20:48:50Z",
     "apply_verified": true
@@ -274,6 +299,45 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504518699",
+    "title": "Google Ads Specialist (Remote, Rosario)",
+    "company": "Blacksmith Agency",
+    "location": "Arkansas, United States",
+    "url": "https://www.linkedin.com/jobs/view/google-ads-specialist-remote-rosario-at-blacksmith-agency-4504518699",
+    "posted_at": "2026-12-20T18:52:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "found_at": "2026-12-21T03:52:32Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504524655",
+    "title": "Performance Marketing Manager (Remote, Minneapolis)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-remote-minneapolis-at-blacksmith-agency-4504524655",
+    "posted_at": "2026-12-20T18:52:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-21T03:52:30Z"
+  },
+  {
     "id": "li-4471964824",
     "title": "Digital Marketing Growth Specialist II",
     "company": "Schneider",
@@ -290,7 +354,8 @@
     "keywords": [
       "digital advertising",
       "digital performance",
-      "digital marketing"
+      "digital marketing",
+      "performance marketing"
     ],
     "found_at": "2026-12-20T21:48:19Z",
     "apply_verified": true
@@ -330,7 +395,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital performance"
+      "digital performance",
+      "performance marketing",
+      "media buyer"
     ],
     "found_at": "2026-12-20T22:44:51Z",
     "apply_verified": true
@@ -462,6 +529,25 @@
     "apply_verified": true
   },
   {
+    "id": "li-4503628060",
+    "title": "Digital Marketing Director",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-director-at-haystack-4503628060",
+    "posted_at": "2026-12-20T17:52:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-21T03:52:30Z"
+  },
+  {
     "id": "li-4463165186",
     "title": "Manager, Regional Marketing Strategy, Popeyes, US West",
     "company": "Popeyes Louisiana Kitchen",
@@ -588,7 +674,8 @@
       "microsoft ads",
       "linkedin ads",
       "digital advertising",
-      "paid acquisition"
+      "paid acquisition",
+      "paid media"
     ],
     "found_at": "2026-12-20T18:44:05Z",
     "apply_verified": true
@@ -614,7 +701,9 @@
       "paid social",
       "digital advertising",
       "paid acquisition",
-      "digital performance"
+      "digital performance",
+      "media buyer",
+      "paid search"
     ],
     "found_at": "2026-12-20T18:44:04Z",
     "apply_verified": true
@@ -1476,6 +1565,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502997103",
+    "title": "Director of Growth",
+    "company": "phidel digital agency",
+    "location": "New York City Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/director-of-growth-at-phidel-digital-agency-4502997103",
+    "posted_at": "2026-12-20T03:52:31Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-21T03:52:31Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503392486",
     "title": "Digital Marketing Specialist",
     "company": "HiredBuddy",
@@ -1927,7 +2036,8 @@
       "media buyer",
       "paid search",
       "search engine marketing",
-      "user acquisition"
+      "user acquisition",
+      "paid media"
     ],
     "found_at": "2026-12-19T23:24:35Z",
     "apply_verified": true
@@ -2152,7 +2262,9 @@
     "source": "linkedin",
     "keywords": [
       "meta ads",
-      "facebook ads"
+      "facebook ads",
+      "performance marketing",
+      "media buyer"
     ],
     "found_at": "2026-12-20T20:48:49Z",
     "apply_verified": true
@@ -2584,7 +2696,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-specialist-google-ads-at-wing-assistant-4502589776",
     "posted_at": "2026-12-19T18:29:24Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 6,
@@ -2605,7 +2717,8 @@
       "paid social",
       "paid acquisition",
       "growth marketing",
-      "digital performance"
+      "digital performance",
+      "paid media"
     ],
     "found_at": "2026-12-19T20:29:24Z",
     "apply_verified": true
@@ -3145,7 +3258,9 @@
       "ecommerce marketing",
       "crm marketing",
       "lifecycle marketing",
-      "marketing operations"
+      "marketing operations",
+      "paid media",
+      "paid search"
     ],
     "found_at": "2026-12-19T16:38:39Z",
     "apply_verified": true
@@ -3245,7 +3360,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "user acquisition"
+      "user acquisition",
+      "performance marketing"
     ],
     "found_at": "2026-12-19T20:29:23Z",
     "apply_verified": true
@@ -3780,7 +3896,10 @@
       "youtube ads",
       "paid acquisition",
       "digital performance",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "paid media",
+      "media buyer",
+      "paid search"
     ],
     "found_at": "2026-12-19T13:37:09Z",
     "apply_verified": true
@@ -3956,7 +4075,8 @@
       "performance marketing",
       "paid media",
       "youtube ads",
-      "digital performance"
+      "digital performance",
+      "media buyer"
     ],
     "found_at": "2026-12-19T12:44:55Z",
     "apply_verified": true
@@ -4263,7 +4383,9 @@
       "digital marketing",
       "marketing manager",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "media buyer",
+      "paid search"
     ],
     "found_at": "2026-12-19T15:02:14Z",
     "apply_verified": true
@@ -4399,7 +4521,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "facebook ads"
+      "facebook ads",
+      "media buyer"
     ],
     "found_at": "2026-12-19T17:57:45Z",
     "apply_verified": true
@@ -4655,7 +4778,10 @@
       "paid acquisition",
       "media buyer",
       "google shopping",
-      "youtube ads"
+      "youtube ads",
+      "paid media",
+      "paid search",
+      "search engine marketing"
     ],
     "found_at": "2026-12-19T06:48:18Z",
     "apply_verified": true
@@ -4802,236 +4928,6 @@
       "ecommerce marketing"
     ],
     "found_at": "2026-12-19T04:37:16Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504162392",
-    "title": "Integrated Marketing Manager (Enterprise)",
-    "company": "Momentive Software",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/integrated-marketing-manager-enterprise-at-momentive-software-4504162392",
-    "posted_at": "2026-12-19T03:37:43Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-20T03:37:43Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4464145258",
-    "title": "Assistant Director, Digital Marketing & Communications",
-    "company": "Cardozo School of Law",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/assistant-director-digital-marketing-communications-at-cardozo-school-of-law-4464145258",
-    "posted_at": "2026-12-19T03:37:43Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-20T03:37:43Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4470388646",
-    "title": "Manager of Enrollment Communications and Digital Marketing",
-    "company": "Hult International Business School",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/manager-of-enrollment-communications-and-digital-marketing-at-hult-international-business-school-4470388646",
-    "posted_at": "2026-12-19T03:37:43Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-20T03:37:43Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502540305",
-    "title": "Marketing Operations Manager (AI & Automation) - Sports Tech",
-    "company": "GL Global",
-    "location": "Alabama, United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-ai-automation-sports-tech-at-gl-global-4502540305",
-    "posted_at": "2026-12-19T03:37:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing automation",
-      "marketing operations"
-    ],
-    "found_at": "2026-12-20T03:37:40Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502043435",
-    "title": "Marketing Operations Manager",
-    "company": "Remarcable",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-remarcable-4502043435",
-    "posted_at": "2026-12-19T03:37:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-20T03:37:40Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4474995224",
-    "title": "Marketing Technology Specialist II",
-    "company": "Schneider",
-    "location": "Green Bay, WI",
-    "url": "https://www.linkedin.com/jobs/view/marketing-technology-specialist-ii-at-schneider-4474995224",
-    "posted_at": "2026-12-19T03:37:39Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing automation"
-    ],
-    "found_at": "2026-12-20T03:37:39Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503310855",
-    "title": "Digital Marketing Manager",
-    "company": "Haystack",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-haystack-4503310855",
-    "posted_at": "2026-12-19T02:57:44Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "paid social",
-      "linkedin ads",
-      "user acquisition"
-    ],
-    "found_at": "2026-12-19T17:57:44Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4496951945",
-    "title": "Senior Manager, Consumer Marketing – Card & Loan Products",
-    "company": "Sunbit",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-consumer-marketing-%E2%80%93-card-loan-products-at-sunbit-4496951945",
-    "posted_at": "2026-12-19T02:39:30Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "growth marketing",
-      "marketing automation"
-    ],
-    "found_at": "2026-12-20T02:39:30Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502542589",
-    "title": "Digital Marketing Specialist",
-    "company": "TALENT Software Services",
-    "location": "Cambridge, MA",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-talent-software-services-4502542589",
-    "posted_at": "2026-12-19T02:39:29Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing"
-    ],
-    "found_at": "2026-12-20T02:39:29Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4449663073",
-    "title": "Media Coordinator - Retail Media (Amazon)",
-    "company": "Chamberlain Group",
-    "location": "Oak Brook, IL",
-    "url": "https://www.linkedin.com/jobs/view/media-coordinator-retail-media-amazon-at-chamberlain-group-4449663073",
-    "posted_at": "2026-12-19T02:39:28Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retail media"
-    ],
-    "found_at": "2026-12-20T02:39:28Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504156660",
-    "title": "Marketing Delivery Channel Growth Manager",
-    "company": "Scooter's Coffee",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-delivery-channel-growth-manager-at-scooter-s-coffee-4504156660",
-    "posted_at": "2026-12-19T02:39:28Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retail media"
-    ],
-    "found_at": "2026-12-20T02:39:28Z",
     "apply_verified": true
   }
 ]
