@@ -1,5 +1,67 @@
 [
   {
+    "id": "li-4504071433",
+    "title": "Associate Media Buyer",
+    "company": "Carpe",
+    "location": "Durham, NC",
+    "url": "https://www.linkedin.com/jobs/view/associate-media-buyer-at-carpe-4504071433",
+    "posted_at": "2026-12-21T20:24:28Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc",
+      "youtube ads"
+    ],
+    "found_at": "2026-12-21T20:37:28Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504056882",
+    "title": "Event Marketing Specialist",
+    "company": "Pro-Active",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/event-marketing-specialist-at-pro-active-4504056882",
+    "posted_at": "2026-12-21T19:54:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance max"
+    ],
+    "found_at": "2026-12-21T20:37:32Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504074076",
+    "title": "Paid Search Specialist",
+    "company": "Robert Half",
+    "location": "Greater Cleveland",
+    "url": "https://www.linkedin.com/jobs/view/paid-search-specialist-at-robert-half-4504074076",
+    "posted_at": "2026-12-21T19:53:30Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads",
+      "google shopping"
+    ],
+    "found_at": "2026-12-21T20:37:30Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504060631",
     "title": "Head of Paid Acquisition / Performance Marketing Lead (Multi-Brand Service Portfolio)",
     "company": "Original Texas Group",
@@ -10,14 +72,17 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "performance marketing",
       "paid media",
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "ppc",
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-21T19:41:39Z",
     "apply_verified": true
@@ -33,12 +98,13 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "performance marketing",
-      "paid media"
+      "paid media",
+      "ppc"
     ],
     "found_at": "2026-12-21T19:41:39Z",
     "apply_verified": true
@@ -54,7 +120,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -74,13 +140,15 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "media buyer"
+      "media buyer",
+      "ppc"
     ],
-    "found_at": "2026-12-21T19:41:40Z"
+    "found_at": "2026-12-21T19:41:40Z",
+    "apply_verified": true
   },
   {
     "id": "li-4504051826",
@@ -93,12 +161,15 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "ppc",
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-21T19:43:41Z",
     "apply_verified": true
@@ -165,6 +236,86 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504055713",
+    "title": "Retail and Paid Media Specialist",
+    "company": "OdoBan | Clean Control Corporation",
+    "location": "Warner Robins, GA",
+    "url": "https://www.linkedin.com/jobs/view/retail-and-paid-media-specialist-at-odoban-clean-control-corporation-4504055713",
+    "posted_at": "2026-12-21T18:37:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-21T20:37:33Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504060403",
+    "title": "SEO / SEM Specialist",
+    "company": "Evlo AI",
+    "location": "Miami, FL",
+    "url": "https://www.linkedin.com/jobs/view/seo-sem-specialist-at-evlo-ai-4504060403",
+    "posted_at": "2026-12-21T18:37:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "found_at": "2026-12-21T20:37:31Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504857159",
+    "title": "Search Marketing Manager (Remote, Seattle)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-seattle-at-blacksmith-agency-4504857159",
+    "posted_at": "2026-12-21T18:37:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-21T20:37:29Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504857105",
+    "title": "Search Marketing Manager (Remote, Tampa)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-tampa-at-blacksmith-agency-4504857105",
+    "posted_at": "2026-12-21T18:37:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-21T20:37:29Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504063403",
     "title": "Marketing Technology Developer (Remote)",
     "company": "CLA (CliftonLarsonAllen)",
@@ -179,9 +330,11 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "martech"
+      "martech",
+      "microsoft ads"
     ],
-    "found_at": "2026-12-21T18:42:47Z"
+    "found_at": "2026-12-21T18:42:47Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502141042",
@@ -281,6 +434,26 @@
       "media buyer"
     ],
     "found_at": "2026-12-21T19:41:40Z"
+  },
+  {
+    "id": "li-4501360987",
+    "title": "Vice President, Integrated Marketing",
+    "company": "High Life LLC",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/vice-president-integrated-marketing-at-high-life-llc-4501360987",
+    "posted_at": "2026-12-21T17:37:34Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-21T20:37:34Z",
+    "apply_verified": true
   },
   {
     "id": "li-4504055242",
@@ -500,7 +673,11 @@
       "user acquisition",
       "performance marketing",
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "ppc",
+      "google ads",
+      "google shopping",
+      "microsoft ads"
     ],
     "found_at": "2026-12-21T16:44:15Z",
     "apply_verified": true
@@ -550,6 +727,46 @@
       "hubspot marketing"
     ],
     "found_at": "2026-12-21T17:38:48Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4453711863",
+    "title": "Supervisor, Search Performance Marketing",
+    "company": "Dysrupt",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/supervisor-search-performance-marketing-at-dysrupt-4453711863",
+    "posted_at": "2026-12-21T16:37:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "microsoft ads"
+    ],
+    "found_at": "2026-12-21T20:37:33Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504022334",
+    "title": "Product Manager II, YouTube Ads Planning",
+    "company": "Google",
+    "location": "Mountain View, CA",
+    "url": "https://www.linkedin.com/jobs/view/product-manager-ii-youtube-ads-planning-at-google-4504022334",
+    "posted_at": "2026-12-21T16:37:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-21T20:37:33Z",
     "apply_verified": true
   },
   {
@@ -650,7 +867,8 @@
       "user acquisition",
       "performance marketing",
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "ppc"
     ],
     "found_at": "2026-12-21T16:44:15Z",
     "apply_verified": true
@@ -712,7 +930,8 @@
     "keywords": [
       "user acquisition",
       "performance marketing",
-      "paid search"
+      "paid search",
+      "ppc"
     ],
     "found_at": "2026-12-21T16:44:15Z",
     "apply_verified": true
@@ -1122,7 +1341,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "performance marketing",
+      "google shopping"
     ],
     "found_at": "2026-12-21T19:41:38Z",
     "apply_verified": true
@@ -1254,6 +1474,46 @@
     "apply_verified": true
   },
   {
+    "id": "li-4503101241",
+    "title": "Marketing Campaign Specialist -Entry Level",
+    "company": "Pace Marketing Inc.",
+    "location": "Newark, DE",
+    "url": "https://www.linkedin.com/jobs/view/marketing-campaign-specialist-entry-level-at-pace-marketing-inc-4503101241",
+    "posted_at": "2026-12-21T14:37:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance max"
+    ],
+    "found_at": "2026-12-21T20:37:32Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502886891",
+    "title": "Entry Level Marketing and Sales",
+    "company": "Pace Marketing Inc.",
+    "location": "Wilmington, DE",
+    "url": "https://www.linkedin.com/jobs/view/entry-level-marketing-and-sales-at-pace-marketing-inc-4502886891",
+    "posted_at": "2026-12-21T14:37:32Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance max"
+    ],
+    "found_at": "2026-12-21T20:37:32Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504173101",
     "title": "Digital Marketing & Audience Growth Lead",
     "company": "Jolt",
@@ -1269,7 +1529,8 @@
     "source": "linkedin",
     "keywords": [
       "linkedin ads",
-      "pinterest ads"
+      "pinterest ads",
+      "youtube ads"
     ],
     "found_at": "2026-12-21T14:52:35Z",
     "apply_verified": true
@@ -1332,7 +1593,8 @@
     "keywords": [
       "performance max"
     ],
-    "found_at": "2026-12-21T13:57:39Z"
+    "found_at": "2026-12-21T13:57:39Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503691203",
@@ -1458,7 +1720,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-search-manager-at-we-are-stellar-4503665931",
     "posted_at": "2026-12-21T12:06:13Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 3,
@@ -1560,7 +1822,8 @@
       "search engine marketing",
       "google ads",
       "google shopping",
-      "paid acquisition"
+      "paid acquisition",
+      "ppc"
     ],
     "found_at": "2026-12-21T12:55:13Z",
     "apply_verified": true
@@ -2228,6 +2491,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502848970",
+    "title": "Paid Acquisition Manager",
+    "company": "TalentHop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-acquisition-manager-at-talenthop-4502848970",
+    "posted_at": "2026-12-21T08:37:28Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "found_at": "2026-12-21T20:37:28Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504559770",
     "title": "Email Marketing Specialist",
     "company": "Torentify",
@@ -2490,7 +2773,7 @@
     "url": "https://www.linkedin.com/jobs/view/social-media-content-marketing-manager-at-blades-direct-4504551460",
     "posted_at": "2026-12-21T06:19:54Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -2602,7 +2885,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-strategist-at-elk-marketing-4503642257",
     "posted_at": "2026-12-21T04:27:36Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 3,
@@ -2967,6 +3250,86 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504531322",
+    "title": "Search Marketing Manager (Remote, San Francisco)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-san-francisco-at-blacksmith-agency-4504531322",
+    "posted_at": "2026-12-20T20:37:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-21T20:37:29Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504523661",
+    "title": "Search Marketing Manager (Remote, Raleigh)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-raleigh-at-blacksmith-agency-4504523661",
+    "posted_at": "2026-12-20T20:37:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-21T20:37:29Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504536129",
+    "title": "Paid Media Manager, Urgent Care (Remote, Portland)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-urgent-care-remote-portland-at-blacksmith-agency-4504536129",
+    "posted_at": "2026-12-20T20:37:28Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "found_at": "2026-12-21T20:37:28Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504517764",
+    "title": "Paid Media Manager, Urgent Care (Remote, Dallas)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-urgent-care-remote-dallas-at-blacksmith-agency-4504517764",
+    "posted_at": "2026-12-20T20:37:28Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "found_at": "2026-12-21T20:37:28Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504528758",
     "title": "Head of Paid Media (Patriotic American-Made DTC Brand)",
     "company": "ecom.jobs",
@@ -2997,7 +3360,8 @@
       "facebook ads",
       "digital performance",
       "retail media",
-      "performance marketing"
+      "performance marketing",
+      "ppc"
     ],
     "found_at": "2026-12-20T20:48:50Z",
     "apply_verified": true
@@ -3059,7 +3423,11 @@
     "keywords": [
       "performance marketing",
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "google ads",
+      "google shopping",
+      "youtube ads",
+      "microsoft ads"
     ],
     "found_at": "2026-12-21T19:41:39Z",
     "apply_verified": true
@@ -5329,7 +5697,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-sales-specialist-at-mancomm-4496141841",
     "posted_at": "2026-12-19T23:37:15Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 6,
@@ -5705,50 +6073,6 @@
       "user acquisition"
     ],
     "found_at": "2026-12-20T20:48:49Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4461441428",
-    "title": "Orascoptic Sr. Manager, Digital Paid Marketing-Growth & Performance (Madison, WI)",
-    "company": "Nobel Biocare",
-    "location": "Madison, WI",
-    "url": "https://www.linkedin.com/jobs/view/orascoptic-sr-manager-digital-paid-marketing-growth-performance-madison-wi-at-nobel-biocare-4461441428",
-    "posted_at": "2026-12-19T20:32:29Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "digital performance"
-    ],
-    "found_at": "2026-12-19T22:32:29Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502586932",
-    "title": "Head of Marketing",
-    "company": "Ghost AI",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/head-of-marketing-at-ghost-ai-4502586932",
-    "posted_at": "2026-12-19T19:57:57Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing",
-      "gohighlevel",
-      "b2b marketing",
-      "manychat"
-    ],
-    "found_at": "2026-12-19T21:57:57Z",
     "apply_verified": true
   }
 ]
