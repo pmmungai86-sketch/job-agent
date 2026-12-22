@@ -1,5 +1,108 @@
 [
   {
+    "id": "li-4505121559",
+    "title": "Lifecycle Marketing Manager, Amazon Supply Chain Services",
+    "company": "Amazon",
+    "location": "Bellevue, WA",
+    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-amazon-supply-chain-services-at-amazon-4505121559",
+    "posted_at": "2026-12-22T00:25:57Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-22T00:52:57Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505103965",
+    "title": "Field Marketing Manager",
+    "company": "Box",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-at-box-4505103965",
+    "posted_at": "2026-12-22T00:10:54Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-22T00:52:54Z"
+  },
+  {
+    "id": "li-4498621497",
+    "title": "CRM Marketing Specialist",
+    "company": "Purpose Brands, LLC",
+    "location": "Boca Raton, FL",
+    "url": "https://www.linkedin.com/jobs/view/crm-marketing-specialist-at-purpose-brands-llc-4498621497",
+    "posted_at": "2026-12-21T23:52:58Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing"
+    ],
+    "found_at": "2026-12-22T00:52:58Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505120026",
+    "title": "Digital Marketing Specialist",
+    "company": "Babson College",
+    "location": "Wellesley, MA",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-babson-college-4505120026",
+    "posted_at": "2026-12-21T23:52:57Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "crm marketing"
+    ],
+    "found_at": "2026-12-22T00:52:57Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505102543",
+    "title": "Senior Marketing Automation Specialist",
+    "company": "Consumers Credit Union",
+    "location": "Lake Forest, IL",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-automation-specialist-at-consumers-credit-union-4505102543",
+    "posted_at": "2026-12-21T23:52:57Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-22T00:52:57Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504092114",
     "title": "Marketing Manager (Go-to-market & Demand Generation)",
     "company": "Procelys by Lesaffre",
@@ -41,6 +144,65 @@
     "apply_verified": true
   },
   {
+    "id": "li-4503125651",
+    "title": "Retention Marketing Coordinator",
+    "company": "AS Beauty Group",
+    "location": "New York City Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/retention-marketing-coordinator-at-as-beauty-group-4503125651",
+    "posted_at": "2026-12-21T22:52:58Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-22T00:52:58Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4484090279",
+    "title": "Campaign Marketing Manager: Subscription",
+    "company": "Twinkl Ltd.",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/campaign-marketing-manager-subscription-at-twinkl-ltd-4484090279",
+    "posted_at": "2026-12-21T22:52:58Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-22T00:52:58Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503134197",
+    "title": "Director of Marketing",
+    "company": "Element Critical",
+    "location": "Tampa, FL",
+    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-at-element-critical-4503134197",
+    "posted_at": "2026-12-21T22:52:54Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-22T00:52:54Z"
+  },
+  {
     "id": "li-4504079466",
     "title": "Marketing Director",
     "company": "Engtal",
@@ -55,7 +217,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "growth marketing"
+      "growth marketing",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-21T23:31:21Z",
     "apply_verified": true
@@ -116,7 +279,8 @@
     "source": "linkedin",
     "keywords": [
       "demand generation",
-      "account-based marketing"
+      "account-based marketing",
+      "b2b marketing"
     ],
     "found_at": "2026-12-21T23:31:18Z",
     "apply_verified": true
@@ -177,7 +341,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital performance"
+      "digital performance",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-21T22:39:03Z",
     "apply_verified": true
@@ -217,7 +382,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-21T22:39:04Z",
     "apply_verified": true
@@ -430,7 +596,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "demand generation"
+      "demand generation",
+      "b2b marketing"
     ],
     "found_at": "2026-12-21T23:31:18Z",
     "apply_verified": true
@@ -453,7 +620,8 @@
       "ppc",
       "youtube ads",
       "tiktok ads",
-      "pinterest ads"
+      "pinterest ads",
+      "retail media"
     ],
     "found_at": "2026-12-21T20:37:28Z",
     "apply_verified": true
@@ -500,6 +668,47 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504060597",
+    "title": "Senior Lifecycle Marketing Manager",
+    "company": "LHH",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/senior-lifecycle-marketing-manager-at-lhh-4504060597",
+    "posted_at": "2026-12-21T19:52:59Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-22T00:52:59Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504892002",
+    "title": "Lifecycle Marketing Developer",
+    "company": "Vertisystem (A MOURI Tech Company)",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-developer-at-vertisystem-a-mouri-tech-company-4504892002",
+    "posted_at": "2026-12-21T19:52:58Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "crm marketing"
+    ],
+    "found_at": "2026-12-22T00:52:58Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504052775",
     "title": "TikTok Shop - Seller Growth Manager, Fulfilled by TikTok",
     "company": "TikTok",
@@ -534,7 +743,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-21T22:39:04Z",
     "apply_verified": true
@@ -655,7 +865,8 @@
       "digital performance",
       "digital marketing",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-21T19:41:39Z",
     "apply_verified": true
@@ -730,6 +941,46 @@
     "apply_verified": true
   },
   {
+    "id": "li-4472211060",
+    "title": "Sr Specialist, Email Marketing",
+    "company": "Electrolux Group",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/sr-specialist-email-marketing-at-electrolux-group-4472211060",
+    "posted_at": "2026-12-21T18:52:57Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-22T00:52:57Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504873181",
+    "title": "Digital Marketing Communications Specialist",
+    "company": "Smith & Wesson",
+    "location": "Maryville, TN",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-communications-specialist-at-smith-wesson-4504873181",
+    "posted_at": "2026-12-21T18:52:57Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-22T00:52:57Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504059485",
     "title": "Director of Growth",
     "company": "LHH",
@@ -748,7 +999,8 @@
       "linkedin ads",
       "digital performance",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-21T19:41:39Z",
     "apply_verified": true
@@ -854,7 +1106,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-21T22:39:04Z",
     "apply_verified": true
@@ -895,7 +1148,8 @@
     "source": "linkedin",
     "keywords": [
       "youtube ads",
-      "tiktok ads"
+      "tiktok ads",
+      "retail media"
     ],
     "found_at": "2026-12-21T20:37:33Z",
     "apply_verified": true
@@ -1281,7 +1535,8 @@
     "keywords": [
       "crm marketing"
     ],
-    "found_at": "2026-12-21T17:38:48Z"
+    "found_at": "2026-12-21T17:38:48Z",
+    "apply_verified": true
   },
   {
     "id": "li-4504054101",
@@ -1391,16 +1646,19 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-crm-lifecycle-marketing-at-portfolio-creative-4504830064",
     "posted_at": "2026-12-21T16:42:49Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "hubspot marketing"
+      "hubspot marketing",
+      "crm marketing",
+      "lifecycle marketing"
     ],
-    "found_at": "2026-12-21T18:42:49Z"
+    "found_at": "2026-12-21T18:42:49Z",
+    "apply_verified": true
   },
   {
     "id": "li-4487672411",
@@ -1468,7 +1726,8 @@
       "lifecycle marketing",
       "retention marketing",
       "marketing operations",
-      "martech"
+      "martech",
+      "crm marketing"
     ],
     "found_at": "2026-12-21T17:38:48Z",
     "apply_verified": true
@@ -2061,6 +2320,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4434162763",
+    "title": "Senior Analyst, Retail Media Strategy & Activation",
+    "company": "Kepler",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-analyst-retail-media-strategy-activation-at-kepler-4434162763",
+    "posted_at": "2026-12-21T14:52:56Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retail media"
+    ],
+    "found_at": "2026-12-22T00:52:56Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504815289",
     "title": "Marketing Manager",
     "company": "American Bicycle Group",
@@ -2237,7 +2516,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing operations"
+      "marketing operations",
+      "crm marketing"
     ],
     "found_at": "2026-12-21T17:40:53Z",
     "apply_verified": true
@@ -2343,7 +2623,8 @@
       "lifecycle marketing",
       "retention marketing",
       "marketing automation",
-      "hubspot marketing"
+      "hubspot marketing",
+      "crm marketing"
     ],
     "found_at": "2026-12-21T17:38:47Z",
     "apply_verified": true
@@ -2531,7 +2812,7 @@
     "url": "https://www.linkedin.com/jobs/view/manager-marketing-automation-optimization-experimentation-at-neighborly%C2%AE-4451274698",
     "posted_at": "2026-12-21T12:50:01Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2542,7 +2823,8 @@
       "email marketing",
       "lifecycle marketing",
       "retention marketing",
-      "marketing operations"
+      "marketing operations",
+      "crm marketing"
     ],
     "found_at": "2026-12-21T15:50:01Z",
     "apply_verified": true
@@ -3031,6 +3313,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502877164",
+    "title": "Omni-Channel Marketing Manager - Walmart & Sam's Club (Remote) - 71 Wellness",
+    "company": "TalentHop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/omni-channel-marketing-manager-walmart-sam-s-club-remote-71-wellness-at-talenthop-4502877164",
+    "posted_at": "2026-12-21T10:52:56Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retail media"
+    ],
+    "found_at": "2026-12-22T00:52:56Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504587271",
     "title": "Marketing Manager- Field & Brand Marketing",
     "company": "TAC Security",
@@ -3138,7 +3440,8 @@
     "keywords": [
       "ecommerce marketing"
     ],
-    "found_at": "2026-12-21T16:44:18Z"
+    "found_at": "2026-12-21T16:44:18Z",
+    "apply_verified": true
   },
   {
     "id": "li-4494298441",
@@ -3449,7 +3752,8 @@
     "keywords": [
       "ecommerce marketing"
     ],
-    "found_at": "2026-12-21T16:44:18Z"
+    "found_at": "2026-12-21T16:44:18Z",
+    "apply_verified": true
   },
   {
     "id": "li-4502859394",
@@ -3544,7 +3848,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-associate-consumer-marketing-manager-at-domino-s-4504336131",
     "posted_at": "2026-12-21T06:56:27Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -3720,7 +4024,7 @@
     "url": "https://www.linkedin.com/jobs/view/manager-of-demand-generation-at-charityengine-4504545995",
     "posted_at": "2026-12-21T05:40:55Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -3787,7 +4091,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-strategist-at-elk-marketing-4503642257",
     "posted_at": "2026-12-21T04:27:36Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 3,
@@ -3893,7 +4197,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-lifecycle-marketing-retention-manager-at-wellbel-4503621903",
     "posted_at": "2026-12-21T02:56:29Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5985,7 +6289,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-field-marketing-manager-government-at-siteimprove-4488191441",
     "posted_at": "2026-12-20T10:02:38Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 5,
@@ -6591,111 +6895,6 @@
       "crm marketing"
     ],
     "found_at": "2026-12-21T01:15:46Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503379823",
-    "title": "Principal Demand Generation Manager",
-    "company": "Cloud Software Group",
-    "location": "Fort Lauderdale, FL",
-    "url": "https://www.linkedin.com/jobs/view/principal-demand-generation-manager-at-cloud-software-group-4503379823",
-    "posted_at": "2026-12-20T00:43:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation",
-      "account-based marketing",
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-20T01:43:40Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4496141841",
-    "title": "Digital Marketing & Sales Specialist",
-    "company": "MANCOMM",
-    "location": "Bastrop, TX",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-sales-specialist-at-mancomm-4496141841",
-    "posted_at": "2026-12-19T23:37:15Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "manychat",
-      "email marketing",
-      "microsoft ads"
-    ],
-    "found_at": "2026-12-20T04:37:15Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4452184346",
-    "title": "Account-Based Marketing Manager",
-    "company": "Gradial",
-    "location": "Seattle, WA",
-    "url": "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-gradial-4452184346",
-    "posted_at": "2026-12-19T23:35:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-20T23:35:48Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4483027592",
-    "title": "Senior Field Marketing Manager",
-    "company": "NiCE",
-    "location": "Richardson, TX",
-    "url": "https://www.linkedin.com/jobs/view/senior-field-marketing-manager-at-nice-4483027592",
-    "posted_at": "2026-12-19T23:35:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-20T23:35:48Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4486904159",
-    "title": "Senior Manager, Product Marketing - Events",
-    "company": "ParetoHealth",
-    "location": "Salt Lake City, UT",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-product-marketing-events-at-paretohealth-4486904159",
-    "posted_at": "2026-12-19T23:35:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-20T23:35:48Z",
     "apply_verified": true
   }
 ]
