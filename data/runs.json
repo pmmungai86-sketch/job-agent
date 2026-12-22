@@ -1,40 +1,5 @@
 [
   {
-    "run_at": "2026-12-20T14:47:45Z",
-    "keywords": [
-      "social media advertising",
-      "digital advertising",
-      "paid acquisition",
-      "digital performance",
-      "digital marketing",
-      "marketing manager"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "social media advertising": 10,
-      "digital advertising": 0,
-      "paid acquisition": 10,
-      "digital performance": 10,
-      "digital marketing": 10,
-      "marketing manager": 10
-    },
-    "new_jobs": 21,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 22,
-    "pruned_irrelevant": 1,
-    "dupes_removed": 3,
-    "easy_apply_total": 89,
-    "total_jobs_tracked": 255,
-    "errors": [
-      "[social media advertising f_AL] HTTP 429",
-      "[digital advertising p0] HTTP 429",
-      "[digital performance f_AL] HTTP 429"
-    ]
-  },
-  {
     "run_at": "2026-12-20T15:38:14Z",
     "keywords": [
       "demand generation",
@@ -1669,6 +1634,39 @@
     "errors": [
       "[performance marketing f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-22T19:55:07Z",
+    "keywords": [
+      "paid search",
+      "search engine marketing",
+      "sem",
+      "ppc",
+      "google ads",
+      "google shopping"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "paid search": 10,
+      "search engine marketing": 10,
+      "sem": 10,
+      "ppc": 10,
+      "google ads": 10,
+      "google shopping": 10
+    },
+    "new_jobs": 17,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 17,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 3,
+    "easy_apply_total": 119,
+    "total_jobs_tracked": 388,
+    "errors": [
+      "[paid search f_AL] HTTP 429"
     ]
   }
 ]
