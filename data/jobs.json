@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4505159468",
+    "title": "Email Marketing Coordinator",
+    "company": "Torentify",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/email-marketing-coordinator-at-torentify-4505159468",
+    "posted_at": "2026-12-22T08:20:41Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-22T09:20:41Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4505168193",
     "title": "Marketing Specialist",
     "company": "Digivance Solutions",
@@ -10,13 +30,55 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "user acquisition"
     ],
     "found_at": "2026-12-22T08:03:26Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505154440",
+    "title": "Marketing Automation Manager",
+    "company": "Crowe",
+    "location": "Burlington, VT",
+    "url": "https://www.linkedin.com/jobs/view/marketing-automation-manager-at-crowe-4505154440",
+    "posted_at": "2026-12-22T06:20:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing automation"
+    ],
+    "found_at": "2026-12-22T09:20:45Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505138978",
+    "title": "Marketing CRM Campaign Planning & Delivery Manager",
+    "company": "BioSpace",
+    "location": "Washington, DC",
+    "url": "https://www.linkedin.com/jobs/view/marketing-crm-campaign-planning-delivery-manager-at-biospace-4505138978",
+    "posted_at": "2026-12-22T06:20:42Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing",
+      "marketing automation",
+      "marketing operations"
+    ],
+    "found_at": "2026-12-22T09:20:42Z",
     "apply_verified": true
   },
   {
@@ -30,7 +92,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -51,7 +113,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -182,6 +244,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4505142401",
+    "title": "Marketing Automation Specialist",
+    "company": "Morningstar",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/marketing-automation-specialist-at-morningstar-4505142401",
+    "posted_at": "2026-12-22T04:20:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing automation"
+    ],
+    "found_at": "2026-12-22T09:20:45Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503142662",
     "title": "Account Executive - Digital Marketing",
     "company": "Channel Factory",
@@ -220,6 +302,27 @@
       "user acquisition"
     ],
     "found_at": "2026-12-22T06:56:30Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4502083753",
+    "title": "Lifecycle Marketing Lead",
+    "company": "Embedding VC",
+    "location": "San Carlos, CA",
+    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-lead-at-embedding-vc-4502083753",
+    "posted_at": "2026-12-22T03:20:43Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing",
+      "retention marketing"
+    ],
+    "found_at": "2026-12-22T09:20:43Z",
     "apply_verified": true
   },
   {
@@ -299,7 +402,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-22T08:05:28Z",
     "apply_verified": true
@@ -650,7 +754,8 @@
     "keywords": [
       "retention marketing"
     ],
-    "found_at": "2026-12-22T01:57:37Z"
+    "found_at": "2026-12-22T01:57:37Z",
+    "apply_verified": true
   },
   {
     "id": "li-4504089355",
@@ -1024,7 +1129,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "email marketing"
+      "email marketing",
+      "crm marketing"
     ],
     "found_at": "2026-12-22T00:52:58Z",
     "apply_verified": true
@@ -1044,7 +1150,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "email marketing"
+      "email marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-22T00:52:58Z",
     "apply_verified": true
@@ -1678,7 +1785,7 @@
     "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-developer-at-vertisystem-a-mouri-tech-company-4504892002",
     "posted_at": "2026-12-21T19:52:58Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2720,7 +2827,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-crm-lifecycle-marketing-at-portfolio-creative-4504830064",
     "posted_at": "2026-12-21T16:42:49Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3113,7 +3220,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-marketing-specialist-at-appcard-inc-4500729693",
     "posted_at": "2026-12-21T15:42:57Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -3892,7 +3999,7 @@
     "url": "https://www.linkedin.com/jobs/view/manager-marketing-automation-optimization-experimentation-at-neighborly%C2%AE-4451274698",
     "posted_at": "2026-12-21T12:50:01Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4950,7 +5057,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-associate-consumer-marketing-manager-at-domino-s-4504336131",
     "posted_at": "2026-12-21T06:56:27Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -5300,7 +5407,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-lifecycle-marketing-retention-manager-at-wellbel-4503621903",
     "posted_at": "2026-12-21T02:56:29Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -7123,7 +7230,7 @@
     "url": "https://www.linkedin.com/jobs/view/retention-marketing-manager-at-brunt-workwear-4488159758",
     "posted_at": "2026-12-20T11:51:50Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -7416,7 +7523,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-field-marketing-manager-government-at-siteimprove-4488191441",
     "posted_at": "2026-12-20T10:02:38Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 5,
@@ -7497,26 +7604,6 @@
       "linkedin ads"
     ],
     "found_at": "2026-12-20T21:44:16Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504391954",
-    "title": "Email Marketing Coordinator",
-    "company": "Torentify",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/email-marketing-coordinator-at-torentify-4504391954",
-    "posted_at": "2026-12-20T08:29:24Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 4,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing"
-    ],
-    "found_at": "2026-12-20T10:29:24Z",
     "apply_verified": true
   }
 ]
