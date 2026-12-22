@@ -1,5 +1,65 @@
 [
   {
+    "id": "li-4505139576",
+    "title": "Growth Marketer",
+    "company": "SalaryGuide",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketer-at-salaryguide-4505139576",
+    "posted_at": "2026-12-22T04:34:41Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-22T04:47:41Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503142662",
+    "title": "Account Executive - Digital Marketing",
+    "company": "Channel Factory",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/account-executive-digital-marketing-at-channel-factory-4503142662",
+    "posted_at": "2026-12-22T03:58:41Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-22T04:47:41Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504402239",
+    "title": "Senior Manager,  TikTok Shop & Affiliate Marketing",
+    "company": "24 Seven Talent",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-tiktok-shop-affiliate-marketing-at-24-seven-talent-4504402239",
+    "posted_at": "2026-12-22T02:49:44Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "tiktok ads"
+    ],
+    "found_at": "2026-12-22T04:49:44Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4505122196",
     "title": "Senior Media Buyer, DTC Ecommerce",
     "company": "Bareline",
@@ -10,11 +70,12 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "media buyer"
+      "media buyer",
+      "tiktok ads"
     ],
     "found_at": "2026-12-22T02:51:40Z",
     "apply_verified": true
@@ -30,7 +91,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -50,7 +111,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -70,7 +131,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -93,7 +154,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -381,7 +442,9 @@
     "source": "linkedin",
     "keywords": [
       "performance marketing",
-      "paid media"
+      "paid media",
+      "youtube ads",
+      "meta ads"
     ],
     "found_at": "2026-12-22T02:51:37Z",
     "apply_verified": true
@@ -732,7 +795,9 @@
     "keywords": [
       "paid acquisition",
       "media buyer",
-      "ppc"
+      "ppc",
+      "meta ads",
+      "facebook ads"
     ],
     "found_at": "2026-12-21T22:39:02Z",
     "apply_verified": true
@@ -949,7 +1014,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-senior-specialist-at-stagwell-media-4504074364",
     "posted_at": "2026-12-21T21:33:16Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -1010,7 +1075,8 @@
       "user acquisition",
       "performance marketing",
       "paid media",
-      "ppc"
+      "ppc",
+      "facebook ads"
     ],
     "found_at": "2026-12-21T21:37:14Z",
     "apply_verified": true
@@ -1051,7 +1117,8 @@
     "source": "linkedin",
     "keywords": [
       "pinterest ads",
-      "social media advertising"
+      "social media advertising",
+      "facebook ads"
     ],
     "found_at": "2026-12-21T21:39:18Z",
     "apply_verified": true
@@ -1125,7 +1192,7 @@
     "url": "https://www.linkedin.com/jobs/view/associate-media-buyer-at-carpe-4504071433",
     "posted_at": "2026-12-21T20:24:28Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -1136,7 +1203,8 @@
       "youtube ads",
       "tiktok ads",
       "pinterest ads",
-      "retail media"
+      "retail media",
+      "facebook ads"
     ],
     "found_at": "2026-12-21T20:37:28Z",
     "apply_verified": true
@@ -1234,7 +1302,7 @@
     "url": "https://www.linkedin.com/jobs/view/tiktok-shop-seller-growth-manager-fulfilled-by-tiktok-at-tiktok-4504052775",
     "posted_at": "2026-12-21T19:39:16Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -1353,7 +1421,8 @@
       "google shopping",
       "meta ads",
       "paid acquisition",
-      "user acquisition"
+      "user acquisition",
+      "facebook ads"
     ],
     "found_at": "2026-12-21T19:41:39Z",
     "apply_verified": true
@@ -1384,7 +1453,8 @@
       "digital marketing",
       "growth marketing",
       "user acquisition",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "facebook ads"
     ],
     "found_at": "2026-12-21T19:41:39Z",
     "apply_verified": true
@@ -1519,6 +1589,46 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504850708",
+    "title": "Paid Social Media Manager (Remote, Dallas)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-media-manager-remote-dallas-at-blacksmith-agency-4504850708",
+    "posted_at": "2026-12-21T18:47:43Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads"
+    ],
+    "found_at": "2026-12-22T04:47:43Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504852410",
+    "title": "Paid Social Media Manager (Remote, Portland)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-media-manager-remote-portland-at-blacksmith-agency-4504852410",
+    "posted_at": "2026-12-21T18:47:43Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads"
+    ],
+    "found_at": "2026-12-22T04:47:43Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504059485",
     "title": "Director of Growth",
     "company": "LHH",
@@ -1563,7 +1673,8 @@
       "paid social",
       "digital advertising",
       "paid acquisition",
-      "user acquisition"
+      "user acquisition",
+      "facebook ads"
     ],
     "found_at": "2026-12-21T19:41:39Z",
     "apply_verified": true
@@ -1604,7 +1715,8 @@
     "source": "linkedin",
     "keywords": [
       "paid social",
-      "social media advertising"
+      "social media advertising",
+      "facebook ads"
     ],
     "found_at": "2026-12-21T21:39:19Z",
     "apply_verified": true
@@ -3203,7 +3315,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-campaign-specialist-entry-level-at-pace-marketing-inc-4503101241",
     "posted_at": "2026-12-21T14:37:32Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4548,7 +4660,7 @@
     "url": "https://www.linkedin.com/jobs/view/social-media-content-marketing-manager-at-blades-direct-4504551460",
     "posted_at": "2026-12-21T06:19:54Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -4660,7 +4772,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-strategist-at-elk-marketing-4503642257",
     "posted_at": "2026-12-21T04:27:36Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 3,
@@ -4978,7 +5090,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-ruck-4503614940",
     "posted_at": "2026-12-20T22:32:52Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 5,
@@ -5897,7 +6009,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-digital-account-manager-at-sloane-strategy-4504519451",
     "posted_at": "2026-12-20T16:44:04Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -6324,7 +6436,7 @@
     "url": "https://www.linkedin.com/jobs/view/online-marketing-at-nexaxis-technology-solutions-4504357498",
     "posted_at": "2026-12-20T13:57:43Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -7140,26 +7252,6 @@
       "media buyer"
     ],
     "found_at": "2026-12-21T04:56:35Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503392461",
-    "title": "Marketing Manager",
-    "company": "Ebony & Ivory Coffee",
-    "location": "Tacoma, WA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-ebony-ivory-coffee-4503392461",
-    "posted_at": "2026-12-20T04:17:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing"
-    ],
-    "found_at": "2026-12-21T01:17:48Z",
     "apply_verified": true
   }
 ]
