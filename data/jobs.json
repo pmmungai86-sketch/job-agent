@@ -1,5 +1,65 @@
 [
   {
+    "id": "li-4504053858",
+    "title": "Executive Director of Marketing",
+    "company": "Deseret Book Company",
+    "location": "Salt Lake City, UT",
+    "url": "https://www.linkedin.com/jobs/view/executive-director-of-marketing-at-deseret-book-company-4504053858",
+    "posted_at": "2026-12-22T05:26:34Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital advertising"
+    ],
+    "found_at": "2026-12-22T05:47:34Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505161017",
+    "title": "Senior Technical Paid Media Manager",
+    "company": "Fivetran",
+    "location": "Denver, CO",
+    "url": "https://www.linkedin.com/jobs/view/senior-technical-paid-media-manager-at-fivetran-4505161017",
+    "posted_at": "2026-12-22T05:21:34Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital advertising"
+    ],
+    "found_at": "2026-12-22T05:47:34Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505136893",
+    "title": "Senior Performance Marketing Manager",
+    "company": "Fivetran",
+    "location": "Denver, CO",
+    "url": "https://www.linkedin.com/jobs/view/senior-performance-marketing-manager-at-fivetran-4505136893",
+    "posted_at": "2026-12-22T05:14:34Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital advertising"
+    ],
+    "found_at": "2026-12-22T05:47:34Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4505139576",
     "title": "Growth Marketer",
     "company": "SalaryGuide",
@@ -138,7 +198,8 @@
       "performance marketing",
       "paid search",
       "search engine marketing",
-      "ppc"
+      "ppc",
+      "digital advertising"
     ],
     "found_at": "2026-12-22T02:51:38Z",
     "apply_verified": true
@@ -280,6 +341,27 @@
       "performance marketing"
     ],
     "found_at": "2026-12-22T02:51:37Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503130690",
+    "title": "Paid Social & Content Marketing Manager  7XVR9733",
+    "company": "icreatives",
+    "location": "Fort Lauderdale, FL",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-content-marketing-manager-7xvr9733-at-icreatives-4503130690",
+    "posted_at": "2026-12-22T00:47:33Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "social media advertising",
+      "digital advertising"
+    ],
+    "found_at": "2026-12-22T05:47:33Z",
     "apply_verified": true
   },
   {
@@ -466,7 +548,8 @@
     "keywords": [
       "performance marketing",
       "paid media",
-      "ppc"
+      "ppc",
+      "paid acquisition"
     ],
     "found_at": "2026-12-22T02:51:37Z",
     "apply_verified": true
@@ -818,7 +901,8 @@
     "source": "linkedin",
     "keywords": [
       "digital performance",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "pinterest ads"
     ],
     "found_at": "2026-12-21T22:39:03Z",
     "apply_verified": true
@@ -1603,7 +1687,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "facebook ads"
+      "facebook ads",
+      "paid social"
     ],
     "found_at": "2026-12-22T04:47:43Z",
     "apply_verified": true
@@ -3557,7 +3642,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-search-manager-at-we-are-stellar-4503665931",
     "posted_at": "2026-12-21T12:06:13Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 3,
@@ -3648,7 +3733,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-manager-paid-search-%40-hyper-growth-performance-marketing-agency-at-grey-matter-recruitment-4502870691",
     "posted_at": "2026-12-21T11:55:13Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -4464,7 +4549,7 @@
     "url": "https://www.linkedin.com/jobs/view/vp-performance-marketing-at-jobgether-4503659067",
     "posted_at": "2026-12-21T07:40:55Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -4660,7 +4745,7 @@
     "url": "https://www.linkedin.com/jobs/view/social-media-content-marketing-manager-at-blades-direct-4504551460",
     "posted_at": "2026-12-21T06:19:54Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -4772,7 +4857,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-strategist-at-elk-marketing-4503642257",
     "posted_at": "2026-12-21T04:27:36Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 3,
@@ -5344,7 +5429,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-specialist-google-ads-at-wing-assistant-4502589776",
     "posted_at": "2026-12-20T19:41:39Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6009,7 +6094,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-digital-account-manager-at-sloane-strategy-4504519451",
     "posted_at": "2026-12-20T16:44:04Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -7228,30 +7313,6 @@
       "meta ads"
     ],
     "found_at": "2026-12-21T05:57:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503379204",
-    "title": "Senior Google Ads Media Buyer",
-    "company": "Innovative Metrics",
-    "location": "Beverly Hills, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-google-ads-media-buyer-at-innovative-metrics-4503379204",
-    "posted_at": "2026-12-20T04:56:35Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ppc",
-      "youtube ads",
-      "paid acquisition",
-      "paid media",
-      "media buyer"
-    ],
-    "found_at": "2026-12-21T04:56:35Z",
     "apply_verified": true
   }
 ]
