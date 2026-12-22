@@ -1,41 +1,5 @@
 [
   {
-    "run_at": "2026-12-20T10:35:43Z",
-    "keywords": [
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "marketing automation",
-      "marketing operations"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "email marketing": 10,
-      "crm marketing": 10,
-      "lifecycle marketing": 10,
-      "retention marketing": 10,
-      "marketing automation": 0,
-      "marketing operations": 10
-    },
-    "new_jobs": 14,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 10,
-    "pruned_irrelevant": 1,
-    "dupes_removed": 5,
-    "easy_apply_total": 99,
-    "total_jobs_tracked": 273,
-    "errors": [
-      "[crm marketing f_AL] HTTP 429",
-      "[marketing automation p0] HTTP 429",
-      "[marketing operations f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-20T11:08:51Z",
     "keywords": [
       "martech",
@@ -1673,6 +1637,40 @@
     "total_jobs_tracked": 355,
     "errors": [
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-22T14:50:57Z",
+    "keywords": [
+      "social media advertising",
+      "digital advertising",
+      "paid acquisition",
+      "digital performance",
+      "digital marketing",
+      "marketing manager"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "social media advertising": 10,
+      "digital advertising": 10,
+      "paid acquisition": 10,
+      "digital performance": 10,
+      "digital marketing": 10,
+      "marketing manager": 10
+    },
+    "new_jobs": 27,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 15,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 11,
+    "easy_apply_total": 103,
+    "total_jobs_tracked": 356,
+    "errors": [
+      "[social media advertising f_AL] HTTP 429",
+      "[paid acquisition f_AL] HTTP 429"
     ]
   }
 ]
