@@ -10,11 +10,12 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ppc"
+      "ppc",
+      "microsoft ads"
     ],
     "found_at": "2026-12-22T19:48:43Z",
     "apply_verified": true
@@ -30,13 +31,73 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "ppc"
     ],
     "found_at": "2026-12-22T19:48:43Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505447546",
+    "title": "(Senior) Associate Growth Manager",
+    "company": "TubeScience",
+    "location": "Los Angeles, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-associate-growth-manager-at-tubescience-4505447546",
+    "posted_at": "2026-12-22T18:41:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "tiktok ads"
+    ],
+    "found_at": "2026-12-22T20:41:47Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505429597",
+    "title": "Director, Paid Social & Search",
+    "company": "Tinuiti",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/director-paid-social-search-at-tinuiti-4505429597",
+    "posted_at": "2026-12-22T18:41:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "tiktok ads"
+    ],
+    "found_at": "2026-12-22T20:41:47Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4496393259",
+    "title": "Director, Paid Social",
+    "company": "Tinuiti",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/director-paid-social-at-tinuiti-4496393259",
+    "posted_at": "2026-12-22T18:41:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "tiktok ads"
+    ],
+    "found_at": "2026-12-22T20:41:47Z",
     "apply_verified": true
   },
   {
@@ -184,6 +245,46 @@
       "fractional marketing"
     ],
     "found_at": "2026-12-22T18:44:38Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503759784",
+    "title": "Senior Associate, Paid Social",
+    "company": "IPG Mediabrands",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-associate-paid-social-at-ipg-mediabrands-4503759784",
+    "posted_at": "2026-12-22T17:41:46Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads"
+    ],
+    "found_at": "2026-12-22T20:41:46Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4488824838",
+    "title": "Growth Marketing Manager",
+    "company": "Eon.io",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-eon-io-4488824838",
+    "posted_at": "2026-12-22T17:41:45Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-22T20:41:45Z",
     "apply_verified": true
   },
   {
@@ -385,6 +486,46 @@
       "ai marketing"
     ],
     "found_at": "2026-12-22T17:42:37Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504463747",
+    "title": "Growth Marketing Manager",
+    "company": "Jack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-jack-4504463747",
+    "posted_at": "2026-12-22T16:41:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads"
+    ],
+    "found_at": "2026-12-22T20:41:45Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505402922",
+    "title": "Senior Product Marketing Manager, Dynamics 365 Enterprise Resource Planning",
+    "company": "Microsoft",
+    "location": "Redmond, WA",
+    "url": "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-dynamics-365-enterprise-resource-planning-at-microsoft-4505402922",
+    "posted_at": "2026-12-22T16:41:43Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "microsoft ads"
+    ],
+    "found_at": "2026-12-22T20:41:43Z",
     "apply_verified": true
   },
   {
@@ -998,6 +1139,27 @@
       "martech"
     ],
     "found_at": "2026-12-22T17:42:37Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4499211968",
+    "title": "Paid Social Specialist",
+    "company": "Ramsey Solutions",
+    "location": "Nashville, TN",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-specialist-at-ramsey-solutions-4499211968",
+    "posted_at": "2026-12-22T14:41:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "facebook ads"
+    ],
+    "found_at": "2026-12-22T20:41:45Z",
     "apply_verified": true
   },
   {
@@ -2293,7 +2455,7 @@
     "url": "https://www.linkedin.com/jobs/view/account-executive-digital-marketing-at-channel-factory-4503142662",
     "posted_at": "2026-12-22T03:58:41Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -2396,7 +2558,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-manager-tiktok-shop-affiliate-marketing-at-24-seven-talent-4504402239",
     "posted_at": "2026-12-22T02:49:44Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -3612,7 +3774,8 @@
     "source": "linkedin",
     "keywords": [
       "google ads",
-      "google shopping"
+      "google shopping",
+      "youtube ads"
     ],
     "found_at": "2026-12-22T19:50:44Z",
     "apply_verified": true
@@ -3885,7 +4048,7 @@
     "url": "https://www.linkedin.com/jobs/view/associate-media-buyer-at-carpe-4504071433",
     "posted_at": "2026-12-21T20:24:28Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -5142,7 +5305,7 @@
     "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-at-sentic-4504034604",
     "posted_at": "2026-12-21T16:42:15Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -5578,7 +5741,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-marketing-designer-at-kinetic-brands-4504525300",
     "posted_at": "2026-12-21T15:39:16Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6263,7 +6426,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-social-manager-at-we-are-stellar-4503691203",
     "posted_at": "2026-12-21T12:57:42Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -8042,163 +8205,6 @@
       "sem"
     ],
     "found_at": "2026-12-21T03:52:34Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504531322",
-    "title": "Search Marketing Manager (Remote, San Francisco)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-san-francisco-at-blacksmith-agency-4504531322",
-    "posted_at": "2026-12-20T20:37:29Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google ads"
-    ],
-    "found_at": "2026-12-21T20:37:29Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504523661",
-    "title": "Search Marketing Manager (Remote, Raleigh)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-raleigh-at-blacksmith-agency-4504523661",
-    "posted_at": "2026-12-20T20:37:29Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google ads"
-    ],
-    "found_at": "2026-12-21T20:37:29Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504536129",
-    "title": "Paid Media Manager, Urgent Care (Remote, Portland)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-urgent-care-remote-portland-at-blacksmith-agency-4504536129",
-    "posted_at": "2026-12-20T20:37:28Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ppc"
-    ],
-    "found_at": "2026-12-21T20:37:28Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504517764",
-    "title": "Paid Media Manager, Urgent Care (Remote, Dallas)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-urgent-care-remote-dallas-at-blacksmith-agency-4504517764",
-    "posted_at": "2026-12-20T20:37:28Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ppc"
-    ],
-    "found_at": "2026-12-21T20:37:28Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504528758",
-    "title": "Head of Paid Media (Patriotic American-Made DTC Brand)",
-    "company": "ecom.jobs",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/head-of-paid-media-patriotic-american-made-dtc-brand-at-ecom-jobs-4504528758",
-    "posted_at": "2026-12-20T20:33:50Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 5,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "tiktok ads",
-      "linkedin ads",
-      "pinterest ads",
-      "paid social",
-      "digital advertising",
-      "paid acquisition",
-      "user acquisition",
-      "ecommerce marketing",
-      "paid media",
-      "media buyer",
-      "paid search",
-      "google ads",
-      "facebook ads",
-      "digital performance",
-      "retail media",
-      "performance marketing",
-      "ppc"
-    ],
-    "found_at": "2026-12-20T20:48:50Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503624402",
-    "title": "Event Marketing Specialist",
-    "company": "Chasepro",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/event-marketing-specialist-at-chasepro-4503624402",
-    "posted_at": "2026-12-20T20:32:25Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-21T02:32:25Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504523905",
-    "title": "Lifecycle Marketing/CRM Specialist",
-    "company": "MyDigitalWork",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-crm-specialist-at-mydigitalwork-4504523905",
-    "posted_at": "2026-12-20T20:17:49Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retention marketing"
-    ],
-    "found_at": "2026-12-21T01:17:49Z",
     "apply_verified": true
   }
 ]
