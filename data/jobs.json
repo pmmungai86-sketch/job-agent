@@ -10,12 +10,14 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "ppc",
+      "google shopping"
     ],
     "found_at": "2026-12-22T11:13:49Z",
     "apply_verified": true
@@ -31,7 +33,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -51,12 +53,14 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "ppc",
+      "google ads"
     ],
     "found_at": "2026-12-22T11:13:49Z",
     "apply_verified": true
@@ -72,7 +76,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -92,7 +96,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -112,7 +116,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -132,13 +136,33 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "email marketing"
     ],
     "found_at": "2026-12-22T09:20:41Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505168144",
+    "title": "Growth Marketer",
+    "company": "MyDigitalWork",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketer-at-mydigitalwork-4505168144",
+    "posted_at": "2026-12-22T08:17:27Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-22T12:17:27Z",
     "apply_verified": true
   },
   {
@@ -156,9 +180,30 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "user acquisition"
+      "user acquisition",
+      "google ads"
     ],
     "found_at": "2026-12-22T08:03:26Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505158418",
+    "title": "Paid Media Consultant",
+    "company": "GNW Consulting",
+    "location": "Chandler, AZ",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-consultant-at-gnw-consulting-4505158418",
+    "posted_at": "2026-12-22T07:17:27Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-22T12:17:27Z",
     "apply_verified": true
   },
   {
@@ -609,6 +654,26 @@
       "digital performance"
     ],
     "found_at": "2026-12-22T02:51:37Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505134282",
+    "title": "Performance Marketing Manager",
+    "company": "Wilshire Law Firm",
+    "location": "Los Angeles, CA",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-wilshire-law-firm-4505134282",
+    "posted_at": "2026-12-22T02:13:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "found_at": "2026-12-22T12:13:22Z",
     "apply_verified": true
   },
   {
@@ -2008,7 +2073,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-search-specialist-at-robert-half-4504074076",
     "posted_at": "2026-12-21T19:53:30Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -2889,7 +2954,7 @@
     "url": "https://www.linkedin.com/jobs/view/vice-president-integrated-marketing-at-high-life-llc-4501360987",
     "posted_at": "2026-12-21T17:37:34Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -7552,98 +7617,6 @@
       "ai marketing"
     ],
     "found_at": "2026-12-21T02:32:21Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4488159758",
-    "title": "Retention Marketing Manager",
-    "company": "BRUNT Workwear",
-    "location": "Wilmington, MA",
-    "url": "https://www.linkedin.com/jobs/view/retention-marketing-manager-at-brunt-workwear-4488159758",
-    "posted_at": "2026-12-20T11:51:50Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "marketing automation",
-      "ecommerce marketing",
-      "hubspot marketing",
-      "marketing operations"
-    ],
-    "found_at": "2026-12-20T16:51:50Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4470001414",
-    "title": "Demand Generation Manager",
-    "company": "Audiohook",
-    "location": "Eden, UT",
-    "url": "https://www.linkedin.com/jobs/view/demand-generation-manager-at-audiohook-4470001414",
-    "posted_at": "2026-12-20T11:48:49Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads"
-    ],
-    "found_at": "2026-12-20T20:48:49Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4442916128",
-    "title": "Director of Demand Generation",
-    "company": "Voxel",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/director-of-demand-generation-at-voxel-4442916128",
-    "posted_at": "2026-12-20T11:33:47Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation",
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-20T15:33:47Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4470706958",
-    "title": "Marketing Lead – Enterprise Warehouse Robotics",
-    "company": "Skild AI",
-    "location": "San Mateo, CA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-lead-%E2%80%93-enterprise-warehouse-robotics-at-skild-ai-4470706958",
-    "posted_at": "2026-12-20T11:33:47Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation",
-      "account-based marketing",
-      "b2b marketing",
-      "hubspot marketing",
-      "ai marketing"
-    ],
-    "found_at": "2026-12-20T15:33:47Z",
     "apply_verified": true
   }
 ]
