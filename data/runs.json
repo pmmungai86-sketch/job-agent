@@ -1,41 +1,5 @@
 [
   {
-    "run_at": "2026-12-20T11:08:51Z",
-    "keywords": [
-      "martech",
-      "ai marketing",
-      "hubspot marketing",
-      "gohighlevel",
-      "manychat",
-      "fractional marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "martech": 10,
-      "ai marketing": 10,
-      "hubspot marketing": 10,
-      "gohighlevel": 10,
-      "manychat": 0,
-      "fractional marketing": 10
-    },
-    "new_jobs": 12,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 12,
-    "pruned_irrelevant": 1,
-    "dupes_removed": 2,
-    "easy_apply_total": 98,
-    "total_jobs_tracked": 270,
-    "errors": [
-      "[martech f_AL] HTTP 429",
-      "[manychat p0] HTTP 429",
-      "[fractional marketing f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-20T12:03:21Z",
     "keywords": [
       "performance marketing",
@@ -1671,6 +1635,39 @@
     "errors": [
       "[social media advertising f_AL] HTTP 429",
       "[paid acquisition f_AL] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-22T15:49:21Z",
+    "keywords": [
+      "demand generation",
+      "lead generation",
+      "growth marketing",
+      "customer acquisition",
+      "user acquisition",
+      "account-based marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "demand generation": 10,
+      "lead generation": 10,
+      "growth marketing": 10,
+      "customer acquisition": 10,
+      "user acquisition": 10,
+      "account-based marketing": 10
+    },
+    "new_jobs": 28,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 13,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 3,
+    "easy_apply_total": 108,
+    "total_jobs_tracked": 368,
+    "errors": [
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
 ]
