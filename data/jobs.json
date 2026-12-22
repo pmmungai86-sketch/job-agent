@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4505168193",
+    "title": "Marketing Specialist",
+    "company": "Digivance Solutions",
+    "location": "San Francisco Bay Area",
+    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-digivance-solutions-4505168193",
+    "posted_at": "2026-12-22T07:38:26Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "user acquisition"
+    ],
+    "found_at": "2026-12-22T08:03:26Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504412909",
     "title": "Principal Performance Marketing Manager",
     "company": "Citrix",
@@ -10,7 +30,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -31,7 +51,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -196,7 +216,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "demand generation"
+      "demand generation",
+      "user acquisition"
     ],
     "found_at": "2026-12-22T06:56:30Z",
     "apply_verified": true
@@ -261,6 +282,26 @@
       "digital performance"
     ],
     "found_at": "2026-12-22T02:51:37Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504087898",
+    "title": "Marketing Specialist, Customer Engagement",
+    "company": "Yami",
+    "location": "Brea, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-customer-engagement-at-yami-4504087898",
+    "posted_at": "2026-12-22T02:05:28Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "found_at": "2026-12-22T08:05:28Z",
     "apply_verified": true
   },
   {
@@ -442,7 +483,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "growth marketing"
+      "growth marketing",
+      "user acquisition"
     ],
     "found_at": "2026-12-22T06:56:32Z",
     "apply_verified": true
@@ -502,7 +544,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "performance marketing",
+      "user acquisition"
     ],
     "found_at": "2026-12-22T02:51:37Z",
     "apply_verified": true
@@ -564,9 +607,11 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "account-based marketing"
     ],
-    "found_at": "2026-12-22T00:52:54Z"
+    "found_at": "2026-12-22T00:52:54Z",
+    "apply_verified": true
   },
   {
     "id": "li-4505117218",
@@ -814,7 +859,8 @@
       "paid media",
       "ppc",
       "paid acquisition",
-      "digital performance"
+      "digital performance",
+      "user acquisition"
     ],
     "found_at": "2026-12-22T02:51:37Z",
     "apply_verified": true
@@ -1020,7 +1066,8 @@
     "keywords": [
       "b2b marketing"
     ],
-    "found_at": "2026-12-22T00:52:54Z"
+    "found_at": "2026-12-22T00:52:54Z",
+    "apply_verified": true
   },
   {
     "id": "li-4504079466",
@@ -1078,7 +1125,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "account-based marketing"
+      "account-based marketing",
+      "b2b marketing"
     ],
     "found_at": "2026-12-21T23:33:23Z",
     "apply_verified": true
@@ -1542,7 +1590,7 @@
     "url": "https://www.linkedin.com/jobs/view/associate-media-buyer-at-carpe-4504071433",
     "posted_at": "2026-12-21T20:24:28Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -2292,7 +2340,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ai marketing"
+      "ai marketing",
+      "b2b marketing"
     ],
     "found_at": "2026-12-22T01:57:42Z",
     "apply_verified": true
@@ -2517,7 +2566,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "account-based marketing"
+      "account-based marketing",
+      "b2b marketing"
     ],
     "found_at": "2026-12-21T23:33:23Z",
     "apply_verified": true
@@ -2712,7 +2762,7 @@
     "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-at-sentic-4504034604",
     "posted_at": "2026-12-21T16:42:15Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -2870,7 +2920,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-growth-marketing-at-the-phoenix-group-4495427484",
     "posted_at": "2026-12-21T16:23:15Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2957,7 +3007,7 @@
     "url": "https://www.linkedin.com/jobs/view/manager-senior-manager-%E2%80%93-demand-generation-inside-sales-at-genpact-4504036386",
     "posted_at": "2026-12-21T16:03:17Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3902,6 +3952,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4443963767",
+    "title": "Senior Solution Architect - MarTech",
+    "company": "7-Eleven",
+    "location": "Irving, TX",
+    "url": "https://www.linkedin.com/jobs/view/senior-solution-architect-martech-at-7-eleven-4443963767",
+    "posted_at": "2026-12-21T12:07:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retail media"
+    ],
+    "found_at": "2026-12-22T08:07:29Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503665931",
     "title": "Senior Paid Search Manager",
     "company": "We Are Stellar",
@@ -4414,7 +4484,7 @@
     "url": "https://www.linkedin.com/jobs/view/aesthetics-marketing-manager-jn-112026-183695-at-goodwin-recruiting-4489861424",
     "posted_at": "2026-12-21T10:46:00Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -4816,7 +4886,7 @@
     "url": "https://www.linkedin.com/jobs/view/vp-performance-marketing-at-jobgether-4503659067",
     "posted_at": "2026-12-21T07:40:55Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -4909,7 +4979,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-at-jobgether-4503632960",
     "posted_at": "2026-12-21T06:54:26Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4969,7 +5039,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-jobgether-4503639649",
     "posted_at": "2026-12-21T06:42:59Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -5057,7 +5127,7 @@
     "url": "https://www.linkedin.com/jobs/view/manager-of-demand-generation-at-charityengine-4504545995",
     "posted_at": "2026-12-21T05:40:55Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -5696,7 +5766,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-specialist-google-ads-at-wing-assistant-4502589776",
     "posted_at": "2026-12-20T19:41:39Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -7053,7 +7123,7 @@
     "url": "https://www.linkedin.com/jobs/view/retention-marketing-manager-at-brunt-workwear-4488159758",
     "posted_at": "2026-12-20T11:51:50Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -7447,46 +7517,6 @@
       "email marketing"
     ],
     "found_at": "2026-12-20T10:29:24Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4470949684",
-    "title": "Marketing Manager",
-    "company": "True Homes",
-    "location": "Monroe, NC",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-true-homes-4470949684",
-    "posted_at": "2026-12-20T07:23:58Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "found_at": "2026-12-21T07:23:58Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4477091694",
-    "title": "Director, Digital Channel Performance",
-    "company": "Allegacy Financial",
-    "location": "Winston-Salem, NC",
-    "url": "https://www.linkedin.com/jobs/view/director-digital-channel-performance-at-allegacy-financial-4477091694",
-    "posted_at": "2026-12-20T07:21:57Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital performance"
-    ],
-    "found_at": "2026-12-21T07:21:57Z",
     "apply_verified": true
   }
 ]
