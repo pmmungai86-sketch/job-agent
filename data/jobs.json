@@ -10,7 +10,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +30,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -50,7 +50,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -70,11 +70,14 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "performance marketing",
+      "paid search",
+      "search engine marketing",
+      "ppc"
     ],
     "found_at": "2026-12-22T02:51:38Z",
     "apply_verified": true
@@ -90,7 +93,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -110,7 +113,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -130,7 +133,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -149,7 +152,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -399,7 +402,8 @@
     "source": "linkedin",
     "keywords": [
       "performance marketing",
-      "paid media"
+      "paid media",
+      "ppc"
     ],
     "found_at": "2026-12-22T02:51:37Z",
     "apply_verified": true
@@ -727,7 +731,8 @@
     "source": "linkedin",
     "keywords": [
       "paid acquisition",
-      "media buyer"
+      "media buyer",
+      "ppc"
     ],
     "found_at": "2026-12-21T22:39:02Z",
     "apply_verified": true
@@ -1004,7 +1009,8 @@
       "growth marketing",
       "user acquisition",
       "performance marketing",
-      "paid media"
+      "paid media",
+      "ppc"
     ],
     "found_at": "2026-12-21T21:37:14Z",
     "apply_verified": true
@@ -1119,7 +1125,7 @@
     "url": "https://www.linkedin.com/jobs/view/associate-media-buyer-at-carpe-4504071433",
     "posted_at": "2026-12-21T20:24:28Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -1171,7 +1177,9 @@
     "source": "linkedin",
     "keywords": [
       "google ads",
-      "google shopping"
+      "google shopping",
+      "paid search",
+      "search engine marketing"
     ],
     "found_at": "2026-12-21T20:37:30Z",
     "apply_verified": true
@@ -2240,7 +2248,7 @@
     "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-at-sentic-4504034604",
     "posted_at": "2026-12-21T16:42:15Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -3437,7 +3445,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-search-manager-at-we-are-stellar-4503665931",
     "posted_at": "2026-12-21T12:06:13Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 3,
@@ -3528,7 +3536,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-manager-paid-search-%40-hyper-growth-performance-marketing-agency-at-grey-matter-recruitment-4502870691",
     "posted_at": "2026-12-21T11:55:13Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -3942,7 +3950,7 @@
     "url": "https://www.linkedin.com/jobs/view/aesthetics-marketing-manager-jn-112026-183695-at-goodwin-recruiting-4489861424",
     "posted_at": "2026-12-21T10:46:00Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -4344,7 +4352,7 @@
     "url": "https://www.linkedin.com/jobs/view/vp-performance-marketing-at-jobgether-4503659067",
     "posted_at": "2026-12-21T07:40:55Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -4585,7 +4593,7 @@
     "url": "https://www.linkedin.com/jobs/view/manager-of-demand-generation-at-charityengine-4504545995",
     "posted_at": "2026-12-21T05:40:55Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -4652,7 +4660,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-strategist-at-elk-marketing-4503642257",
     "posted_at": "2026-12-21T04:27:36Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 3,
@@ -5573,7 +5581,8 @@
     "source": "linkedin",
     "keywords": [
       "search engine marketing",
-      "google ads"
+      "google ads",
+      "paid search"
     ],
     "found_at": "2026-12-20T19:37:07Z",
     "apply_verified": true
@@ -7024,7 +7033,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-demand-generation-manager-aq-31659-at-aquent-4502592287",
     "posted_at": "2026-12-20T06:43:17Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 6,
@@ -7151,46 +7160,6 @@
       "lifecycle marketing"
     ],
     "found_at": "2026-12-21T01:17:48Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502997103",
-    "title": "Director of Growth",
-    "company": "phidel digital agency",
-    "location": "New York City Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/director-of-growth-at-phidel-digital-agency-4502997103",
-    "posted_at": "2026-12-20T03:52:31Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media"
-    ],
-    "found_at": "2026-12-21T03:52:31Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503392486",
-    "title": "Digital Marketing Specialist",
-    "company": "HiredBuddy",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-hiredbuddy-4503392486",
-    "posted_at": "2026-12-20T03:44:52Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "found_at": "2026-12-20T22:44:52Z",
     "apply_verified": true
   }
 ]
