@@ -1,36 +1,5 @@
 [
   {
-    "run_at": "2026-12-20T16:58:13Z",
-    "keywords": [
-      "b2b marketing",
-      "ecommerce marketing",
-      "retail media",
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "b2b marketing": 10,
-      "ecommerce marketing": 10,
-      "retail media": 10,
-      "email marketing": 10,
-      "crm marketing": 10,
-      "lifecycle marketing": 10
-    },
-    "new_jobs": 16,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 24,
-    "pruned_irrelevant": 1,
-    "dupes_removed": 2,
-    "easy_apply_total": 72,
-    "total_jobs_tracked": 247,
-    "errors": []
-  },
-  {
     "run_at": "2026-12-20T17:54:29Z",
     "keywords": [
       "retention marketing",
@@ -1668,6 +1637,41 @@
     "easy_apply_total": 119,
     "total_jobs_tracked": 389,
     "errors": [
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-22T21:38:05Z",
+    "keywords": [
+      "linkedin ads",
+      "pinterest ads",
+      "paid social",
+      "social media advertising",
+      "digital advertising",
+      "paid acquisition"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "linkedin ads": 0,
+      "pinterest ads": 10,
+      "paid social": 10,
+      "social media advertising": 10,
+      "digital advertising": 10,
+      "paid acquisition": 10
+    },
+    "new_jobs": 20,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 6,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 7,
+    "easy_apply_total": 122,
+    "total_jobs_tracked": 396,
+    "errors": [
+      "[linkedin ads p0] HTTP 429",
+      "[digital advertising f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
