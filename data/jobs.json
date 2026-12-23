@@ -1,5 +1,26 @@
 [
   {
+    "id": "li-4503839606",
+    "title": "Manager- Paid Social",
+    "company": "Covista",
+    "location": "Greater Minneapolis-St. Paul Area",
+    "url": "https://www.linkedin.com/jobs/view/manager-paid-social-at-covista-4503839606",
+    "posted_at": "2026-12-23T19:37:04Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads",
+      "paid social"
+    ],
+    "found_at": "2026-12-23T20:37:04Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504923382",
     "title": "Paid Social Manager",
     "company": "Klick",
@@ -10,11 +31,14 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ppc"
+      "ppc",
+      "facebook ads",
+      "linkedin ads",
+      "paid social"
     ],
     "found_at": "2026-12-23T19:43:40Z",
     "apply_verified": true
@@ -30,7 +54,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -58,6 +82,106 @@
     ],
     "found_at": "2026-12-23T19:43:39Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4484569995",
+    "title": "Senior Associate, Paid Social",
+    "company": "dentsu",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/senior-associate-paid-social-at-dentsu-4484569995",
+    "posted_at": "2026-12-23T18:37:08Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-23T20:37:08Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504916286",
+    "title": "Senior Associate, Paid Social",
+    "company": "Omnicom Media",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-associate-paid-social-at-omnicom-media-4504916286",
+    "posted_at": "2026-12-23T18:37:08Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-23T20:37:08Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505993012",
+    "title": "Account Executive, LinkedIn Marketing Solutions, Program Sales",
+    "company": "LinkedIn",
+    "location": "Detroit, MI",
+    "url": "https://www.linkedin.com/jobs/view/account-executive-linkedin-marketing-solutions-program-sales-at-linkedin-4505993012",
+    "posted_at": "2026-12-23T18:37:06Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-23T20:37:06Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504917365",
+    "title": "Paid Social Manager",
+    "company": "24 Seven Talent",
+    "location": "Beverly Hills, CA",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-manager-at-24-seven-talent-4504917365",
+    "posted_at": "2026-12-23T18:37:04Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads",
+      "paid social"
+    ],
+    "found_at": "2026-12-23T20:37:04Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504924147",
+    "title": "Director, Growth Marketing - Consumer",
+    "company": "Maven Clinic",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/director-growth-marketing-consumer-at-maven-clinic-4504924147",
+    "posted_at": "2026-12-23T18:37:03Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads"
+    ],
+    "found_at": "2026-12-23T20:37:03Z"
   },
   {
     "id": "li-4505991304",
@@ -458,6 +582,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504491454",
+    "title": "Digital Marketing Specialist",
+    "company": "Rise4",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-rise4-4504491454",
+    "posted_at": "2026-12-23T16:37:04Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads"
+    ],
+    "found_at": "2026-12-23T20:37:04Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4505944839",
     "title": "HubSpot Professionals (Admin, RevOps, Marketing, Sales Ops, Architects) | Join our talent network!",
     "company": "OnBoard",
@@ -559,6 +703,45 @@
     ],
     "found_at": "2026-12-23T17:44:13Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4504697334",
+    "title": "Senior Peformance Marketing Manager",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-peformance-marketing-manager-at-jobgether-4504697334",
+    "posted_at": "2026-12-23T15:37:06Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-23T20:37:06Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505947719",
+    "title": "Performance Marketing Manager",
+    "company": "Handoff",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-handoff-4505947719",
+    "posted_at": "2026-12-23T15:37:03Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads"
+    ],
+    "found_at": "2026-12-23T20:37:03Z"
   },
   {
     "id": "li-4504690600",
@@ -781,6 +964,27 @@
     "apply_verified": true
   },
   {
+    "id": "li-4505957247",
+    "title": "Growth Marketing Associate - Remote",
+    "company": "Torentify",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-associate-remote-at-torentify-4505957247",
+    "posted_at": "2026-12-23T14:37:03Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "tiktok ads"
+    ],
+    "found_at": "2026-12-23T20:37:03Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503807956",
     "title": "Director of Growth Marketing",
     "company": "Remedy",
@@ -923,6 +1127,25 @@
     ],
     "found_at": "2026-12-23T16:45:22Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4505955213",
+    "title": "Digital Marketing Associate (Remote)",
+    "company": "Torentify",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-associate-remote-at-torentify-4505955213",
+    "posted_at": "2026-12-23T13:37:03Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads"
+    ],
+    "found_at": "2026-12-23T20:37:03Z"
   },
   {
     "id": "li-4504675884",
@@ -3893,7 +4116,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "social media advertising"
+      "social media advertising",
+      "paid social"
     ],
     "found_at": "2026-12-22T21:33:50Z",
     "apply_verified": true
@@ -4958,7 +5182,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-engineer-at-darbyon-4505178141",
     "posted_at": "2026-12-22T10:35:19Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5754,7 +5978,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-manager-tiktok-shop-affiliate-marketing-at-24-seven-talent-4504402239",
     "posted_at": "2026-12-22T02:49:44Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -7240,179 +7464,6 @@
       "meta ads"
     ],
     "found_at": "2026-12-21T21:37:15Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503110961",
-    "title": "Director of Demand Generation",
-    "company": "OpenAsset",
-    "location": "New York City Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/director-of-demand-generation-at-openasset-4503110961",
-    "posted_at": "2026-12-21T20:31:18Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation",
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-21T23:31:18Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504071433",
-    "title": "Associate Media Buyer",
-    "company": "Carpe",
-    "location": "Durham, NC",
-    "url": "https://www.linkedin.com/jobs/view/associate-media-buyer-at-carpe-4504071433",
-    "posted_at": "2026-12-21T20:24:28Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ppc",
-      "youtube ads",
-      "tiktok ads",
-      "pinterest ads",
-      "retail media",
-      "facebook ads"
-    ],
-    "found_at": "2026-12-21T20:37:28Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504065551",
-    "title": "Paid Media Associate",
-    "company": "Optomi",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-associate-at-optomi-4504065551",
-    "posted_at": "2026-12-21T20:13:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer"
-    ],
-    "found_at": "2026-12-22T11:13:48Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504056882",
-    "title": "Event Marketing Specialist",
-    "company": "Pro-Active",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/event-marketing-specialist-at-pro-active-4504056882",
-    "posted_at": "2026-12-21T19:54:32Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance max"
-    ],
-    "found_at": "2026-12-21T20:37:32Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504074076",
-    "title": "Paid Search Specialist",
-    "company": "Robert Half",
-    "location": "Greater Cleveland",
-    "url": "https://www.linkedin.com/jobs/view/paid-search-specialist-at-robert-half-4504074076",
-    "posted_at": "2026-12-21T19:53:30Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google ads",
-      "google shopping",
-      "paid search",
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-21T20:37:30Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504060597",
-    "title": "Senior Lifecycle Marketing Manager",
-    "company": "LHH",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/senior-lifecycle-marketing-manager-at-lhh-4504060597",
-    "posted_at": "2026-12-21T19:52:59Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing",
-      "crm marketing",
-      "marketing automation"
-    ],
-    "found_at": "2026-12-22T00:52:59Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504892002",
-    "title": "Lifecycle Marketing Developer",
-    "company": "Vertisystem (A MOURI Tech Company)",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-developer-at-vertisystem-a-mouri-tech-company-4504892002",
-    "posted_at": "2026-12-21T19:52:58Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "crm marketing",
-      "marketing automation"
-    ],
-    "found_at": "2026-12-22T00:52:58Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4471630913",
-    "title": "Paid Digital Marketing",
-    "company": "Zinda Law Group, PLLC",
-    "location": "Austin, TX",
-    "url": "https://www.linkedin.com/jobs/view/paid-digital-marketing-at-zinda-law-group-pllc-4471630913",
-    "posted_at": "2026-12-21T19:50:44Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google ads"
-    ],
-    "found_at": "2026-12-22T19:50:44Z",
     "apply_verified": true
   }
 ]
