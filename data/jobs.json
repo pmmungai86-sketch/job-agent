@@ -1,5 +1,47 @@
 [
   {
+    "id": "li-4505619194",
+    "title": "Lead Account Executive, Large Customer, Financial Services - LinkedIn Marketing Solutions",
+    "company": "LinkedIn",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/lead-account-executive-large-customer-financial-services-linkedin-marketing-solutions-at-linkedin-4505619194",
+    "posted_at": "2026-12-23T03:49:37Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-23T04:49:37Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504629528",
+    "title": "Digital Marketing Manager",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-haystack-4504629528",
+    "posted_at": "2026-12-23T01:49:34Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "facebook ads",
+      "paid social"
+    ],
+    "found_at": "2026-12-23T04:49:34Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4505601668",
     "title": "Director of Marketing Operations & Analytics",
     "company": "Intermountain Home Services",
@@ -10,7 +52,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +72,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -49,7 +91,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -69,7 +111,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -91,7 +133,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -111,7 +153,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -145,6 +187,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502028729",
+    "title": "Senior Performance Marketing Manager",
+    "company": "Independence Pet Group",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-performance-marketing-manager-at-independence-pet-group-4502028729",
+    "posted_at": "2026-12-22T23:49:38Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "pinterest ads"
+    ],
+    "found_at": "2026-12-23T04:49:38Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4505475954",
     "title": "Paid Media Specialist",
     "company": "Jennings Social Media & Martech",
@@ -161,7 +223,8 @@
     "keywords": [
       "google ads",
       "google shopping",
-      "microsoft ads"
+      "microsoft ads",
+      "pinterest ads"
     ],
     "found_at": "2026-12-23T03:49:19Z",
     "apply_verified": true
@@ -407,7 +470,8 @@
     "source": "linkedin",
     "keywords": [
       "digital marketing",
-      "marketing operations"
+      "marketing operations",
+      "meta ads"
     ],
     "found_at": "2026-12-22T22:37:24Z",
     "apply_verified": true
@@ -509,7 +573,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "pinterest ads"
+      "pinterest ads",
+      "facebook ads"
     ],
     "found_at": "2026-12-22T21:33:48Z",
     "apply_verified": true
@@ -773,7 +838,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "tiktok ads"
+      "tiktok ads",
+      "facebook ads"
     ],
     "found_at": "2026-12-22T20:41:47Z",
     "apply_verified": true
@@ -793,7 +859,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "tiktok ads"
+      "tiktok ads",
+      "facebook ads"
     ],
     "found_at": "2026-12-22T20:41:47Z",
     "apply_verified": true
@@ -3338,6 +3405,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4505471945",
+    "title": "Paid Media Specialist",
+    "company": "BYLT Basics",
+    "location": "Irvine, CA",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-specialist-at-bylt-basics-4505471945",
+    "posted_at": "2026-12-22T04:49:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "tiktok ads"
+    ],
+    "found_at": "2026-12-23T04:49:36Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4505138480",
     "title": "Paid Media Strategist",
     "company": "MySource Digital Marketing",
@@ -5063,7 +5150,7 @@
     "url": "https://www.linkedin.com/jobs/view/associate-media-buyer-at-carpe-4504071433",
     "posted_at": "2026-12-21T20:24:28Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -7359,7 +7446,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-audience-growth-lead-at-jolt-4504173101",
     "posted_at": "2026-12-21T13:59:35Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -7442,7 +7529,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-social-manager-at-we-are-stellar-4503691203",
     "posted_at": "2026-12-21T12:57:42Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -8787,110 +8874,6 @@
       "demand generation"
     ],
     "found_at": "2026-12-21T08:40:55Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503641308",
-    "title": "Director, Marketing Operations",
-    "company": "Zenas BioPharma",
-    "location": "Waltham, MA",
-    "url": "https://www.linkedin.com/jobs/view/director-marketing-operations-at-zenas-biopharma-4503641308",
-    "posted_at": "2026-12-21T04:40:52Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-21T17:40:52Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503642257",
-    "title": "Senior Paid Media Strategist",
-    "company": "elk Marketing",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-paid-media-strategist-at-elk-marketing-4503642257",
-    "posted_at": "2026-12-21T04:27:36Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google ads",
-      "google shopping",
-      "facebook ads",
-      "paid social",
-      "digital advertising",
-      "paid acquisition",
-      "digital performance",
-      "ecommerce marketing",
-      "retail media",
-      "performance marketing",
-      "paid media",
-      "media buyer",
-      "paid search",
-      "search engine marketing",
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-21T04:56:36Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4487206366",
-    "title": "Manager, Marketing - Atlantic Outpost",
-    "company": "Warner Music Group",
-    "location": "Tennessee, United States",
-    "url": "https://www.linkedin.com/jobs/view/manager-marketing-atlantic-outpost-at-warner-music-group-4487206366",
-    "posted_at": "2026-12-21T04:25:59Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-21T07:25:59Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501602701",
-    "title": "Senior Media Buyer (Meta)",
-    "company": "Sight Talents",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-media-buyer-meta-at-sight-talents-4501602701",
-    "posted_at": "2026-12-21T03:56:36Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google ads",
-      "meta ads",
-      "facebook ads",
-      "tiktok ads",
-      "pinterest ads",
-      "paid social",
-      "paid acquisition",
-      "user acquisition",
-      "performance marketing",
-      "paid media",
-      "media buyer"
-    ],
-    "found_at": "2026-12-21T04:56:36Z",
     "apply_verified": true
   }
 ]
