@@ -1,5 +1,111 @@
 [
   {
+    "id": "li-4505498373",
+    "title": "Customer Marketing Lifecycle Lead",
+    "company": "Bloomberg Industry Group",
+    "location": "Arlington, VA",
+    "url": "https://www.linkedin.com/jobs/view/customer-marketing-lifecycle-lead-at-bloomberg-industry-group-4505498373",
+    "posted_at": "2026-12-23T00:05:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-23T00:55:32Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504611678",
+    "title": "Digital Marketing & Analytics Senior Analyst",
+    "company": "Citi",
+    "location": "Miami, FL",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-analytics-senior-analyst-at-citi-4504611678",
+    "posted_at": "2026-12-22T23:57:37Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-23T00:57:37Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504618498",
+    "title": "Senior Manager, Lifecycle Marketing",
+    "company": "San Jose Sharks",
+    "location": "San Jose, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-lifecycle-marketing-at-san-jose-sharks-4504618498",
+    "posted_at": "2026-12-22T23:55:33Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing",
+      "retention marketing"
+    ],
+    "found_at": "2026-12-23T00:55:33Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4487813126",
+    "title": "Senior Marketing Automation Specialist",
+    "company": "Markel",
+    "location": "Richmond, VA",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-automation-specialist-at-markel-4487813126",
+    "posted_at": "2026-12-22T23:55:32Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "marketing automation"
+    ],
+    "found_at": "2026-12-23T00:55:32Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505458888",
+    "title": "Salesforce Marketing Cloud Developer",
+    "company": "Envision Technology Solutions",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/salesforce-marketing-cloud-developer-at-envision-technology-solutions-4505458888",
+    "posted_at": "2026-12-22T22:55:36Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing automation"
+    ],
+    "found_at": "2026-12-23T00:55:36Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503388418",
     "title": "Amazon Marketing Specialist - Americas",
     "company": "Sonos, Inc.",
@@ -10,7 +116,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,13 +136,54 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "digital marketing"
     ],
     "found_at": "2026-12-22T22:37:23Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4495747157",
+    "title": "Sr. Analyst, Marketing Systems",
+    "company": "The Scotts Miracle-Gro Company",
+    "location": "Marysville, OH",
+    "url": "https://www.linkedin.com/jobs/view/sr-analyst-marketing-systems-at-the-scotts-miracle-gro-company-4495747157",
+    "posted_at": "2026-12-22T21:57:37Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-23T00:57:37Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504602597",
+    "title": "Marketing Coordinator",
+    "company": "Auto Care Association",
+    "location": "Bethesda, MD",
+    "url": "https://www.linkedin.com/jobs/view/marketing-coordinator-at-auto-care-association-4504602597",
+    "posted_at": "2026-12-22T21:55:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "crm marketing"
+    ],
+    "found_at": "2026-12-23T00:55:32Z",
     "apply_verified": true
   },
   {
@@ -96,7 +243,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "marketing operations"
     ],
     "found_at": "2026-12-22T22:37:24Z",
     "apply_verified": true
@@ -203,6 +351,27 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504605373",
+    "title": "Lifecycle Marketing/CRM Specialist",
+    "company": "Remote Hunter",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-crm-specialist-at-remote-hunter-4504605373",
+    "posted_at": "2026-12-22T20:55:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "retention marketing"
+    ],
+    "found_at": "2026-12-23T00:55:32Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4505467144",
     "title": "Marketing Manager",
     "company": "Ascendo Resources",
@@ -222,6 +391,29 @@
     "found_at": "2026-12-22T22:37:24Z"
   },
   {
+    "id": "li-4504602280",
+    "title": "CRM & Retention Marketing Manager",
+    "company": "Bombshell Sportswear",
+    "location": "Los Angeles, CA",
+    "url": "https://www.linkedin.com/jobs/view/crm-retention-marketing-manager-at-bombshell-sportswear-4504602280",
+    "posted_at": "2026-12-22T19:55:33Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing",
+      "retention marketing"
+    ],
+    "found_at": "2026-12-23T00:55:33Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504606084",
     "title": "Marketing Manager",
     "company": "Advanced Roofing",
@@ -239,6 +431,26 @@
       "marketing manager"
     ],
     "found_at": "2026-12-22T22:37:24Z"
+  },
+  {
+    "id": "li-4505429811",
+    "title": "Marketing Automation Specialist",
+    "company": "CooperSurgical",
+    "location": "Trumbull, CT",
+    "url": "https://www.linkedin.com/jobs/view/marketing-automation-specialist-at-coopersurgical-4505429811",
+    "posted_at": "2026-12-22T18:55:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing automation"
+    ],
+    "found_at": "2026-12-23T00:55:36Z",
+    "apply_verified": true
   },
   {
     "id": "li-4505442534",
@@ -651,7 +863,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "martech"
+      "martech",
+      "marketing automation"
     ],
     "found_at": "2026-12-22T17:42:38Z",
     "apply_verified": true
@@ -920,7 +1133,8 @@
     "source": "linkedin",
     "keywords": [
       "email marketing",
-      "crm marketing"
+      "crm marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-22T16:47:46Z",
     "apply_verified": true
@@ -3161,7 +3375,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-specialist-customer-engagement-at-yami-4504087898",
     "posted_at": "2026-12-22T02:05:28Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3398,6 +3612,26 @@
       "marketing manager"
     ],
     "found_at": "2026-12-22T06:56:29Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504855571",
+    "title": "Lifecycle Marketing",
+    "company": "Vertisystem (A MOURI Tech Company)",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-at-vertisystem-a-mouri-tech-company-4504855571",
+    "posted_at": "2026-12-22T00:55:34Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing"
+    ],
+    "found_at": "2026-12-23T00:55:34Z",
     "apply_verified": true
   },
   {
@@ -3889,7 +4123,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-automation-manager-at-collette-4494404685",
     "posted_at": "2026-12-21T22:57:38Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3952,7 +4186,7 @@
     "url": "https://www.linkedin.com/jobs/view/campaign-marketing-manager-subscription-at-twinkl-ltd-4484090279",
     "posted_at": "2026-12-21T22:52:58Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5744,7 +5978,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-crm-lifecycle-marketing-at-portfolio-creative-4504830064",
     "posted_at": "2026-12-21T16:42:49Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5753,7 +5987,8 @@
     "keywords": [
       "hubspot marketing",
       "crm marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-21T18:42:49Z",
     "apply_verified": true
@@ -6369,7 +6604,7 @@
     "url": "https://www.linkedin.com/jobs/view/email-marketing-designer-at-adecco-4502961539",
     "posted_at": "2026-12-21T15:38:48Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6676,7 +6911,7 @@
     "url": "https://www.linkedin.com/jobs/view/direct-marketing-project-manager-at-boyd-gaming-4501036595",
     "posted_at": "2026-12-21T14:40:53Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6716,7 +6951,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-web-martech-at-jobgether-4504024170",
     "posted_at": "2026-12-21T14:40:52Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6758,7 +6993,7 @@
     "url": "https://www.linkedin.com/jobs/view/email-marketing-specialist-at-jobgether-4504016455",
     "posted_at": "2026-12-21T14:38:47Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6959,7 +7194,7 @@
     "url": "https://www.linkedin.com/jobs/view/manager-marketing-automation-optimization-experimentation-at-neighborly%C2%AE-4451274698",
     "posted_at": "2026-12-21T12:50:01Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -8037,7 +8272,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-associate-consumer-marketing-manager-at-domino-s-4504336131",
     "posted_at": "2026-12-21T06:56:27Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -8480,95 +8715,6 @@
       "hubspot marketing"
     ],
     "found_at": "2026-12-21T02:32:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503114951",
-    "title": "Senior Social Media Buyer",
-    "company": "TNT Growth",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/senior-social-media-buyer-at-tnt-growth-4503114951",
-    "posted_at": "2026-12-21T00:39:18Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "pinterest ads",
-      "paid social",
-      "paid media",
-      "media buyer"
-    ],
-    "found_at": "2026-12-21T21:39:18Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503639028",
-    "title": "Director II Marketing Operations & Technology",
-    "company": "American Medical Association",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/director-ii-marketing-operations-technology-at-american-medical-association-4503639028",
-    "posted_at": "2026-12-21T00:21:51Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 4,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations",
-      "martech"
-    ],
-    "found_at": "2026-12-21T01:21:51Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503621741",
-    "title": "Sr. Marketing Automation Specialist (Hybrid)",
-    "company": "American Medical Association",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/sr-marketing-automation-specialist-hybrid-at-american-medical-association-4503621741",
-    "posted_at": "2026-12-21T00:15:47Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "marketing automation",
-      "marketing operations",
-      "martech",
-      "email marketing"
-    ],
-    "found_at": "2026-12-21T01:15:47Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503623699",
-    "title": "Senior Manager Marketing Automation (Hybrid)",
-    "company": "American Medical Association",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-marketing-automation-hybrid-at-american-medical-association-4503623699",
-    "posted_at": "2026-12-21T00:15:47Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "marketing automation"
-    ],
-    "found_at": "2026-12-21T01:15:47Z",
     "apply_verified": true
   }
 ]
