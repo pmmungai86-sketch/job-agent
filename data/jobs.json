@@ -10,7 +10,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +30,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -49,7 +49,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -69,7 +69,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -182,6 +182,26 @@
       "marketing automation"
     ],
     "found_at": "2026-12-23T00:55:36Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504602799",
+    "title": "Paid Media and Advertising Specialist",
+    "company": "97th Floor",
+    "location": "Lehi, UT",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-and-advertising-specialist-at-97th-floor-4504602799",
+    "posted_at": "2026-12-22T22:50:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-23T02:50:23Z",
     "apply_verified": true
   },
   {
@@ -974,7 +994,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-eon-io-4488824838",
     "posted_at": "2026-12-22T17:41:45Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -984,7 +1004,8 @@
       "youtube ads",
       "demand generation",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "performance marketing"
     ],
     "found_at": "2026-12-22T20:41:45Z",
     "apply_verified": true
@@ -1110,6 +1131,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4503533136",
+    "title": "Director of Performance Marketing",
+    "company": "Renegade Furniture Group",
+    "location": "Brooklyn, NY",
+    "url": "https://www.linkedin.com/jobs/view/director-of-performance-marketing-at-renegade-furniture-group-4503533136",
+    "posted_at": "2026-12-22T16:50:22Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-23T02:50:22Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503508797",
     "title": "Paid Search Manager",
     "company": "Townsquare Ignite",
@@ -1126,7 +1167,8 @@
     "keywords": [
       "paid search"
     ],
-    "found_at": "2026-12-22T19:46:40Z"
+    "found_at": "2026-12-22T19:46:40Z",
+    "apply_verified": true
   },
   {
     "id": "li-4494553970",
@@ -1458,7 +1500,8 @@
     "source": "linkedin",
     "keywords": [
       "google ads",
-      "paid acquisition"
+      "paid acquisition",
+      "media buyer"
     ],
     "found_at": "2026-12-22T19:50:44Z",
     "apply_verified": true
@@ -1504,7 +1547,8 @@
       "ecommerce marketing",
       "media buyer",
       "search engine marketing",
-      "paid acquisition"
+      "paid acquisition",
+      "paid search"
     ],
     "found_at": "2026-12-22T16:47:43Z",
     "apply_verified": true
@@ -1829,7 +1873,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital advertising"
+      "digital advertising",
+      "performance marketing"
     ],
     "found_at": "2026-12-22T14:46:32Z",
     "apply_verified": true
@@ -2232,7 +2277,7 @@
     "url": "https://www.linkedin.com/jobs/view/media-buyer-native-at-clearlink-4494558460",
     "posted_at": "2026-12-22T13:45:03Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4675,7 +4720,8 @@
     "keywords": [
       "google ads",
       "google shopping",
-      "youtube ads"
+      "youtube ads",
+      "media buyer"
     ],
     "found_at": "2026-12-22T19:50:44Z",
     "apply_verified": true
@@ -4973,7 +5019,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-associate-at-optomi-4504065551",
     "posted_at": "2026-12-21T20:13:48Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5013,7 +5059,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-search-specialist-at-robert-half-4504074076",
     "posted_at": "2026-12-21T19:53:30Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -6206,7 +6252,7 @@
     "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-at-sentic-4504034604",
     "posted_at": "2026-12-21T16:42:15Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -7466,7 +7512,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-search-manager-at-we-are-stellar-4503665931",
     "posted_at": "2026-12-21T12:06:13Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 3,
@@ -7557,7 +7603,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-manager-paid-search-%40-hyper-growth-performance-marketing-agency-at-grey-matter-recruitment-4502870691",
     "posted_at": "2026-12-21T11:55:13Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -7971,7 +8017,7 @@
     "url": "https://www.linkedin.com/jobs/view/aesthetics-marketing-manager-jn-112026-183695-at-goodwin-recruiting-4489861424",
     "posted_at": "2026-12-21T10:46:00Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -8820,46 +8866,6 @@
       "retention marketing"
     ],
     "found_at": "2026-12-21T09:56:29Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504190977",
-    "title": "Conversational AI Media Buyer (CMB)",
-    "company": "Thrad",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/conversational-ai-media-buyer-cmb-at-thrad-4504190977",
-    "posted_at": "2026-12-21T02:51:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer"
-    ],
-    "found_at": "2026-12-22T02:51:40Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504541795",
-    "title": "Senior Strategist, Paid Media (Search)",
-    "company": "The Global Institute for Health and Human Rights",
-    "location": "Direct, TX",
-    "url": "https://www.linkedin.com/jobs/view/senior-strategist-paid-media-search-at-the-global-institute-for-health-and-human-rights-4504541795",
-    "posted_at": "2026-12-21T02:01:17Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google shopping"
-    ],
-    "found_at": "2026-12-21T13:01:17Z",
     "apply_verified": true
   }
 ]

@@ -1,40 +1,5 @@
 [
   {
-    "run_at": "2026-12-20T21:52:23Z",
-    "keywords": [
-      "linkedin ads",
-      "pinterest ads",
-      "paid social",
-      "social media advertising",
-      "digital advertising",
-      "paid acquisition"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "linkedin ads": 10,
-      "pinterest ads": 10,
-      "paid social": 0,
-      "social media advertising": 10,
-      "digital advertising": 10,
-      "paid acquisition": 10
-    },
-    "new_jobs": 19,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 20,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 7,
-    "easy_apply_total": 63,
-    "total_jobs_tracked": 228,
-    "errors": [
-      "[paid social p0] HTTP 429",
-      "[social media advertising f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-20T22:49:17Z",
     "keywords": [
       "digital performance",
@@ -1672,6 +1637,41 @@
     "total_jobs_tracked": 421,
     "errors": [
       "[fractional marketing f_AL] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-23T02:58:37Z",
+    "keywords": [
+      "performance marketing",
+      "paid media",
+      "media buyer",
+      "paid search",
+      "search engine marketing",
+      "sem"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "performance marketing": 10,
+      "paid media": 10,
+      "media buyer": 10,
+      "paid search": 10,
+      "search engine marketing": 0,
+      "sem": 10
+    },
+    "new_jobs": 12,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 8,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 4,
+    "easy_apply_total": 118,
+    "total_jobs_tracked": 421,
+    "errors": [
+      "[search engine marketing p0] HTTP 429",
+      "[sem f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
 ]
