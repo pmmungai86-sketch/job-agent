@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4471904039",
+    "title": "Paid Media Manager",
+    "company": "QSC",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-at-qsc-4471904039",
+    "posted_at": "2026-12-23T12:07:08Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-23T12:14:08Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503586819",
     "title": "Paid Acquisition Manager",
     "company": "TalentHop",
@@ -10,7 +30,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,11 +50,13 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "media buyer"
+      "media buyer",
+      "meta ads",
+      "facebook ads"
     ],
     "found_at": "2026-12-23T10:20:04Z",
     "apply_verified": true
@@ -50,13 +72,33 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "hubspot marketing"
     ],
     "found_at": "2026-12-23T09:19:25Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503585433",
+    "title": "Senior Growth Manager",
+    "company": "TalentHop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-growth-manager-at-talenthop-4503585433",
+    "posted_at": "2026-12-23T08:14:11Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "tiktok ads"
+    ],
+    "found_at": "2026-12-23T12:14:11Z",
     "apply_verified": true
   },
   {
@@ -70,7 +112,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -91,7 +133,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -111,7 +153,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -684,7 +726,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-specialist-at-jennings-social-media-martech-4505475954",
     "posted_at": "2026-12-22T23:49:19Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -738,6 +780,26 @@
       "digital marketing"
     ],
     "found_at": "2026-12-23T05:48:33Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504615245",
+    "title": "Paid Media Manager",
+    "company": "Bird&Be",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-at-bird-be-4504615245",
+    "posted_at": "2026-12-22T23:14:08Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-23T12:14:08Z",
     "apply_verified": true
   },
   {
@@ -1686,7 +1748,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-eon-io-4488824838",
     "posted_at": "2026-12-22T17:41:45Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2444,7 +2506,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital advertising"
+      "digital advertising",
+      "tiktok ads"
     ],
     "found_at": "2026-12-22T21:33:50Z",
     "apply_verified": true
@@ -2583,7 +2646,7 @@
     "url": "https://www.linkedin.com/jobs/view/vice-president-performance-marketing-at-dkc-4501526633",
     "posted_at": "2026-12-22T14:45:32Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -3138,7 +3201,7 @@
     "url": "https://www.linkedin.com/jobs/view/performance-marketing-specialist-activation-at-jobgether-4504454618",
     "posted_at": "2026-12-22T13:30:19Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -3294,6 +3357,26 @@
       "meta ads"
     ],
     "found_at": "2026-12-22T13:35:18Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505107117",
+    "title": "Viral Marketing Specialist",
+    "company": "Duetti",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/viral-marketing-specialist-at-duetti-4505107117",
+    "posted_at": "2026-12-22T12:14:08Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-23T12:14:08Z",
     "apply_verified": true
   },
   {
@@ -3454,7 +3537,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "meta ads"
+      "meta ads",
+      "facebook ads"
     ],
     "found_at": "2026-12-22T13:35:19Z",
     "apply_verified": true
@@ -3513,7 +3597,7 @@
     "url": "https://www.linkedin.com/jobs/view/b2b-paid-search-account-director-at-independent-full-funnel-marketing-agency-at-grey-matter-recruitment-4492632184",
     "posted_at": "2026-12-22T10:13:49Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -4139,7 +4223,7 @@
     "url": "https://www.linkedin.com/jobs/view/account-executive-digital-marketing-at-channel-factory-4503142662",
     "posted_at": "2026-12-22T03:58:41Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -4406,7 +4490,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-performance-marketing-at-kreative-media-4505126560",
     "posted_at": "2026-12-22T01:51:38Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 3,
@@ -5336,7 +5420,8 @@
       "ppc",
       "meta ads",
       "facebook ads",
-      "paid social"
+      "paid social",
+      "tiktok ads"
     ],
     "found_at": "2026-12-21T22:39:02Z",
     "apply_verified": true
@@ -5673,7 +5758,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-brand-specialist-on-site-at-gpac-4502575273",
     "posted_at": "2026-12-21T20:39:18Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -7014,7 +7099,7 @@
     "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-at-sentic-4504034604",
     "posted_at": "2026-12-21T16:42:15Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -7450,7 +7535,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-marketing-designer-at-kinetic-brands-4504525300",
     "posted_at": "2026-12-21T15:39:16Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -8052,7 +8137,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-audience-growth-lead-at-jolt-4504173101",
     "posted_at": "2026-12-21T13:59:35Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -8135,7 +8220,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-social-manager-at-we-are-stellar-4503691203",
     "posted_at": "2026-12-21T12:57:42Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -8244,447 +8329,6 @@
       "marketing automation"
     ],
     "found_at": "2026-12-21T17:38:51Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4443963767",
-    "title": "Senior Solution Architect - MarTech",
-    "company": "7-Eleven",
-    "location": "Irving, TX",
-    "url": "https://www.linkedin.com/jobs/view/senior-solution-architect-martech-at-7-eleven-4443963767",
-    "posted_at": "2026-12-21T12:07:29Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retail media"
-    ],
-    "found_at": "2026-12-22T08:07:29Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503665931",
-    "title": "Senior Paid Search Manager",
-    "company": "We Are Stellar",
-    "location": "Denver, CO",
-    "url": "https://www.linkedin.com/jobs/view/senior-paid-search-manager-at-we-are-stellar-4503665931",
-    "posted_at": "2026-12-21T12:06:13Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search",
-      "search engine marketing",
-      "google ads",
-      "google shopping",
-      "paid acquisition",
-      "digital performance"
-    ],
-    "found_at": "2026-12-21T12:55:13Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502882246",
-    "title": "Paid Social Lead",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-lead-at-ladders-4502882246",
-    "posted_at": "2026-12-21T11:57:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "linkedin ads",
-      "paid social"
-    ],
-    "found_at": "2026-12-21T13:57:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502872760",
-    "title": "Sr. Copywriter, Paid Media",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/sr-copywriter-paid-media-at-ladders-4502872760",
-    "posted_at": "2026-12-21T11:57:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-21T13:57:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502882277",
-    "title": "Senior Manager, PPC & SEM",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-ppc-sem-at-ladders-4502882277",
-    "posted_at": "2026-12-21T11:55:14Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing",
-      "google shopping",
-      "linkedin ads",
-      "google ads"
-    ],
-    "found_at": "2026-12-21T12:55:14Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502870691",
-    "title": "Senior Manager, Paid Search @ Hyper-Growth Performance Marketing Agency",
-    "company": "Grey Matter Recruitment",
-    "location": "New York, United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-paid-search-%40-hyper-growth-performance-marketing-agency-at-grey-matter-recruitment-4502870691",
-    "posted_at": "2026-12-21T11:55:13Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search",
-      "search engine marketing",
-      "google ads",
-      "google shopping",
-      "paid acquisition",
-      "ppc"
-    ],
-    "found_at": "2026-12-21T12:55:13Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502883289",
-    "title": "Paid Media Manager",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-at-ladders-4502883289",
-    "posted_at": "2026-12-21T11:55:13Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search",
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-21T12:55:13Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502884262",
-    "title": "Digital Marketing Manager",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-ladders-4502884262",
-    "posted_at": "2026-12-21T11:52:35Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-21T14:52:35Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502884266",
-    "title": "Senior Director Marketing - Paid Media",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-director-marketing-paid-media-at-ladders-4502884266",
-    "posted_at": "2026-12-21T11:52:35Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-21T14:52:35Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502872729",
-    "title": "Group Director, Paid Social (Client Partnership)",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/group-director-paid-social-client-partnership-at-ladders-4502872729",
-    "posted_at": "2026-12-21T11:52:35Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-21T14:52:35Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502575657",
-    "title": "Head of Marketing",
-    "company": "Closr",
-    "location": "San Francisco Bay Area",
-    "url": "https://www.linkedin.com/jobs/view/head-of-marketing-at-closr-4502575657",
-    "posted_at": "2026-12-21T11:50:01Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing",
-      "user acquisition",
-      "ai marketing"
-    ],
-    "found_at": "2026-12-21T15:50:01Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502887224",
-    "title": "Growth Lead",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/growth-lead-at-ladders-4502887224",
-    "posted_at": "2026-12-21T11:50:00Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "found_at": "2026-12-21T15:50:00Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502879292",
-    "title": "Head of Growth – US healthcare SaaS",
-    "company": "TechTree",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/head-of-growth-%E2%80%93-us-healthcare-saas-at-techtree-4502879292",
-    "posted_at": "2026-12-21T11:50:00Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "found_at": "2026-12-21T15:50:00Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502884272",
-    "title": "Director, Demand Generation",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-demand-generation-at-ladders-4502884272",
-    "posted_at": "2026-12-21T11:49:58Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "found_at": "2026-12-21T15:49:58Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502883245",
-    "title": "Sr. Demand Generation Manager",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/sr-demand-generation-manager-at-ladders-4502883245",
-    "posted_at": "2026-12-21T11:49:58Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "found_at": "2026-12-21T15:49:58Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502879514",
-    "title": "Field & Channel Marketing Manager",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/field-channel-marketing-manager-at-ladders-4502879514",
-    "posted_at": "2026-12-21T11:44:16Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-21T16:44:16Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502868891",
-    "title": "Marketing Engineer, Website and Conversion",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-engineer-website-and-conversion-at-ladders-4502868891",
-    "posted_at": "2026-12-21T11:42:50Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "gohighlevel"
-    ],
-    "found_at": "2026-12-21T18:42:50Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502878538",
-    "title": "Senior Marketing Operations Manager",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-marketing-operations-manager-at-ladders-4502878538",
-    "posted_at": "2026-12-21T11:40:52Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-21T17:40:52Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502878535",
-    "title": "Marketing Systems",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-systems-at-ladders-4502878535",
-    "posted_at": "2026-12-21T11:40:52Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-21T17:40:52Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502869849",
-    "title": "Senior Digital Media Buyer",
-    "company": "Ladders",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-digital-media-buyer-at-ladders-4502869849",
-    "posted_at": "2026-12-21T11:40:03Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-21T11:46:03Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504598010",
-    "title": "D2C Marketing Strategist, Loyalty",
-    "company": "Carhartt",
-    "location": "Dearborn, MI",
-    "url": "https://www.linkedin.com/jobs/view/d2c-marketing-strategist-loyalty-at-carhartt-4504598010",
-    "posted_at": "2026-12-21T11:38:50Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retention marketing"
-    ],
-    "found_at": "2026-12-21T17:38:50Z",
     "apply_verified": true
   }
 ]
