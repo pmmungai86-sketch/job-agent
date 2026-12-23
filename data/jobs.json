@@ -1,5 +1,45 @@
 [
   {
+    "id": "li-4505627005",
+    "title": "Marketing Manager – OEM",
+    "company": "Dreamscape Hospitality",
+    "location": "St Clair, MI",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-%E2%80%93-oem-at-dreamscape-hospitality-4505627005",
+    "posted_at": "2026-12-23T04:50:37Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-23T05:50:37Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501189377",
+    "title": "Senior Associate, Paid Search",
+    "company": "WPP Media",
+    "location": "New York, United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-associate-paid-search-at-wpp-media-4501189377",
+    "posted_at": "2026-12-23T04:48:34Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid acquisition"
+    ],
+    "found_at": "2026-12-23T05:48:34Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4505619194",
     "title": "Lead Account Executive, Large Customer, Financial Services - LinkedIn Marketing Solutions",
     "company": "LinkedIn",
@@ -17,6 +57,26 @@
       "linkedin ads"
     ],
     "found_at": "2026-12-23T04:49:37Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504617778",
+    "title": "Digital Marketing Lead",
+    "company": "GENEX",
+    "location": "Madison, WI",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-lead-at-genex-4504617778",
+    "posted_at": "2026-12-23T02:48:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-23T05:48:36Z",
     "apply_verified": true
   },
   {
@@ -56,7 +116,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "hubspot marketing"
+      "hubspot marketing",
+      "digital performance"
     ],
     "found_at": "2026-12-23T01:56:57Z",
     "apply_verified": true
@@ -230,6 +291,47 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504624237",
+    "title": "Digital Marketing Strategist",
+    "company": "Security National Bank",
+    "location": "Omaha, NE",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-strategist-at-security-national-bank-4504624237",
+    "posted_at": "2026-12-22T23:48:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-23T05:48:36Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505489331",
+    "title": "Digital Marketing Manager",
+    "company": "BMO U.S.",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-bmo-u-s-4505489331",
+    "posted_at": "2026-12-22T23:48:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital advertising",
+      "digital marketing"
+    ],
+    "found_at": "2026-12-23T05:48:33Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504620154",
     "title": "Senior Marketing Technology Engineer",
     "company": "Alteryx",
@@ -284,9 +386,31 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid media"
+      "paid media",
+      "digital advertising",
+      "paid acquisition"
     ],
     "found_at": "2026-12-23T02:50:23Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504621136",
+    "title": "Digital Marketing Manager",
+    "company": "Las Vegas Convention and Visitors Authority - LVCVA",
+    "location": "Las Vegas, NV",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-las-vegas-convention-and-visitors-authority-lvcva-4504621136",
+    "posted_at": "2026-12-22T22:46:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "social media advertising"
+    ],
+    "found_at": "2026-12-23T05:46:32Z",
     "apply_verified": true
   },
   {
@@ -449,7 +573,8 @@
       "digital performance",
       "digital marketing",
       "google ads",
-      "google shopping"
+      "google shopping",
+      "digital advertising"
     ],
     "found_at": "2026-12-22T22:37:22Z",
     "apply_verified": true
@@ -471,7 +596,8 @@
     "keywords": [
       "digital marketing",
       "marketing operations",
-      "meta ads"
+      "meta ads",
+      "digital performance"
     ],
     "found_at": "2026-12-22T22:37:24Z",
     "apply_verified": true
@@ -620,14 +746,14 @@
     "apply_verified": true
   },
   {
-    "id": "li-4505467144",
+    "id": "li-4504493924",
     "title": "Marketing Manager",
-    "company": "Ascendo Resources",
-    "location": "Jacksonville, FL",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-ascendo-resources-4505467144",
-    "posted_at": "2026-12-22T20:37:24Z",
+    "company": "Mack & Associates, Ltd.",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-mack-associates-ltd-4504493924",
+    "posted_at": "2026-12-22T20:50:38Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -636,7 +762,28 @@
     "keywords": [
       "marketing manager"
     ],
-    "found_at": "2026-12-22T22:37:24Z"
+    "found_at": "2026-12-23T05:50:38Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505467144",
+    "title": "Marketing Manager",
+    "company": "Ascendo Resources",
+    "location": "Jacksonville, FL",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-ascendo-resources-4505467144",
+    "posted_at": "2026-12-22T20:37:24Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-22T22:37:24Z",
+    "apply_verified": true
   },
   {
     "id": "li-4504498461",
@@ -698,7 +845,8 @@
     "keywords": [
       "marketing manager"
     ],
-    "found_at": "2026-12-22T22:37:24Z"
+    "found_at": "2026-12-22T22:37:24Z",
+    "apply_verified": true
   },
   {
     "id": "li-4505440883",
@@ -1117,7 +1265,8 @@
       "demand generation",
       "growth marketing",
       "user acquisition",
-      "performance marketing"
+      "performance marketing",
+      "digital performance"
     ],
     "found_at": "2026-12-22T20:41:45Z",
     "apply_verified": true
@@ -1139,7 +1288,8 @@
     "keywords": [
       "marketing manager"
     ],
-    "found_at": "2026-12-22T22:37:24Z"
+    "found_at": "2026-12-22T22:37:24Z",
+    "apply_verified": true
   },
   {
     "id": "li-4504473701",
@@ -1243,6 +1393,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4505421544",
+    "title": "Marketing Manager",
+    "company": "The Equus Group",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-the-equus-group-4505421544",
+    "posted_at": "2026-12-22T16:50:38Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-23T05:50:38Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503533136",
     "title": "Director of Performance Marketing",
     "company": "Renegade Furniture Group",
@@ -1257,7 +1427,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "performance marketing",
+      "paid acquisition"
     ],
     "found_at": "2026-12-23T02:50:22Z",
     "apply_verified": true
@@ -1604,7 +1775,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-strategist-paid-ads-at-atlantic-group-4505421208",
     "posted_at": "2026-12-22T15:50:44Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -1842,7 +2013,8 @@
     "keywords": [
       "digital advertising"
     ],
-    "found_at": "2026-12-22T21:33:50Z"
+    "found_at": "2026-12-22T21:33:50Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503516235",
@@ -4744,7 +4916,7 @@
     "url": "https://www.linkedin.com/jobs/view/vice-present-dtc-performance-marketing-at-hire-profile-inc-4503118919",
     "posted_at": "2026-12-21T22:30:03Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4890,7 +5062,7 @@
     "url": "https://www.linkedin.com/jobs/view/ecommerce-marketing-manager-at-specialized-recruiting-group-4504881693",
     "posted_at": "2026-12-21T21:48:04Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5434,7 +5606,7 @@
     "url": "https://www.linkedin.com/jobs/view/performance-marketing-at-greenhaus-4504065462",
     "posted_at": "2026-12-21T19:29:39Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -5550,7 +5722,7 @@
     "url": "https://www.linkedin.com/jobs/view/ppc-ai-optimization-specialist-at-choicelocal-4504051826",
     "posted_at": "2026-12-21T18:55:41Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -6739,7 +6911,7 @@
     "url": "https://www.linkedin.com/jobs/view/retail-marketing-manager-at-princeperelson-and-associates-4504027570",
     "posted_at": "2026-12-21T15:43:57Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -7051,7 +7223,7 @@
     "url": "https://www.linkedin.com/jobs/view/vice-president-paid-social-at-spectrum-science-4500843147",
     "posted_at": "2026-12-21T15:11:56Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -7760,7 +7932,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-manager-paid-search-%40-hyper-growth-performance-marketing-agency-at-grey-matter-recruitment-4502870691",
     "posted_at": "2026-12-21T11:55:13Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -8792,7 +8964,7 @@
     "url": "https://www.linkedin.com/jobs/view/social-media-content-marketing-manager-at-blades-direct-4504551460",
     "posted_at": "2026-12-21T06:19:54Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -8805,75 +8977,6 @@
       "youtube ads"
     ],
     "found_at": "2026-12-21T07:19:54Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500503647",
-    "title": "Technical Product Marketing Manager",
-    "company": "Lumafield",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/technical-product-marketing-manager-at-lumafield-4500503647",
-    "posted_at": "2026-12-21T05:44:17Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "b2b marketing",
-      "ai marketing"
-    ],
-    "found_at": "2026-12-21T16:44:17Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504545995",
-    "title": "Manager of Demand Generation",
-    "company": "CharityEngine",
-    "location": "Washington, DC",
-    "url": "https://www.linkedin.com/jobs/view/manager-of-demand-generation-at-charityengine-4504545995",
-    "posted_at": "2026-12-21T05:40:55Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation",
-      "lead generation",
-      "growth marketing",
-      "account-based marketing",
-      "crm marketing",
-      "ai marketing",
-      "hubspot marketing",
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-21T08:40:55Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503625926",
-    "title": "Head of Marketing-Demand Gen & Growth",
-    "company": "Innovative Systems, Inc.",
-    "location": "Pittsburgh, PA",
-    "url": "https://www.linkedin.com/jobs/view/head-of-marketing-demand-gen-growth-at-innovative-systems-inc-4503625926",
-    "posted_at": "2026-12-21T05:40:55Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "found_at": "2026-12-21T08:40:55Z",
     "apply_verified": true
   }
 ]

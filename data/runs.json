@@ -1,36 +1,5 @@
 [
   {
-    "run_at": "2026-12-21T01:26:13Z",
-    "keywords": [
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "marketing automation",
-      "marketing operations"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "email marketing": 10,
-      "crm marketing": 10,
-      "lifecycle marketing": 10,
-      "retention marketing": 10,
-      "marketing automation": 10,
-      "marketing operations": 10
-    },
-    "new_jobs": 20,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 20,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 0,
-    "easy_apply_total": 56,
-    "total_jobs_tracked": 230,
-    "errors": []
-  },
-  {
     "run_at": "2026-12-21T02:36:46Z",
     "keywords": [
       "martech",
@@ -1673,6 +1642,39 @@
     "total_jobs_tracked": 422,
     "errors": [
       "[facebook ads f_AL] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-23T05:54:41Z",
+    "keywords": [
+      "social media advertising",
+      "digital advertising",
+      "paid acquisition",
+      "digital performance",
+      "digital marketing",
+      "marketing manager"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "social media advertising": 10,
+      "digital advertising": 10,
+      "paid acquisition": 10,
+      "digital performance": 10,
+      "digital marketing": 10,
+      "marketing manager": 10
+    },
+    "new_jobs": 25,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 9,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 11,
+    "easy_apply_total": 122,
+    "total_jobs_tracked": 427,
+    "errors": [
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
 ]
