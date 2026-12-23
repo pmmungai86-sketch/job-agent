@@ -1,5 +1,65 @@
 [
   {
+    "id": "li-4504923382",
+    "title": "Paid Social Manager",
+    "company": "Klick",
+    "location": "Philadelphia, PA",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-manager-at-klick-4504923382",
+    "posted_at": "2026-12-23T19:36:40Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "found_at": "2026-12-23T19:43:40Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503834762",
+    "title": "Senior Specialist Media, Paid Search",
+    "company": "Covista",
+    "location": "Greater Minneapolis-St. Paul Area",
+    "url": "https://www.linkedin.com/jobs/view/senior-specialist-media-paid-search-at-covista-4503834762",
+    "posted_at": "2026-12-23T19:18:40Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "found_at": "2026-12-23T19:43:40Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503834768",
+    "title": "Senior Manager- Paid Search",
+    "company": "Covista",
+    "location": "Greater Minneapolis-St. Paul Area",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-paid-search-at-covista-4503834768",
+    "posted_at": "2026-12-23T19:18:39Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "found_at": "2026-12-23T19:43:39Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4505991304",
     "title": "Google Ads Specialist (Remote, Cordoba)",
     "company": "Blacksmith Agency",
@@ -10,7 +70,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +90,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -50,7 +110,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -75,7 +135,9 @@
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "ppc",
+      "google shopping"
     ],
     "found_at": "2026-12-23T18:47:20Z",
     "apply_verified": true
@@ -117,7 +179,10 @@
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "ppc",
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-23T18:47:20Z",
     "apply_verified": true
@@ -157,7 +222,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ai marketing"
+      "ai marketing",
+      "microsoft ads"
     ],
     "found_at": "2026-12-23T17:42:11Z",
     "apply_verified": true
@@ -258,7 +324,11 @@
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "ppc",
+      "google ads",
+      "google shopping",
+      "microsoft ads"
     ],
     "found_at": "2026-12-23T18:47:20Z",
     "apply_verified": true
@@ -281,7 +351,8 @@
       "performance marketing",
       "media buyer",
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "ppc"
     ],
     "found_at": "2026-12-23T18:45:18Z",
     "apply_verified": true
@@ -324,6 +395,66 @@
       "hubspot marketing"
     ],
     "found_at": "2026-12-23T17:44:13Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504901245",
+    "title": "Marketing Manager, Microsoft Dynamics 365- Location Flexible",
+    "company": "RSM US LLP",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-microsoft-dynamics-365-location-flexible-at-rsm-us-llp-4504901245",
+    "posted_at": "2026-12-23T16:43:43Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "microsoft ads"
+    ],
+    "found_at": "2026-12-23T19:43:43Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4487999811",
+    "title": "Search Marketing Manager",
+    "company": "Chewy",
+    "location": "Bellevue, WA",
+    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-at-chewy-4487999811",
+    "posted_at": "2026-12-23T16:43:41Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "found_at": "2026-12-23T19:43:41Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4488605444",
+    "title": "Senior Paid Search Analyst",
+    "company": "Pillar4 Media",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-search-analyst-at-pillar4-media-4488605444",
+    "posted_at": "2026-12-23T16:43:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "found_at": "2026-12-23T19:43:39Z",
     "apply_verified": true
   },
   {
@@ -937,6 +1068,46 @@
     "apply_verified": true
   },
   {
+    "id": "li-4502886891",
+    "title": "Entry Level Marketing and Sales",
+    "company": "Pace Marketing Inc.",
+    "location": "Wilmington, DE",
+    "url": "https://www.linkedin.com/jobs/view/entry-level-marketing-and-sales-at-pace-marketing-inc-4502886891",
+    "posted_at": "2026-12-23T12:43:43Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance max"
+    ],
+    "found_at": "2026-12-23T19:43:43Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503101241",
+    "title": "Marketing Campaign Specialist -Entry Level",
+    "company": "Pace Marketing Inc.",
+    "location": "Newark, DE",
+    "url": "https://www.linkedin.com/jobs/view/marketing-campaign-specialist-entry-level-at-pace-marketing-inc-4503101241",
+    "posted_at": "2026-12-23T12:43:42Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance max"
+    ],
+    "found_at": "2026-12-23T19:43:42Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504680592",
     "title": "(Senior) Associate Growth Manager",
     "company": "Jobgether",
@@ -1036,7 +1207,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "media buyer"
+      "media buyer",
+      "ppc"
     ],
     "found_at": "2026-12-23T18:47:20Z",
     "apply_verified": true
@@ -1079,6 +1251,26 @@
       "email marketing"
     ],
     "found_at": "2026-12-23T16:45:22Z"
+  },
+  {
+    "id": "li-4504665842",
+    "title": "Senior Growth Marketing Manager, AI Developer Marketing",
+    "company": "Google",
+    "location": "Mountain View, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-growth-marketing-manager-ai-developer-marketing-at-google-4504665842",
+    "posted_at": "2026-12-23T11:43:44Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-23T19:43:44Z",
+    "apply_verified": true
   },
   {
     "id": "li-4504679268",
@@ -2454,6 +2646,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504479409",
+    "title": "Senior Performance Marketing Manager",
+    "company": "SMG - Service Management Group",
+    "location": "Kansas City, MO",
+    "url": "https://www.linkedin.com/jobs/view/senior-performance-marketing-manager-at-smg-service-management-group-4504479409",
+    "posted_at": "2026-12-22T19:43:40Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-23T19:43:40Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504606084",
     "title": "Marketing Manager",
     "company": "Advanced Roofing",
@@ -2550,7 +2762,8 @@
     "source": "linkedin",
     "keywords": [
       "ppc",
-      "microsoft ads"
+      "microsoft ads",
+      "google ads"
     ],
     "found_at": "2026-12-22T19:48:43Z",
     "apply_verified": true
@@ -3444,7 +3657,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-strategist-paid-ads-at-atlantic-group-4505421208",
     "posted_at": "2026-12-22T15:50:44Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3840,7 +4053,7 @@
     "url": "https://www.linkedin.com/jobs/view/vice-president-performance-marketing-at-dkc-4501526633",
     "posted_at": "2026-12-22T14:45:32Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -5438,7 +5651,7 @@
     "url": "https://www.linkedin.com/jobs/view/account-executive-digital-marketing-at-channel-factory-4503142662",
     "posted_at": "2026-12-22T03:58:41Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -5705,7 +5918,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-performance-marketing-at-kreative-media-4505126560",
     "posted_at": "2026-12-22T01:51:38Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 3,
@@ -6774,7 +6987,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-specialist-google-ads-at-wing-assistant-4502801173",
     "posted_at": "2026-12-21T21:50:44Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -7123,7 +7336,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-search-specialist-at-robert-half-4504074076",
     "posted_at": "2026-12-21T19:53:30Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -7200,362 +7413,6 @@
       "google ads"
     ],
     "found_at": "2026-12-22T19:50:44Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504052775",
-    "title": "TikTok Shop - Seller Growth Manager, Fulfilled by TikTok",
-    "company": "TikTok",
-    "location": "Seattle, WA",
-    "url": "https://www.linkedin.com/jobs/view/tiktok-shop-seller-growth-manager-fulfilled-by-tiktok-at-tiktok-4504052775",
-    "posted_at": "2026-12-21T19:39:16Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-21T21:39:16Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504049981",
-    "title": "eCommerce Marketing Specialist",
-    "company": "Doggett Freightliner",
-    "location": "Houston, TX",
-    "url": "https://www.linkedin.com/jobs/view/ecommerce-marketing-specialist-at-doggett-freightliner-4504049981",
-    "posted_at": "2026-12-21T19:39:04Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing",
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-21T22:39:04Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504054806",
-    "title": "Digital Marketing Specialist - Patient Recruitment",
-    "company": "Medpace",
-    "location": "Cincinnati, OH",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-patient-recruitment-at-medpace-4504054806",
-    "posted_at": "2026-12-21T19:39:01Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital advertising"
-    ],
-    "found_at": "2026-12-21T22:39:01Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4498646793",
-    "title": "Marketing Manager",
-    "company": "Doggett - John Deere",
-    "location": "Houston, TX",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-doggett-john-deere-4498646793",
-    "posted_at": "2026-12-21T19:39:01Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital advertising",
-      "digital marketing",
-      "marketing manager"
-    ],
-    "found_at": "2026-12-21T22:39:01Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504056780",
-    "title": "Field Marketing Manager",
-    "company": "Blueprint",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-at-blueprint-4504056780",
-    "posted_at": "2026-12-21T19:33:23Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-21T23:33:23Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504060631",
-    "title": "Head of Paid Acquisition / Performance Marketing Lead (Multi-Brand Service Portfolio)",
-    "company": "Original Texas Group",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/head-of-paid-acquisition-performance-marketing-lead-multi-brand-service-portfolio-at-original-texas-group-4504060631",
-    "posted_at": "2026-12-21T19:30:39Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "paid media",
-      "paid search",
-      "search engine marketing",
-      "ppc",
-      "google ads",
-      "google shopping",
-      "meta ads",
-      "paid acquisition",
-      "user acquisition",
-      "facebook ads",
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-21T19:41:39Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504065462",
-    "title": "Performance Marketing",
-    "company": "Greenhaus.",
-    "location": "New York City Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-at-greenhaus-4504065462",
-    "posted_at": "2026-12-21T19:29:39Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "paid media",
-      "ppc",
-      "meta ads",
-      "paid social",
-      "digital advertising",
-      "paid acquisition",
-      "digital performance",
-      "digital marketing",
-      "growth marketing",
-      "user acquisition",
-      "ecommerce marketing",
-      "facebook ads"
-    ],
-    "found_at": "2026-12-21T19:41:39Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499532669",
-    "title": "Director of Growth",
-    "company": "ALLIES OF SKIN",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/director-of-growth-at-allies-of-skin-4499532669",
-    "posted_at": "2026-12-21T19:21:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "digital performance"
-    ],
-    "found_at": "2026-12-21T19:41:38Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504023739",
-    "title": "Marketing & Operations Specialist",
-    "company": "Gate Sentry",
-    "location": "Southlake, TX",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-specialist-at-gate-sentry-4504023739",
-    "posted_at": "2026-12-21T19:19:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-22T10:19:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503120431",
-    "title": "Media Buyer / Paid Media",
-    "company": "Proppel",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/media-buyer-paid-media-at-proppel-4503120431",
-    "posted_at": "2026-12-21T19:01:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "ppc",
-      "tiktok ads",
-      "pinterest ads"
-    ],
-    "found_at": "2026-12-21T19:41:40Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504054642",
-    "title": "Marketing Operations Specialist",
-    "company": "Vertex Education",
-    "location": "Chandler, AZ",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-specialist-at-vertex-education-4504054642",
-    "posted_at": "2026-12-21T18:57:39Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-22T01:57:39Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504051826",
-    "title": "PPC & AI Optimization Specialist",
-    "company": "ChoiceLocal",
-    "location": "Westlake, OH",
-    "url": "https://www.linkedin.com/jobs/view/ppc-ai-optimization-specialist-at-choicelocal-4504051826",
-    "posted_at": "2026-12-21T18:55:41Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search",
-      "search engine marketing",
-      "ppc",
-      "google ads",
-      "google shopping",
-      "digital performance"
-    ],
-    "found_at": "2026-12-21T19:43:41Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4472211060",
-    "title": "Sr Specialist, Email Marketing",
-    "company": "Electrolux Group",
-    "location": "Charlotte, NC",
-    "url": "https://www.linkedin.com/jobs/view/sr-specialist-email-marketing-at-electrolux-group-4472211060",
-    "posted_at": "2026-12-21T18:52:57Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing"
-    ],
-    "found_at": "2026-12-22T00:52:57Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504873181",
-    "title": "Digital Marketing Communications Specialist",
-    "company": "Smith & Wesson",
-    "location": "Maryville, TN",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-communications-specialist-at-smith-wesson-4504873181",
-    "posted_at": "2026-12-21T18:52:57Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing"
-    ],
-    "found_at": "2026-12-22T00:52:57Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504850708",
-    "title": "Paid Social Media Manager (Remote, Dallas)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-media-manager-remote-dallas-at-blacksmith-agency-4504850708",
-    "posted_at": "2026-12-21T18:47:43Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads",
-      "paid social"
-    ],
-    "found_at": "2026-12-22T04:47:43Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504852410",
-    "title": "Paid Social Media Manager (Remote, Portland)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-media-manager-remote-portland-at-blacksmith-agency-4504852410",
-    "posted_at": "2026-12-21T18:47:43Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads"
-    ],
-    "found_at": "2026-12-22T04:47:43Z",
     "apply_verified": true
   }
 ]
