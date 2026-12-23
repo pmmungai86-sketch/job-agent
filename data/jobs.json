@@ -1,5 +1,148 @@
 [
   {
+    "id": "li-4505991304",
+    "title": "Google Ads Specialist (Remote, Cordoba)",
+    "company": "Blacksmith Agency",
+    "location": "Arkansas, United States",
+    "url": "https://www.linkedin.com/jobs/view/google-ads-specialist-remote-cordoba-at-blacksmith-agency-4505991304",
+    "posted_at": "2026-12-23T18:17:19Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "found_at": "2026-12-23T18:47:19Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505984662",
+    "title": "Search Engine Marketing Manager (Remote, Rosario)",
+    "company": "Blacksmith Agency",
+    "location": "Arkansas, United States",
+    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-rosario-at-blacksmith-agency-4505984662",
+    "posted_at": "2026-12-23T18:15:21Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-23T18:47:21Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505983660",
+    "title": "Search Engine Marketing Manager (Remote, Mendoza)",
+    "company": "Blacksmith Agency",
+    "location": "Arkansas, United States",
+    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-mendoza-at-blacksmith-agency-4505983660",
+    "posted_at": "2026-12-23T18:14:21Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-23T18:47:21Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4495148553",
+    "title": "Senior Paid Search Manager",
+    "company": "Mindgruve",
+    "location": "San Diego, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-search-manager-at-mindgruve-4495148553",
+    "posted_at": "2026-12-23T17:47:20Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-23T18:47:20Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503835154",
+    "title": "Senior Manager, Paid Search",
+    "company": "Aspen Dental",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-paid-search-at-aspen-dental-4503835154",
+    "posted_at": "2026-12-23T17:47:20Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-23T18:47:20Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503833313",
+    "title": "Paid Search Lead (B2B) at Independent Full-Funnel Marketing Agency",
+    "company": "Grey Matter Recruitment",
+    "location": "New York, United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-search-lead-b2b-at-independent-full-funnel-marketing-agency-at-grey-matter-recruitment-4503833313",
+    "posted_at": "2026-12-23T17:47:20Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-23T18:47:20Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4461441428",
+    "title": "Orascoptic Sr. Manager, Digital Paid Marketing-Growth & Performance (Madison, WI)",
+    "company": "Nobel Biocare",
+    "location": "Madison, WI",
+    "url": "https://www.linkedin.com/jobs/view/orascoptic-sr-manager-digital-paid-marketing-growth-performance-madison-wi-at-nobel-biocare-4461441428",
+    "posted_at": "2026-12-23T17:45:18Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-23T18:45:18Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4497661898",
     "title": "Senior Director, Microsoft Azure Catalyst & Agentic Operations Product Marketing",
     "company": "Microsoft",
@@ -10,7 +153,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -57,6 +200,110 @@
       "hubspot marketing"
     ],
     "found_at": "2026-12-23T17:44:13Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4488395462",
+    "title": "Senior Analyst, Search - SEM",
+    "company": "Spark Foundry",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/senior-analyst-search-sem-at-spark-foundry-4488395462",
+    "posted_at": "2026-12-23T16:47:20Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-23T18:47:20Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4489657731",
+    "title": "Director, Paid Search",
+    "company": "dentsu",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/director-paid-search-at-dentsu-4489657731",
+    "posted_at": "2026-12-23T16:47:20Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "found_at": "2026-12-23T18:47:20Z"
+  },
+  {
+    "id": "li-4504906191",
+    "title": "Senior Manager, Paid Search",
+    "company": "The Aspen Group",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-paid-search-at-the-aspen-group-4504906191",
+    "posted_at": "2026-12-23T16:47:20Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-23T18:47:20Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504684911",
+    "title": "Performance Marketing Specialist",
+    "company": "PROS",
+    "location": "Houston, TX",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-specialist-at-pros-4504684911",
+    "posted_at": "2026-12-23T16:45:18Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing",
+      "media buyer",
+      "paid search",
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-23T18:45:18Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505967392",
+    "title": "URBN - Director, Growth Marketing",
+    "company": "URBN (Urban Outfitters, Anthropologie Group, Free People & Nuuly)",
+    "location": "Philadelphia, PA",
+    "url": "https://www.linkedin.com/jobs/view/urbn-director-growth-marketing-at-urbn-urban-outfitters-anthropologie-group-free-people-nuuly-4505967392",
+    "posted_at": "2026-12-23T16:45:18Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-23T18:45:18Z",
     "apply_verified": true
   },
   {
@@ -323,6 +570,26 @@
     "found_at": "2026-12-23T16:45:25Z"
   },
   {
+    "id": "li-4497096145",
+    "title": "Performance Marketing Manager",
+    "company": "Tactacam",
+    "location": "Billings, MT",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-tactacam-4497096145",
+    "posted_at": "2026-12-23T14:45:18Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-23T18:45:18Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4497314063",
     "title": "Head of Marketing - AI Infrastructure",
     "company": "Blue Signal Search",
@@ -398,7 +665,8 @@
     "source": "linkedin",
     "keywords": [
       "digital performance",
-      "growth marketing"
+      "growth marketing",
+      "performance marketing"
     ],
     "found_at": "2026-12-23T14:48:37Z",
     "apply_verified": true
@@ -684,7 +952,8 @@
     "source": "linkedin",
     "keywords": [
       "pinterest ads",
-      "paid social"
+      "paid social",
+      "paid media"
     ],
     "found_at": "2026-12-23T13:34:35Z",
     "apply_verified": true
@@ -750,6 +1019,26 @@
       "b2b marketing"
     ],
     "found_at": "2026-12-23T14:48:39Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4494886709",
+    "title": "Paid Media Manager (B2B)",
+    "company": "Creative Circle",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-b2b-at-creative-circle-4494886709",
+    "posted_at": "2026-12-23T11:47:20Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "found_at": "2026-12-23T18:47:20Z",
     "apply_verified": true
   },
   {
@@ -1049,7 +1338,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-media-strategist-at-digital-reach-agency-4505673171",
     "posted_at": "2026-12-23T06:20:03Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -3965,7 +4254,7 @@
     "url": "https://www.linkedin.com/jobs/view/media-buyer-native-at-clearlink-4494558460",
     "posted_at": "2026-12-22T13:45:03Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4523,7 +4812,7 @@
     "url": "https://www.linkedin.com/jobs/view/b2b-paid-search-account-director-at-independent-full-funnel-marketing-agency-at-grey-matter-recruitment-4492632184",
     "posted_at": "2026-12-22T10:13:49Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -6834,7 +7123,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-search-specialist-at-robert-half-4504074076",
     "posted_at": "2026-12-21T19:53:30Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -7267,367 +7556,6 @@
       "facebook ads"
     ],
     "found_at": "2026-12-22T04:47:43Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504840580",
-    "title": "Demand Generation Manager",
-    "company": "Red Oak",
-    "location": "Austin, TX",
-    "url": "https://www.linkedin.com/jobs/view/demand-generation-manager-at-red-oak-4504840580",
-    "posted_at": "2026-12-21T18:44:59Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "found_at": "2026-12-22T15:44:59Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504059485",
-    "title": "Director of Growth",
-    "company": "LHH",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-of-growth-at-lhh-4504059485",
-    "posted_at": "2026-12-21T18:41:39Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "linkedin ads",
-      "digital performance",
-      "growth marketing",
-      "user acquisition",
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-21T19:41:39Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504070213",
-    "title": "Senior Digital Media Buyer",
-    "company": "Furman Roth Advertising",
-    "location": "Manhattan, NY",
-    "url": "https://www.linkedin.com/jobs/view/senior-digital-media-buyer-at-furman-roth-advertising-4504070213",
-    "posted_at": "2026-12-21T18:41:39Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media",
-      "media buyer",
-      "paid social",
-      "digital advertising",
-      "paid acquisition",
-      "user acquisition",
-      "facebook ads"
-    ],
-    "found_at": "2026-12-21T19:41:39Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504851624",
-    "title": "Performance Marketing Manager (Remote, Phoenix)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-remote-phoenix-at-blacksmith-agency-4504851624",
-    "posted_at": "2026-12-21T18:41:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing"
-    ],
-    "found_at": "2026-12-21T19:41:38Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4484569995",
-    "title": "Senior Associate, Paid Social",
-    "company": "dentsu",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/senior-associate-paid-social-at-dentsu-4484569995",
-    "posted_at": "2026-12-21T18:39:19Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid social",
-      "social media advertising",
-      "facebook ads"
-    ],
-    "found_at": "2026-12-21T21:39:19Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504064246",
-    "title": "Marketing Manager",
-    "company": "Evlo AI",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-evlo-ai-4504064246",
-    "posted_at": "2026-12-21T18:39:04Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "found_at": "2026-12-21T22:39:04Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504848358",
-    "title": "E-Comm Digital Marketing Manager",
-    "company": "Felina Lingerie",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/e-comm-digital-marketing-manager-at-felina-lingerie-4504848358",
-    "posted_at": "2026-12-21T18:39:04Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing",
-      "ecommerce marketing",
-      "growth marketing"
-    ],
-    "found_at": "2026-12-21T22:39:04Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504842426",
-    "title": "Analyst Hotel Level Marketing, Agency Solutions",
-    "company": "Hilton",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/analyst-hotel-level-marketing-agency-solutions-at-hilton-4504842426",
-    "posted_at": "2026-12-21T18:39:03Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital performance"
-    ],
-    "found_at": "2026-12-21T22:39:03Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504055713",
-    "title": "Retail and Paid Media Specialist",
-    "company": "OdoBan | Clean Control Corporation",
-    "location": "Warner Robins, GA",
-    "url": "https://www.linkedin.com/jobs/view/retail-and-paid-media-specialist-at-odoban-clean-control-corporation-4504055713",
-    "posted_at": "2026-12-21T18:37:33Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads",
-      "tiktok ads",
-      "retail media"
-    ],
-    "found_at": "2026-12-21T20:37:33Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504060403",
-    "title": "SEO / SEM Specialist",
-    "company": "Evlo AI",
-    "location": "Miami, FL",
-    "url": "https://www.linkedin.com/jobs/view/seo-sem-specialist-at-evlo-ai-4504060403",
-    "posted_at": "2026-12-21T18:37:31Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google shopping"
-    ],
-    "found_at": "2026-12-21T20:37:31Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504857159",
-    "title": "Search Marketing Manager (Remote, Seattle)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-seattle-at-blacksmith-agency-4504857159",
-    "posted_at": "2026-12-21T18:37:29Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google ads",
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-21T20:37:29Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504857105",
-    "title": "Search Marketing Manager (Remote, Tampa)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-tampa-at-blacksmith-agency-4504857105",
-    "posted_at": "2026-12-21T18:37:29Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google ads",
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-21T20:37:29Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504063403",
-    "title": "Marketing Technology Developer (Remote)",
-    "company": "CLA (CliftonLarsonAllen)",
-    "location": "Boise, ID",
-    "url": "https://www.linkedin.com/jobs/view/marketing-technology-developer-remote-at-cla-cliftonlarsonallen-4504063403",
-    "posted_at": "2026-12-21T18:34:47Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech",
-      "microsoft ads"
-    ],
-    "found_at": "2026-12-21T18:42:47Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4485660965",
-    "title": "Growth Marketing Manager",
-    "company": "Fuel Cycle",
-    "location": "Los Angeles Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-fuel-cycle-4485660965",
-    "posted_at": "2026-12-21T18:31:20Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "found_at": "2026-12-21T23:31:20Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502141042",
-    "title": "Product Marketing",
-    "company": "Recruiting from Scratch",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/product-marketing-at-recruiting-from-scratch-4502141042",
-    "posted_at": "2026-12-21T18:30:49Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-21T18:42:49Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504833603",
-    "title": "Director of Marketing, Tools BU",
-    "company": "SolarWinds",
-    "location": "Austin, TX",
-    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-tools-bu-at-solarwinds-4504833603",
-    "posted_at": "2026-12-21T17:57:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing",
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-22T01:57:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504833802",
-    "title": "Growth Marketing Manager",
-    "company": "Motion Recruitment",
-    "location": "San Diego, CA",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-motion-recruitment-4504833802",
-    "posted_at": "2026-12-21T17:51:53Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-21T18:42:53Z",
     "apply_verified": true
   }
 ]
