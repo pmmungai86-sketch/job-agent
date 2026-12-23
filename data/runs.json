@@ -1,41 +1,5 @@
 [
   {
-    "run_at": "2026-12-21T05:02:48Z",
-    "keywords": [
-      "ppc",
-      "google ads",
-      "google shopping",
-      "performance max",
-      "microsoft ads",
-      "youtube ads"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "ppc": 10,
-      "google ads": 10,
-      "google shopping": 0,
-      "performance max": 10,
-      "microsoft ads": 10,
-      "youtube ads": 10
-    },
-    "new_jobs": 16,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 14,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 4,
-    "easy_apply_total": 61,
-    "total_jobs_tracked": 229,
-    "errors": [
-      "[ppc f_AL] HTTP 429",
-      "[google shopping p0] HTTP 429",
-      "[performance max f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-21T06:05:34Z",
     "keywords": [
       "meta ads",
@@ -1674,6 +1638,37 @@
     "dupes_removed": 5,
     "easy_apply_total": 124,
     "total_jobs_tracked": 423,
+    "errors": []
+  },
+  {
+    "run_at": "2026-12-23T09:21:47Z",
+    "keywords": [
+      "retention marketing",
+      "marketing automation",
+      "marketing operations",
+      "martech",
+      "ai marketing",
+      "hubspot marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "retention marketing": 10,
+      "marketing automation": 10,
+      "marketing operations": 10,
+      "martech": 10,
+      "ai marketing": 10,
+      "hubspot marketing": 10
+    },
+    "new_jobs": 17,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 9,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 7,
+    "easy_apply_total": 118,
+    "total_jobs_tracked": 424,
     "errors": []
   }
 ]

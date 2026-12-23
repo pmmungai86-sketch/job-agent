@@ -1,5 +1,45 @@
 [
   {
+    "id": "li-4505907697",
+    "title": "Marketing Strategist",
+    "company": "Torentify",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-strategist-at-torentify-4505907697",
+    "posted_at": "2026-12-23T08:19:25Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-23T09:19:25Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504657305",
+    "title": "Product Marketing Manager - Enterprise AI",
+    "company": "NVIDIA",
+    "location": "Santa Clara, CA",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-enterprise-ai-at-nvidia-4504657305",
+    "posted_at": "2026-12-23T07:19:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-23T09:19:24Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503568985",
     "title": "WorkForce Software, Marketing Manager, Alliances",
     "company": "ADP",
@@ -10,7 +50,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +70,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -50,7 +90,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -71,7 +111,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -91,13 +131,33 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "paid acquisition"
     ],
     "found_at": "2026-12-23T05:48:34Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505617528",
+    "title": "Director of Product Marketing – Licensed Data, APIs, MCPs & AI Experiences",
+    "company": "Morningstar",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/director-of-product-marketing-%E2%80%93-licensed-data-apis-mcps-ai-experiences-at-morningstar-4505617528",
+    "posted_at": "2026-12-23T04:19:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-23T09:19:24Z",
     "apply_verified": true
   },
   {
@@ -238,7 +298,8 @@
     "source": "linkedin",
     "keywords": [
       "hubspot marketing",
-      "digital performance"
+      "digital performance",
+      "marketing operations"
     ],
     "found_at": "2026-12-23T01:56:57Z",
     "apply_verified": true
@@ -360,7 +421,8 @@
     "source": "linkedin",
     "keywords": [
       "demand generation",
-      "lead generation"
+      "lead generation",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-23T06:56:58Z",
     "apply_verified": true
@@ -975,7 +1037,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-manager-dtc-lifecycle-marketing-at-iovate-4504498461",
     "posted_at": "2026-12-22T19:56:57Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -1254,6 +1316,26 @@
       "pinterest ads"
     ],
     "found_at": "2026-12-22T21:33:48Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503527784",
+    "title": "Senior Marketing Operations Manager",
+    "company": "Strava",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-operations-manager-at-strava-4503527784",
+    "posted_at": "2026-12-22T18:19:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-23T09:19:22Z",
     "apply_verified": true
   },
   {
@@ -1821,7 +1903,8 @@
     "keywords": [
       "email marketing",
       "crm marketing",
-      "marketing automation"
+      "marketing automation",
+      "martech"
     ],
     "found_at": "2026-12-22T16:47:46Z",
     "apply_verified": true
@@ -1979,7 +2062,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-lifecycle-marketing-at-the-kabbalah-centre-4503514452",
     "posted_at": "2026-12-22T15:49:46Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2724,7 +2807,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-field-marketing-manager-at-scout-global-4495428485",
     "posted_at": "2026-12-22T13:45:04Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4114,7 +4197,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-specialist-customer-engagement-at-yami-4504087898",
     "posted_at": "2026-12-22T02:05:28Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4926,7 +5009,7 @@
     "url": "https://www.linkedin.com/jobs/view/campaign-marketing-manager-subscription-at-twinkl-ltd-4484090279",
     "posted_at": "2026-12-21T22:52:58Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6331,7 +6414,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-marketing-tools-bu-at-solarwinds-4504833603",
     "posted_at": "2026-12-21T17:57:42Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -7693,7 +7776,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-web-martech-at-jobgether-4504024170",
     "posted_at": "2026-12-21T14:40:52Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -8816,70 +8899,6 @@
       "user acquisition"
     ],
     "found_at": "2026-12-21T09:56:27Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502854805",
-    "title": "Paid Social Strategist",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-strategist-at-talenthop-4502854805",
-    "posted_at": "2026-12-21T08:57:43Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads",
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-21T13:57:43Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503653723",
-    "title": "Marketing Director (Demand Generation + Event)",
-    "company": "Quantium",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/marketing-director-demand-generation-%2B-event-at-quantium-4503653723",
-    "posted_at": "2026-12-21T08:54:26Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing",
-      "hubspot marketing",
-      "account-based marketing",
-      "demand generation"
-    ],
-    "found_at": "2026-12-21T09:54:26Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502848970",
-    "title": "Paid Acquisition Manager",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-acquisition-manager-at-talenthop-4502848970",
-    "posted_at": "2026-12-21T08:37:28Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ppc"
-    ],
-    "found_at": "2026-12-21T20:37:28Z",
     "apply_verified": true
   }
 ]
