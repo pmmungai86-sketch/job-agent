@@ -1,5 +1,64 @@
 [
   {
+    "id": "li-4505601668",
+    "title": "Director of Marketing Operations & Analytics",
+    "company": "Intermountain Home Services",
+    "location": "Sandy, UT",
+    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-operations-analytics-at-intermountain-home-services-4505601668",
+    "posted_at": "2026-12-23T01:09:57Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-23T01:56:57Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504624266",
+    "title": "Meta Ads & E-commerce Email Marketing Specialist",
+    "company": "California Automobile Museum",
+    "location": "Sacramento, CA",
+    "url": "https://www.linkedin.com/jobs/view/meta-ads-e-commerce-email-marketing-specialist-at-california-automobile-museum-4504624266",
+    "posted_at": "2026-12-23T00:56:59Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-23T01:56:59Z"
+  },
+  {
+    "id": "li-4497353936",
+    "title": "Head of Product Marketing - Cloud Native and AI",
+    "company": "Nutanix",
+    "location": "San Jose, CA",
+    "url": "https://www.linkedin.com/jobs/view/head-of-product-marketing-cloud-native-and-ai-at-nutanix-4497353936",
+    "posted_at": "2026-12-23T00:56:56Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-23T01:56:56Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4505498373",
     "title": "Customer Marketing Lifecycle Lead",
     "company": "Bloomberg Industry Group",
@@ -10,7 +69,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -32,7 +91,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -52,7 +111,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -75,7 +134,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -83,6 +142,26 @@
       "marketing automation"
     ],
     "found_at": "2026-12-23T00:55:32Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504620154",
+    "title": "Senior Marketing Technology Engineer",
+    "company": "Alteryx",
+    "location": "Irvine, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-technology-engineer-at-alteryx-4504620154",
+    "posted_at": "2026-12-22T22:56:55Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-23T01:56:55Z",
     "apply_verified": true
   },
   {
@@ -166,6 +245,25 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504605466",
+    "title": "Growth & Marketing Associate",
+    "company": "Spottr Labs, Inc",
+    "location": "San Francisco Bay Area",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-associate-at-spottr-labs-inc-4504605466",
+    "posted_at": "2026-12-22T21:56:59Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-23T01:56:59Z"
+  },
+  {
     "id": "li-4504602597",
     "title": "Marketing Coordinator",
     "company": "Auto Care Association",
@@ -181,7 +279,8 @@
     "source": "linkedin",
     "keywords": [
       "email marketing",
-      "crm marketing"
+      "crm marketing",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-23T00:55:32Z",
     "apply_verified": true
@@ -264,7 +363,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-22T22:37:23Z",
     "apply_verified": true
@@ -351,6 +451,25 @@
     "apply_verified": true
   },
   {
+    "id": "li-4505452875",
+    "title": "Interim Senior Director, Digital Marketing",
+    "company": "Motion Recruitment",
+    "location": "Hillsboro, OR",
+    "url": "https://www.linkedin.com/jobs/view/interim-senior-director-digital-marketing-at-motion-recruitment-4505452875",
+    "posted_at": "2026-12-22T20:56:59Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-23T01:56:59Z"
+  },
+  {
     "id": "li-4504605373",
     "title": "Lifecycle Marketing/CRM Specialist",
     "company": "Remote Hunter",
@@ -389,6 +508,26 @@
       "marketing manager"
     ],
     "found_at": "2026-12-22T22:37:24Z"
+  },
+  {
+    "id": "li-4504498461",
+    "title": "Senior Manager, DTC & Lifecycle Marketing",
+    "company": "Iovate",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-dtc-lifecycle-marketing-at-iovate-4504498461",
+    "posted_at": "2026-12-22T19:56:57Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-23T01:56:57Z",
+    "apply_verified": true
   },
   {
     "id": "li-4504602280",
@@ -433,6 +572,46 @@
     "found_at": "2026-12-22T22:37:24Z"
   },
   {
+    "id": "li-4505440883",
+    "title": "Head of Growth and Marketing",
+    "company": "Vitruvio",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/head-of-growth-and-marketing-at-vitruvio-4505440883",
+    "posted_at": "2026-12-22T18:56:57Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-23T01:56:57Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503528827",
+    "title": "Senior Product Marketing Manager - Sitetracker Scout (Agentic AI)",
+    "company": "Sitetracker",
+    "location": "All, MO",
+    "url": "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-sitetracker-scout-agentic-ai-at-sitetracker-4503528827",
+    "posted_at": "2026-12-22T18:56:56Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-23T01:56:56Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4505429811",
     "title": "Marketing Automation Specialist",
     "company": "CooperSurgical",
@@ -447,7 +626,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing automation"
+      "marketing automation",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-23T00:55:36Z",
     "apply_verified": true
@@ -897,7 +1077,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-director-usa-at-revdoc-4505430116",
     "posted_at": "2026-12-22T17:10:40Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -1710,7 +1890,8 @@
     "source": "linkedin",
     "keywords": [
       "growth marketing",
-      "ai marketing"
+      "ai marketing",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-22T15:45:01Z",
     "apply_verified": true
@@ -1792,7 +1973,8 @@
     "keywords": [
       "hubspot marketing"
     ],
-    "found_at": "2026-12-22T17:42:40Z"
+    "found_at": "2026-12-22T17:42:40Z",
+    "apply_verified": true
   },
   {
     "id": "li-4503193809",
@@ -1830,7 +2012,8 @@
     "source": "linkedin",
     "keywords": [
       "marketing operations",
-      "martech"
+      "martech",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-22T17:42:37Z",
     "apply_verified": true
@@ -2028,7 +2211,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-field-marketing-manager-at-scout-global-4495428485",
     "posted_at": "2026-12-22T13:45:04Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2160,7 +2343,8 @@
     "keywords": [
       "hubspot marketing"
     ],
-    "found_at": "2026-12-22T17:42:40Z"
+    "found_at": "2026-12-22T17:42:40Z",
+    "apply_verified": true
   },
   {
     "id": "li-4496547959",
@@ -2282,7 +2466,8 @@
     "source": "linkedin",
     "keywords": [
       "demand generation",
-      "account-based marketing"
+      "account-based marketing",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-22T15:44:59Z",
     "apply_verified": true
@@ -3149,7 +3334,7 @@
     "url": "https://www.linkedin.com/jobs/view/account-executive-digital-marketing-at-channel-factory-4503142662",
     "posted_at": "2026-12-22T03:58:41Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -3212,7 +3397,7 @@
     "url": "https://www.linkedin.com/jobs/view/head-of-partner-marketing-at-pax-recruiting-4504409249",
     "posted_at": "2026-12-22T03:19:11Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4123,7 +4308,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-automation-manager-at-collette-4494404685",
     "posted_at": "2026-12-21T22:57:38Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5100,7 +5285,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-operations-specialist-at-gate-sentry-4504023739",
     "posted_at": "2026-12-21T19:19:11Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5589,7 +5774,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-marketing-tools-bu-at-solarwinds-4504833603",
     "posted_at": "2026-12-21T17:57:42Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6644,7 +6829,7 @@
     "url": "https://www.linkedin.com/jobs/view/sales-and-marketing-coordinator-at-fusion-performance-group-4504817239",
     "posted_at": "2026-12-21T15:19:11Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6887,7 +7072,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-director-marketing-automation-technology-at-informa-techtarget-4504813273",
     "posted_at": "2026-12-21T14:40:53Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6951,7 +7136,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-web-martech-at-jobgether-4504024170",
     "posted_at": "2026-12-21T14:40:52Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -8104,7 +8289,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-director-demand-generation-%2B-event-at-quantium-4503653723",
     "posted_at": "2026-12-21T08:54:26Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -8427,7 +8612,7 @@
     "url": "https://www.linkedin.com/jobs/view/technical-product-marketing-manager-at-lumafield-4500503647",
     "posted_at": "2026-12-21T05:44:17Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -8675,46 +8860,6 @@
       "google shopping"
     ],
     "found_at": "2026-12-21T13:01:17Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503620937",
-    "title": "Creative Marketing Specialist",
-    "company": "SCP Agency",
-    "location": "Joplin, MO",
-    "url": "https://www.linkedin.com/jobs/view/creative-marketing-specialist-at-scp-agency-4503620937",
-    "posted_at": "2026-12-21T01:54:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "social media advertising"
-    ],
-    "found_at": "2026-12-21T14:54:38Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504538663",
-    "title": "Director of Marketing",
-    "company": "Versique Executive, Professional & Interim Recruiting",
-    "location": "Minneapolis, MN",
-    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-at-versique-executive-professional-interim-recruiting-4504538663",
-    "posted_at": "2026-12-21T01:32:22Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 5,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-21T02:32:22Z",
     "apply_verified": true
   }
 ]
