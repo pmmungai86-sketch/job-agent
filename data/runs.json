@@ -1,38 +1,5 @@
 [
   {
-    "run_at": "2026-12-21T09:58:53Z",
-    "keywords": [
-      "b2b marketing",
-      "ecommerce marketing",
-      "retail media",
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "b2b marketing": 10,
-      "ecommerce marketing": 0,
-      "retail media": 10,
-      "email marketing": 10,
-      "crm marketing": 10,
-      "lifecycle marketing": 10
-    },
-    "new_jobs": 18,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 12,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 2,
-    "easy_apply_total": 62,
-    "total_jobs_tracked": 240,
-    "errors": [
-      "[ecommerce marketing p0] HTTP 429"
-    ]
-  },
-  {
     "run_at": "2026-12-21T10:55:34Z",
     "keywords": [
       "retention marketing",
@@ -1663,6 +1630,39 @@
     "dupes_removed": 9,
     "easy_apply_total": 119,
     "total_jobs_tracked": 397,
+    "errors": [
+      "[verify li-4505907697] HTTP 404"
+    ]
+  },
+  {
+    "run_at": "2026-12-23T13:37:00Z",
+    "keywords": [
+      "linkedin ads",
+      "pinterest ads",
+      "paid social",
+      "social media advertising",
+      "digital advertising",
+      "paid acquisition"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "linkedin ads": 10,
+      "pinterest ads": 10,
+      "paid social": 10,
+      "social media advertising": 10,
+      "digital advertising": 10,
+      "paid acquisition": 10
+    },
+    "new_jobs": 19,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 12,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 9,
+    "easy_apply_total": 123,
+    "total_jobs_tracked": 395,
     "errors": [
       "[verify li-4505907697] HTTP 404"
     ]
