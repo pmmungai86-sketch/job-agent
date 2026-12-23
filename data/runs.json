@@ -1,36 +1,5 @@
 [
   {
-    "run_at": "2026-12-21T11:50:24Z",
-    "keywords": [
-      "gohighlevel",
-      "manychat",
-      "fractional marketing",
-      "performance marketing",
-      "paid media",
-      "media buyer"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "gohighlevel": 10,
-      "manychat": 10,
-      "fractional marketing": 9,
-      "performance marketing": 10,
-      "paid media": 10,
-      "media buyer": 10
-    },
-    "new_jobs": 18,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 15,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 3,
-    "easy_apply_total": 60,
-    "total_jobs_tracked": 239,
-    "errors": []
-  },
-  {
     "run_at": "2026-12-21T13:05:33Z",
     "keywords": [
       "paid search",
@@ -1663,6 +1632,40 @@
     "total_jobs_tracked": 383,
     "errors": [
       "[digital performance f_AL] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-23T15:52:52Z",
+    "keywords": [
+      "customer acquisition",
+      "user acquisition",
+      "account-based marketing",
+      "b2b marketing",
+      "ecommerce marketing",
+      "retail media"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "customer acquisition": 10,
+      "user acquisition": 10,
+      "account-based marketing": 10,
+      "b2b marketing": 10,
+      "ecommerce marketing": 10,
+      "retail media": 0
+    },
+    "new_jobs": 19,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 26,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 6,
+    "easy_apply_total": 115,
+    "total_jobs_tracked": 370,
+    "errors": [
+      "[ecommerce marketing f_AL] HTTP 429",
+      "[retail media p0] HTTP 429"
     ]
   }
 ]
