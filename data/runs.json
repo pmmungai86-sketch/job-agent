@@ -1,40 +1,5 @@
 [
   {
-    "run_at": "2026-12-21T18:47:06Z",
-    "keywords": [
-      "martech",
-      "ai marketing",
-      "hubspot marketing",
-      "gohighlevel",
-      "manychat",
-      "fractional marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "martech": 10,
-      "ai marketing": 10,
-      "hubspot marketing": 10,
-      "gohighlevel": 10,
-      "manychat": 10,
-      "fractional marketing": 8
-    },
-    "new_jobs": 28,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 29,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 3,
-    "easy_apply_total": 75,
-    "total_jobs_tracked": 269,
-    "errors": [
-      "[martech f_AL] HTTP 429",
-      "[hubspot marketing f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-21T19:50:05Z",
     "keywords": [
       "performance marketing",
@@ -1660,6 +1625,41 @@
     "easy_apply_total": 114,
     "total_jobs_tracked": 360,
     "errors": [
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-23T22:47:11Z",
+    "keywords": [
+      "demand generation",
+      "lead generation",
+      "growth marketing",
+      "customer acquisition",
+      "user acquisition",
+      "account-based marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "demand generation": 10,
+      "lead generation": 10,
+      "growth marketing": 10,
+      "customer acquisition": 9,
+      "user acquisition": 10,
+      "account-based marketing": 0
+    },
+    "new_jobs": 22,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 23,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 7,
+    "easy_apply_total": 111,
+    "total_jobs_tracked": 352,
+    "errors": [
+      "[demand generation f_AL] HTTP 429",
+      "[account-based marketing p0] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
