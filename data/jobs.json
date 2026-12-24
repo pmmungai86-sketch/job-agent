@@ -1,5 +1,88 @@
 [
   {
+    "id": "li-4503911008",
+    "title": "Digital Marketing Manager, Email and Marketing Automation",
+    "company": "Allegion",
+    "location": "Carmel, IN",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-email-and-marketing-automation-at-allegion-4503911008",
+    "posted_at": "2026-12-24T07:43:14Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing",
+      "marketing automation"
+    ],
+    "found_at": "2026-12-24T08:07:14Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504958946",
+    "title": "Senior Marketing Technology Specialist",
+    "company": "Domino's",
+    "location": "Ann Arbor, MI",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-technology-specialist-at-domino-s-4504958946",
+    "posted_at": "2026-12-24T07:07:15Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing",
+      "marketing operations"
+    ],
+    "found_at": "2026-12-24T08:07:15Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504956975",
+    "title": "Marketing Operations Lead (Remote)",
+    "company": "Crewlia",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4504956975",
+    "posted_at": "2026-12-24T06:09:18Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-24T08:09:18Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505102543",
+    "title": "Senior Marketing Automation Specialist",
+    "company": "Consumers Credit Union",
+    "location": "Lake Forest, IL",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-automation-specialist-at-consumers-credit-union-4505102543",
+    "posted_at": "2026-12-24T06:07:14Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing",
+      "marketing automation"
+    ],
+    "found_at": "2026-12-24T08:07:14Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504968210",
     "title": "Paid Media Analyst",
     "company": "Digital Third Coast",
@@ -10,7 +93,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +113,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -96,6 +179,26 @@
       "user acquisition"
     ],
     "found_at": "2026-12-24T04:50:13Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4506122434",
+    "title": "Sales and Marketing Operations Manager",
+    "company": "Crane 1 Services",
+    "location": "West Chester, OH",
+    "url": "https://www.linkedin.com/jobs/view/sales-and-marketing-operations-manager-at-crane-1-services-4506122434",
+    "posted_at": "2026-12-24T02:09:18Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-24T08:09:18Z",
     "apply_verified": true
   },
   {
@@ -671,7 +774,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-hl-real-estate-group-4494176711",
     "posted_at": "2026-12-23T21:52:15Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -908,7 +1011,8 @@
     "keywords": [
       "retention marketing"
     ],
-    "found_at": "2026-12-24T00:52:13Z"
+    "found_at": "2026-12-24T00:52:13Z",
+    "apply_verified": true
   },
   {
     "id": "li-4506103267",
@@ -960,7 +1064,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-campaign-manager-at-ssp-innovations-llc-4504917596",
     "posted_at": "2026-12-23T19:38:50Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -1533,7 +1637,8 @@
     "source": "linkedin",
     "keywords": [
       "crm marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-23T23:38:50Z",
     "apply_verified": true
@@ -1927,6 +2032,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4500729693",
+    "title": "Growth Marketing Specialist",
+    "company": "AppCard, Inc.",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-specialist-at-appcard-inc-4500729693",
+    "posted_at": "2026-12-23T16:09:16Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "found_at": "2026-12-24T08:09:16Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4505944839",
     "title": "HubSpot Professionals (Admin, RevOps, Marketing, Sales Ops, Architects) | Join our talent network!",
     "company": "OnBoard",
@@ -1934,7 +2059,7 @@
     "url": "https://www.linkedin.com/jobs/view/hubspot-professionals-admin-revops-marketing-sales-ops-architects-join-our-talent-network%21-at-onboard-4505944839",
     "posted_at": "2026-12-23T15:47:27Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -1964,7 +2089,8 @@
     "keywords": [
       "lifecycle marketing",
       "marketing automation",
-      "email marketing"
+      "email marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-23T16:45:25Z",
     "apply_verified": true
@@ -2273,7 +2399,8 @@
     "keywords": [
       "retention marketing"
     ],
-    "found_at": "2026-12-23T16:45:25Z"
+    "found_at": "2026-12-23T16:45:25Z",
+    "apply_verified": true
   },
   {
     "id": "li-4497096145",
@@ -2821,7 +2948,8 @@
     "source": "linkedin",
     "keywords": [
       "growth marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-23T14:52:42Z",
     "apply_verified": true
@@ -5071,7 +5199,7 @@
     "url": "https://www.linkedin.com/jobs/view/salesforce-marketing-cloud-developer-at-volto-consulting-4505426708",
     "posted_at": "2026-12-22T17:30:38Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -7125,49 +7253,6 @@
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads"
-    ],
-    "found_at": "2026-12-22T12:17:27Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505168193",
-    "title": "Marketing Specialist",
-    "company": "Digivance Solutions",
-    "location": "San Francisco Bay Area",
-    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-digivance-solutions-4505168193",
-    "posted_at": "2026-12-22T07:38:26Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "user acquisition",
-      "google ads",
-      "meta ads",
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-22T08:03:26Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505158418",
-    "title": "Paid Media Consultant",
-    "company": "GNW Consulting",
-    "location": "Chandler, AZ",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-consultant-at-gnw-consulting-4505158418",
-    "posted_at": "2026-12-22T07:17:27Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
