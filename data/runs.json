@@ -1,38 +1,5 @@
 [
   {
-    "run_at": "2026-12-22T13:41:32Z",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "tiktok ads",
-      "linkedin ads",
-      "pinterest ads",
-      "paid social"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "meta ads": 10,
-      "facebook ads": 10,
-      "tiktok ads": 10,
-      "linkedin ads": 10,
-      "pinterest ads": 10,
-      "paid social": 10
-    },
-    "new_jobs": 21,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 15,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 9,
-    "easy_apply_total": 106,
-    "total_jobs_tracked": 355,
-    "errors": [
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-22T14:50:57Z",
     "keywords": [
       "social media advertising",
@@ -1656,5 +1623,38 @@
     "easy_apply_total": 115,
     "total_jobs_tracked": 321,
     "errors": []
+  },
+  {
+    "run_at": "2026-12-24T17:46:54Z",
+    "keywords": [
+      "gohighlevel",
+      "manychat",
+      "fractional marketing",
+      "performance marketing",
+      "paid media",
+      "media buyer"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "gohighlevel": 10,
+      "manychat": 10,
+      "fractional marketing": 10,
+      "performance marketing": 10,
+      "paid media": 10,
+      "media buyer": 10
+    },
+    "new_jobs": 25,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 21,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 7,
+    "easy_apply_total": 115,
+    "total_jobs_tracked": 318,
+    "errors": [
+      "[gohighlevel f_AL] HTTP 429"
+    ]
   }
 ]

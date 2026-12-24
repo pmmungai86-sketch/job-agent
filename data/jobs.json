@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4506190472",
+    "title": "Senior Digital Marketing Manager",
+    "company": "Strickland Brothers 10 Minute Oil Change",
+    "location": "Winston-Salem, NC",
+    "url": "https://www.linkedin.com/jobs/view/senior-digital-marketing-manager-at-strickland-brothers-10-minute-oil-change-4506190472",
+    "posted_at": "2026-12-24T17:06:32Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-24T17:42:32Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4460679288",
     "title": "Principal Product Marketing Manager, Glean Intelligence",
     "company": "Glean",
@@ -10,7 +30,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +50,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -50,7 +70,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -70,13 +90,74 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "marketing operations"
     ],
     "found_at": "2026-12-24T16:43:44Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4480709711",
+    "title": "Paid Media Manager",
+    "company": "Optimal",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-at-optimal-4480709711",
+    "posted_at": "2026-12-24T15:42:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-24T17:42:32Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4481291262",
+    "title": "Performance Marketing Manager",
+    "company": "1Password",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-1password-4481291262",
+    "posted_at": "2026-12-24T15:42:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-24T17:42:31Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504073001",
+    "title": "Senior Performance Marketing I",
+    "company": "Kendra Scott",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/senior-performance-marketing-i-at-kendra-scott-4504073001",
+    "posted_at": "2026-12-24T15:42:31Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing",
+      "media buyer"
+    ],
+    "found_at": "2026-12-24T17:42:31Z",
     "apply_verified": true
   },
   {
@@ -179,6 +260,26 @@
       "ai marketing"
     ],
     "found_at": "2026-12-24T16:43:46Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4497150182",
+    "title": "Head of Lifecycle Marketing",
+    "company": "Manychat",
+    "location": "New York, United States",
+    "url": "https://www.linkedin.com/jobs/view/head-of-lifecycle-marketing-at-manychat-4497150182",
+    "posted_at": "2026-12-24T13:40:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "manychat"
+    ],
+    "found_at": "2026-12-24T17:40:29Z",
     "apply_verified": true
   },
   {
@@ -384,6 +485,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4506166235",
+    "title": "Director, Paid Media Planning & Strategy - Minnesota preferred",
+    "company": "UnitedHealthcare",
+    "location": "Minnetonka, MN",
+    "url": "https://www.linkedin.com/jobs/view/director-paid-media-planning-strategy-minnesota-preferred-at-unitedhealthcare-4506166235",
+    "posted_at": "2026-12-24T11:42:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-24T17:42:32Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4496986411",
     "title": "Paid Acquisition Growth Marketer",
     "company": "Vibe.co",
@@ -399,7 +520,9 @@
     "source": "linkedin",
     "keywords": [
       "digital advertising",
-      "user acquisition"
+      "user acquisition",
+      "performance marketing",
+      "media buyer"
     ],
     "found_at": "2026-12-24T13:37:17Z",
     "apply_verified": true
@@ -1187,7 +1310,9 @@
       "meta ads",
       "paid acquisition",
       "demand generation",
-      "user acquisition"
+      "user acquisition",
+      "performance marketing",
+      "paid media"
     ],
     "found_at": "2026-12-24T11:19:24Z",
     "apply_verified": true
@@ -1483,7 +1608,8 @@
     "source": "linkedin",
     "keywords": [
       "meta ads",
-      "facebook ads"
+      "facebook ads",
+      "media buyer"
     ],
     "found_at": "2026-12-24T03:51:20Z",
     "apply_verified": true
@@ -2638,6 +2764,126 @@
     "apply_verified": true
   },
   {
+    "id": "li-4503553576",
+    "title": "Marketing Specialist (Senior) [AQ-32155]",
+    "company": "Aquent",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-senior-aq-32155-at-aquent-4503553576",
+    "posted_at": "2026-12-23T17:40:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-24T17:40:30Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505480500",
+    "title": "[Contract] Product Marketing Manager",
+    "company": "Clever Inc.",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/contract-product-marketing-manager-at-clever-inc-4505480500",
+    "posted_at": "2026-12-23T17:40:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-24T17:40:30Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4487194130",
+    "title": "Director, Brand Marketing - Brand Management, Marketing Strategy",
+    "company": "Creative Circle",
+    "location": "Burbank, CA",
+    "url": "https://www.linkedin.com/jobs/view/director-brand-marketing-brand-management-marketing-strategy-at-creative-circle-4487194130",
+    "posted_at": "2026-12-23T17:40:30Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-24T17:40:30Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504693128",
+    "title": "Growth Strategist (Fractional)",
+    "company": "Jobgether",
+    "location": "Florida, United States",
+    "url": "https://www.linkedin.com/jobs/view/growth-strategist-fractional-at-jobgether-4504693128",
+    "posted_at": "2026-12-23T17:40:30Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-24T17:40:30Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4498881896",
+    "title": "Marketing Director - Remote",
+    "company": "YO HR Consultancy",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-director-remote-at-yo-hr-consultancy-4498881896",
+    "posted_at": "2026-12-23T17:40:30Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-24T17:40:30Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4496650790",
+    "title": "Data Scientist II, Marketing Analytics",
+    "company": "Match",
+    "location": "Los Angeles, CA",
+    "url": "https://www.linkedin.com/jobs/view/data-scientist-ii-marketing-analytics-at-match-4496650790",
+    "posted_at": "2026-12-23T17:40:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "manychat"
+    ],
+    "found_at": "2026-12-24T17:40:29Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504910369",
     "title": "Sr. Director of Lifecycle Marketing",
     "company": "Lucky Strike Entertainment",
@@ -3062,7 +3308,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital advertising"
+      "digital advertising",
+      "performance marketing"
     ],
     "found_at": "2026-12-24T13:37:17Z",
     "apply_verified": true
@@ -4141,7 +4388,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-associate-growth-manager-at-jobgether-4504680592",
     "posted_at": "2026-12-23T12:34:35Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -5072,7 +5319,7 @@
     "url": "https://www.linkedin.com/jobs/view/meta-ads-e-commerce-email-marketing-specialist-at-california-automobile-museum-4504624266",
     "posted_at": "2026-12-23T00:56:59Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 4,
@@ -6387,324 +6634,6 @@
     "source": "linkedin",
     "keywords": [
       "fractional marketing"
-    ],
-    "found_at": "2026-12-22T18:44:38Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4487659590",
-    "title": "ET MarTech / AdTech - Business Solution Architect Associate Director",
-    "company": "EY",
-    "location": "Minneapolis, MN",
-    "url": "https://www.linkedin.com/jobs/view/et-martech-adtech-business-solution-architect-associate-director-at-ey-4487659590",
-    "posted_at": "2026-12-22T17:42:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech"
-    ],
-    "found_at": "2026-12-23T17:42:10Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503759784",
-    "title": "Senior Associate, Paid Social",
-    "company": "IPG Mediabrands",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/senior-associate-paid-social-at-ipg-mediabrands-4503759784",
-    "posted_at": "2026-12-22T17:41:46Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads",
-      "pinterest ads",
-      "paid social"
-    ],
-    "found_at": "2026-12-22T20:41:46Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4488824838",
-    "title": "Growth Marketing Manager",
-    "company": "Eon.io",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-eon-io-4488824838",
-    "posted_at": "2026-12-22T17:41:45Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads",
-      "demand generation",
-      "growth marketing",
-      "user acquisition",
-      "performance marketing",
-      "digital performance"
-    ],
-    "found_at": "2026-12-22T20:41:45Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4482033872",
-    "title": "Marketing Manager",
-    "company": "Marriott International",
-    "location": "Sarasota, FL",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-marriott-international-4482033872",
-    "posted_at": "2026-12-22T17:37:24Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-22T22:37:24Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504473701",
-    "title": "Field Marketing Manager",
-    "company": "Backbase",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-at-backbase-4504473701",
-    "posted_at": "2026-12-22T17:32:46Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-22T23:32:46Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505426708",
-    "title": "Salesforce Marketing Cloud Developer",
-    "company": "VOLTO Consulting",
-    "location": "Charlotte, NC",
-    "url": "https://www.linkedin.com/jobs/view/salesforce-marketing-cloud-developer-at-volto-consulting-4505426708",
-    "posted_at": "2026-12-22T17:30:38Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech",
-      "marketing automation",
-      "crm marketing"
-    ],
-    "found_at": "2026-12-22T17:42:38Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504476548",
-    "title": "Senior Lifecycle Marketing Manage",
-    "company": "Imprint",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/senior-lifecycle-marketing-manage-at-imprint-4504476548",
-    "posted_at": "2026-12-22T17:22:35Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retention marketing"
-    ],
-    "found_at": "2026-12-22T17:42:35Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505430116",
-    "title": "Marketing Director - USA",
-    "company": "RevDoc",
-    "location": "Tampa, FL",
-    "url": "https://www.linkedin.com/jobs/view/marketing-director-usa-at-revdoc-4505430116",
-    "posted_at": "2026-12-22T17:10:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-22T17:42:40Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505425525",
-    "title": "Marketing Director",
-    "company": "Harrington Starr",
-    "location": "New York City Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/marketing-director-at-harrington-starr-4505425525",
-    "posted_at": "2026-12-22T16:57:40Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-22T17:42:40Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505421544",
-    "title": "Marketing Manager",
-    "company": "The Equus Group",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-the-equus-group-4505421544",
-    "posted_at": "2026-12-22T16:50:38Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-23T05:50:38Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503533136",
-    "title": "Director of Performance Marketing",
-    "company": "Renegade Furniture Group",
-    "location": "Brooklyn, NY",
-    "url": "https://www.linkedin.com/jobs/view/director-of-performance-marketing-at-renegade-furniture-group-4503533136",
-    "posted_at": "2026-12-22T16:50:22Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "paid acquisition"
-    ],
-    "found_at": "2026-12-23T02:50:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503508797",
-    "title": "Paid Search Manager",
-    "company": "Townsquare Ignite",
-    "location": "Charlotte, NC",
-    "url": "https://www.linkedin.com/jobs/view/paid-search-manager-at-townsquare-ignite-4503508797",
-    "posted_at": "2026-12-22T16:46:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search"
-    ],
-    "found_at": "2026-12-22T19:46:40Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4494553970",
-    "title": "Customer Marketing Senior Manager, CRM Performance",
-    "company": "FanDuel",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/customer-marketing-senior-manager-crm-performance-at-fanduel-4494553970",
-    "posted_at": "2026-12-22T16:44:47Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing"
-    ],
-    "found_at": "2026-12-22T16:47:47Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504462774",
-    "title": "Paid Search Associate Planner",
-    "company": "EVERSANA INTOUCH",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/paid-search-associate-planner-at-eversana-intouch-4504462774",
-    "posted_at": "2026-12-22T16:44:41Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "paid search",
-      "ppc",
-      "paid acquisition",
-      "search engine marketing",
-      "google shopping"
-    ],
-    "found_at": "2026-12-22T18:44:41Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4496380699",
-    "title": "Director of Performance Marketing",
-    "company": "Continental",
-    "location": "Troy, MI",
-    "url": "https://www.linkedin.com/jobs/view/director-of-performance-marketing-at-continental-4496380699",
-    "posted_at": "2026-12-22T16:44:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "digital marketing",
-      "demand generation",
-      "growth marketing"
     ],
     "found_at": "2026-12-22T18:44:38Z",
     "apply_verified": true
