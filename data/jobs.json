@@ -10,12 +10,13 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "crm marketing",
-      "marketing automation"
+      "marketing automation",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-24T08:07:14Z",
     "apply_verified": true
@@ -31,12 +32,13 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "crm marketing",
-      "marketing operations"
+      "marketing operations",
+      "martech"
     ],
     "found_at": "2026-12-24T08:07:15Z",
     "apply_verified": true
@@ -52,7 +54,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -72,12 +74,13 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "crm marketing",
-      "marketing automation"
+      "marketing automation",
+      "martech"
     ],
     "found_at": "2026-12-24T08:07:14Z",
     "apply_verified": true
@@ -93,7 +96,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -113,7 +116,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -133,7 +136,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -152,7 +155,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2328,7 +2331,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-director-at-crewlia-4505938857",
     "posted_at": "2026-12-23T14:46:15Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2553,7 +2556,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-remote-at-crewlia-4505959141",
     "posted_at": "2026-12-23T13:59:21Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3203,6 +3206,25 @@
     "apply_verified": true
   },
   {
+    "id": "li-4476547717",
+    "title": "Senior Analyst Marketing",
+    "company": "Bank of Hawaii",
+    "location": "Honolulu, HI",
+    "url": "https://www.linkedin.com/jobs/view/senior-analyst-marketing-at-bank-of-hawaii-4476547717",
+    "posted_at": "2026-12-23T09:19:16Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-24T09:19:16Z"
+  },
+  {
     "id": "li-4505907697",
     "title": "Marketing Strategist",
     "company": "Torentify",
@@ -3438,7 +3460,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-remote-at-yo-hr-consultancy-4496430522",
     "posted_at": "2026-12-23T05:20:01Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4309,7 +4331,7 @@
     "url": "https://www.linkedin.com/jobs/view/head-of-user-growth-at-a-c-tech-inc-4504616073",
     "posted_at": "2026-12-22T21:39:28Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -7174,91 +7196,6 @@
       "b2b marketing"
     ],
     "found_at": "2026-12-22T10:19:10Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505151891",
-    "title": "Integrated Marketing Manager (Enterprise)",
-    "company": "Momentive Software",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/integrated-marketing-manager-enterprise-at-momentive-software-4505151891",
-    "posted_at": "2026-12-22T09:19:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-22T10:19:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4407039957",
-    "title": "Senior Paid Social Manager",
-    "company": "Scribd, Inc.",
-    "location": "Seattle, WA",
-    "url": "https://www.linkedin.com/jobs/view/senior-paid-social-manager-at-scribd-inc-4407039957",
-    "posted_at": "2026-12-22T09:13:47Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media",
-      "meta ads",
-      "facebook ads",
-      "paid social",
-      "digital advertising",
-      "social media advertising"
-    ],
-    "found_at": "2026-12-22T11:13:47Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505159468",
-    "title": "Email Marketing Coordinator",
-    "company": "Torentify",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/email-marketing-coordinator-at-torentify-4505159468",
-    "posted_at": "2026-12-22T08:20:41Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing"
-    ],
-    "found_at": "2026-12-22T09:20:41Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505168144",
-    "title": "Growth Marketer",
-    "company": "MyDigitalWork",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketer-at-mydigitalwork-4505168144",
-    "posted_at": "2026-12-22T08:17:27Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads"
-    ],
-    "found_at": "2026-12-22T12:17:27Z",
     "apply_verified": true
   }
 ]
