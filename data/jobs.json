@@ -10,7 +10,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -31,13 +31,33 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "google shopping"
     ],
     "found_at": "2026-12-24T11:19:26Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504202281",
+    "title": "Paid Social Strategist",
+    "company": "TalentHop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-strategist-at-talenthop-4504202281",
+    "posted_at": "2026-12-24T10:11:53Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads"
+    ],
+    "found_at": "2026-12-24T12:11:53Z",
     "apply_verified": true
   },
   {
@@ -51,7 +71,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -74,13 +94,35 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "performance max"
     ],
     "found_at": "2026-12-24T11:19:27Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504969749",
+    "title": "Paid Social Manager",
+    "company": "Jobgether",
+    "location": "Florida, United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-manager-at-jobgether-4504969749",
+    "posted_at": "2026-12-24T08:11:54Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "facebook ads",
+      "paid social"
+    ],
+    "found_at": "2026-12-24T12:11:54Z",
     "apply_verified": true
   },
   {
@@ -94,7 +136,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -116,7 +158,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -285,7 +327,8 @@
     "keywords": [
       "linkedin ads",
       "user acquisition",
-      "youtube ads"
+      "youtube ads",
+      "pinterest ads"
     ],
     "found_at": "2026-12-24T04:50:13Z",
     "apply_verified": true
@@ -350,7 +393,8 @@
       "facebook ads",
       "linkedin ads",
       "paid social",
-      "paid acquisition"
+      "paid acquisition",
+      "meta ads"
     ],
     "found_at": "2026-12-24T01:59:23Z",
     "apply_verified": true
@@ -450,7 +494,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ppc"
+      "ppc",
+      "meta ads"
     ],
     "found_at": "2026-12-24T11:19:24Z",
     "apply_verified": true
@@ -565,6 +610,26 @@
       "email marketing"
     ],
     "found_at": "2026-12-23T23:38:49Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503844734",
+    "title": "Strategist, Paid Social",
+    "company": "Code3",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/strategist-paid-social-at-code3-4503844734",
+    "posted_at": "2026-12-23T23:11:58Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-24T12:11:58Z",
     "apply_verified": true
   },
   {
@@ -727,7 +792,8 @@
     "source": "linkedin",
     "keywords": [
       "paid acquisition",
-      "paid media"
+      "paid media",
+      "meta ads"
     ],
     "found_at": "2026-12-24T04:50:17Z",
     "apply_verified": true
@@ -1028,7 +1094,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-my-senior-health-plan-4502958089",
     "posted_at": "2026-12-23T20:41:49Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -1311,6 +1377,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4505986472",
+    "title": "Paid Social Media Manager (Remote, Detroit)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-media-manager-remote-detroit-at-blacksmith-agency-4505986472",
+    "posted_at": "2026-12-23T19:11:54Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads"
+    ],
+    "found_at": "2026-12-24T12:11:54Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4489673567",
     "title": "Retail Media Senior Associate",
     "company": "PMG",
@@ -1427,7 +1513,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid social"
+      "paid social",
+      "facebook ads"
     ],
     "found_at": "2026-12-23T20:37:08Z",
     "apply_verified": true
@@ -1448,7 +1535,8 @@
     "source": "linkedin",
     "keywords": [
       "paid social",
-      "social media advertising"
+      "social media advertising",
+      "facebook ads"
     ],
     "found_at": "2026-12-23T20:37:08Z",
     "apply_verified": true
@@ -2152,7 +2240,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-rise4-4504491454",
     "posted_at": "2026-12-23T16:37:04Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2204,6 +2292,26 @@
       "google shopping"
     ],
     "found_at": "2026-12-24T11:19:25Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4478636796",
+    "title": "Senior Analyst, Paid Social Media",
+    "company": "Starcom",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/senior-analyst-paid-social-media-at-starcom-4478636796",
+    "posted_at": "2026-12-23T16:11:58Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-24T12:11:58Z",
     "apply_verified": true
   },
   {
@@ -2715,7 +2823,8 @@
     "keywords": [
       "digital performance",
       "growth marketing",
-      "performance marketing"
+      "performance marketing",
+      "meta ads"
     ],
     "found_at": "2026-12-23T14:48:37Z",
     "apply_verified": true
@@ -3073,7 +3182,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-associate-growth-manager-at-jobgether-4504680592",
     "posted_at": "2026-12-23T12:34:35Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -3864,7 +3973,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "user acquisition"
+      "user acquisition",
+      "linkedin ads"
     ],
     "found_at": "2026-12-23T07:01:02Z",
     "apply_verified": true
@@ -3946,7 +4056,8 @@
     "keywords": [
       "meta ads",
       "facebook ads",
-      "paid social"
+      "paid social",
+      "linkedin ads"
     ],
     "found_at": "2026-12-23T04:49:34Z",
     "apply_verified": true
@@ -7049,108 +7160,6 @@
       "youtube ads"
     ],
     "found_at": "2026-12-23T12:14:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505193002",
-    "title": "Marketing Manager",
-    "company": "Esendex",
-    "location": "Virginia, United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-esendex-4505193002",
-    "posted_at": "2026-12-22T11:46:36Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager",
-      "demand generation",
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-22T14:46:36Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503191200",
-    "title": "Field Marketing ABM Manager",
-    "company": "Backbase",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/field-marketing-abm-manager-at-backbase-4503191200",
-    "posted_at": "2026-12-22T11:45:04Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-22T15:45:04Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4481245459",
-    "title": "Head of Growth Marketing",
-    "company": "Slate Auto",
-    "location": "Troy, MI",
-    "url": "https://www.linkedin.com/jobs/view/head-of-growth-marketing-at-slate-auto-4481245459",
-    "posted_at": "2026-12-22T11:45:01Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "found_at": "2026-12-22T15:45:01Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4487035447",
-    "title": "Head of Growth",
-    "company": "Dataworks",
-    "location": "San Francisco Bay Area",
-    "url": "https://www.linkedin.com/jobs/view/head-of-growth-at-dataworks-4487035447",
-    "posted_at": "2026-12-22T11:42:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-22T17:42:40Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502448656",
-    "title": "Marketing Operations Sr Consultant",
-    "company": "Travelers",
-    "location": "Hartford, CT",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-sr-consultant-at-travelers-4502448656",
-    "posted_at": "2026-12-22T11:42:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-22T17:42:37Z",
     "apply_verified": true
   }
 ]
