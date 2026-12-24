@@ -1,38 +1,5 @@
 [
   {
-    "run_at": "2026-12-21T22:43:08Z",
-    "keywords": [
-      "social media advertising",
-      "digital advertising",
-      "paid acquisition",
-      "digital performance",
-      "digital marketing",
-      "marketing manager"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "social media advertising": 10,
-      "digital advertising": 10,
-      "paid acquisition": 10,
-      "digital performance": 10,
-      "digital marketing": 10,
-      "marketing manager": 10
-    },
-    "new_jobs": 29,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 10,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 1,
-    "easy_apply_total": 89,
-    "total_jobs_tracked": 310,
-    "errors": [
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-21T23:37:39Z",
     "keywords": [
       "demand generation",
@@ -1663,5 +1630,36 @@
     "errors": [
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
+  },
+  {
+    "run_at": "2026-12-24T02:58:42Z",
+    "keywords": [
+      "paid search",
+      "search engine marketing",
+      "sem",
+      "ppc",
+      "google ads",
+      "google shopping"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "paid search": 10,
+      "search engine marketing": 10,
+      "sem": 10,
+      "ppc": 10,
+      "google ads": 10,
+      "google shopping": 10
+    },
+    "new_jobs": 10,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 13,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 4,
+    "easy_apply_total": 122,
+    "total_jobs_tracked": 342,
+    "errors": []
   }
 ]

@@ -10,11 +10,12 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "media buyer"
+      "media buyer",
+      "ppc"
     ],
     "found_at": "2026-12-24T01:59:23Z",
     "apply_verified": true
@@ -30,7 +31,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -50,7 +51,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -70,7 +71,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -90,7 +91,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -111,13 +112,14 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "performance marketing",
       "paid media",
-      "media buyer"
+      "media buyer",
+      "ppc"
     ],
     "found_at": "2026-12-24T01:59:21Z",
     "apply_verified": true
@@ -133,7 +135,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -153,7 +155,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -179,7 +181,8 @@
     "source": "linkedin",
     "keywords": [
       "paid media",
-      "media buyer"
+      "media buyer",
+      "google ads"
     ],
     "found_at": "2026-12-24T01:59:22Z",
     "apply_verified": true
@@ -700,7 +703,8 @@
     "keywords": [
       "ppc",
       "paid acquisition",
-      "media buyer"
+      "media buyer",
+      "google ads"
     ],
     "found_at": "2026-12-23T19:43:40Z",
     "apply_verified": true
@@ -724,7 +728,9 @@
       "paid acquisition",
       "user acquisition",
       "performance marketing",
-      "paid media"
+      "paid media",
+      "paid search",
+      "search engine marketing"
     ],
     "found_at": "2026-12-23T19:43:39Z",
     "apply_verified": true
@@ -1036,7 +1042,8 @@
       "paid search",
       "search engine marketing",
       "ppc",
-      "google shopping"
+      "google shopping",
+      "google ads"
     ],
     "found_at": "2026-12-23T18:47:20Z",
     "apply_verified": true
@@ -1183,7 +1190,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital advertising"
+      "digital advertising",
+      "ppc"
     ],
     "found_at": "2026-12-23T21:34:48Z",
     "apply_verified": true
@@ -1289,7 +1297,9 @@
     "keywords": [
       "paid search",
       "search engine marketing",
-      "paid acquisition"
+      "paid acquisition",
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-23T18:47:20Z",
     "apply_verified": true
@@ -1311,7 +1321,8 @@
     "keywords": [
       "paid search"
     ],
-    "found_at": "2026-12-23T18:47:20Z"
+    "found_at": "2026-12-23T18:47:20Z",
+    "apply_verified": true
   },
   {
     "id": "li-4504906191",
@@ -2694,7 +2705,8 @@
       "linkedin ads",
       "digital advertising",
       "paid acquisition",
-      "user acquisition"
+      "user acquisition",
+      "google shopping"
     ],
     "found_at": "2026-12-23T10:20:02Z",
     "apply_verified": true
@@ -2815,7 +2827,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "performance marketing",
+      "ppc"
     ],
     "found_at": "2026-12-23T10:20:02Z",
     "apply_verified": true
@@ -2878,7 +2891,8 @@
       "paid acquisition",
       "paid search",
       "search engine marketing",
-      "google shopping"
+      "google shopping",
+      "google ads"
     ],
     "found_at": "2026-12-23T05:48:34Z",
     "apply_verified": true
@@ -3222,7 +3236,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google ads"
+      "google ads",
+      "search engine marketing",
+      "google shopping"
     ],
     "found_at": "2026-12-23T11:19:10Z",
     "apply_verified": true
@@ -5019,7 +5035,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-strategist-paid-ads-at-atlantic-group-4505421208",
     "posted_at": "2026-12-22T15:50:44Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5065,7 +5081,7 @@
     "url": "https://www.linkedin.com/jobs/view/associate-manager-search-engine-marketing-sem-at-1-800-flowers-com-inc-4505416235",
     "posted_at": "2026-12-22T15:47:43Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5077,7 +5093,9 @@
       "search engine marketing",
       "paid acquisition",
       "paid search",
-      "retail media"
+      "retail media",
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-22T16:47:43Z",
     "apply_verified": true
@@ -5677,7 +5695,8 @@
     "keywords": [
       "google ads",
       "google shopping",
-      "ppc"
+      "ppc",
+      "paid search"
     ],
     "found_at": "2026-12-22T19:50:44Z",
     "apply_verified": true
@@ -6456,14 +6475,15 @@
     "url": "https://www.linkedin.com/jobs/view/performance-marketing-specialist-at-blue-guardian-4503174433",
     "posted_at": "2026-12-22T09:45:03Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "user acquisition"
+      "user acquisition",
+      "google shopping"
     ],
     "found_at": "2026-12-22T15:45:03Z",
     "apply_verified": true
@@ -7110,150 +7130,6 @@
       "ai marketing"
     ],
     "found_at": "2026-12-22T10:19:10Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504402239",
-    "title": "Senior Manager,  TikTok Shop & Affiliate Marketing",
-    "company": "24 Seven Talent",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-tiktok-shop-affiliate-marketing-at-24-seven-talent-4504402239",
-    "posted_at": "2026-12-22T02:49:44Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-22T04:49:44Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504401362",
-    "title": "Marketing Specialist",
-    "company": "Haystack",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-haystack-4504401362",
-    "posted_at": "2026-12-22T02:47:45Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing"
-    ],
-    "found_at": "2026-12-22T16:47:45Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505124904",
-    "title": "Director of Growth Marketing",
-    "company": "Wilshire Law Firm",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/director-of-growth-marketing-at-wilshire-law-firm-4505124904",
-    "posted_at": "2026-12-22T02:46:32Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid acquisition"
-    ],
-    "found_at": "2026-12-22T14:46:32Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505122196",
-    "title": "Senior Media Buyer, DTC Ecommerce",
-    "company": "Bareline",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-media-buyer-dtc-ecommerce-at-bareline-4505122196",
-    "posted_at": "2026-12-22T02:25:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-22T02:51:40Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4462357455",
-    "title": "Orascoptic Sr. Manager, Digital Paid Marketing-Growth & Performance (Madison, WI)",
-    "company": "Orascoptic",
-    "location": "Madison, WI",
-    "url": "https://www.linkedin.com/jobs/view/orascoptic-sr-manager-digital-paid-marketing-growth-performance-madison-wi-at-orascoptic-4462357455",
-    "posted_at": "2026-12-22T02:15:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "digital performance"
-    ],
-    "found_at": "2026-12-22T02:51:37Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505134282",
-    "title": "Performance Marketing Manager",
-    "company": "Wilshire Law Firm",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-wilshire-law-firm-4505134282",
-    "posted_at": "2026-12-22T02:13:22Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ppc",
-      "paid acquisition"
-    ],
-    "found_at": "2026-12-22T12:13:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504087898",
-    "title": "Marketing Specialist, Customer Engagement",
-    "company": "Yami",
-    "location": "Brea, CA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-customer-engagement-at-yami-4504087898",
-    "posted_at": "2026-12-22T02:05:28Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing",
-      "retention marketing"
-    ],
-    "found_at": "2026-12-22T08:05:28Z",
     "apply_verified": true
   }
 ]
