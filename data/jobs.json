@@ -1,5 +1,45 @@
 [
   {
+    "id": "li-4506313264",
+    "title": "Revenue Marketing Manager",
+    "company": "QAD",
+    "location": "Atlanta, GA",
+    "url": "https://www.linkedin.com/jobs/view/revenue-marketing-manager-at-qad-4506313264",
+    "posted_at": "2026-12-24T22:14:46Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-24T22:37:46Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504231255",
+    "title": "Account-Based Marketing Manager",
+    "company": "JustBacked",
+    "location": "Columbus, OH",
+    "url": "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-justbacked-4504231255",
+    "posted_at": "2026-12-24T19:37:46Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-24T22:37:46Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4505217381",
     "title": "TikTok Shop – Integrated Marketing Manager",
     "company": "TikTok",
@@ -10,7 +50,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +70,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -50,13 +90,54 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "meta ads"
+      "meta ads",
+      "user acquisition"
     ],
     "found_at": "2026-12-24T19:43:13Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505211582",
+    "title": "Omnichannel Marketing Manager",
+    "company": "Adecco",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/omnichannel-marketing-manager-at-adecco-4505211582",
+    "posted_at": "2026-12-24T18:37:49Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retail media"
+    ],
+    "found_at": "2026-12-24T22:37:49Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504220641",
+    "title": "Affiliate & Influencer Marketing Manager @MYTHERESA",
+    "company": "Mytheresa",
+    "location": "Albany, New York Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/affiliate-influencer-marketing-manager-%40mytheresa-at-mytheresa-4504220641",
+    "posted_at": "2026-12-24T18:37:48Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "found_at": "2026-12-24T22:37:48Z",
     "apply_verified": true
   },
   {
@@ -70,7 +151,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -184,9 +265,70 @@
     "source": "linkedin",
     "keywords": [
       "search engine marketing",
-      "google shopping"
+      "google shopping",
+      "user acquisition"
     ],
     "found_at": "2026-12-24T18:41:21Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4506183857",
+    "title": "Paid Marketing Specialist",
+    "company": "StockX",
+    "location": "Detroit, MI",
+    "url": "https://www.linkedin.com/jobs/view/paid-marketing-specialist-at-stockx-4506183857",
+    "posted_at": "2026-12-24T17:37:48Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "found_at": "2026-12-24T22:37:48Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505207515",
+    "title": "Digital Marketing Manager",
+    "company": "Stu's Home Improvement Outlet",
+    "location": "Dubuque, IA",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-stu-s-home-improvement-outlet-4505207515",
+    "posted_at": "2026-12-24T17:37:48Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "found_at": "2026-12-24T22:37:48Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505216051",
+    "title": "Senior Manager, Account-Based Marketing",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-account-based-marketing-at-jobgether-4505216051",
+    "posted_at": "2026-12-24T17:37:46Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-24T22:37:46Z",
     "apply_verified": true
   },
   {
@@ -545,6 +687,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4506171962",
+    "title": "Revenue Marketing Manager - Base44",
+    "company": "Base44",
+    "location": "New York, United States",
+    "url": "https://www.linkedin.com/jobs/view/revenue-marketing-manager-base44-at-base44-4506171962",
+    "posted_at": "2026-12-24T15:37:46Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-24T22:37:46Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4490009030",
     "title": "Brand Marketing Manager",
     "company": "WorldStrides",
@@ -844,7 +1006,8 @@
     "keywords": [
       "account-based marketing"
     ],
-    "found_at": "2026-12-24T14:46:13Z"
+    "found_at": "2026-12-24T14:46:13Z",
+    "apply_verified": true
   },
   {
     "id": "li-4497693667",
@@ -1342,6 +1505,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4503882911",
+    "title": "Marketing Director",
+    "company": "TalentHop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-director-at-talenthop-4503882911",
+    "posted_at": "2026-12-24T09:37:48Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "found_at": "2026-12-24T22:37:48Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4478923263",
     "title": "Associate Manager, Paid Marketing, DDfB",
     "company": "DoorDash",
@@ -1463,6 +1646,26 @@
       "hubspot marketing"
     ],
     "found_at": "2026-12-24T08:07:14Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504976328",
+    "title": "Director Product Marketing",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/director-product-marketing-at-jobgether-4504976328",
+    "posted_at": "2026-12-24T07:37:47Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-24T22:37:47Z",
     "apply_verified": true
   },
   {
@@ -1629,7 +1832,8 @@
     "keywords": [
       "account-based marketing"
     ],
-    "found_at": "2026-12-24T06:56:35Z"
+    "found_at": "2026-12-24T06:56:35Z",
+    "apply_verified": true
   },
   {
     "id": "li-4506130526",
@@ -1648,7 +1852,8 @@
     "keywords": [
       "account-based marketing"
     ],
-    "found_at": "2026-12-24T06:56:35Z"
+    "found_at": "2026-12-24T06:56:35Z",
+    "apply_verified": true
   },
   {
     "id": "li-4506140003",
@@ -1951,7 +2156,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing manager"
+      "marketing manager",
+      "account-based marketing"
     ],
     "found_at": "2026-12-24T05:47:39Z",
     "apply_verified": true
@@ -2240,7 +2446,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital performance"
+      "digital performance",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-24T05:47:36Z",
     "apply_verified": true
@@ -2284,6 +2491,86 @@
       "crm marketing"
     ],
     "found_at": "2026-12-23T23:38:50Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505932341",
+    "title": "Senior Manager, Retail Media Search (Walmart Connect)",
+    "company": "SharkNinja",
+    "location": "Needham, MA",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-retail-media-search-walmart-connect-at-sharkninja-4505932341",
+    "posted_at": "2026-12-23T22:37:49Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retail media"
+    ],
+    "found_at": "2026-12-24T22:37:49Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4488634353",
+    "title": "Revenue Marketing Lead",
+    "company": "Nominal",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/revenue-marketing-lead-at-nominal-4488634353",
+    "posted_at": "2026-12-23T22:37:46Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-24T22:37:46Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4495428485",
+    "title": "Senior Field Marketing Manager",
+    "company": "Scout Global",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-field-marketing-manager-at-scout-global-4495428485",
+    "posted_at": "2026-12-23T22:37:46Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-24T22:37:46Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4443339759",
+    "title": "Director of Marketing And Business Development",
+    "company": "Griffin Global Systems, Inc.",
+    "location": "Butte, MT",
+    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-and-business-development-at-griffin-global-systems-inc-4443339759",
+    "posted_at": "2026-12-23T22:37:46Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-24T22:37:46Z",
     "apply_verified": true
   },
   {
@@ -2615,7 +2902,8 @@
     "source": "linkedin",
     "keywords": [
       "growth marketing",
-      "digital marketing"
+      "digital marketing",
+      "account-based marketing"
     ],
     "found_at": "2026-12-23T22:39:02Z",
     "apply_verified": true
@@ -3653,7 +3941,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "account-based marketing"
     ],
     "found_at": "2026-12-23T23:34:47Z",
     "apply_verified": true
@@ -3838,7 +4127,8 @@
       "performance marketing",
       "digital advertising",
       "digital performance",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "retail media"
     ],
     "found_at": "2026-12-23T18:45:18Z",
     "apply_verified": true
@@ -4003,7 +4293,8 @@
     "source": "linkedin",
     "keywords": [
       "digital advertising",
-      "performance marketing"
+      "performance marketing",
+      "user acquisition"
     ],
     "found_at": "2026-12-24T13:37:17Z",
     "apply_verified": true
@@ -4184,7 +4475,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-manager-marketing-analytics-at-ames-watson-4505461145",
     "posted_at": "2026-12-23T15:44:55Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4204,7 +4495,7 @@
     "url": "https://www.linkedin.com/jobs/view/manager-retail-media-performance-marketing-at-kiko-milano-4503522062",
     "posted_at": "2026-12-23T15:44:55Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4520,7 +4811,8 @@
     "keywords": [
       "account-based marketing"
     ],
-    "found_at": "2026-12-24T14:46:13Z"
+    "found_at": "2026-12-24T14:46:13Z",
+    "apply_verified": true
   },
   {
     "id": "li-4487854596",
@@ -5404,9 +5696,11 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "account-based marketing"
+      "account-based marketing",
+      "b2b marketing"
     ],
-    "found_at": "2026-12-24T06:56:35Z"
+    "found_at": "2026-12-24T06:56:35Z",
+    "apply_verified": true
   },
   {
     "id": "li-4427514704",
@@ -5562,7 +5856,7 @@
     "url": "https://www.linkedin.com/jobs/view/ecommerce-and-digital-marketing-manager-at-blinds-to-go-4113029557",
     "posted_at": "2026-12-23T06:56:38Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5582,7 +5876,7 @@
     "url": "https://www.linkedin.com/jobs/view/ecommerce-marketing-coordinator-at-benton-lane-4504493915",
     "posted_at": "2026-12-23T06:56:37Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6426,266 +6720,6 @@
       "social media advertising"
     ],
     "found_at": "2026-12-23T05:46:32Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503388418",
-    "title": "Amazon Marketing Specialist - Americas",
-    "company": "Sonos, Inc.",
-    "location": "Seattle, WA",
-    "url": "https://www.linkedin.com/jobs/view/amazon-marketing-specialist-americas-at-sonos-inc-4503388418",
-    "posted_at": "2026-12-22T22:32:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing",
-      "retail media"
-    ],
-    "found_at": "2026-12-22T23:32:48Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505463664",
-    "title": "Digital Marketing Manager",
-    "company": "Wausau Supply Company",
-    "location": "Schofield, WI",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-wausau-supply-company-4505463664",
-    "posted_at": "2026-12-22T22:06:23Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "found_at": "2026-12-22T22:37:23Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4495747157",
-    "title": "Sr. Analyst, Marketing Systems",
-    "company": "The Scotts Miracle-Gro Company",
-    "location": "Marysville, OH",
-    "url": "https://www.linkedin.com/jobs/view/sr-analyst-marketing-systems-at-the-scotts-miracle-gro-company-4495747157",
-    "posted_at": "2026-12-22T21:57:37Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations",
-      "martech"
-    ],
-    "found_at": "2026-12-23T00:57:37Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504605466",
-    "title": "Growth & Marketing Associate",
-    "company": "Spottr Labs, Inc",
-    "location": "San Francisco Bay Area",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketing-associate-at-spottr-labs-inc-4504605466",
-    "posted_at": "2026-12-22T21:56:59Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-23T01:56:59Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504602597",
-    "title": "Marketing Coordinator",
-    "company": "Auto Care Association",
-    "location": "Bethesda, MD",
-    "url": "https://www.linkedin.com/jobs/view/marketing-coordinator-at-auto-care-association-4504602597",
-    "posted_at": "2026-12-22T21:55:32Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "crm marketing",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-23T00:55:32Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4456370498",
-    "title": "Senior Paid Search Specialist",
-    "company": "829 Studios",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-paid-search-specialist-at-829-studios-4456370498",
-    "posted_at": "2026-12-22T21:49:19Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google ads"
-    ],
-    "found_at": "2026-12-23T03:49:19Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504616073",
-    "title": "Head of User Growth",
-    "company": "A&C Tech, Inc",
-    "location": "Mountain View, CA",
-    "url": "https://www.linkedin.com/jobs/view/head-of-user-growth-at-a-c-tech-inc-4504616073",
-    "posted_at": "2026-12-22T21:39:28Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing",
-      "user acquisition",
-      "manychat"
-    ],
-    "found_at": "2026-12-22T22:37:28Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503538673",
-    "title": "Digital Marketing Specialist",
-    "company": "Gauld Health",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-gauld-health-4503538673",
-    "posted_at": "2026-12-22T21:39:22Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital performance",
-      "digital marketing",
-      "google ads",
-      "google shopping",
-      "digital advertising",
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-22T22:37:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4491881636",
-    "title": "Digital Marketing Operations Manager",
-    "company": "Midwest Express Clinic",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-operations-manager-at-midwest-express-clinic-4491881636",
-    "posted_at": "2026-12-22T21:37:24Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing",
-      "marketing operations",
-      "meta ads",
-      "digital performance"
-    ],
-    "found_at": "2026-12-22T22:37:24Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504494954",
-    "title": "Digital Marketing Specialist",
-    "company": "Coldspring",
-    "location": "Cold Spring, MN",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-coldspring-4504494954",
-    "posted_at": "2026-12-22T21:37:23Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-22T22:37:23Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4433116561",
-    "title": "Marketing Manager - Dasher Pillar - Rewards",
-    "company": "DoorDash",
-    "location": "Seattle, WA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-dasher-pillar-rewards-at-doordash-4433116561",
-    "posted_at": "2026-12-22T21:34:52Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-23T21:34:52Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505465516",
-    "title": "Performance Marketing Lead",
-    "company": "ClaimsHero",
-    "location": "Miami Beach, FL",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-lead-at-claimshero-4505465516",
-    "posted_at": "2026-12-22T21:34:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital advertising",
-      "paid acquisition",
-      "digital performance",
-      "meta ads",
-      "linkedin ads",
-      "paid social"
-    ],
-    "found_at": "2026-12-23T21:34:48Z",
     "apply_verified": true
   }
 ]
