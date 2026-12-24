@@ -10,12 +10,13 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "media buyer",
-      "ppc"
+      "ppc",
+      "facebook ads"
     ],
     "found_at": "2026-12-24T01:59:23Z",
     "apply_verified": true
@@ -31,7 +32,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -51,7 +52,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -71,13 +72,33 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "fractional marketing"
     ],
     "found_at": "2026-12-24T01:59:20Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4506114339",
+    "title": "Senior Manager, Paid Media & Growth Marketing",
+    "company": "Gradial",
+    "location": "Seattle, WA",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-paid-media-growth-marketing-at-gradial-4506114339",
+    "posted_at": "2026-12-24T00:49:19Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-24T03:49:19Z",
     "apply_verified": true
   },
   {
@@ -91,7 +112,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -112,14 +133,17 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "performance marketing",
       "paid media",
       "media buyer",
-      "ppc"
+      "ppc",
+      "meta ads",
+      "facebook ads",
+      "tiktok ads"
     ],
     "found_at": "2026-12-24T01:59:21Z",
     "apply_verified": true
@@ -135,7 +159,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -268,6 +292,27 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504929495",
+    "title": "Senior Paid Social Media Buyer - Lead Generation",
+    "company": "Innovative Metrics",
+    "location": "Beverly Hills, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-social-media-buyer-lead-generation-at-innovative-metrics-4504929495",
+    "posted_at": "2026-12-23T22:51:20Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "facebook ads"
+    ],
+    "found_at": "2026-12-24T03:51:20Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504938033",
     "title": "Senior Marketing Manager - Salesforce Marketing Cloud (SFMC)",
     "company": "Quest Diagnostics",
@@ -389,6 +434,27 @@
     "apply_verified": true
   },
   {
+    "id": "li-4506108430",
+    "title": "Senior Manager, Paid Social",
+    "company": "Axial1 Performance Science",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-paid-social-at-axial1-performance-science-4506108430",
+    "posted_at": "2026-12-23T21:51:20Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "facebook ads"
+    ],
+    "found_at": "2026-12-24T03:51:20Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4484232564",
     "title": "Performance Marketing Manager",
     "company": "Auto Approve",
@@ -450,6 +516,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504928244",
+    "title": "Senior Software Engineer, AI/ML, YouTube Ads Creative Optimization",
+    "company": "Google",
+    "location": "Mountain View, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-ai-ml-youtube-ads-creative-optimization-at-google-4504928244",
+    "posted_at": "2026-12-23T20:49:19Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-24T03:49:19Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4502958089",
     "title": "Digital Marketing Specialist",
     "company": "My Senior Health Plan",
@@ -467,7 +553,9 @@
       "digital advertising",
       "digital performance",
       "digital marketing",
-      "hubspot marketing"
+      "hubspot marketing",
+      "youtube ads",
+      "meta ads"
     ],
     "found_at": "2026-12-23T21:34:49Z",
     "apply_verified": true
@@ -656,7 +744,8 @@
       "digital advertising",
       "user acquisition",
       "performance marketing",
-      "paid media"
+      "paid media",
+      "meta ads"
     ],
     "found_at": "2026-12-23T20:37:04Z",
     "apply_verified": true
@@ -886,7 +975,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-social-manager-at-24-seven-talent-4504917365",
     "posted_at": "2026-12-23T18:37:04Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -895,7 +984,8 @@
     "keywords": [
       "facebook ads",
       "paid social",
-      "social media advertising"
+      "social media advertising",
+      "meta ads"
     ],
     "found_at": "2026-12-23T20:37:04Z",
     "apply_verified": true
@@ -1064,7 +1154,8 @@
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "microsoft ads"
     ],
     "found_at": "2026-12-23T18:47:20Z",
     "apply_verified": true
@@ -1515,7 +1606,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "facebook ads"
+      "facebook ads",
+      "meta ads"
     ],
     "found_at": "2026-12-23T20:37:04Z",
     "apply_verified": true
@@ -1701,7 +1793,8 @@
     "keywords": [
       "meta ads"
     ],
-    "found_at": "2026-12-23T20:37:03Z"
+    "found_at": "2026-12-23T20:37:03Z",
+    "apply_verified": true
   },
   {
     "id": "li-4495130672",
@@ -2168,7 +2261,8 @@
     "keywords": [
       "meta ads"
     ],
-    "found_at": "2026-12-23T20:37:03Z"
+    "found_at": "2026-12-23T20:37:03Z",
+    "apply_verified": true
   },
   {
     "id": "li-4504675884",
@@ -2935,6 +3029,26 @@
       "ai marketing"
     ],
     "found_at": "2026-12-23T09:19:24Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504078101",
+    "title": "Paid Social Strategist, Creative",
+    "company": "24 Seven Talent",
+    "location": "Los Angeles Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-strategist-creative-at-24-seven-talent-4504078101",
+    "posted_at": "2026-12-23T03:53:22Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "tiktok ads"
+    ],
+    "found_at": "2026-12-24T03:53:22Z",
     "apply_verified": true
   },
   {
@@ -3809,7 +3923,8 @@
     "keywords": [
       "digital advertising",
       "paid acquisition",
-      "digital performance"
+      "digital performance",
+      "meta ads"
     ],
     "found_at": "2026-12-23T21:34:48Z",
     "apply_verified": true
@@ -4512,7 +4627,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-eon-io-4488824838",
     "posted_at": "2026-12-22T17:41:45Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6014,7 +6129,7 @@
     "url": "https://www.linkedin.com/jobs/view/performance-marketing-specialist-activation-at-jobgether-4504454618",
     "posted_at": "2026-12-22T13:30:19Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -6343,7 +6458,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-engineer-at-darbyon-4505178141",
     "posted_at": "2026-12-22T10:35:19Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -7037,7 +7152,7 @@
     "url": "https://www.linkedin.com/jobs/view/account-executive-digital-marketing-at-channel-factory-4503142662",
     "posted_at": "2026-12-22T03:58:41Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -7069,67 +7184,6 @@
       "user acquisition"
     ],
     "found_at": "2026-12-22T06:56:30Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4502083753",
-    "title": "Lifecycle Marketing Lead",
-    "company": "Embedding VC",
-    "location": "San Carlos, CA",
-    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-lead-at-embedding-vc-4502083753",
-    "posted_at": "2026-12-22T03:20:43Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing",
-      "retention marketing"
-    ],
-    "found_at": "2026-12-22T09:20:43Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504409249",
-    "title": "Head of Partner Marketing",
-    "company": "Pax Recruiting",
-    "location": "Austin, Texas Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/head-of-partner-marketing-at-pax-recruiting-4504409249",
-    "posted_at": "2026-12-22T03:19:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-22T10:19:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4495024547",
-    "title": "Senior Product Marketing Manager, AI",
-    "company": "Aiven",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-ai-at-aiven-4495024547",
-    "posted_at": "2026-12-22T03:19:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-22T10:19:10Z",
     "apply_verified": true
   }
 ]
