@@ -10,7 +10,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -18,6 +18,64 @@
     ],
     "found_at": "2026-12-24T05:47:37Z",
     "apply_verified": true
+  },
+  {
+    "id": "li-4503888025",
+    "title": "Director, Field Marketing",
+    "company": "OpenText",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/director-field-marketing-at-opentext-4503888025",
+    "posted_at": "2026-12-24T04:56:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-24T06:56:36Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4506129602",
+    "title": "Marketing Manager",
+    "company": "BoreDM",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-boredm-4506129602",
+    "posted_at": "2026-12-24T04:56:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-24T06:56:35Z"
+  },
+  {
+    "id": "li-4506130526",
+    "title": "Senior field marketing manager, central",
+    "company": "WRITER",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/senior-field-marketing-manager-central-at-writer-4506130526",
+    "posted_at": "2026-12-24T04:56:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-24T06:56:35Z"
   },
   {
     "id": "li-4504947976",
@@ -30,11 +88,12 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "linkedin ads"
+      "linkedin ads",
+      "user acquisition"
     ],
     "found_at": "2026-12-24T04:50:13Z",
     "apply_verified": true
@@ -50,7 +109,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -70,7 +129,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -535,7 +594,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "account-based marketing"
     ],
     "found_at": "2026-12-23T23:34:47Z",
     "apply_verified": true
@@ -652,7 +712,7 @@
     "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-auto-approve-4484232564",
     "posted_at": "2026-12-23T21:41:04Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -1012,6 +1072,26 @@
       "search engine marketing"
     ],
     "found_at": "2026-12-23T19:43:39Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4489673567",
+    "title": "Retail Media Senior Associate",
+    "company": "PMG",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/retail-media-senior-associate-at-pmg-4489673567",
+    "posted_at": "2026-12-23T18:56:38Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retail media"
+    ],
+    "found_at": "2026-12-24T06:56:38Z",
     "apply_verified": true
   },
   {
@@ -1696,7 +1776,8 @@
     "keywords": [
       "performance marketing",
       "digital advertising",
-      "digital performance"
+      "digital performance",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-23T18:45:18Z",
     "apply_verified": true
@@ -1756,7 +1837,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google shopping"
+      "google shopping",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-23T19:43:41Z",
     "apply_verified": true
@@ -2073,6 +2155,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4505953444",
+    "title": "GROWTH MARKETING DIRECTOR",
+    "company": "Amanda Uprichard",
+    "location": "New York City Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-director-at-amanda-uprichard-4505953444",
+    "posted_at": "2026-12-23T14:56:38Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "found_at": "2026-12-24T06:56:38Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4431908050",
     "title": "Sr Manager, Performance Marketing - Amazon",
     "company": "SharkNinja",
@@ -2089,7 +2191,8 @@
     "keywords": [
       "ecommerce marketing"
     ],
-    "found_at": "2026-12-23T15:46:29Z"
+    "found_at": "2026-12-23T15:46:29Z",
+    "apply_verified": true
   },
   {
     "id": "li-4505938857",
@@ -2933,6 +3036,25 @@
     "apply_verified": true
   },
   {
+    "id": "li-4495142738",
+    "title": "Field Marketing Specialist (Events)",
+    "company": "Oracle",
+    "location": "Nashville, TN",
+    "url": "https://www.linkedin.com/jobs/view/field-marketing-specialist-events-at-oracle-4495142738",
+    "posted_at": "2026-12-23T09:56:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-24T06:56:35Z"
+  },
+  {
     "id": "li-4427514704",
     "title": "Manager, Integrated Marketing - Petco Love",
     "company": "Petco",
@@ -3056,6 +3178,46 @@
       "b2b marketing"
     ],
     "found_at": "2026-12-23T08:03:53Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4113029557",
+    "title": "Ecommerce and Digital Marketing Manager",
+    "company": "Blinds To Go",
+    "location": "Paramus, NJ",
+    "url": "https://www.linkedin.com/jobs/view/ecommerce-and-digital-marketing-manager-at-blinds-to-go-4113029557",
+    "posted_at": "2026-12-23T06:56:38Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "found_at": "2026-12-24T06:56:38Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504493915",
+    "title": "eCommerce Marketing Coordinator",
+    "company": "Benton Lane",
+    "location": "Fayetteville, AR",
+    "url": "https://www.linkedin.com/jobs/view/ecommerce-marketing-coordinator-at-benton-lane-4504493915",
+    "posted_at": "2026-12-23T06:56:37Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "found_at": "2026-12-24T06:56:37Z",
     "apply_verified": true
   },
   {
@@ -3774,7 +3936,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-product-marketing-portfolio-at-outreach-4501822598",
     "posted_at": "2026-12-22T23:34:47Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3903,7 +4065,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "retail media"
     ],
     "found_at": "2026-12-22T23:32:48Z",
     "apply_verified": true
@@ -5412,7 +5575,7 @@
     "url": "https://www.linkedin.com/jobs/view/associate-manager-search-engine-marketing-sem-at-1-800-flowers-com-inc-4505416235",
     "posted_at": "2026-12-22T15:47:43Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6183,7 +6346,7 @@
     "url": "https://www.linkedin.com/jobs/view/media-buyer-native-at-clearlink-4494558460",
     "posted_at": "2026-12-22T13:45:03Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6706,7 +6869,8 @@
       "search engine marketing",
       "ppc",
       "google shopping",
-      "retail media"
+      "retail media",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-22T11:13:49Z",
     "apply_verified": true
@@ -6806,7 +6970,7 @@
     "url": "https://www.linkedin.com/jobs/view/performance-marketing-specialist-at-blue-guardian-4503174433",
     "posted_at": "2026-12-22T09:45:03Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -7010,129 +7174,6 @@
       "youtube ads"
     ],
     "found_at": "2026-12-22T12:17:27Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505154440",
-    "title": "Marketing Automation Manager",
-    "company": "Crowe",
-    "location": "Burlington, VT",
-    "url": "https://www.linkedin.com/jobs/view/marketing-automation-manager-at-crowe-4505154440",
-    "posted_at": "2026-12-22T06:20:45Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing automation"
-    ],
-    "found_at": "2026-12-22T09:20:45Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505138978",
-    "title": "Marketing CRM Campaign Planning & Delivery Manager",
-    "company": "BioSpace",
-    "location": "Washington, DC",
-    "url": "https://www.linkedin.com/jobs/view/marketing-crm-campaign-planning-delivery-manager-at-biospace-4505138978",
-    "posted_at": "2026-12-22T06:20:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "marketing automation",
-      "marketing operations"
-    ],
-    "found_at": "2026-12-22T09:20:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504421353",
-    "title": "Digital Marketing Manager",
-    "company": "Eastridge Workforce Solutions",
-    "location": "Acton, MA",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-eastridge-workforce-solutions-4504421353",
-    "posted_at": "2026-12-22T06:19:13Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-22T10:19:13Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505102956",
-    "title": "Marketing Manager IV",
-    "company": "Kforce Inc",
-    "location": "San Diego, CA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-iv-at-kforce-inc-4505102956",
-    "posted_at": "2026-12-22T06:19:13Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-22T10:19:13Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504412909",
-    "title": "Principal Performance Marketing Manager",
-    "company": "Citrix",
-    "location": "Fort Lauderdale, FL",
-    "url": "https://www.linkedin.com/jobs/view/principal-performance-marketing-manager-at-citrix-4504412909",
-    "posted_at": "2026-12-22T06:11:30Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation",
-      "growth marketing"
-    ],
-    "found_at": "2026-12-22T06:56:30Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503145913",
-    "title": "Global Scientific Marketing Manager",
-    "company": "Thermo Fisher Scientific",
-    "location": "Maryland, United States",
-    "url": "https://www.linkedin.com/jobs/view/global-scientific-marketing-manager-at-thermo-fisher-scientific-4503145913",
-    "posted_at": "2026-12-22T05:56:29Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-22T06:56:29Z",
     "apply_verified": true
   }
 ]
