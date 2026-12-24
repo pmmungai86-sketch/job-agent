@@ -1,5 +1,69 @@
 [
   {
+    "id": "li-4489491482",
+    "title": "Senior Analyst, Paid Search (Hybrid)",
+    "company": "Enova International",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/senior-analyst-paid-search-hybrid-at-enova-international-4489491482",
+    "posted_at": "2026-12-24T18:13:20Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-24T18:41:20Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4506186761",
+    "title": "Paid Media Buyer (Google & Meta) — Multi-State Commercial Services",
+    "company": "Eazy Grease",
+    "location": "Atlanta, GA",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-buyer-google-meta-%E2%80%94-multi-state-commercial-services-at-eazy-grease-4506186761",
+    "posted_at": "2026-12-24T17:54:20Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "ppc",
+      "google shopping"
+    ],
+    "found_at": "2026-12-24T18:41:20Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4506192319",
+    "title": "Digital Marketing Specialist",
+    "company": "Digivance Solutions",
+    "location": "San Francisco Bay Area",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-digivance-solutions-4506192319",
+    "posted_at": "2026-12-24T17:41:21Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing",
+      "google shopping"
+    ],
+    "found_at": "2026-12-24T18:41:21Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4506190472",
     "title": "Senior Digital Marketing Manager",
     "company": "Strickland Brothers 10 Minute Oil Change",
@@ -10,13 +74,63 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
+    "verify_attempts": 2,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing",
+      "paid search",
+      "search engine marketing",
+      "ppc",
+      "google shopping"
+    ],
+    "found_at": "2026-12-24T17:42:32Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4488609219",
+    "title": "Paid Search Analyst",
+    "company": "Pillar4 Media",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/paid-search-analyst-at-pillar4-media-4488609219",
+    "posted_at": "2026-12-24T16:41:20Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
     "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "paid search",
+      "search engine marketing",
+      "ppc"
     ],
-    "found_at": "2026-12-24T17:42:32Z",
+    "found_at": "2026-12-24T18:41:20Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505213144",
+    "title": "Senior Paid Search Manager",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-search-manager-at-jobgether-4505213144",
+    "posted_at": "2026-12-24T16:41:20Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "search engine marketing",
+      "ppc",
+      "google ads",
+      "google shopping"
+    ],
+    "found_at": "2026-12-24T18:41:20Z",
     "apply_verified": true
   },
   {
@@ -199,6 +313,46 @@
       "hubspot marketing"
     ],
     "found_at": "2026-12-24T16:43:44Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4465885043",
+    "title": "Senior Paid Search Specialist",
+    "company": "BarkleyOKRP",
+    "location": "Kansas City, MO",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-search-specialist-at-barkleyokrp-4465885043",
+    "posted_at": "2026-12-24T14:41:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "found_at": "2026-12-24T18:41:24Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4497876805",
+    "title": "Director of Paid Media",
+    "company": "COOL AI",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/director-of-paid-media-at-cool-ai-4497876805",
+    "posted_at": "2026-12-24T14:41:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "found_at": "2026-12-24T18:41:22Z",
     "apply_verified": true
   },
   {
@@ -543,7 +697,8 @@
     "source": "linkedin",
     "keywords": [
       "google ads",
-      "google shopping"
+      "google shopping",
+      "search engine marketing"
     ],
     "found_at": "2026-12-24T11:19:25Z",
     "apply_verified": true
@@ -684,7 +839,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google shopping"
+      "google shopping",
+      "google ads"
     ],
     "found_at": "2026-12-24T11:19:26Z",
     "apply_verified": true
@@ -2169,7 +2325,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-social-manager-at-klick-4504923382",
     "posted_at": "2026-12-23T19:36:40Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 3,
@@ -2313,6 +2469,45 @@
       "marketing operations"
     ],
     "found_at": "2026-12-24T00:52:15Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505990465",
+    "title": "Growth Marketing Manager (Remote, Salt Lake City)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-remote-salt-lake-city-at-blacksmith-agency-4505990465",
+    "posted_at": "2026-12-23T18:41:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-24T18:41:23Z"
+  },
+  {
+    "id": "li-4505990420",
+    "title": "Paid Media Manager, Urgent Care (Remote, Minneapolis)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-urgent-care-remote-minneapolis-at-blacksmith-agency-4505990420",
+    "posted_at": "2026-12-23T18:41:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "found_at": "2026-12-24T18:41:22Z",
     "apply_verified": true
   },
   {
@@ -3246,7 +3441,8 @@
     "source": "linkedin",
     "keywords": [
       "google shopping",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "paid search"
     ],
     "found_at": "2026-12-23T19:43:41Z",
     "apply_verified": true
@@ -3363,7 +3559,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-digivance-solutions-4505963289",
     "posted_at": "2026-12-23T16:19:25Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4542,7 +4738,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "youtube ads"
+      "youtube ads",
+      "google ads"
     ],
     "found_at": "2026-12-23T19:43:44Z",
     "apply_verified": true
@@ -5896,7 +6093,8 @@
       "digital marketing",
       "google ads",
       "google shopping",
-      "digital advertising"
+      "digital advertising",
+      "search engine marketing"
     ],
     "found_at": "2026-12-22T22:37:22Z",
     "apply_verified": true
@@ -6404,238 +6602,6 @@
       "pinterest ads"
     ],
     "found_at": "2026-12-22T20:41:47Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4430640286",
-    "title": "Digital Marketing Director",
-    "company": "Blinds To Go",
-    "location": "Paramus, NJ",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-director-at-blinds-to-go-4430640286",
-    "posted_at": "2026-12-22T18:37:24Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing",
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-22T22:37:24Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505438677",
-    "title": "PPC Manager, Urgent Care (Remote, Rosario)",
-    "company": "Blacksmith Agency",
-    "location": "Arkansas, United States",
-    "url": "https://www.linkedin.com/jobs/view/ppc-manager-urgent-care-remote-rosario-at-blacksmith-agency-4505438677",
-    "posted_at": "2026-12-22T18:33:51Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid acquisition"
-    ],
-    "found_at": "2026-12-22T21:33:51Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505436851",
-    "title": "Associate Director, Paid Media Buying",
-    "company": "BPI Group",
-    "location": "Washington, DC",
-    "url": "https://www.linkedin.com/jobs/view/associate-director-paid-media-buying-at-bpi-group-4505436851",
-    "posted_at": "2026-12-22T18:33:48Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "pinterest ads"
-    ],
-    "found_at": "2026-12-22T21:33:48Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503527784",
-    "title": "Senior Marketing Operations Manager",
-    "company": "Strava",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-marketing-operations-manager-at-strava-4503527784",
-    "posted_at": "2026-12-22T18:19:22Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-23T09:19:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505443413",
-    "title": "Director, Paid Media Buying",
-    "company": "BPI Group",
-    "location": "Washington, DC",
-    "url": "https://www.linkedin.com/jobs/view/director-paid-media-buying-at-bpi-group-4505443413",
-    "posted_at": "2026-12-22T18:08:39Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media",
-      "pinterest ads"
-    ],
-    "found_at": "2026-12-22T18:44:39Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503765527",
-    "title": "Manager, Paid Search",
-    "company": "KINESSO",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/manager-paid-search-at-kinesso-4503765527",
-    "posted_at": "2026-12-22T17:46:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search",
-      "search engine marketing",
-      "ppc"
-    ],
-    "found_at": "2026-12-22T19:46:40Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505439029",
-    "title": "Sr Paid Media Buyer",
-    "company": "Uproot Clean",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/sr-paid-media-buyer-at-uproot-clean-4505439029",
-    "posted_at": "2026-12-22T17:44:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "ppc",
-      "pinterest ads"
-    ],
-    "found_at": "2026-12-22T18:44:40Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4494160469",
-    "title": "Paid Advertising Specialist",
-    "company": "W3Global",
-    "location": "Merchantville, NJ",
-    "url": "https://www.linkedin.com/jobs/view/paid-advertising-specialist-at-w3global-4494160469",
-    "posted_at": "2026-12-22T17:44:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "paid search",
-      "google ads",
-      "google shopping"
-    ],
-    "found_at": "2026-12-22T18:44:40Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505431543",
-    "title": "Paid Media Specialist",
-    "company": "NAVEX",
-    "location": "Charlotte, NC",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-specialist-at-navex-4505431543",
-    "posted_at": "2026-12-22T17:44:39Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media",
-      "media buyer",
-      "paid acquisition",
-      "ppc"
-    ],
-    "found_at": "2026-12-22T18:44:39Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503043241",
-    "title": "Temporary Marketing Coordinator - LBJ School of Public Affairs - (UTEMPS)",
-    "company": "The University of Texas at Austin",
-    "location": "Austin, TX",
-    "url": "https://www.linkedin.com/jobs/view/temporary-marketing-coordinator-lbj-school-of-public-affairs-utemps-at-the-university-of-texas-at-austin-4503043241",
-    "posted_at": "2026-12-22T17:44:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-22T18:44:38Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503532313",
-    "title": "Digital Marketing Specialist",
-    "company": "ASK Consulting",
-    "location": "Cambridge, MA",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-ask-consulting-4503532313",
-    "posted_at": "2026-12-22T17:44:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-22T18:44:38Z",
     "apply_verified": true
   }
 ]
