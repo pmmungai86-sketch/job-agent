@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4504947976",
+    "title": "Head of User Acquisition, Affiliate Marketing",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/head-of-user-acquisition-affiliate-marketing-at-jobgether-4504947976",
+    "posted_at": "2026-12-24T04:46:13Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-24T04:50:13Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504955440",
     "title": "Paid Social Media Buyer (Meta)",
     "company": "Law Brothers - Injury Attorneys",
@@ -10,13 +30,16 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "media buyer",
       "ppc",
-      "facebook ads"
+      "facebook ads",
+      "linkedin ads",
+      "paid social",
+      "paid acquisition"
     ],
     "found_at": "2026-12-24T01:59:23Z",
     "apply_verified": true
@@ -143,7 +166,11 @@
       "ppc",
       "meta ads",
       "facebook ads",
-      "tiktok ads"
+      "tiktok ads",
+      "paid social",
+      "social media advertising",
+      "digital advertising",
+      "paid acquisition"
     ],
     "found_at": "2026-12-24T01:59:21Z",
     "apply_verified": true
@@ -310,6 +337,26 @@
       "facebook ads"
     ],
     "found_at": "2026-12-24T03:51:20Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504924713",
+    "title": "Senior Paid Media Strategist",
+    "company": "DelRicht Research",
+    "location": "New Orleans, LA",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-media-strategist-at-delricht-research-4504924713",
+    "posted_at": "2026-12-23T22:50:17Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid acquisition"
+    ],
+    "found_at": "2026-12-24T04:50:17Z",
     "apply_verified": true
   },
   {
@@ -3046,7 +3093,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "tiktok ads"
+      "tiktok ads",
+      "social media advertising"
     ],
     "found_at": "2026-12-24T03:53:22Z",
     "apply_verified": true
@@ -3826,7 +3874,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-gauld-health-4503538673",
     "posted_at": "2026-12-22T21:39:22Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -3924,7 +3972,9 @@
       "digital advertising",
       "paid acquisition",
       "digital performance",
-      "meta ads"
+      "meta ads",
+      "linkedin ads",
+      "paid social"
     ],
     "found_at": "2026-12-23T21:34:48Z",
     "apply_verified": true
@@ -4794,7 +4844,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-performance-marketing-at-renegade-furniture-group-4503533136",
     "posted_at": "2026-12-22T16:50:22Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4855,7 +4905,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-search-associate-planner-at-eversana-intouch-4504462774",
     "posted_at": "2026-12-22T16:44:41Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5150,7 +5200,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-strategist-paid-ads-at-atlantic-group-4505421208",
     "posted_at": "2026-12-22T15:50:44Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5196,7 +5246,7 @@
     "url": "https://www.linkedin.com/jobs/view/associate-manager-search-engine-marketing-sem-at-1-800-flowers-com-inc-4505416235",
     "posted_at": "2026-12-22T15:47:43Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5884,7 +5934,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-digital-marketing-specialist-at-tenth-revolution-group-4503503298",
     "posted_at": "2026-12-22T13:46:32Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -6129,7 +6179,7 @@
     "url": "https://www.linkedin.com/jobs/view/performance-marketing-specialist-activation-at-jobgether-4504454618",
     "posted_at": "2026-12-22T13:30:19Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -7018,170 +7068,6 @@
     "source": "linkedin",
     "keywords": [
       "marketing manager"
-    ],
-    "found_at": "2026-12-22T06:56:30Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505471945",
-    "title": "Paid Media Specialist",
-    "company": "BYLT Basics",
-    "location": "Irvine, CA",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-specialist-at-bylt-basics-4505471945",
-    "posted_at": "2026-12-22T04:49:36Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-23T04:49:36Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505138480",
-    "title": "Paid Media Strategist",
-    "company": "MySource Digital Marketing",
-    "location": "Kalispell, MT",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-strategist-at-mysource-digital-marketing-4505138480",
-    "posted_at": "2026-12-22T04:49:22Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "microsoft ads"
-    ],
-    "found_at": "2026-12-23T03:49:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503158260",
-    "title": "Digital Marketing Specialist",
-    "company": "Massanutten Resort",
-    "location": "McGaheysville, VA",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-massanutten-resort-4503158260",
-    "posted_at": "2026-12-22T04:46:34Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital performance"
-    ],
-    "found_at": "2026-12-22T14:46:34Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505139576",
-    "title": "Growth Marketer",
-    "company": "SalaryGuide",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketer-at-salaryguide-4505139576",
-    "posted_at": "2026-12-22T04:34:41Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads"
-    ],
-    "found_at": "2026-12-22T04:47:41Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505142401",
-    "title": "Marketing Automation Specialist",
-    "company": "Morningstar",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/marketing-automation-specialist-at-morningstar-4505142401",
-    "posted_at": "2026-12-22T04:20:45Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing automation",
-      "martech",
-      "email marketing"
-    ],
-    "found_at": "2026-12-22T09:20:45Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504418089",
-    "title": "Marketing Analytics & Tracking Specialist",
-    "company": "TurnKey Marketing",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-analytics-tracking-specialist-at-turnkey-marketing-4504418089",
-    "posted_at": "2026-12-22T04:19:09Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech"
-    ],
-    "found_at": "2026-12-22T10:19:09Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503142662",
-    "title": "Account Executive - Digital Marketing",
-    "company": "Channel Factory",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/account-executive-digital-marketing-at-channel-factory-4503142662",
-    "posted_at": "2026-12-22T03:58:41Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads",
-      "manychat"
-    ],
-    "found_at": "2026-12-22T04:47:41Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504097721",
-    "title": "VP of Growth (B2B Demand Gen)",
-    "company": "Vaudit",
-    "location": "Irvine, CA",
-    "url": "https://www.linkedin.com/jobs/view/vp-of-growth-b2b-demand-gen-at-vaudit-4504097721",
-    "posted_at": "2026-12-22T03:56:30Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation",
-      "user acquisition"
     ],
     "found_at": "2026-12-22T06:56:30Z",
     "apply_verified": true
