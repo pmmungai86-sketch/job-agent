@@ -1,38 +1,5 @@
 [
   {
-    "run_at": "2026-12-22T19:55:07Z",
-    "keywords": [
-      "paid search",
-      "search engine marketing",
-      "sem",
-      "ppc",
-      "google ads",
-      "google shopping"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "paid search": 10,
-      "search engine marketing": 10,
-      "sem": 10,
-      "ppc": 10,
-      "google ads": 10,
-      "google shopping": 10
-    },
-    "new_jobs": 17,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 17,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 3,
-    "easy_apply_total": 119,
-    "total_jobs_tracked": 388,
-    "errors": [
-      "[paid search f_AL] HTTP 429"
-    ]
-  },
-  {
     "run_at": "2026-12-22T20:45:55Z",
     "keywords": [
       "performance max",
@@ -1650,5 +1617,39 @@
     "easy_apply_total": 117,
     "total_jobs_tracked": 322,
     "errors": []
+  },
+  {
+    "run_at": "2026-12-24T23:42:29Z",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing automation",
+      "marketing operations"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "email marketing": 10,
+      "crm marketing": 10,
+      "lifecycle marketing": 10,
+      "retention marketing": 10,
+      "marketing automation": 0,
+      "marketing operations": 10
+    },
+    "new_jobs": 16,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 12,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 5,
+    "easy_apply_total": 114,
+    "total_jobs_tracked": 321,
+    "errors": [
+      "[email marketing f_AL] HTTP 429",
+      "[marketing automation p0] HTTP 429"
+    ]
   }
 ]

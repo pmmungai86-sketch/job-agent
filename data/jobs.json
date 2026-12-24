@@ -1,5 +1,47 @@
 [
   {
+    "id": "li-4504238083",
+    "title": "Director Marketing Operations",
+    "company": "Avetta",
+    "location": "Lehi, UT",
+    "url": "https://www.linkedin.com/jobs/view/director-marketing-operations-at-avetta-4504238083",
+    "posted_at": "2026-12-24T22:38:06Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-24T23:38:06Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505228093",
+    "title": "CRM & Lifecycle Marketing Lead – Chinese Market",
+    "company": "Yami",
+    "location": "Brea, CA",
+    "url": "https://www.linkedin.com/jobs/view/crm-lifecycle-marketing-lead-%E2%80%93-chinese-market-at-yami-4505228093",
+    "posted_at": "2026-12-24T22:36:03Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing",
+      "lifecycle marketing",
+      "retention marketing"
+    ],
+    "found_at": "2026-12-24T23:36:03Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4506313264",
     "title": "Revenue Marketing Manager",
     "company": "QAD",
@@ -10,7 +52,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -30,7 +72,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -50,7 +92,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -70,7 +112,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -90,7 +132,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -98,6 +140,26 @@
       "user acquisition"
     ],
     "found_at": "2026-12-24T19:43:13Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4496948715",
+    "title": "Senior Marketing Operations Manager",
+    "company": "Insperity",
+    "location": "Houston, TX",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-operations-manager-at-insperity-4496948715",
+    "posted_at": "2026-12-24T18:38:06Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-24T23:38:06Z",
     "apply_verified": true
   },
   {
@@ -138,6 +200,26 @@
       "ecommerce marketing"
     ],
     "found_at": "2026-12-24T22:37:48Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4478919347",
+    "title": "Associate Digital Marketing Manager - CRM",
+    "company": "Interstate Batteries",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/associate-digital-marketing-manager-crm-at-interstate-batteries-4478919347",
+    "posted_at": "2026-12-24T18:36:03Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing"
+    ],
+    "found_at": "2026-12-24T23:36:03Z",
     "apply_verified": true
   },
   {
@@ -1585,6 +1667,27 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504985184",
+    "title": "Lifecycle Marketing/CRM Specialist",
+    "company": "Remote Hunter",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-crm-specialist-at-remote-hunter-4504985184",
+    "posted_at": "2026-12-24T08:36:02Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "retention marketing"
+    ],
+    "found_at": "2026-12-24T23:36:02Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504969749",
     "title": "Paid Social Manager",
     "company": "Jobgether",
@@ -1770,7 +1873,8 @@
     "keywords": [
       "crm marketing",
       "marketing automation",
-      "martech"
+      "martech",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-24T08:07:14Z",
     "apply_verified": true
@@ -1870,7 +1974,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-24T15:46:57Z",
     "apply_verified": true
@@ -1906,7 +2011,7 @@
     "url": "https://www.linkedin.com/jobs/view/sales-and-marketing-operations-manager-at-crane-1-services-4506122434",
     "posted_at": "2026-12-24T02:09:18Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4390,7 +4495,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-marketing-specialist-at-appcard-inc-4500729693",
     "posted_at": "2026-12-23T16:09:16Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4418,7 +4523,8 @@
     "source": "linkedin",
     "keywords": [
       "marketing operations",
-      "hubspot marketing"
+      "hubspot marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-23T16:47:27Z",
     "apply_verified": true
@@ -4441,7 +4547,8 @@
       "lifecycle marketing",
       "marketing automation",
       "email marketing",
-      "retention marketing"
+      "retention marketing",
+      "crm marketing"
     ],
     "found_at": "2026-12-23T16:45:25Z",
     "apply_verified": true
@@ -4605,7 +4712,8 @@
     "source": "linkedin",
     "keywords": [
       "email marketing",
-      "marketing automation"
+      "marketing automation",
+      "crm marketing"
     ],
     "found_at": "2026-12-23T23:38:50Z",
     "apply_verified": true
@@ -6456,7 +6564,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-analytics-senior-analyst-at-citi-4504611678",
     "posted_at": "2026-12-22T23:57:37Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 3,
@@ -6500,7 +6608,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-marketing-automation-specialist-at-markel-4487813126",
     "posted_at": "2026-12-22T23:55:32Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -6598,128 +6706,6 @@
       "digital marketing"
     ],
     "found_at": "2026-12-23T05:48:33Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501822598",
-    "title": "Director, Product Marketing - Portfolio",
-    "company": "Outreach",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-product-marketing-portfolio-at-outreach-4501822598",
-    "posted_at": "2026-12-22T23:34:47Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-23T23:34:47Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504615245",
-    "title": "Paid Media Manager",
-    "company": "Bird&Be",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-at-bird-be-4504615245",
-    "posted_at": "2026-12-22T23:14:08Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads"
-    ],
-    "found_at": "2026-12-23T12:14:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504620154",
-    "title": "Senior Marketing Technology Engineer",
-    "company": "Alteryx",
-    "location": "Irvine, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-marketing-technology-engineer-at-alteryx-4504620154",
-    "posted_at": "2026-12-22T22:56:55Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech"
-    ],
-    "found_at": "2026-12-23T01:56:55Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505458888",
-    "title": "Salesforce Marketing Cloud Developer",
-    "company": "Envision Technology Solutions",
-    "location": "Charlotte, NC",
-    "url": "https://www.linkedin.com/jobs/view/salesforce-marketing-cloud-developer-at-envision-technology-solutions-4505458888",
-    "posted_at": "2026-12-22T22:55:36Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing automation"
-    ],
-    "found_at": "2026-12-23T00:55:36Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504602799",
-    "title": "Paid Media and Advertising Specialist",
-    "company": "97th Floor",
-    "location": "Lehi, UT",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-and-advertising-specialist-at-97th-floor-4504602799",
-    "posted_at": "2026-12-22T22:50:23Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media",
-      "digital advertising",
-      "paid acquisition"
-    ],
-    "found_at": "2026-12-23T02:50:23Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504621136",
-    "title": "Digital Marketing Manager",
-    "company": "Las Vegas Convention and Visitors Authority - LVCVA",
-    "location": "Las Vegas, NV",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-las-vegas-convention-and-visitors-authority-lvcva-4504621136",
-    "posted_at": "2026-12-22T22:46:32Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "social media advertising"
-    ],
-    "found_at": "2026-12-23T05:46:32Z",
     "apply_verified": true
   }
 ]
