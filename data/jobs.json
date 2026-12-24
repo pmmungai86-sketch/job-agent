@@ -1,5 +1,85 @@
 [
   {
+    "id": "li-4460679288",
+    "title": "Principal Product Marketing Manager, Glean Intelligence",
+    "company": "Glean",
+    "location": "Mountain View, CA",
+    "url": "https://www.linkedin.com/jobs/view/principal-product-marketing-manager-glean-intelligence-at-glean-4460679288",
+    "posted_at": "2026-12-24T16:31:46Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-24T16:43:46Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4473555917",
+    "title": "Director, Product Marketing",
+    "company": "Hippocratic AI",
+    "location": "Menlo Park, CA",
+    "url": "https://www.linkedin.com/jobs/view/director-product-marketing-at-hippocratic-ai-4473555917",
+    "posted_at": "2026-12-24T16:27:46Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-24T16:43:46Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4188895997",
+    "title": "Marketing Technology Senior Engineer",
+    "company": "David Yurman",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/marketing-technology-senior-engineer-at-david-yurman-4188895997",
+    "posted_at": "2026-12-24T15:43:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-24T16:43:45Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4497855313",
+    "title": "Director, Marketing Operations",
+    "company": "Diversified",
+    "location": "Dallas-Fort Worth Metroplex",
+    "url": "https://www.linkedin.com/jobs/view/director-marketing-operations-at-diversified-4497855313",
+    "posted_at": "2026-12-24T15:43:44Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-24T16:43:44Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4495439525",
     "title": "Product Marketing Manager/Senior Product Marketing Manager - C3 Code",
     "company": "C3 AI",
@@ -10,13 +90,34 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "b2b marketing"
     ],
     "found_at": "2026-12-24T15:44:52Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4497667721",
+    "title": "Director, Marketing Operations and Planning",
+    "company": "Sectigo",
+    "location": "Scottsdale, AZ",
+    "url": "https://www.linkedin.com/jobs/view/director-marketing-operations-and-planning-at-sectigo-4497667721",
+    "posted_at": "2026-12-24T14:43:44Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations",
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-24T16:43:44Z",
     "apply_verified": true
   },
   {
@@ -30,7 +131,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -51,13 +152,33 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "ecommerce marketing"
     ],
     "found_at": "2026-12-24T15:44:53Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4490048204",
+    "title": "Director, Product Marketing, Strategy & Intelligence",
+    "company": "SS&C Technologies",
+    "location": "Waltham, MA",
+    "url": "https://www.linkedin.com/jobs/view/director-product-marketing-strategy-intelligence-at-ss-c-technologies-4490048204",
+    "posted_at": "2026-12-24T13:43:46Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-24T16:43:46Z",
     "apply_verified": true
   },
   {
@@ -162,6 +283,46 @@
     "apply_verified": true
   },
   {
+    "id": "li-4489938923",
+    "title": "Senior Product Marketing Manager, AI (Frontier Labs & Enterprise)",
+    "company": "Prolific",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-ai-frontier-labs-enterprise-at-prolific-4489938923",
+    "posted_at": "2026-12-24T12:43:46Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-24T16:43:46Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4496916927",
+    "title": "Senior Marketing Operations Analyst",
+    "company": "PerkSpot",
+    "location": "Greater Chicago Area",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-operations-analyst-at-perkspot-4496916927",
+    "posted_at": "2026-12-24T12:43:44Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-24T16:43:44Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4506158901",
     "title": "Digital Marketing Specialist",
     "company": "Sprig Oral Health Technologies, Inc.",
@@ -176,7 +337,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-24T13:41:20Z",
     "apply_verified": true
@@ -278,7 +440,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-24T15:46:57Z",
     "apply_verified": true
@@ -570,6 +733,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504968786",
+    "title": "Head of Marketing",
+    "company": "Meridian",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/head-of-marketing-at-meridian-4504968786",
+    "posted_at": "2026-12-24T07:43:46Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-24T16:43:46Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4503911008",
     "title": "Digital Marketing Manager, Email and Marketing Automation",
     "company": "Allegion",
@@ -630,7 +813,8 @@
       "crm marketing",
       "marketing operations",
       "martech",
-      "email marketing"
+      "email marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-24T08:07:15Z",
     "apply_verified": true
@@ -859,6 +1043,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4506128195",
+    "title": "Lifecycle & Social Marketing Manager",
+    "company": "Intermountain Home Services",
+    "location": "Sandy, UT",
+    "url": "https://www.linkedin.com/jobs/view/lifecycle-social-marketing-manager-at-intermountain-home-services-4506128195",
+    "posted_at": "2026-12-24T01:43:42Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "found_at": "2026-12-24T16:43:42Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504955440",
     "title": "Paid Social Media Buyer (Meta)",
     "company": "Law Brothers - Injury Attorneys",
@@ -1078,6 +1282,26 @@
       "marketing manager"
     ],
     "found_at": "2026-12-24T05:47:38Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4503853736",
+    "title": "Director of Marketing Analytics, Tagging & Attribution",
+    "company": "Emburse",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-analytics-tagging-attribution-at-emburse-4503853736",
+    "posted_at": "2026-12-23T23:43:45Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-24T16:43:45Z",
     "apply_verified": true
   },
   {
@@ -1493,6 +1717,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4503834926",
+    "title": "Director, Marketing & GTM Enablement",
+    "company": "CLASSIC.COM",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/director-marketing-gtm-enablement-at-classic-com-4503834926",
+    "posted_at": "2026-12-23T21:43:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-24T16:43:47Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4484232564",
     "title": "Performance Marketing Manager",
     "company": "Auto Approve",
@@ -1737,7 +1981,8 @@
     "keywords": [
       "email marketing",
       "crm marketing",
-      "marketing automation"
+      "marketing automation",
+      "martech"
     ],
     "found_at": "2026-12-23T23:38:50Z",
     "apply_verified": true
@@ -1750,7 +1995,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-campaign-manager-at-ssp-innovations-llc-4504917596",
     "posted_at": "2026-12-23T19:38:50Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2680,6 +2925,46 @@
     "apply_verified": true
   },
   {
+    "id": "li-4469785169",
+    "title": "Product Marketing Lead - ZAIDYN Field Planning & Field Incentives",
+    "company": "ZS",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-lead-zaidyn-field-planning-field-incentives-at-zs-4469785169",
+    "posted_at": "2026-12-23T16:43:46Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-24T16:43:46Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504469924",
+    "title": "Senior Marketing Project Manager",
+    "company": "Jobgether",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-project-manager-at-jobgether-4504469924",
+    "posted_at": "2026-12-23T16:43:44Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-24T16:43:44Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504901245",
     "title": "Marketing Manager, Microsoft Dynamics 365- Location Flexible",
     "company": "RSM US LLP",
@@ -2893,7 +3178,7 @@
     "url": "https://www.linkedin.com/jobs/view/hubspot-professionals-admin-revops-marketing-sales-ops-architects-join-our-talent-network%21-at-onboard-4505944839",
     "posted_at": "2026-12-23T15:47:27Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -3005,7 +3290,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "ai marketing"
     ],
     "found_at": "2026-12-24T15:44:52Z",
     "apply_verified": true
@@ -4216,7 +4502,8 @@
     "keywords": [
       "martech"
     ],
-    "found_at": "2026-12-24T09:19:16Z"
+    "found_at": "2026-12-24T09:19:16Z",
+    "apply_verified": true
   },
   {
     "id": "li-4505907697",
@@ -4985,7 +5272,8 @@
       "email marketing",
       "marketing automation",
       "crm marketing",
-      "marketing operations"
+      "marketing operations",
+      "martech"
     ],
     "found_at": "2026-12-23T00:55:32Z",
     "apply_verified": true
@@ -5252,7 +5540,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing operations"
+      "marketing operations",
+      "martech"
     ],
     "found_at": "2026-12-23T00:57:37Z",
     "apply_verified": true
@@ -5627,7 +5916,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-manager-dtc-lifecycle-marketing-at-iovate-4504498461",
     "posted_at": "2026-12-22T19:56:57Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6279,7 +6568,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-director-at-harrington-starr-4505425525",
     "posted_at": "2026-12-22T16:57:40Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -6418,328 +6707,6 @@
       "growth marketing"
     ],
     "found_at": "2026-12-22T18:44:38Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4426139568",
-    "title": "Marketing Operations Manager, Growth Marketing",
-    "company": "Whatnot",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-growth-marketing-at-whatnot-4426139568",
-    "posted_at": "2026-12-22T16:42:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-22T17:42:37Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504464703",
-    "title": "Director, Marketing Operations",
-    "company": "Jobgether",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/director-marketing-operations-at-jobgether-4504464703",
-    "posted_at": "2026-12-22T16:42:37Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations",
-      "ai marketing"
-    ],
-    "found_at": "2026-12-22T17:42:37Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504463747",
-    "title": "Growth Marketing Manager",
-    "company": "Jack",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-jack-4504463747",
-    "posted_at": "2026-12-22T16:41:45Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "pinterest ads",
-      "user acquisition"
-    ],
-    "found_at": "2026-12-22T20:41:45Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505402922",
-    "title": "Senior Product Marketing Manager, Dynamics 365 Enterprise Resource Planning",
-    "company": "Microsoft",
-    "location": "Redmond, WA",
-    "url": "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-dynamics-365-enterprise-resource-planning-at-microsoft-4505402922",
-    "posted_at": "2026-12-22T16:41:43Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "microsoft ads"
-    ],
-    "found_at": "2026-12-22T20:41:43Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4496509604",
-    "title": "Director of Marketing",
-    "company": "Aegis Sortation",
-    "location": "Cincinnati Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-at-aegis-sortation-4496509604",
-    "posted_at": "2026-12-22T16:40:42Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-22T16:45:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505430060",
-    "title": "Salesforce Marketing Cloud Developer W2 Fulltime",
-    "company": "Saransh Inc",
-    "location": "Charlotte, NC",
-    "url": "https://www.linkedin.com/jobs/view/salesforce-marketing-cloud-developer-w2-fulltime-at-saransh-inc-4505430060",
-    "posted_at": "2026-12-22T16:37:46Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "crm marketing",
-      "marketing automation",
-      "martech"
-    ],
-    "found_at": "2026-12-22T16:47:46Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505426237",
-    "title": "Founding Growth Marketer",
-    "company": "Mintive",
-    "location": "San Mateo, CA",
-    "url": "https://www.linkedin.com/jobs/view/founding-growth-marketer-at-mintive-4505426237",
-    "posted_at": "2026-12-22T16:37:27Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "found_at": "2026-12-22T22:37:27Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4486891100",
-    "title": "Senior Regional Demand Generation Specialist",
-    "company": "Cognex Corporation",
-    "location": "Natick, MA",
-    "url": "https://www.linkedin.com/jobs/view/senior-regional-demand-generation-specialist-at-cognex-corporation-4486891100",
-    "posted_at": "2026-12-22T16:37:25Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation",
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-22T22:37:25Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505428159",
-    "title": "Retail Media Sales & Partnerships Representative",
-    "company": "Family Dollar",
-    "location": "Chesapeake, VA",
-    "url": "https://www.linkedin.com/jobs/view/retail-media-sales-partnerships-representative-at-family-dollar-4505428159",
-    "posted_at": "2026-12-22T16:36:44Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retail media"
-    ],
-    "found_at": "2026-12-22T16:47:44Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503524333",
-    "title": "VP, Retail Media",
-    "company": "Swell Media",
-    "location": "Minneapolis, MN",
-    "url": "https://www.linkedin.com/jobs/view/vp-retail-media-at-swell-media-4503524333",
-    "posted_at": "2026-12-22T16:25:44Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retail media"
-    ],
-    "found_at": "2026-12-22T16:47:44Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504475271",
-    "title": "Sr. Retention Marketing Manager",
-    "company": "Ledgent Technology",
-    "location": "San Diego, CA",
-    "url": "https://www.linkedin.com/jobs/view/sr-retention-marketing-manager-at-ledgent-technology-4504475271",
-    "posted_at": "2026-12-22T16:21:48Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing",
-      "retention marketing"
-    ],
-    "found_at": "2026-12-22T16:47:48Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505425103",
-    "title": "Field Marketing Manager",
-    "company": "Sysdig",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-at-sysdig-4505425103",
-    "posted_at": "2026-12-22T16:01:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing",
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-22T16:45:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505421208",
-    "title": "Digital Marketing Strategist (Paid Ads)",
-    "company": "Atlantic Group",
-    "location": "Pennsauken, NJ",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-strategist-paid-ads-at-atlantic-group-4505421208",
-    "posted_at": "2026-12-22T15:50:44Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google ads",
-      "paid acquisition",
-      "media buyer"
-    ],
-    "found_at": "2026-12-22T19:50:44Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503514452",
-    "title": "Director of Lifecycle Marketing",
-    "company": "The Kabbalah Centre",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-of-lifecycle-marketing-at-the-kabbalah-centre-4503514452",
-    "posted_at": "2026-12-22T15:49:46Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "marketing automation"
-    ],
-    "found_at": "2026-12-22T16:47:46Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505416235",
-    "title": "Associate Manager, Search Engine Marketing (SEM)",
-    "company": "1-800-FLOWERS.COM, INC.",
-    "location": "Columbus, Ohio Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/associate-manager-search-engine-marketing-sem-at-1-800-flowers-com-inc-4505416235",
-    "posted_at": "2026-12-22T15:47:43Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing",
-      "media buyer",
-      "search engine marketing",
-      "paid acquisition",
-      "paid search",
-      "retail media",
-      "google ads",
-      "google shopping"
-    ],
-    "found_at": "2026-12-22T16:47:43Z",
     "apply_verified": true
   }
 ]
