@@ -10,11 +10,12 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "pinterest ads"
+      "pinterest ads",
+      "social media advertising"
     ],
     "found_at": "2026-12-25T03:47:56Z",
     "apply_verified": true
@@ -30,7 +31,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -53,7 +54,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -73,7 +74,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -83,6 +84,26 @@
       "paid social"
     ],
     "found_at": "2026-12-25T03:47:52Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4506316175",
+    "title": "Marketing Manager - North America Retail",
+    "company": "PIP Global Safety",
+    "location": "Sharonville, OH",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-north-america-retail-at-pip-global-safety-4506316175",
+    "posted_at": "2026-12-24T22:51:48Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-25T04:51:48Z",
     "apply_verified": true
   },
   {
@@ -96,7 +117,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -116,7 +137,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -136,7 +157,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -166,6 +187,26 @@
       "account-based marketing"
     ],
     "found_at": "2026-12-24T22:37:46Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4506302739",
+    "title": "Digital Marketing Strategist",
+    "company": "Security National Bank",
+    "location": "Omaha, NE",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-strategist-at-security-national-bank-4506302739",
+    "posted_at": "2026-12-24T19:51:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-25T04:51:47Z",
     "apply_verified": true
   },
   {
@@ -644,7 +685,8 @@
       "ppc",
       "google shopping",
       "digital performance",
-      "google ads"
+      "google ads",
+      "digital marketing"
     ],
     "found_at": "2026-12-24T17:42:32Z",
     "apply_verified": true
@@ -664,7 +706,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "tiktok ads"
+      "tiktok ads",
+      "social media advertising"
     ],
     "found_at": "2026-12-24T19:45:15Z",
     "apply_verified": true
@@ -1258,7 +1301,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital performance"
+      "digital performance",
+      "digital marketing"
     ],
     "found_at": "2026-12-24T13:39:19Z",
     "apply_verified": true
@@ -2081,7 +2125,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-analyst-at-digital-third-coast-4504968210",
     "posted_at": "2026-12-24T05:14:37Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 5,
@@ -2151,6 +2195,66 @@
       "account-based marketing"
     ],
     "found_at": "2026-12-24T06:56:35Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4497048947",
+    "title": "Product Marketing Manager",
+    "company": "Grimco, Inc.",
+    "location": "Sunset Hills, MO",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-at-grimco-inc-4497048947",
+    "posted_at": "2026-12-24T04:51:48Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-25T04:51:48Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504956021",
+    "title": "Digital Marketing & Media Specialist",
+    "company": "AFL",
+    "location": "Duncan, SC",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-media-specialist-at-afl-4504956021",
+    "posted_at": "2026-12-24T04:51:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-25T04:51:47Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4488062567",
+    "title": "Growth Marketing Director",
+    "company": "Netrality Data Centers",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-director-at-netrality-data-centers-4488062567",
+    "posted_at": "2026-12-24T04:51:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-25T04:51:47Z",
     "apply_verified": true
   },
   {
@@ -2571,7 +2675,7 @@
     "url": "https://www.linkedin.com/jobs/view/demand-generation-lead-paid-ads-at-pump-co-4481270782",
     "posted_at": "2026-12-24T00:00:00Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3622,7 +3726,8 @@
       "linkedin ads",
       "paid social",
       "social media advertising",
-      "paid media"
+      "paid media",
+      "digital advertising"
     ],
     "found_at": "2026-12-23T19:43:40Z",
     "apply_verified": true
@@ -3911,7 +4016,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-social-manager-at-24-seven-talent-4504917365",
     "posted_at": "2026-12-23T18:37:04Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4146,7 +4251,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-search-lead-b2b-at-independent-full-funnel-marketing-agency-at-grey-matter-recruitment-4503833313",
     "posted_at": "2026-12-23T17:47:20Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -5495,7 +5600,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-growth-marketing-at-remedy-4503807956",
     "posted_at": "2026-12-23T14:03:37Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -6501,131 +6606,6 @@
       "fractional marketing"
     ],
     "found_at": "2026-12-23T10:20:01Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505627005",
-    "title": "Marketing Manager – OEM",
-    "company": "Dreamscape Hospitality",
-    "location": "St Clair, MI",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-%E2%80%93-oem-at-dreamscape-hospitality-4505627005",
-    "posted_at": "2026-12-23T04:50:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-23T05:50:37Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4501189377",
-    "title": "Senior Associate, Paid Search",
-    "company": "WPP Media",
-    "location": "New York, United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-associate-paid-search-at-wpp-media-4501189377",
-    "posted_at": "2026-12-23T04:48:34Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid acquisition",
-      "paid search",
-      "search engine marketing",
-      "google shopping",
-      "google ads"
-    ],
-    "found_at": "2026-12-23T05:48:34Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504626926",
-    "title": "Social Marketing Manager",
-    "company": "Yoto",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/social-marketing-manager-at-yoto-4504626926",
-    "posted_at": "2026-12-23T04:20:00Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "manychat"
-    ],
-    "found_at": "2026-12-23T10:20:00Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505617528",
-    "title": "Director of Product Marketing – Licensed Data, APIs, MCPs & AI Experiences",
-    "company": "Morningstar",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/director-of-product-marketing-%E2%80%93-licensed-data-apis-mcps-ai-experiences-at-morningstar-4505617528",
-    "posted_at": "2026-12-23T04:19:24Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-23T09:19:24Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504078101",
-    "title": "Paid Social Strategist, Creative",
-    "company": "24 Seven Talent",
-    "location": "Los Angeles Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-strategist-creative-at-24-seven-talent-4504078101",
-    "posted_at": "2026-12-23T03:53:22Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads",
-      "social media advertising"
-    ],
-    "found_at": "2026-12-24T03:53:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505619194",
-    "title": "Lead Account Executive, Large Customer, Financial Services - LinkedIn Marketing Solutions",
-    "company": "LinkedIn",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/lead-account-executive-large-customer-financial-services-linkedin-marketing-solutions-at-linkedin-4505619194",
-    "posted_at": "2026-12-23T03:49:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-23T04:49:37Z",
     "apply_verified": true
   }
 ]

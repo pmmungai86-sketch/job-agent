@@ -1,38 +1,5 @@
 [
   {
-    "run_at": "2026-12-23T00:57:58Z",
-    "keywords": [
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "marketing automation",
-      "marketing operations"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "email marketing": 10,
-      "crm marketing": 10,
-      "lifecycle marketing": 10,
-      "retention marketing": 10,
-      "marketing automation": 10,
-      "marketing operations": 0
-    },
-    "new_jobs": 20,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 10,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 3,
-    "easy_apply_total": 116,
-    "total_jobs_tracked": 414,
-    "errors": [
-      "[marketing operations p0] HTTP 429"
-    ]
-  },
-  {
     "run_at": "2026-12-23T02:01:21Z",
     "keywords": [
       "martech",
@@ -1644,5 +1611,36 @@
     "errors": [
       "[tiktok ads f_AL] HTTP 429"
     ]
+  },
+  {
+    "run_at": "2026-12-25T04:52:10Z",
+    "keywords": [
+      "social media advertising",
+      "digital advertising",
+      "paid acquisition",
+      "digital performance",
+      "digital marketing",
+      "marketing manager"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "social media advertising": 10,
+      "digital advertising": 10,
+      "paid acquisition": 10,
+      "digital performance": 10,
+      "digital marketing": 10,
+      "marketing manager": 10
+    },
+    "new_jobs": 17,
+    "verified_this_run": 0,
+    "remote_ok": 0,
+    "remote_rejected": 0,
+    "pruned_stale": 12,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 6,
+    "easy_apply_total": 113,
+    "total_jobs_tracked": 316,
+    "errors": []
   }
 ]
