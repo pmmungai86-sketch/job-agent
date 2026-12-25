@@ -1,5 +1,88 @@
 [
   {
+    "id": "li-4506363597",
+    "title": "Digital Marketing Director",
+    "company": "CoberonChronos",
+    "location": "Fairfield County, CT",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-director-at-coberonchronos-4506363597",
+    "posted_at": "2026-12-25T20:04:32Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-25T20:07:32Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4490090506",
+    "title": "Marketing Operations Manager, Media & Technology",
+    "company": "The Clorox Company",
+    "location": "Raleigh-Durham-Chapel Hill Area",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-media-technology-at-the-clorox-company-4490090506",
+    "posted_at": "2026-12-25T19:05:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-25T20:05:30Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4489545375",
+    "title": "Principal LPU Technical Product Marketing Manager",
+    "company": "NVIDIA",
+    "location": "Santa Clara, CA",
+    "url": "https://www.linkedin.com/jobs/view/principal-lpu-technical-product-marketing-manager-at-nvidia-4489545375",
+    "posted_at": "2026-12-25T18:07:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-25T20:07:31Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4481739451",
+    "title": "Marketing Operations Manager (Remote)",
+    "company": "First American",
+    "location": "Santa Ana, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-remote-at-first-american-4481739451",
+    "posted_at": "2026-12-25T18:05:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-25T20:05:30Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4482182952",
     "title": "Sr. Salesforce Marketing Cloud Automation Specialist",
     "company": "Gallagher",
@@ -14,7 +97,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "email marketing"
+      "email marketing",
+      "marketing automation",
+      "marketing operations"
     ],
     "found_at": "2026-12-25T19:22:38Z",
     "apply_verified": true,
@@ -35,9 +120,52 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-25T19:20:36Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4487776430",
+    "title": "Senior Technical Product Marketing Manager - Microsoft Copilot",
+    "company": "Microsoft",
+    "location": "Redmond, WA",
+    "url": "https://www.linkedin.com/jobs/view/senior-technical-product-marketing-manager-microsoft-copilot-at-microsoft-4487776430",
+    "posted_at": "2026-12-25T17:07:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-25T20:07:31Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4488244478",
+    "title": "HubSpot Marketing Automation Manager",
+    "company": "MASA",
+    "location": "Miami-Fort Lauderdale Area",
+    "url": "https://www.linkedin.com/jobs/view/hubspot-marketing-automation-manager-at-masa-4488244478",
+    "posted_at": "2026-12-25T17:05:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing automation",
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-25T20:05:29Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -136,7 +264,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -171,7 +299,8 @@
       "account-based marketing",
       "b2b marketing",
       "email marketing",
-      "crm marketing"
+      "crm marketing",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-25T17:11:33Z",
     "apply_verified": true,
@@ -195,6 +324,47 @@
       "digital performance"
     ],
     "found_at": "2026-12-25T17:11:32Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4489284949",
+    "title": "Senior Digital & AI Marketing Expert",
+    "company": "Lightmatter",
+    "location": "Mountain View, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-digital-ai-marketing-expert-at-lightmatter-4489284949",
+    "posted_at": "2026-12-25T16:07:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-25T20:07:31Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4504225510",
+    "title": "Growth Marketing Specialist",
+    "company": "AppCard, Inc.",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-specialist-at-appcard-inc-4504225510",
+    "posted_at": "2026-12-25T16:05:29Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "found_at": "2026-12-25T20:05:29Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -280,7 +450,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing operations"
     ],
     "found_at": "2026-12-25T19:24:40Z",
     "apply_verified": true,
@@ -301,7 +473,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-25T19:24:39Z",
     "apply_verified": true,
@@ -863,7 +1036,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-partner-and-field-marketing-manager-at-hg-insights-4498264810",
     "posted_at": "2026-12-25T14:03:40Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 6,
@@ -1042,7 +1215,8 @@
     "source": "linkedin",
     "keywords": [
       "marketing automation",
-      "martech"
+      "martech",
+      "marketing operations"
     ],
     "found_at": "2026-12-25T14:33:39Z",
     "apply_verified": true,
@@ -1187,6 +1361,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4506339769",
+    "title": "Marketing Operations Lead (Remote)",
+    "company": "Crewlia",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4506339769",
+    "posted_at": "2026-12-25T13:05:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-25T20:05:30Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4498251105",
     "title": "Head of Growth",
     "company": "Re:Build",
@@ -1208,7 +1403,8 @@
       "growth marketing",
       "user acquisition",
       "b2b marketing",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-25T13:27:27Z",
     "apply_verified": true,
@@ -1493,6 +1689,26 @@
     ],
     "found_at": "2026-12-25T14:19:39Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4479405396",
+    "title": "Product Marketing Lead, Social and AI, Facebook",
+    "company": "Meta",
+    "location": "Los Angeles, CA",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-lead-social-and-ai-facebook-at-meta-4479405396",
+    "posted_at": "2026-12-25T12:07:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-25T20:07:31Z",
     "employer_type": "direct"
   },
   {
@@ -2471,6 +2687,26 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505245196",
+    "title": "Sr. Advisor, Product Marketing - AI Solutions",
+    "company": "Dell Technologies",
+    "location": "Round Rock, TX",
+    "url": "https://www.linkedin.com/jobs/view/sr-advisor-product-marketing-ai-solutions-at-dell-technologies-4505245196",
+    "posted_at": "2026-12-25T09:07:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-25T20:07:31Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4504255435",
     "title": "Marketing Operations Manager, Web & MarTech",
     "company": "TalentHop",
@@ -2920,7 +3156,8 @@
     "source": "linkedin",
     "keywords": [
       "martech",
-      "crm marketing"
+      "crm marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-25T00:52:33Z",
     "apply_verified": true,
@@ -3173,179 +3410,6 @@
       "marketing manager"
     ],
     "found_at": "2026-12-25T17:13:34Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505211659",
-    "title": "Marketing Specialist",
-    "company": "Haystack",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-haystack-4505211659",
-    "posted_at": "2026-12-24T19:58:23Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "retention marketing"
-    ],
-    "found_at": "2026-12-25T06:58:23Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4506305554",
-    "title": "Senior Paid Media Strategist",
-    "company": "Digital Reach Agency",
-    "location": "Washington, DC",
-    "url": "https://www.linkedin.com/jobs/view/senior-paid-media-strategist-at-digital-reach-agency-4506305554",
-    "posted_at": "2026-12-24T19:54:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media",
-      "digital advertising"
-    ],
-    "found_at": "2026-12-25T14:54:38Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506302739",
-    "title": "Digital Marketing Strategist",
-    "company": "Security National Bank",
-    "location": "Omaha, NE",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-strategist-at-security-national-bank-4506302739",
-    "posted_at": "2026-12-24T19:51:47Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "found_at": "2026-12-25T04:51:47Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505213489",
-    "title": "Digital Marketing Specialist",
-    "company": "Valley Regional Anesthesia Associates",
-    "location": "California, United States",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-valley-regional-anesthesia-associates-4505213489",
-    "posted_at": "2026-12-24T19:41:02Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-25T14:41:02Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506300726",
-    "title": "Marketing Campaign Manager",
-    "company": "The Fountain Group",
-    "location": "Seattle, WA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-campaign-manager-at-the-fountain-group-4506300726",
-    "posted_at": "2026-12-24T19:41:02Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-25T14:41:02Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504231255",
-    "title": "Account-Based Marketing Manager",
-    "company": "JustBacked",
-    "location": "Columbus, OH",
-    "url": "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-justbacked-4504231255",
-    "posted_at": "2026-12-24T19:37:46Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 4,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-24T22:37:46Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505217381",
-    "title": "TikTok Shop – Integrated Marketing Manager",
-    "company": "TikTok",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/tiktok-shop-%E2%80%93-integrated-marketing-manager-at-tiktok-4505217381",
-    "posted_at": "2026-12-24T19:32:49Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 5,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager",
-      "tiktok ads",
-      "ecommerce marketing",
-      "digital marketing"
-    ],
-    "found_at": "2026-12-24T21:32:49Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505219227",
-    "title": "Paid Social Marketing Associate",
-    "company": "Pacagen",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-marketing-associate-at-pacagen-4505219227",
-    "posted_at": "2026-12-24T19:28:15Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-24T19:45:15Z",
     "apply_verified": true,
     "employer_type": "direct"
   }

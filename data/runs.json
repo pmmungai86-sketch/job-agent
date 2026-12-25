@@ -1,38 +1,5 @@
 [
   {
-    "run_at": "2026-12-23T19:48:00Z",
-    "keywords": [
-      "ppc",
-      "google ads",
-      "google shopping",
-      "performance max",
-      "microsoft ads",
-      "youtube ads"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "ppc": 10,
-      "google ads": 10,
-      "google shopping": 10,
-      "performance max": 10,
-      "microsoft ads": 9,
-      "youtube ads": 10
-    },
-    "new_jobs": 19,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 22,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 3,
-    "easy_apply_total": 115,
-    "total_jobs_tracked": 356,
-    "errors": [
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-23T20:41:16Z",
     "keywords": [
       "meta ads",
@@ -1650,6 +1617,44 @@
     "total_jobs_tracked": 149,
     "errors": [
       "[crm marketing p0] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-25T20:14:07Z",
+    "keywords": [
+      "retention marketing",
+      "marketing automation",
+      "marketing operations",
+      "martech",
+      "ai marketing",
+      "hubspot marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "retention marketing": 10,
+      "marketing automation": 10,
+      "marketing operations": 10,
+      "martech": 0,
+      "ai marketing": 10,
+      "hubspot marketing": 10
+    },
+    "new_jobs": 21,
+    "verified_this_run": 0,
+    "remote_ok": 19,
+    "remote_rejected": 107,
+    "pruned_stale": 14,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 4,
+    "remote_classified_by_location": 9,
+    "agency_jobs": 16,
+    "easy_apply_total": 40,
+    "total_jobs_tracked": 152,
+    "errors": [
+      "[marketing automation f_AL] HTTP 429",
+      "[martech p0] HTTP 429",
+      "[ai marketing f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
 ]
