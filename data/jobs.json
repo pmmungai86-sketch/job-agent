@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4498233776",
+    "title": "Growth Marketing Associate (R-20086)",
+    "company": "Dun & Bradstreet",
+    "location": "Florham Park, NJ",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-associate-r-20086-at-dun-bradstreet-4498233776",
+    "posted_at": "2026-12-25T11:10:02Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital advertising"
+    ],
+    "found_at": "2026-12-25T12:10:02Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4498170807",
     "title": "Senior Specialist, Performance Media (Paid Social)",
     "company": "WHOOP",
@@ -10,13 +30,74 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
+    "verify_attempts": 2,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "paid social"
+    ],
+    "found_at": "2026-12-25T11:17:16Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4490031358",
+    "title": "Director, Performance Marketing",
+    "company": "CLEAR",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/director-performance-marketing-at-clear-4490031358",
+    "posted_at": "2026-12-25T10:10:02Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
     "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "meta ads"
+      "digital advertising"
     ],
-    "found_at": "2026-12-25T11:17:16Z",
+    "found_at": "2026-12-25T12:10:02Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4464148337",
+    "title": "Manager, Paid Social",
+    "company": "PHD",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/manager-paid-social-at-phd-4464148337",
+    "posted_at": "2026-12-25T10:08:01Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-25T12:08:01Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4506336631",
+    "title": "Retail Media Account Manager",
+    "company": "Petco",
+    "location": "San Antonio, TX",
+    "url": "https://www.linkedin.com/jobs/view/retail-media-account-manager-at-petco-4506336631",
+    "posted_at": "2026-12-25T10:08:00Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "pinterest ads"
+    ],
+    "found_at": "2026-12-25T12:08:00Z",
     "apply_verified": true
   },
   {
@@ -30,14 +111,15 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "performance marketing",
       "paid media",
       "media buyer",
-      "ppc"
+      "ppc",
+      "paid acquisition"
     ],
     "found_at": "2026-12-25T09:15:50Z",
     "apply_verified": true
@@ -53,7 +135,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -73,7 +155,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -110,7 +192,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-social-creative-director-at-naked-sundays-spf-4505232027",
     "posted_at": "2026-12-25T00:47:56Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 6,
@@ -1601,6 +1683,25 @@
     "apply_verified": true
   },
   {
+    "id": "li-4496975535",
+    "title": "Director, ABM Demand Generation",
+    "company": "S&P Global",
+    "location": "Trenton, NJ",
+    "url": "https://www.linkedin.com/jobs/view/director-abm-demand-generation-at-s-p-global-4496975535",
+    "posted_at": "2026-12-24T13:07:59Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-25T12:07:59Z"
+  },
+  {
     "id": "li-4489639835",
     "title": "Account-Based Marketing Manager",
     "company": "Fieldwire by Hilti",
@@ -2253,7 +2354,10 @@
     "keywords": [
       "performance marketing",
       "paid media",
-      "google ads"
+      "google ads",
+      "linkedin ads",
+      "digital advertising",
+      "paid acquisition"
     ],
     "found_at": "2026-12-25T09:15:50Z",
     "apply_verified": true
@@ -3194,7 +3298,7 @@
     "url": "https://www.linkedin.com/jobs/view/demand-generation-lead-paid-ads-at-pump-co-4481270782",
     "posted_at": "2026-12-24T00:00:00Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3818,7 +3922,8 @@
       "meta ads",
       "facebook ads",
       "tiktok ads",
-      "pinterest ads"
+      "pinterest ads",
+      "paid social"
     ],
     "found_at": "2026-12-24T03:51:20Z",
     "apply_verified": true
@@ -4773,7 +4878,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-search-lead-b2b-at-independent-full-funnel-marketing-agency-at-grey-matter-recruitment-4503833313",
     "posted_at": "2026-12-23T17:47:20Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -6125,7 +6230,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-growth-marketing-at-remedy-4503807956",
     "posted_at": "2026-12-23T14:03:37Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -6517,7 +6622,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-associate-growth-manager-at-jobgether-4504680592",
     "posted_at": "2026-12-23T12:34:35Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -6530,172 +6635,6 @@
       "ecommerce marketing"
     ],
     "found_at": "2026-12-23T13:34:35Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4471904039",
-    "title": "Paid Media Manager",
-    "company": "QSC",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-at-qsc-4471904039",
-    "posted_at": "2026-12-23T12:07:08Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads"
-    ],
-    "found_at": "2026-12-23T12:14:08Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504669782",
-    "title": "Citi Flex Pay Marketing Strategy Lead",
-    "company": "Citi",
-    "location": "Wilmington, DE",
-    "url": "https://www.linkedin.com/jobs/view/citi-flex-pay-marketing-strategy-lead-at-citi-4504669782",
-    "posted_at": "2026-12-23T11:52:42Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing",
-      "lifecycle marketing",
-      "retention marketing"
-    ],
-    "found_at": "2026-12-23T14:52:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505926589",
-    "title": "Marketing Manager- Field & Brand Marketing",
-    "company": "TAC Security",
-    "location": "San Francisco Bay Area",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-field-brand-marketing-at-tac-security-4505926589",
-    "posted_at": "2026-12-23T11:48:39Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager",
-      "account-based marketing",
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-23T14:48:39Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4494886709",
-    "title": "Paid Media Manager (B2B)",
-    "company": "Creative Circle",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-b2b-at-creative-circle-4494886709",
-    "posted_at": "2026-12-23T11:47:20Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "ppc"
-    ],
-    "found_at": "2026-12-23T18:47:20Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4487925989",
-    "title": "Director, Field Marketing",
-    "company": "Arctic Wolf",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-field-marketing-at-arctic-wolf-4487925989",
-    "posted_at": "2026-12-23T11:46:28Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-23T15:46:28Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4494895768",
-    "title": "(USA) Manager, Marketing Email",
-    "company": "Walmart Data Ventures",
-    "location": "Bentonville, AR",
-    "url": "https://www.linkedin.com/jobs/view/usa-manager-marketing-email-at-walmart-data-ventures-4494895768",
-    "posted_at": "2026-12-23T11:45:22Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing"
-    ],
-    "found_at": "2026-12-23T16:45:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504665842",
-    "title": "Senior Growth Marketing Manager, AI Developer Marketing",
-    "company": "Google",
-    "location": "Mountain View, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-growth-marketing-manager-ai-developer-marketing-at-google-4504665842",
-    "posted_at": "2026-12-23T11:43:44Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads",
-      "google ads"
-    ],
-    "found_at": "2026-12-23T19:43:44Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504679268",
-    "title": "Group Product Marketing Manager, AI Developer Marketing",
-    "company": "Google",
-    "location": "Mountain View, CA",
-    "url": "https://www.linkedin.com/jobs/view/group-product-marketing-manager-ai-developer-marketing-at-google-4504679268",
-    "posted_at": "2026-12-23T11:42:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-23T17:42:11Z",
     "apply_verified": true
   }
 ]
