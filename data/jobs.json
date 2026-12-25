@@ -1,5 +1,48 @@
 [
   {
+    "id": "li-4464170490",
+    "title": "Associate Director, Retail Media",
+    "company": "CommerceIQ",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/associate-director-retail-media-at-commerceiq-4464170490",
+    "posted_at": "2026-12-25T15:22:38Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "pinterest ads"
+    ],
+    "found_at": "2026-12-25T16:15:38Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4340451595",
+    "title": "Paid Social Senior Associate",
+    "company": "PMG",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-senior-associate-at-pmg-4340451595",
+    "posted_at": "2026-12-25T15:15:38Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "pinterest ads",
+      "paid social"
+    ],
+    "found_at": "2026-12-25T16:15:38Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4497858903",
     "title": "Associate Director, Marketing Strategy & Premium Video - The Orchard",
     "company": "The Orchard",
@@ -17,6 +60,117 @@
       "youtube ads"
     ],
     "found_at": "2026-12-25T15:18:25Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4455786534",
+    "title": "Paid Media Lead (Remote US) - Future Opening",
+    "company": "Directive",
+    "location": "Detroit, MI",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-lead-remote-us-future-opening-at-directive-4455786534",
+    "posted_at": "2026-12-25T15:13:37Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-25T16:13:37Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4419540776",
+    "title": "Manager, Paid Social",
+    "company": "Wpromote",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/manager-paid-social-at-wpromote-4419540776",
+    "posted_at": "2026-12-25T15:11:35Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "facebook ads",
+      "tiktok ads",
+      "pinterest ads",
+      "paid social"
+    ],
+    "found_at": "2026-12-25T16:11:35Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4497347606",
+    "title": "Growth Marketing Manager",
+    "company": "Manychat",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-manychat-4497347606",
+    "posted_at": "2026-12-25T15:11:34Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "facebook ads"
+    ],
+    "found_at": "2026-12-25T16:11:34Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4488237592",
+    "title": "Sr. Performance Marketing Manager, Paid Social",
+    "company": "Suno",
+    "location": "Los Angeles, CA",
+    "url": "https://www.linkedin.com/jobs/view/sr-performance-marketing-manager-paid-social-at-suno-4488237592",
+    "posted_at": "2026-12-25T15:11:34Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "facebook ads"
+    ],
+    "found_at": "2026-12-25T16:11:34Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4488242418",
+    "title": "Sr. Paid Social Manager",
+    "company": "Suno",
+    "location": "Los Angeles, CA",
+    "url": "https://www.linkedin.com/jobs/view/sr-paid-social-manager-at-suno-4488242418",
+    "posted_at": "2026-12-25T15:11:34Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads"
+    ],
+    "found_at": "2026-12-25T16:11:34Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -56,7 +210,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "microsoft ads"
+      "microsoft ads",
+      "linkedin ads"
     ],
     "found_at": "2026-12-25T15:18:24Z",
     "apply_verified": true,
@@ -77,7 +232,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid media"
+      "paid media",
+      "linkedin ads"
     ],
     "found_at": "2026-12-25T14:54:38Z",
     "apply_verified": true,
@@ -159,7 +315,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -962,7 +1118,8 @@
       "user acquisition",
       "ai marketing",
       "performance marketing",
-      "ppc"
+      "ppc",
+      "linkedin ads"
     ],
     "found_at": "2026-12-25T14:17:37Z",
     "apply_verified": true,
@@ -989,7 +1146,11 @@
       "retention marketing",
       "performance marketing",
       "microsoft ads",
-      "youtube ads"
+      "youtube ads",
+      "meta ads",
+      "linkedin ads",
+      "pinterest ads",
+      "paid social"
     ],
     "found_at": "2026-12-25T12:10:02Z",
     "apply_verified": true,
@@ -1260,9 +1421,32 @@
     "source": "linkedin",
     "keywords": [
       "meta ads",
-      "paid social"
+      "paid social",
+      "facebook ads"
     ],
     "found_at": "2026-12-25T11:17:16Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4489074950",
+    "title": "Paid Social Manager",
+    "company": "Merkley + Partners",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-manager-at-merkley-%2B-partners-4489074950",
+    "posted_at": "2026-12-25T10:11:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads",
+      "paid social"
+    ],
+    "found_at": "2026-12-25T16:11:35Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1306,7 +1490,8 @@
     "source": "linkedin",
     "keywords": [
       "paid social",
-      "ppc"
+      "ppc",
+      "facebook ads"
     ],
     "found_at": "2026-12-25T12:08:01Z",
     "apply_verified": true,
@@ -1478,7 +1663,8 @@
     "source": "linkedin",
     "keywords": [
       "account-based marketing",
-      "ai marketing"
+      "ai marketing",
+      "linkedin ads"
     ],
     "found_at": "2026-12-25T14:19:40Z",
     "apply_verified": true,
@@ -1526,6 +1712,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4498253542",
+    "title": "Associate, Paid Media",
+    "company": "J.Crew Factory",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/associate-paid-media-at-j-crew-factory-4498253542",
+    "posted_at": "2026-12-25T09:15:38Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "pinterest ads"
+    ],
+    "found_at": "2026-12-25T16:15:38Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4485378224",
     "title": "Performance Marketing Specialist, Paid Media",
     "company": "Culligan",
@@ -1549,7 +1756,8 @@
       "paid search",
       "search engine marketing",
       "google ads",
-      "google shopping"
+      "google shopping",
+      "linkedin ads"
     ],
     "found_at": "2026-12-25T09:15:50Z",
     "apply_verified": true,
@@ -1617,6 +1825,30 @@
     "found_at": "2026-12-25T09:15:49Z",
     "apply_verified": true,
     "employer_type": "direct"
+  },
+  {
+    "id": "li-4504256422",
+    "title": "Paid Social Strategist",
+    "company": "TalentHop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-strategist-at-talenthop-4504256422",
+    "posted_at": "2026-12-25T08:11:34Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "facebook ads",
+      "tiktok ads",
+      "paid social"
+    ],
+    "found_at": "2026-12-25T16:11:34Z",
+    "apply_verified": true,
+    "employer_type": "agency"
   },
   {
     "id": "li-4504261206",
@@ -1739,7 +1971,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-social-creative-director-at-naked-sundays-spf-4505232027",
     "posted_at": "2026-12-25T00:47:56Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 6,
@@ -1748,7 +1980,9 @@
     "keywords": [
       "pinterest ads",
       "social media advertising",
-      "tiktok ads"
+      "tiktok ads",
+      "meta ads",
+      "paid social"
     ],
     "found_at": "2026-12-25T03:47:56Z",
     "apply_verified": true,
@@ -1843,7 +2077,10 @@
       "performance marketing",
       "paid search",
       "search engine marketing",
-      "google ads"
+      "google ads",
+      "meta ads",
+      "linkedin ads",
+      "pinterest ads"
     ],
     "found_at": "2026-12-25T01:56:47Z",
     "apply_verified": true,
@@ -1976,7 +2213,8 @@
     "source": "linkedin",
     "keywords": [
       "user acquisition",
-      "performance marketing"
+      "performance marketing",
+      "linkedin ads"
     ],
     "found_at": "2026-12-25T05:53:49Z",
     "apply_verified": true,
@@ -2350,7 +2588,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "tiktok ads"
+      "tiktok ads",
+      "meta ads",
+      "paid social"
     ],
     "found_at": "2026-12-25T11:17:18Z",
     "apply_verified": true,
@@ -2463,7 +2703,9 @@
       "digital marketing",
       "performance marketing",
       "paid media",
-      "media buyer"
+      "media buyer",
+      "linkedin ads",
+      "paid social"
     ],
     "found_at": "2026-12-24T19:43:13Z",
     "apply_verified": true,
@@ -2663,6 +2905,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4424817339",
+    "title": "Paid Social Senior Lead",
+    "company": "PMG",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-senior-lead-at-pmg-4424817339",
+    "posted_at": "2026-12-24T18:17:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-25T16:17:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4489491482",
     "title": "Senior Analyst, Paid Search (Hybrid)",
     "company": "Enova International",
@@ -2776,7 +3039,9 @@
       "user acquisition",
       "paid media",
       "search engine marketing",
-      "youtube ads"
+      "youtube ads",
+      "meta ads",
+      "paid social"
     ],
     "found_at": "2026-12-24T18:41:20Z",
     "apply_verified": true,
@@ -2853,7 +3118,10 @@
       "performance marketing",
       "media buyer",
       "paid search",
-      "microsoft ads"
+      "microsoft ads",
+      "meta ads",
+      "linkedin ads",
+      "paid social"
     ],
     "found_at": "2026-12-24T18:41:21Z",
     "apply_verified": true,
@@ -3030,6 +3298,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4488251107",
+    "title": "Sr. Growth Marketing Manager, Paid Social Media",
+    "company": "Suno",
+    "location": "Los Angeles, CA",
+    "url": "https://www.linkedin.com/jobs/view/sr-growth-marketing-manager-paid-social-media-at-suno-4488251107",
+    "posted_at": "2026-12-24T17:11:34Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads"
+    ],
+    "found_at": "2026-12-25T16:11:34Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506190472",
     "title": "Senior Digital Marketing Manager",
     "company": "Strickland Brothers 10 Minute Oil Change",
@@ -3078,7 +3367,8 @@
     "source": "linkedin",
     "keywords": [
       "tiktok ads",
-      "social media advertising"
+      "social media advertising",
+      "meta ads"
     ],
     "found_at": "2026-12-24T19:45:15Z",
     "apply_verified": true,
@@ -3104,7 +3394,8 @@
       "ppc",
       "digital performance",
       "google ads",
-      "google shopping"
+      "google shopping",
+      "pinterest ads"
     ],
     "found_at": "2026-12-24T18:41:20Z",
     "apply_verified": true,
@@ -3130,7 +3421,8 @@
       "ppc",
       "google ads",
       "google shopping",
-      "user acquisition"
+      "user acquisition",
+      "linkedin ads"
     ],
     "found_at": "2026-12-24T18:41:20Z",
     "apply_verified": true,
@@ -3367,361 +3659,6 @@
     ],
     "found_at": "2026-12-25T14:19:39Z",
     "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506177908",
-    "title": "Email Marketing Manager",
-    "company": "Integration International Inc.",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/email-marketing-manager-at-integration-international-inc-4506177908",
-    "posted_at": "2026-12-24T16:15:50Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-25T09:15:50Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4481222149",
-    "title": "Senior Staff Performance Marketing Manager",
-    "company": "1Password",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-staff-performance-marketing-manager-at-1password-4481222149",
-    "posted_at": "2026-12-24T15:49:47Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing",
-      "user acquisition"
-    ],
-    "found_at": "2026-12-25T05:49:47Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4497855313",
-    "title": "Director, Marketing Operations",
-    "company": "Diversified",
-    "location": "Dallas-Fort Worth Metroplex",
-    "url": "https://www.linkedin.com/jobs/view/director-marketing-operations-at-diversified-4497855313",
-    "posted_at": "2026-12-24T15:43:44Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-24T16:43:44Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4487846797",
-    "title": "Director, Paid Social",
-    "company": "DEPT®",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-paid-social-at-dept%C2%AE-4487846797",
-    "posted_at": "2026-12-24T15:43:14Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads"
-    ],
-    "found_at": "2026-12-24T19:43:14Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4496933523",
-    "title": "Senior Analyst, Paid Media",
-    "company": "EverQuote",
-    "location": "Cambridge, MA",
-    "url": "https://www.linkedin.com/jobs/view/senior-analyst-paid-media-at-everquote-4496933523",
-    "posted_at": "2026-12-24T15:43:12Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads",
-      "media buyer"
-    ],
-    "found_at": "2026-12-24T19:43:12Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4480709711",
-    "title": "Paid Media Manager",
-    "company": "Optimal",
-    "location": "Austin, TX",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-at-optimal-4480709711",
-    "posted_at": "2026-12-24T15:42:32Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media"
-    ],
-    "found_at": "2026-12-24T17:42:32Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4481291262",
-    "title": "Performance Marketing Manager",
-    "company": "1Password",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-1password-4481291262",
-    "posted_at": "2026-12-24T15:42:31Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "performance max",
-      "user acquisition"
-    ],
-    "found_at": "2026-12-24T17:42:31Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504073001",
-    "title": "Senior Performance Marketing I",
-    "company": "Kendra Scott",
-    "location": "Austin, TX",
-    "url": "https://www.linkedin.com/jobs/view/senior-performance-marketing-i-at-kendra-scott-4504073001",
-    "posted_at": "2026-12-24T15:42:31Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "media buyer",
-      "tiktok ads",
-      "digital performance",
-      "user acquisition",
-      "ecommerce marketing",
-      "paid media"
-    ],
-    "found_at": "2026-12-24T17:42:31Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506171962",
-    "title": "Revenue Marketing Manager - Base44",
-    "company": "Base44",
-    "location": "New York, United States",
-    "url": "https://www.linkedin.com/jobs/view/revenue-marketing-manager-base44-at-base44-4506171962",
-    "posted_at": "2026-12-24T15:37:46Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "marketing automation"
-    ],
-    "found_at": "2026-12-24T22:37:46Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504956975",
-    "title": "Marketing Operations Lead (Remote)",
-    "company": "Crewlia",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-lead-remote-at-crewlia-4504956975",
-    "posted_at": "2026-12-24T15:33:40Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing automation",
-      "marketing operations"
-    ],
-    "found_at": "2026-12-25T14:33:40Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4490088519",
-    "title": "Marketing Operations Manager, Media & Technology",
-    "company": "The Clorox Company",
-    "location": "Oakland, CA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-media-technology-at-the-clorox-company-4490088519",
-    "posted_at": "2026-12-24T15:33:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-25T14:33:40Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4471959013",
-    "title": "Director, Journey Automation & Marketing Data Operations (AJO preferred)",
-    "company": "Universal Orlando Resort",
-    "location": "Orlando, FL",
-    "url": "https://www.linkedin.com/jobs/view/director-journey-automation-marketing-data-operations-ajo-preferred-at-universal-orlando-resort-4471959013",
-    "posted_at": "2026-12-24T15:33:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations",
-      "martech"
-    ],
-    "found_at": "2026-12-25T14:33:40Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4490009030",
-    "title": "Brand Marketing Manager",
-    "company": "WorldStrides",
-    "location": "Vienna, VA",
-    "url": "https://www.linkedin.com/jobs/view/brand-marketing-manager-at-worldstrides-4490009030",
-    "posted_at": "2026-12-24T15:32:49Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-24T21:32:49Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504222314",
-    "title": "Customer Marketing Manager",
-    "company": "Pinnacle",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/customer-marketing-manager-at-pinnacle-4504222314",
-    "posted_at": "2026-12-24T15:31:37Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing",
-      "retention marketing"
-    ],
-    "found_at": "2026-12-25T14:31:37Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4487850657",
-    "title": "Manager, Marketing Automation & Campaign Operations",
-    "company": "Sallie Mae",
-    "location": "Newark, DE",
-    "url": "https://www.linkedin.com/jobs/view/manager-marketing-automation-campaign-operations-at-sallie-mae-4487850657",
-    "posted_at": "2026-12-24T15:31:35Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "crm marketing"
-    ],
-    "found_at": "2026-12-25T14:31:35Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4472156734",
-    "title": "Field Marketing Manager / Senior Manager",
-    "company": "Veeva Systems",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-senior-manager-at-veeva-systems-4472156734",
-    "posted_at": "2026-12-24T15:19:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-25T14:19:40Z",
     "employer_type": "direct"
   }
 ]
