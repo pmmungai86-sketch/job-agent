@@ -10,15 +10,36 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "performance marketing",
       "paid media",
-      "media buyer"
+      "media buyer",
+      "ppc"
     ],
     "found_at": "2026-12-25T09:15:50Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504252512",
+    "title": "Paid Acquisition Manager",
+    "company": "TalentHop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-acquisition-manager-at-talenthop-4504252512",
+    "posted_at": "2026-12-25T08:17:11Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "found_at": "2026-12-25T10:17:11Z",
     "apply_verified": true
   },
   {
@@ -32,7 +53,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -52,7 +73,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -97,7 +118,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -138,7 +159,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -161,7 +182,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -181,7 +202,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -638,7 +659,8 @@
       "ppc",
       "google shopping",
       "paid acquisition",
-      "media buyer"
+      "media buyer",
+      "google ads"
     ],
     "found_at": "2026-12-24T18:41:20Z",
     "apply_verified": true
@@ -2167,7 +2189,8 @@
     "source": "linkedin",
     "keywords": [
       "performance marketing",
-      "paid media"
+      "paid media",
+      "google ads"
     ],
     "found_at": "2026-12-25T09:15:50Z",
     "apply_verified": true
@@ -4149,7 +4172,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-social-manager-at-klick-4504923382",
     "posted_at": "2026-12-23T19:36:40Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 3,
@@ -4686,7 +4709,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-search-lead-b2b-at-independent-full-funnel-marketing-agency-at-grey-matter-recruitment-4503833313",
     "posted_at": "2026-12-23T17:47:20Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -6517,7 +6540,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-manager-b2b-at-creative-circle-4494886709",
     "posted_at": "2026-12-23T11:47:20Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6691,113 +6714,6 @@
       "performance marketing"
     ],
     "found_at": "2026-12-24T10:19:00Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503586819",
-    "title": "Paid Acquisition Manager",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-acquisition-manager-at-talenthop-4503586819",
-    "posted_at": "2026-12-23T10:17:09Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ppc"
-    ],
-    "found_at": "2026-12-23T11:17:09Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504672197",
-    "title": "Meta Paid Ads Strategist + Buyer",
-    "company": "Jobgether",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/meta-paid-ads-strategist-%2B-buyer-at-jobgether-4504672197",
-    "posted_at": "2026-12-23T10:00:04Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 4,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "meta ads",
-      "facebook ads",
-      "linkedin ads",
-      "pinterest ads",
-      "paid social",
-      "google ads"
-    ],
-    "found_at": "2026-12-23T10:20:04Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4495142738",
-    "title": "Field Marketing Specialist (Events)",
-    "company": "Oracle",
-    "location": "Nashville, TN",
-    "url": "https://www.linkedin.com/jobs/view/field-marketing-specialist-events-at-oracle-4495142738",
-    "posted_at": "2026-12-23T09:56:35Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-24T06:56:35Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4427514704",
-    "title": "Manager, Integrated Marketing - Petco Love",
-    "company": "Petco",
-    "location": "San Diego, CA",
-    "url": "https://www.linkedin.com/jobs/view/manager-integrated-marketing-petco-love-at-petco-4427514704",
-    "posted_at": "2026-12-23T09:48:38Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "found_at": "2026-12-23T14:48:38Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4476547717",
-    "title": "Senior Analyst Marketing",
-    "company": "Bank of Hawaii",
-    "location": "Honolulu, HI",
-    "url": "https://www.linkedin.com/jobs/view/senior-analyst-marketing-at-bank-of-hawaii-4476547717",
-    "posted_at": "2026-12-23T09:19:16Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech"
-    ],
-    "found_at": "2026-12-24T09:19:16Z",
     "apply_verified": true
   }
 ]
