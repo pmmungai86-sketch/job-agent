@@ -1,39 +1,5 @@
 [
   {
-    "run_at": "2026-12-23T16:49:49Z",
-    "keywords": [
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "marketing automation",
-      "marketing operations"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "email marketing": 10,
-      "crm marketing": 10,
-      "lifecycle marketing": 10,
-      "retention marketing": 10,
-      "marketing automation": 10,
-      "marketing operations": 10
-    },
-    "new_jobs": 21,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 24,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 4,
-    "easy_apply_total": 112,
-    "total_jobs_tracked": 363,
-    "errors": [
-      "[email marketing f_AL] HTTP 429",
-      "[retention marketing f_AL] HTTP 429"
-    ]
-  },
-  {
     "run_at": "2026-12-23T17:50:35Z",
     "keywords": [
       "martech",
@@ -1649,6 +1615,41 @@
     "errors": [
       "[facebook ads f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-25T17:15:14Z",
+    "keywords": [
+      "social media advertising",
+      "digital advertising",
+      "paid acquisition",
+      "digital performance",
+      "digital marketing",
+      "marketing manager"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "social media advertising": 10,
+      "digital advertising": 10,
+      "paid acquisition": 10,
+      "digital performance": 10,
+      "digital marketing": 10,
+      "marketing manager": 10
+    },
+    "new_jobs": 30,
+    "verified_this_run": 0,
+    "remote_ok": 17,
+    "remote_rejected": 121,
+    "pruned_stale": 22,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 6,
+    "remote_classified_by_location": 17,
+    "agency_jobs": 23,
+    "easy_apply_total": 53,
+    "total_jobs_tracked": 166,
+    "errors": [
+      "[social media advertising f_AL] HTTP 429"
     ]
   }
 ]
