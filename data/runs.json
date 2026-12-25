@@ -1,38 +1,5 @@
 [
   {
-    "run_at": "2026-12-23T13:37:00Z",
-    "keywords": [
-      "linkedin ads",
-      "pinterest ads",
-      "paid social",
-      "social media advertising",
-      "digital advertising",
-      "paid acquisition"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "linkedin ads": 10,
-      "pinterest ads": 10,
-      "paid social": 10,
-      "social media advertising": 10,
-      "digital advertising": 10,
-      "paid acquisition": 10
-    },
-    "new_jobs": 19,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 12,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 9,
-    "easy_apply_total": 123,
-    "total_jobs_tracked": 395,
-    "errors": [
-      "[verify li-4505907697] HTTP 404"
-    ]
-  },
-  {
     "run_at": "2026-12-23T14:55:04Z",
     "keywords": [
       "digital performance",
@@ -1645,6 +1612,39 @@
     "remote_classified_by_location": 21,
     "easy_apply_total": 54,
     "total_jobs_tracked": 155,
+    "errors": []
+  },
+  {
+    "run_at": "2026-12-25T14:56:19Z",
+    "keywords": [
+      "performance marketing",
+      "paid media",
+      "media buyer",
+      "paid search",
+      "search engine marketing",
+      "sem"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "performance marketing": 10,
+      "paid media": 10,
+      "media buyer": 10,
+      "paid search": 10,
+      "search engine marketing": 10,
+      "sem": 10
+    },
+    "new_jobs": 16,
+    "verified_this_run": 1,
+    "remote_ok": 13,
+    "remote_rejected": 116,
+    "pruned_stale": 10,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 1,
+    "remote_classified_by_location": 9,
+    "agency_jobs": 22,
+    "easy_apply_total": 55,
+    "total_jobs_tracked": 160,
     "errors": []
   }
 ]

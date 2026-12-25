@@ -106,6 +106,11 @@
       <option value="all">All jobs</option>
       <option value="pending">Pending remote check</option>
     </select>
+    <select id="employerFilter">
+      <option value="all">All employers</option>
+      <option value="direct">Direct companies only</option>
+      <option value="agency">Recruiters &amp; staffing agencies</option>
+    </select>
     <select id="timeFilter">
       <option value="all">Any time</option>
       <option value="1">Last 1 hour</option>
@@ -132,7 +137,7 @@
 <script>
 const APPLIED_KEY = "ja-applied";
 const state = {
-  jobs: [], runs: [], query: "", apply: "easy", time: "all", keyword: "all",
+  jobs: [], runs: [], query: "", apply: "easy", time: "all", keyword: "all", employer: "all",
   applied: new Set(JSON.parse(localStorage.getItem(APPLIED_KEY) || "[]"))
 };
 
@@ -177,6 +182,8 @@ function renderJobs() {
     if (state.apply === "applied" && !isApplied) return false;
     if (state.apply === "pending" && (j.remote !== null || isApplied)) return false;
     if (state.keyword !== "all" && !(j.keywords || []).includes(state.keyword)) return false;
+    if (state.employer === "direct" && j.employer_type === "agency") return false;
+    if (state.employer === "agency" && j.employer_type !== "agency") return false;
     if (!matchesTime(j)) return false;
     if (q) {
       const hay = `${j.title} ${j.company} ${j.location}`.toLowerCase();
@@ -206,6 +213,7 @@ function renderJobs() {
             <span>·</span><span>found ${timeAgo(j.found_at)}</span>
             ${j.remote === true ? `<span>·</span><span style="color:var(--green)">Remote</span>` : ""}
             ${j.remote === null ? `<span>·</span><span>remote check pending</span>` : ""}
+            ${j.employer_type === "agency" ? `<span>·</span><span style="color:#8a6d3b">Recruiter</span>` : ""}
           </div>
         </div>
         <div class="actions">
@@ -265,11 +273,12 @@ function updateStatus() {
   const last = state.runs[state.runs.length - 1];
   const remoteCount = state.jobs.filter(j => j.remote === true).length;
   const easyCount = state.jobs.filter(j => j.easy_apply === true).length;
+  const agencyCount = state.jobs.filter(j => j.employer_type === "agency").length;
   const pendingCount = state.jobs.filter(j => j.remote !== true && j.remote !== false).length;
   const el = document.getElementById("status");
   el.textContent = (last
     ? `Last checked ${timeAgo(last.run_at)} · ` : "")
-    + `${easyCount} easy apply · ${remoteCount} remote jobs · ${state.applied.size} applied · ${pendingCount} pending check`;
+    + `${easyCount} easy apply · ${remoteCount} remote jobs · ${agencyCount} from recruiters · ${state.applied.size} applied · ${pendingCount} pending check`;
   const age = statusAge();
   el.className = "status " + (age === null ? "" : (age < 2 ? "fresh" : "stale"));
 }
@@ -307,6 +316,7 @@ function statusAge() {
 
 document.getElementById("search").addEventListener("input", e => { state.query = e.target.value; renderJobs(); });
 document.getElementById("applyFilter").addEventListener("change", e => { state.apply = e.target.value; renderJobs(); });
+document.getElementById("employerFilter").addEventListener("change", e => { state.employer = e.target.value; renderJobs(); });
 document.getElementById("timeFilter").addEventListener("change", e => { state.time = e.target.value; renderJobs(); });
 document.getElementById("refreshBtn").addEventListener("click", () => { load(); });
 setInterval(() => { load(); }, 5 * 60 * 1000);

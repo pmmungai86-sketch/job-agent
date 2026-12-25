@@ -79,6 +79,36 @@ STRONG_REMOTE_PHRASES = (
     "100% work from home",
 )
 
+COMPANY_TYPES = {"agencies": [], "agency_patterns": []}
+_company_types_file = Path(__file__).resolve().parent / "company_types.json"
+if _company_types_file.exists():
+    try:
+        _loaded = json.loads(_company_types_file.read_text(encoding="utf-8"))
+        if isinstance(_loaded, dict):
+            COMPANY_TYPES.update(
+                agencies=[a.lower() for a in _loaded.get("agencies", []) if isinstance(a, str)],
+                agency_patterns=[p.lower() for p in _loaded.get("agency_patterns", []) if isinstance(p, str)],
+            )
+    except ValueError:
+        pass
+
+
+def classify_company(name):
+    """Return 'agency' for known recruiters/staffing firms, else 'direct'.
+
+    Uses a curated list plus strong name patterns only ("staffing",
+    "recruiting", ...). Weak words like "group" or "partners" are
+    deliberately avoided — they mislabel direct employers.
+    """
+    text = f" {re.sub(r'[^a-z0-9&.\- ]+', ' ', (name or '').lower())} "
+    for agency in COMPANY_TYPES["agencies"]:
+        if re.search(rf"(?<![a-z0-9-]){re.escape(agency)}(?![a-z0-9-])", text):
+            return "agency"
+    for pattern in COMPANY_TYPES["agency_patterns"]:
+        if re.search(rf"(?<![a-z0-9-]){re.escape(pattern)}(?![a-z0-9-])", text):
+            return "agency"
+    return "direct"
+
 
 def _tokens(text):
     return {
@@ -622,6 +652,9 @@ def main():
             job["easy_apply"] = False
         job["apply_verified"] = True
 
+    for job in store.values():
+        job["employer_type"] = classify_company(job.get("company", ""))
+
     pending = [
         job
         for job in store.values()
@@ -688,6 +721,7 @@ def main():
         "pruned_irrelevant": len(irrelevant_ids),
         "dupes_removed": dupes_removed,
         "remote_classified_by_location": loc_classified,
+        "agency_jobs": sum(1 for j in jobs if j.get("employer_type") == "agency"),
         "easy_apply_total": sum(1 for j in jobs if j.get("easy_apply")),
         "total_jobs_tracked": len(jobs),
         "errors": errors,
@@ -702,7 +736,8 @@ def main():
         f"| remote: {remote_true} | rejected: {remote_false} | stale pruned: {len(stale_ids)} "
         f"| irrelevant pruned: {len(irrelevant_ids)} | dupes removed: {dupes_removed} "
         f"| easy apply: {runs_payload['easy_apply_total']} "
-        f"| remote by location: {loc_classified} | errors: {len(errors)}"
+        f"| remote by location: {loc_classified} "
+        f"| agency jobs: {runs_payload['agency_jobs']} | errors: {len(errors)}"
     )
     for err in errors:
         print(f"  - {err}", file=sys.stderr)
