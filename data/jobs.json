@@ -10,12 +10,14 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "paid media",
-      "media buyer"
+      "media buyer",
+      "google shopping",
+      "youtube ads"
     ],
     "found_at": "2026-12-25T01:56:47Z",
     "apply_verified": true
@@ -31,13 +33,33 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "martech"
     ],
     "found_at": "2026-12-25T00:52:33Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504228475",
+    "title": "Senior Digital Marketing Manager",
+    "company": "Grant Cardone Enterprises",
+    "location": "Aventura, FL",
+    "url": "https://www.linkedin.com/jobs/view/senior-digital-marketing-manager-at-grant-cardone-enterprises-4504228475",
+    "posted_at": "2026-12-24T22:49:58Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-25T02:49:58Z",
     "apply_verified": true
   },
   {
@@ -51,7 +73,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -320,7 +342,8 @@
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "google shopping"
     ],
     "found_at": "2026-12-24T18:41:20Z",
     "apply_verified": true
@@ -451,7 +474,8 @@
     "keywords": [
       "search engine marketing",
       "google shopping",
-      "user acquisition"
+      "user acquisition",
+      "google ads"
     ],
     "found_at": "2026-12-24T18:41:21Z",
     "apply_verified": true
@@ -556,7 +580,8 @@
       "search engine marketing",
       "ppc",
       "google shopping",
-      "digital performance"
+      "digital performance",
+      "google ads"
     ],
     "found_at": "2026-12-24T17:42:32Z",
     "apply_verified": true
@@ -1890,7 +1915,8 @@
     "source": "linkedin",
     "keywords": [
       "paid media",
-      "youtube ads"
+      "youtube ads",
+      "google ads"
     ],
     "found_at": "2026-12-24T10:19:01Z",
     "apply_verified": true
@@ -2141,7 +2167,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "media buyer"
+      "media buyer",
+      "ppc"
     ],
     "found_at": "2026-12-25T01:56:47Z",
     "apply_verified": true
@@ -3477,7 +3504,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-social-manager-at-klick-4504923382",
     "posted_at": "2026-12-23T19:36:40Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 3,
@@ -3641,7 +3668,8 @@
     "keywords": [
       "google ads"
     ],
-    "found_at": "2026-12-24T18:41:23Z"
+    "found_at": "2026-12-24T18:41:23Z",
+    "apply_verified": true
   },
   {
     "id": "li-4505990420",
@@ -4474,7 +4502,8 @@
       "paid acquisition",
       "digital performance",
       "google shopping",
-      "microsoft ads"
+      "microsoft ads",
+      "google ads"
     ],
     "found_at": "2026-12-23T18:45:18Z",
     "apply_verified": true
@@ -4685,7 +4714,8 @@
     "source": "linkedin",
     "keywords": [
       "facebook ads",
-      "meta ads"
+      "meta ads",
+      "google shopping"
     ],
     "found_at": "2026-12-23T20:37:04Z",
     "apply_verified": true
@@ -5835,7 +5865,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-manager-b2b-at-creative-circle-4494886709",
     "posted_at": "2026-12-23T11:47:20Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6050,7 +6080,8 @@
       "facebook ads",
       "linkedin ads",
       "pinterest ads",
-      "paid social"
+      "paid social",
+      "google ads"
     ],
     "found_at": "2026-12-23T10:20:04Z",
     "apply_verified": true
@@ -6177,7 +6208,8 @@
       "digital advertising",
       "paid acquisition",
       "user acquisition",
-      "google shopping"
+      "google shopping",
+      "google ads"
     ],
     "found_at": "2026-12-23T10:20:02Z",
     "apply_verified": true
@@ -6488,127 +6520,6 @@
       "linkedin ads"
     ],
     "found_at": "2026-12-23T04:49:37Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504617778",
-    "title": "Digital Marketing Lead",
-    "company": "GENEX",
-    "location": "Madison, WI",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-lead-at-genex-4504617778",
-    "posted_at": "2026-12-23T02:48:36Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "found_at": "2026-12-23T05:48:36Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503553641",
-    "title": "E-Commerce & Growth Manager",
-    "company": "Jobot",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/e-commerce-growth-manager-at-jobot-4503553641",
-    "posted_at": "2026-12-23T02:03:55Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-23T08:03:55Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504625755",
-    "title": "Digital Marketing Director",
-    "company": "Haystack",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-director-at-haystack-4504625755",
-    "posted_at": "2026-12-23T02:01:02Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "user acquisition",
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-23T07:01:02Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4435169743",
-    "title": "Senior Paid Media Strategist (Remote US) - Future Opening",
-    "company": "Directive",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/senior-paid-media-strategist-remote-us-future-opening-at-directive-4435169743",
-    "posted_at": "2026-12-23T01:59:22Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media"
-    ],
-    "found_at": "2026-12-24T01:59:22Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505464708",
-    "title": "Senior Marketing Program Manager",
-    "company": "Tax Workout Group",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-marketing-program-manager-at-tax-workout-group-4505464708",
-    "posted_at": "2026-12-23T01:59:19Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "gohighlevel"
-    ],
-    "found_at": "2026-12-24T01:59:19Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504619998",
-    "title": "Founding Growth Marketer",
-    "company": "Truss",
-    "location": "Austin, TX",
-    "url": "https://www.linkedin.com/jobs/view/founding-growth-marketer-at-truss-4504619998",
-    "posted_at": "2026-12-23T01:59:00Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "found_at": "2026-12-23T06:59:00Z",
     "apply_verified": true
   }
 ]
