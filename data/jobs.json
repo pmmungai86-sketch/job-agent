@@ -1,5 +1,26 @@
 [
   {
+    "id": "li-4506367582",
+    "title": "Marketing Manager (US ONLY)",
+    "company": "Maker Mindz",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-us-only-at-maker-mindz-4506367582",
+    "posted_at": "2026-12-25T20:58:37Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-25T21:07:37Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506363597",
     "title": "Digital Marketing Director",
     "company": "CoberonChronos",
@@ -14,9 +35,157 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "hubspot marketing"
+      "hubspot marketing",
+      "performance marketing"
     ],
     "found_at": "2026-12-25T20:07:32Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506359557",
+    "title": "Paid Media Manager, Urgent Care (Remote, Columbus)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-urgent-care-remote-columbus-at-blacksmith-agency-4506359557",
+    "posted_at": "2026-12-25T19:07:40Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "found_at": "2026-12-25T21:07:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506355857",
+    "title": "Performance Marketing Specialist (Remote, Houston)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-specialist-remote-houston-at-blacksmith-agency-4506355857",
+    "posted_at": "2026-12-25T19:07:40Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "found_at": "2026-12-25T21:07:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4497347216",
+    "title": "Director, Media (Paid Search + Paid Social)",
+    "company": "VaynerX",
+    "location": "Los Angeles Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/director-media-paid-search-%2B-paid-social-at-vaynerx-4497347216",
+    "posted_at": "2026-12-25T19:07:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-25T21:07:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4480719300",
+    "title": "Senior Paid Media Manager",
+    "company": "Optimal",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-media-manager-at-optimal-4480719300",
+    "posted_at": "2026-12-25T19:07:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-25T21:07:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506355815",
+    "title": "Performance Marketing Manager (Remote, Raleigh)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-remote-raleigh-at-blacksmith-agency-4506355815",
+    "posted_at": "2026-12-25T19:07:38Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-25T21:07:38Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506359632",
+    "title": "Performance Marketing Manager (Remote, Boston)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-remote-boston-at-blacksmith-agency-4506359632",
+    "posted_at": "2026-12-25T19:07:38Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-25T21:07:38Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4483223788",
+    "title": "Enterprise Growth Manager (Major Dealer Accounts)",
+    "company": "OPENLANE",
+    "location": "Carmel, IN",
+    "url": "https://www.linkedin.com/jobs/view/enterprise-growth-manager-major-dealer-accounts-at-openlane-4483223788",
+    "posted_at": "2026-12-25T19:07:36Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "gohighlevel"
+    ],
+    "found_at": "2026-12-25T21:07:36Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -31,7 +200,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -128,6 +297,70 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4497684894",
+    "title": "Digital Paid Media Lead",
+    "company": "SpaceX",
+    "location": "Hawthorne, CA",
+    "url": "https://www.linkedin.com/jobs/view/digital-paid-media-lead-at-spacex-4497684894",
+    "posted_at": "2026-12-25T17:07:40Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "found_at": "2026-12-25T21:07:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4495735837",
+    "title": "Paid Media Automation Specialist",
+    "company": "Solomon Page",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-automation-specialist-at-solomon-page-4495735837",
+    "posted_at": "2026-12-25T17:07:39Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media",
+      "media buyer"
+    ],
+    "found_at": "2026-12-25T21:07:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505251606",
+    "title": "Fractional Chief Commercial Officer | GTM growth",
+    "company": "Glôbel",
+    "location": "San Diego, CA",
+    "url": "https://www.linkedin.com/jobs/view/fractional-chief-commercial-officer-gtm-growth-at-gl%C3%B4bel-4505251606",
+    "posted_at": "2026-12-25T17:07:36Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "gohighlevel"
+    ],
+    "found_at": "2026-12-25T21:07:36Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4487776430",
     "title": "Senior Technical Product Marketing Manager - Microsoft Copilot",
     "company": "Microsoft",
@@ -158,7 +391,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -264,7 +497,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -324,6 +557,48 @@
       "digital performance"
     ],
     "found_at": "2026-12-25T17:11:32Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4437843485",
+    "title": "Senior Paid Media Specialist",
+    "company": "The Washington Post",
+    "location": "Washington, DC",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-media-specialist-at-the-washington-post-4437843485",
+    "posted_at": "2026-12-25T16:07:40Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "found_at": "2026-12-25T21:07:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4455781592",
+    "title": "Senior Paid Media Strategist (Remote US) - Future Opening",
+    "company": "Directive",
+    "location": "Richmond, VA",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-media-strategist-remote-us-future-opening-at-directive-4455781592",
+    "posted_at": "2026-12-25T16:07:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "found_at": "2026-12-25T21:07:39Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -446,7 +721,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -474,7 +749,8 @@
     "source": "linkedin",
     "keywords": [
       "lifecycle marketing",
-      "retention marketing"
+      "retention marketing",
+      "manychat"
     ],
     "found_at": "2026-12-25T19:24:39Z",
     "apply_verified": true,
@@ -513,7 +789,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -673,7 +949,10 @@
       "facebook ads",
       "tiktok ads",
       "pinterest ads",
-      "paid social"
+      "paid social",
+      "performance marketing",
+      "paid media",
+      "media buyer"
     ],
     "found_at": "2026-12-25T16:11:35Z",
     "apply_verified": true,
@@ -695,7 +974,8 @@
     "source": "linkedin",
     "keywords": [
       "meta ads",
-      "facebook ads"
+      "facebook ads",
+      "manychat"
     ],
     "found_at": "2026-12-25T16:11:34Z",
     "apply_verified": true,
@@ -782,7 +1062,8 @@
     "source": "linkedin",
     "keywords": [
       "digital advertising",
-      "paid acquisition"
+      "paid acquisition",
+      "paid media"
     ],
     "found_at": "2026-12-25T17:11:30Z",
     "apply_verified": true,
@@ -931,14 +1212,15 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "ppc",
       "paid acquisition",
       "ecommerce marketing",
-      "retail media"
+      "retail media",
+      "performance marketing"
     ],
     "found_at": "2026-12-25T15:14:20Z",
     "employer_type": "direct",
@@ -1123,7 +1405,7 @@
     "url": "https://www.linkedin.com/jobs/view/destination-marketing-coordinator-at-mcb-by-beaut%C3%A9-s%C3%A9lection-4504269270",
     "posted_at": "2026-12-25T13:45:02Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": true,
     "verified": true,
     "verify_attempts": 1,
@@ -1277,7 +1559,7 @@
     "url": "https://www.linkedin.com/jobs/view/manager-marketing-analytics-at-vesync-4446171038",
     "posted_at": "2026-12-25T13:19:42Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 1,
@@ -1692,6 +1974,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4497335376",
+    "title": "Marketing Professional",
+    "company": "Great Value Hiring",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-professional-at-great-value-hiring-4497335376",
+    "posted_at": "2026-12-25T12:07:38Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-25T21:07:38Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4479405396",
     "title": "Product Marketing Lead, Social and AI, Facebook",
     "company": "Meta",
@@ -1751,7 +2054,9 @@
       "google ads",
       "youtube ads",
       "digital advertising",
-      "paid acquisition"
+      "paid acquisition",
+      "performance marketing",
+      "paid media"
     ],
     "found_at": "2026-12-25T14:54:41Z",
     "apply_verified": true,
@@ -1961,11 +2266,34 @@
       "paid acquisition",
       "demand generation",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "paid media",
+      "media buyer"
     ],
     "found_at": "2026-12-25T12:10:02Z",
     "apply_verified": true,
     "employer_type": "direct"
+  },
+  {
+    "id": "li-4498226071",
+    "title": "Senior Marketing Associate",
+    "company": "Kforce Inc",
+    "location": "Washington, DC",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-associate-at-kforce-inc-4498226071",
+    "posted_at": "2026-12-25T11:07:38Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-25T21:07:38Z",
+    "apply_verified": true,
+    "employer_type": "agency"
   },
   {
     "id": "li-4481730451",
@@ -2270,7 +2598,8 @@
       "facebook ads",
       "social media advertising",
       "digital performance",
-      "user acquisition"
+      "user acquisition",
+      "performance marketing"
     ],
     "found_at": "2026-12-25T11:17:16Z",
     "apply_verified": true,
@@ -2409,9 +2738,32 @@
       "retail media",
       "media buyer",
       "digital advertising",
-      "digital performance"
+      "digital performance",
+      "performance marketing",
+      "paid media"
     ],
     "found_at": "2026-12-25T12:08:00Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4498186906",
+    "title": "Marketing Automation Contractor (remote)",
+    "company": "Deloitte",
+    "location": "New Jersey, United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-automation-contractor-remote-at-deloitte-4498186906",
+    "posted_at": "2026-12-25T10:07:37Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-25T21:07:37Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -3372,6 +3724,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505212674",
+    "title": "Marketing Intern (Part-time) (St. Louis, MO)",
+    "company": "Strange Law Firm",
+    "location": "St Louis, MO",
+    "url": "https://www.linkedin.com/jobs/view/marketing-intern-part-time-st-louis-mo-at-strange-law-firm-4505212674",
+    "posted_at": "2026-12-24T22:07:37Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-25T21:07:37Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505214519",
     "title": "Digital Marketing Specialist",
     "company": "Haystack",
@@ -3391,26 +3764,5 @@
     "found_at": "2026-12-25T15:14:21Z",
     "apply_verified": true,
     "employer_type": "agency"
-  },
-  {
-    "id": "li-4504214866",
-    "title": "Marketing Manager",
-    "company": "Wiley",
-    "location": "Hoboken, NJ",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-wiley-4504214866",
-    "posted_at": "2026-12-24T20:13:34Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-25T17:13:34Z",
-    "apply_verified": true,
-    "employer_type": "direct"
   }
 ]
