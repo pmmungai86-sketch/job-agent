@@ -1,5 +1,25 @@
 [
   {
+    "id": "li-4498170807",
+    "title": "Senior Specialist, Performance Media (Paid Social)",
+    "company": "WHOOP",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/senior-specialist-performance-media-paid-social-at-whoop-4498170807",
+    "posted_at": "2026-12-25T10:17:16Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads"
+    ],
+    "found_at": "2026-12-25T11:17:16Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4485378224",
     "title": "Performance Marketing Specialist, Paid Media",
     "company": "Culligan",
@@ -10,7 +30,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -63,6 +83,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504251638",
+    "title": "Senior Growth Manager",
+    "company": "TalentHop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-growth-manager-at-talenthop-4504251638",
+    "posted_at": "2026-12-25T07:17:18Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "tiktok ads"
+    ],
+    "found_at": "2026-12-25T11:17:18Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4505232027",
     "title": "Senior Paid Social Creative Director",
     "company": "Naked Sundays SPF",
@@ -78,7 +118,8 @@
     "source": "linkedin",
     "keywords": [
       "pinterest ads",
-      "social media advertising"
+      "social media advertising",
+      "tiktok ads"
     ],
     "found_at": "2026-12-25T03:47:56Z",
     "apply_verified": true
@@ -404,7 +445,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-social-marketing-associate-at-pacagen-4505219227",
     "posted_at": "2026-12-24T19:28:15Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 6,
@@ -414,6 +455,26 @@
       "tiktok ads"
     ],
     "found_at": "2026-12-24T19:45:15Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504078101",
+    "title": "Paid Social Strategist, Creative",
+    "company": "24 Seven Talent",
+    "location": "Los Angeles Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-strategist-creative-at-24-seven-talent-4504078101",
+    "posted_at": "2026-12-24T19:17:18Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "tiktok ads"
+    ],
+    "found_at": "2026-12-25T11:17:18Z",
     "apply_verified": true
   },
   {
@@ -433,7 +494,8 @@
     "keywords": [
       "tiktok ads"
     ],
-    "found_at": "2026-12-25T03:47:54Z"
+    "found_at": "2026-12-25T03:47:54Z",
+    "apply_verified": true
   },
   {
     "id": "li-4506301620",
@@ -452,7 +514,8 @@
     "keywords": [
       "meta ads",
       "user acquisition",
-      "growth marketing"
+      "growth marketing",
+      "facebook ads"
     ],
     "found_at": "2026-12-24T19:43:13Z",
     "apply_verified": true
@@ -2793,7 +2856,8 @@
     "keywords": [
       "tiktok ads"
     ],
-    "found_at": "2026-12-25T03:47:54Z"
+    "found_at": "2026-12-25T03:47:54Z",
+    "apply_verified": true
   },
   {
     "id": "li-4506122434",
@@ -3130,7 +3194,7 @@
     "url": "https://www.linkedin.com/jobs/view/demand-generation-lead-paid-ads-at-pump-co-4481270782",
     "posted_at": "2026-12-24T00:00:00Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4172,7 +4236,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-social-manager-at-klick-4504923382",
     "posted_at": "2026-12-23T19:36:40Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 3,
@@ -4474,7 +4538,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-social-manager-at-24-seven-talent-4504917365",
     "posted_at": "2026-12-23T18:37:04Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6061,7 +6125,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-growth-marketing-at-remedy-4503807956",
     "posted_at": "2026-12-23T14:03:37Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -6632,88 +6696,6 @@
       "ai marketing"
     ],
     "found_at": "2026-12-23T17:42:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4472353248",
-    "title": "Principal Growth Marketer",
-    "company": "Mochi Health",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/principal-growth-marketer-at-mochi-health-4472353248",
-    "posted_at": "2026-12-23T10:52:42Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing",
-      "user acquisition",
-      "retention marketing"
-    ],
-    "found_at": "2026-12-23T14:52:42Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4489925020",
-    "title": "MarTech Multi-Solution Architect",
-    "company": "Deloitte",
-    "location": "Miami, FL",
-    "url": "https://www.linkedin.com/jobs/view/martech-multi-solution-architect-at-deloitte-4489925020",
-    "posted_at": "2026-12-23T10:42:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech"
-    ],
-    "found_at": "2026-12-23T17:42:10Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505161017",
-    "title": "Senior Technical Paid Media Manager",
-    "company": "Fivetran",
-    "location": "Denver, CO",
-    "url": "https://www.linkedin.com/jobs/view/senior-technical-paid-media-manager-at-fivetran-4505161017",
-    "posted_at": "2026-12-23T10:19:01Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media"
-    ],
-    "found_at": "2026-12-24T10:19:01Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505158064",
-    "title": "Senior Performance Marketing Manager",
-    "company": "Fivetran",
-    "location": "Austin, TX",
-    "url": "https://www.linkedin.com/jobs/view/senior-performance-marketing-manager-at-fivetran-4505158064",
-    "posted_at": "2026-12-23T10:19:00Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing"
-    ],
-    "found_at": "2026-12-24T10:19:00Z",
     "apply_verified": true
   }
 ]
