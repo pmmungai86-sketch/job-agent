@@ -469,7 +469,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "crm marketing"
+      "crm marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-24T23:36:03Z",
     "apply_verified": true
@@ -534,6 +535,26 @@
       "google shopping"
     ],
     "found_at": "2026-12-24T18:41:20Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505208467",
+    "title": "Marketing Operations Manager",
+    "company": "Neros Technologies",
+    "location": "Torrance, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-neros-technologies-4505208467",
+    "posted_at": "2026-12-24T18:10:44Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-25T08:10:44Z",
     "apply_verified": true
   },
   {
@@ -1287,6 +1308,26 @@
       "marketing manager"
     ],
     "found_at": "2026-12-24T21:32:49Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4464843564",
+    "title": "Principal Product Marketing Manager, Glean Agents",
+    "company": "Glean",
+    "location": "Mountain View, CA",
+    "url": "https://www.linkedin.com/jobs/view/principal-product-marketing-manager-glean-agents-at-glean-4464843564",
+    "posted_at": "2026-12-24T14:12:46Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-25T08:12:46Z",
     "apply_verified": true
   },
   {
@@ -2069,6 +2110,46 @@
       "paid social"
     ],
     "found_at": "2026-12-24T12:11:54Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504690327",
+    "title": "Senior Program Manager, Marketing Operations",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-program-manager-marketing-operations-at-jobgether-4504690327",
+    "posted_at": "2026-12-24T08:10:44Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-25T08:10:44Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4495143902",
+    "title": "Growth Marketing Manager (Lifecycle)",
+    "company": "Phantom",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-lifecycle-at-phantom-4495143902",
+    "posted_at": "2026-12-24T08:10:42Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "found_at": "2026-12-25T08:10:42Z",
     "apply_verified": true
   },
   {
@@ -3002,7 +3083,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-marketing-analytics-tagging-attribution-at-emburse-4503853736",
     "posted_at": "2026-12-23T23:43:45Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3477,7 +3558,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-hl-real-estate-group-4494176711",
     "posted_at": "2026-12-23T21:52:15Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5003,7 +5084,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-marketing-project-manager-at-jobgether-4504469924",
     "posted_at": "2026-12-23T16:43:44Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -6152,7 +6233,8 @@
     "source": "linkedin",
     "keywords": [
       "email marketing",
-      "crm marketing"
+      "crm marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-23T16:45:22Z",
     "apply_verified": true
@@ -6402,7 +6484,8 @@
     "source": "linkedin",
     "keywords": [
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "retention marketing"
     ],
     "found_at": "2026-12-23T14:52:42Z",
     "apply_verified": true
@@ -6592,93 +6675,6 @@
       "hubspot marketing"
     ],
     "found_at": "2026-12-23T09:19:25Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503585433",
-    "title": "Senior Growth Manager",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-growth-manager-at-talenthop-4503585433",
-    "posted_at": "2026-12-23T08:14:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-23T12:14:11Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505682939",
-    "title": "Director, Paid Media",
-    "company": "Gong",
-    "location": "Salt Lake City, UT",
-    "url": "https://www.linkedin.com/jobs/view/director-paid-media-at-gong-4505682939",
-    "posted_at": "2026-12-23T07:20:02Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "paid media",
-      "linkedin ads",
-      "digital advertising",
-      "paid acquisition",
-      "user acquisition",
-      "google shopping",
-      "google ads"
-    ],
-    "found_at": "2026-12-23T10:20:02Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504657305",
-    "title": "Product Marketing Manager - Enterprise AI",
-    "company": "NVIDIA",
-    "location": "Santa Clara, CA",
-    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-enterprise-ai-at-nvidia-4504657305",
-    "posted_at": "2026-12-23T07:19:24Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 4,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-23T09:19:24Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4503568985",
-    "title": "WorkForce Software, Marketing Manager, Alliances",
-    "company": "ADP",
-    "location": "Maitland, FL",
-    "url": "https://www.linkedin.com/jobs/view/workforce-software-marketing-manager-alliances-at-adp-4503568985",
-    "posted_at": "2026-12-23T07:03:53Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 4,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-23T08:03:53Z",
     "apply_verified": true
   }
 ]
