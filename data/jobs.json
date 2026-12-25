@@ -1,5 +1,68 @@
 [
   {
+    "id": "li-4497858903",
+    "title": "Associate Director, Marketing Strategy & Premium Video - The Orchard",
+    "company": "The Orchard",
+    "location": "Miami, FL",
+    "url": "https://www.linkedin.com/jobs/view/associate-director-marketing-strategy-premium-video-the-orchard-at-the-orchard-4497858903",
+    "posted_at": "2026-12-25T15:15:25Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-25T15:18:25Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4498253521",
+    "title": "Group Manager, SEM",
+    "company": "LegalZoom",
+    "location": "Mountain View, CA",
+    "url": "https://www.linkedin.com/jobs/view/group-manager-sem-at-legalzoom-4498253521",
+    "posted_at": "2026-12-25T15:00:21Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-25T15:14:21Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4455788566",
+    "title": "Account Strategist, Paid Media (Remote US) - Future Opening",
+    "company": "Directive",
+    "location": "Detroit, MI",
+    "url": "https://www.linkedin.com/jobs/view/account-strategist-paid-media-remote-us-future-opening-at-directive-4455788566",
+    "posted_at": "2026-12-25T14:57:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "microsoft ads"
+    ],
+    "found_at": "2026-12-25T15:18:24Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4455770730",
     "title": "Senior Account Strategist, Paid Media (Remote US) - Future Opening",
     "company": "Directive",
@@ -35,10 +98,74 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "search engine marketing"
+      "search engine marketing",
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-25T14:54:40Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4452285856",
+    "title": "Writer, Viral Marketing",
+    "company": "MrBeast",
+    "location": "Greenville, NC",
+    "url": "https://www.linkedin.com/jobs/view/writer-viral-marketing-at-mrbeast-4452285856",
+    "posted_at": "2026-12-25T14:18:25Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "found_at": "2026-12-25T15:18:25Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506360222",
+    "title": "Growth Marketing Specialist (Remote)",
+    "company": "Torentify",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-specialist-remote-at-torentify-4506360222",
+    "posted_at": "2026-12-25T14:14:21Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-25T15:14:21Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4489263783",
+    "title": "Manager, Acquisition and Paid Media",
+    "company": "Madison Reed",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/manager-acquisition-and-paid-media-at-madison-reed-4489263783",
+    "posted_at": "2026-12-25T14:14:20Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "found_at": "2026-12-25T15:14:20Z",
     "employer_type": "direct"
   },
   {
@@ -94,7 +221,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -115,7 +242,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -201,7 +328,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -339,7 +466,8 @@
       "marketing operations",
       "martech",
       "hubspot marketing",
-      "gohighlevel"
+      "gohighlevel",
+      "google shopping"
     ],
     "found_at": "2026-12-25T14:19:42Z",
     "apply_verified": true,
@@ -356,7 +484,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -700,7 +828,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "search engine marketing"
+      "search engine marketing",
+      "google ads",
+      "youtube ads"
     ],
     "found_at": "2026-12-25T14:54:41Z",
     "apply_verified": true,
@@ -721,7 +851,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "search engine marketing"
+      "search engine marketing",
+      "google shopping"
     ],
     "found_at": "2026-12-25T14:54:40Z",
     "apply_verified": true,
@@ -781,7 +912,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -830,7 +961,8 @@
     "keywords": [
       "user acquisition",
       "ai marketing",
-      "performance marketing"
+      "performance marketing",
+      "ppc"
     ],
     "found_at": "2026-12-25T14:17:37Z",
     "apply_verified": true,
@@ -855,7 +987,9 @@
       "digital performance",
       "digital marketing",
       "retention marketing",
-      "performance marketing"
+      "performance marketing",
+      "microsoft ads",
+      "youtube ads"
     ],
     "found_at": "2026-12-25T12:10:02Z",
     "apply_verified": true,
@@ -962,7 +1096,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1171,7 +1305,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid social"
+      "paid social",
+      "ppc"
     ],
     "found_at": "2026-12-25T12:08:01Z",
     "apply_verified": true,
@@ -1211,7 +1346,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1370,6 +1505,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4489922739",
+    "title": "Senior Analyst – Customer Marketing Analytics",
+    "company": "OneMain Financial",
+    "location": "Wilmington, DE",
+    "url": "https://www.linkedin.com/jobs/view/senior-analyst-%E2%80%93-customer-marketing-analytics-at-onemain-financial-4489922739",
+    "posted_at": "2026-12-25T09:16:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance max"
+    ],
+    "found_at": "2026-12-25T15:16:23Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4485378224",
     "title": "Performance Marketing Specialist, Paid Media",
     "company": "Culligan",
@@ -1391,7 +1547,9 @@
       "paid acquisition",
       "user acquisition",
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-25T09:15:50Z",
     "apply_verified": true,
@@ -1684,7 +1842,8 @@
       "ecommerce marketing",
       "performance marketing",
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "google ads"
     ],
     "found_at": "2026-12-25T01:56:47Z",
     "apply_verified": true,
@@ -1937,6 +2096,27 @@
     "found_at": "2026-12-24T22:37:46Z",
     "apply_verified": true,
     "employer_type": "direct"
+  },
+  {
+    "id": "li-4505214519",
+    "title": "Digital Marketing Specialist",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-haystack-4505214519",
+    "posted_at": "2026-12-24T21:14:21Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-25T15:14:21Z",
+    "apply_verified": true,
+    "employer_type": "agency"
   },
   {
     "id": "li-4505211659",
@@ -2501,7 +2681,8 @@
       "search engine marketing",
       "google shopping",
       "user acquisition",
-      "media buyer"
+      "media buyer",
+      "google ads"
     ],
     "found_at": "2026-12-24T18:41:20Z",
     "apply_verified": true,
@@ -2594,7 +2775,8 @@
       "google ads",
       "user acquisition",
       "paid media",
-      "search engine marketing"
+      "search engine marketing",
+      "youtube ads"
     ],
     "found_at": "2026-12-24T18:41:20Z",
     "apply_verified": true,
@@ -2670,7 +2852,8 @@
       "demand generation",
       "performance marketing",
       "media buyer",
-      "paid search"
+      "paid search",
+      "microsoft ads"
     ],
     "found_at": "2026-12-24T18:41:21Z",
     "apply_verified": true,
@@ -2871,7 +3054,9 @@
       "digital marketing",
       "user acquisition",
       "ecommerce marketing",
-      "hubspot marketing"
+      "hubspot marketing",
+      "microsoft ads",
+      "youtube ads"
     ],
     "found_at": "2026-12-24T17:42:32Z",
     "apply_verified": true,
@@ -2917,7 +3102,9 @@
       "paid search",
       "search engine marketing",
       "ppc",
-      "digital performance"
+      "digital performance",
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-24T18:41:20Z",
     "apply_verified": true,
