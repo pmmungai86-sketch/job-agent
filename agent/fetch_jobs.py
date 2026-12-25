@@ -2,15 +2,24 @@
 """Credential-free job checker.
 
 Pulls recent jobs from LinkedIn's public guest search (no login) and keyless
-remote-job boards. LinkedIn search-level filters are not reliable, so every
-LinkedIn job is verified on its own job page: workplace type (Remote /
-Hybrid / On-site), the real apply method (Easy Apply vs external site), and
-the external apply URL when one exists. Only verified-remote jobs reach the
-dashboard. Results are deduped by job id and written to data/ for the
-dashboard.
+remote-job boards, using the filters behind the user's LinkedIn UI search:
+keyword + exact US geo + posted in the past 24h + an Easy-Apply-only pass
+per keyword for tagging.
+
+Remote detection (LinkedIn's guest job pages stopped serving JSON-LD, so the
+page alone is no longer a reliable source):
+  1. Card location text — remote postings say "Remote" or the bare country
+     ("United States"); postings tied to an office show "City, ST". This
+     classifies most jobs with no extra requests.
+  2. Page verification (newest first) — JobPosting JSON-LD when present,
+     otherwise strong remote phrases in the description text.
+Jobs that expose neither stay "remote check pending" on the dashboard.
+
+Results are deduped by title+company and written to data/ for the dashboard.
 """
 
 import json
+import random
 import re
 import sys
 import time
@@ -54,6 +63,22 @@ if _role_titles_file.exists():
 
 GENERIC_WORDS = {"senior", "sr", "jr", "ii", "iii", "head", "of", "and", "the", "team"}
 
+# Titles containing these are never marketing roles (guards against e.g.
+# "Marketing Technology Senior Engineer" matching via the word "marketing").
+REJECT_WORDS = {"engineer", "engineering", "developer", "software", "scientist"}
+
+STRONG_REMOTE_PHRASES = (
+    "100% remote",
+    "fully remote",
+    "work from anywhere",
+    "remote-first",
+    "remote first",
+    "work remotely",
+    "remote position",
+    "remote role",
+    "100% work from home",
+)
+
 
 def _tokens(text):
     return {
@@ -66,15 +91,48 @@ def _tokens(text):
 def title_matches(title, keywords):
     """True when every significant token of any reference title/keyword
     appears in the job title. References are the configured keywords plus
-    the full role-title list in agent/role_titles.json."""
+    the full role-title list in agent/role_titles.json. Titles containing a
+    REJECT_WORDS token are always irrelevant."""
     title_tokens = _tokens(title or "")
     if not title_tokens:
+        return False
+    if title_tokens & REJECT_WORDS:
         return False
     for ref in list(keywords) + ROLE_TITLES:
         ref_tokens = _tokens(ref)
         if ref_tokens and ref_tokens <= title_tokens:
             return True
     return False
+
+
+def remote_from_location(location):
+    """Classify remote from the search card's location text.
+
+    Returns True (remote), False (tied to an office/city), or None when the
+    text alone is ambiguous (e.g. bare "United States").
+    """
+    loc = (location or "").strip().lower()
+    if not loc:
+        return None
+    if "remote" in loc:
+        return True
+    if "," in loc:
+        return False
+    return None
+
+
+def remote_from_page_text(soup):
+    """Fallback remote signal from strong phrases in the page text.
+
+    Only upgrades to True — weak mentions never reject a job. Returns None
+    when nothing conclusive is found.
+    """
+    text = re.sub(r"\s+", " ", soup.get_text(" ", strip=True)).lower()
+    if not text:
+        return None
+    if any(phrase in text for phrase in STRONG_REMOTE_PHRASES):
+        return True
+    return None
 
 
 def now_iso():
@@ -256,6 +314,8 @@ def verify_job(job):
 
     soup = BeautifulSoup(resp.text, "html.parser")
     remote, apply_url, date_posted = extract_job_details(soup)
+    if remote is None:
+        remote = remote_from_page_text(soup)
     if remote is not None:
         job["remote"] = remote
         job["verified"] = True
@@ -533,6 +593,22 @@ def main():
 
     store, dupes_removed = dedupe_store(store)
 
+    loc_classified = 0
+    for job in store.values():
+        if job.get("source") != "linkedin" or job.get("remote") is not None:
+            continue
+        hay = f"{job.get('title', '')} {job.get('location', '')}".lower()
+        if "remote" in hay:
+            job["remote"] = True
+            job["verified"] = True
+            loc_classified += 1
+            continue
+        loc_remote = remote_from_location(job.get("location", ""))
+        if loc_remote is not None:
+            job["remote"] = loc_remote
+            job["verified"] = True
+            loc_classified += 1
+
     for job in store.values():
         if job.get("source") != "linkedin":
             continue
@@ -562,7 +638,7 @@ def main():
         job, err = verify_job(queue[index])
         if err == "429" and rate_limited_runs < 2:
             rate_limited_runs += 1
-            time.sleep(120)
+            time.sleep(180)
             continue
         if err == "429":
             errors.append("[verify] LinkedIn rate limit persists; rest of the queue retries next run")
@@ -572,7 +648,7 @@ def main():
         elif queue[index].get("remote") is not None:
             verified_count += 1
         index += 1
-        time.sleep(2.0)
+        time.sleep(random.uniform(8, 15))
 
     seen = set()
     errors = [e for e in errors if not (e in seen or seen.add(e))]
@@ -611,6 +687,7 @@ def main():
         "pruned_stale": len(stale_ids),
         "pruned_irrelevant": len(irrelevant_ids),
         "dupes_removed": dupes_removed,
+        "remote_classified_by_location": loc_classified,
         "easy_apply_total": sum(1 for j in jobs if j.get("easy_apply")),
         "total_jobs_tracked": len(jobs),
         "errors": errors,
@@ -624,7 +701,8 @@ def main():
         f"Done. Tracked: {len(jobs)} | new: {total_new} | verified: {verified_count} "
         f"| remote: {remote_true} | rejected: {remote_false} | stale pruned: {len(stale_ids)} "
         f"| irrelevant pruned: {len(irrelevant_ids)} | dupes removed: {dupes_removed} "
-        f"| easy apply: {runs_payload['easy_apply_total']} | errors: {len(errors)}"
+        f"| easy apply: {runs_payload['easy_apply_total']} "
+        f"| remote by location: {loc_classified} | errors: {len(errors)}"
     )
     for err in errors:
         print(f"  - {err}", file=sys.stderr)

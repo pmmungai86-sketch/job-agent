@@ -19,11 +19,17 @@ dashboard, click, and apply.
 - The dashboard defaults to the **Easy Apply only** view; switch to "New jobs" or
   "All jobs" to see external-site postings too.
 - Relevance: a job is kept only if its title matches the configured keywords or
-  the reference role-title list in `agent/role_titles.json`.
+  the reference role-title list in `agent/role_titles.json`; titles containing
+  words like engineer/developer/software/scientist are always rejected.
 - Easy Apply detection: each run also runs the search with LinkedIn's
   Easy-Apply-only filter (`f_AL=true`) per active keyword. Job pages show a plain
   "Apply" button for both Easy Apply and external jobs, so the search filter is
   the only reliable signal.
+- Remote detection: LinkedIn's guest job pages no longer serve JSON-LD, so the
+  agent classifies remote from the card's location text (remote postings say
+  "Remote" or the bare country; office-bound ones show "City, ST"), plus a
+  description scan for strong remote phrases during page verification. Jobs that
+  expose neither stay "remote check pending".
 
 ## Running it
 

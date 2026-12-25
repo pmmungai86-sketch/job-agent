@@ -1,72 +1,5 @@
 [
   {
-    "run_at": "2026-12-23T11:25:24Z",
-    "keywords": [
-      "paid search",
-      "search engine marketing",
-      "sem",
-      "ppc",
-      "google ads",
-      "google shopping"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "paid search": 10,
-      "search engine marketing": 10,
-      "sem": 10,
-      "ppc": 10,
-      "google ads": 10,
-      "google shopping": 10
-    },
-    "new_jobs": 10,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 14,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 2,
-    "easy_apply_total": 122,
-    "total_jobs_tracked": 414,
-    "errors": [
-      "[paid search f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
-    "run_at": "2026-12-23T12:16:32Z",
-    "keywords": [
-      "performance max",
-      "microsoft ads",
-      "youtube ads",
-      "meta ads",
-      "facebook ads",
-      "tiktok ads"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "performance max": 10,
-      "microsoft ads": 10,
-      "youtube ads": 10,
-      "meta ads": 10,
-      "facebook ads": 10,
-      "tiktok ads": 10
-    },
-    "new_jobs": 19,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 27,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 9,
-    "easy_apply_total": 119,
-    "total_jobs_tracked": 397,
-    "errors": [
-      "[verify li-4505907697] HTTP 404"
-    ]
-  },
-  {
     "run_at": "2026-12-23T13:37:00Z",
     "keywords": [
       "linkedin ads",
@@ -1647,5 +1580,71 @@
     "errors": [
       "[b2b marketing f_AL] HTTP 429"
     ]
+  },
+  {
+    "run_at": "2026-12-25T14:40:45Z",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing automation",
+      "marketing operations"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "email marketing": 10,
+      "crm marketing": 10,
+      "lifecycle marketing": 10,
+      "retention marketing": 10,
+      "marketing automation": 10,
+      "marketing operations": 10
+    },
+    "new_jobs": 32,
+    "verified_this_run": 2,
+    "remote_ok": 2,
+    "remote_rejected": 98,
+    "pruned_stale": 8,
+    "pruned_irrelevant": 2,
+    "dupes_removed": 3,
+    "remote_classified_by_location": 98,
+    "easy_apply_total": 42,
+    "total_jobs_tracked": 128,
+    "errors": [
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-25T14:48:41Z",
+    "keywords": [
+      "martech",
+      "ai marketing",
+      "hubspot marketing",
+      "gohighlevel",
+      "manychat",
+      "fractional marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "martech": 10,
+      "ai marketing": 10,
+      "hubspot marketing": 10,
+      "gohighlevel": 10,
+      "manychat": 10,
+      "fractional marketing": 10
+    },
+    "new_jobs": 36,
+    "verified_this_run": 2,
+    "remote_ok": 9,
+    "remote_rejected": 113,
+    "pruned_stale": 7,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 2,
+    "remote_classified_by_location": 21,
+    "easy_apply_total": 54,
+    "total_jobs_tracked": 155,
+    "errors": []
   }
 ]
