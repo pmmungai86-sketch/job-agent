@@ -10,7 +10,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -31,7 +31,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -41,6 +41,26 @@
       "youtube ads"
     ],
     "found_at": "2026-12-25T01:56:47Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4500340890",
+    "title": "Account-Based Marketing Integrated Campaign Specialist",
+    "company": "Backblaze",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/account-based-marketing-integrated-campaign-specialist-at-backblaze-4500340890",
+    "posted_at": "2026-12-24T23:53:50Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-25T05:53:50Z",
     "apply_verified": true
   },
   {
@@ -54,7 +74,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -74,7 +94,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -84,6 +104,26 @@
       "paid social"
     ],
     "found_at": "2026-12-25T03:47:52Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505210848",
+    "title": "Digital Marketing Director",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-director-at-haystack-4505210848",
+    "posted_at": "2026-12-24T22:53:49Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "user acquisition"
+    ],
+    "found_at": "2026-12-25T05:53:49Z",
     "apply_verified": true
   },
   {
@@ -97,7 +137,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -117,7 +157,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -184,7 +224,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "account-based marketing"
+      "account-based marketing",
+      "demand generation"
     ],
     "found_at": "2026-12-24T22:37:46Z",
     "apply_verified": true
@@ -305,7 +346,8 @@
     "source": "linkedin",
     "keywords": [
       "meta ads",
-      "user acquisition"
+      "user acquisition",
+      "growth marketing"
     ],
     "found_at": "2026-12-24T19:43:13Z",
     "apply_verified": true
@@ -776,7 +818,8 @@
     "keywords": [
       "growth marketing"
     ],
-    "found_at": "2026-12-24T21:32:52Z"
+    "found_at": "2026-12-24T21:32:52Z",
+    "apply_verified": true
   },
   {
     "id": "li-4482001565",
@@ -857,6 +900,26 @@
       "ai marketing"
     ],
     "found_at": "2026-12-24T16:43:46Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4481222149",
+    "title": "Senior Staff Performance Marketing Manager",
+    "company": "1Password",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-staff-performance-marketing-manager-at-1password-4481222149",
+    "posted_at": "2026-12-24T15:49:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "found_at": "2026-12-25T05:49:47Z",
     "apply_verified": true
   },
   {
@@ -2118,6 +2181,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4505958594",
+    "title": "Senior Growth Marketing Manager",
+    "company": "Rebound",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/senior-growth-marketing-manager-at-rebound-4505958594",
+    "posted_at": "2026-12-24T05:49:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "found_at": "2026-12-25T05:49:47Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4504968210",
     "title": "Paid Media Analyst",
     "company": "Digital Third Coast",
@@ -2172,7 +2255,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "account-based marketing"
+      "account-based marketing",
+      "demand generation"
     ],
     "found_at": "2026-12-24T06:56:35Z",
     "apply_verified": true
@@ -3610,7 +3694,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "retention marketing"
+      "retention marketing",
+      "growth marketing"
     ],
     "found_at": "2026-12-24T00:52:13Z",
     "apply_verified": true
@@ -4738,7 +4823,8 @@
       "digital advertising",
       "digital performance",
       "ecommerce marketing",
-      "retail media"
+      "retail media",
+      "growth marketing"
     ],
     "found_at": "2026-12-23T18:45:18Z",
     "apply_verified": true
@@ -5198,7 +5284,8 @@
     "source": "linkedin",
     "keywords": [
       "hubspot marketing",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "growth marketing"
     ],
     "found_at": "2026-12-23T17:44:13Z",
     "apply_verified": true
@@ -6565,47 +6652,6 @@
       "account-based marketing"
     ],
     "found_at": "2026-12-23T06:56:58Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505628038",
-    "title": "Senior Peformance Marketing Manager",
-    "company": "Chamelio",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/senior-peformance-marketing-manager-at-chamelio-4505628038",
-    "posted_at": "2026-12-23T05:20:02Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "ppc"
-    ],
-    "found_at": "2026-12-23T10:20:02Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4496430522",
-    "title": "Growth Marketing Manager - Remote",
-    "company": "YO HR Consultancy",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-remote-at-yo-hr-consultancy-4496430522",
-    "posted_at": "2026-12-23T05:20:01Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-23T10:20:01Z",
     "apply_verified": true
   }
 ]
