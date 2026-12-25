@@ -10,7 +10,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -31,14 +31,15 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "paid media",
       "media buyer",
       "google shopping",
-      "youtube ads"
+      "youtube ads",
+      "retail media"
     ],
     "found_at": "2026-12-25T01:56:47Z",
     "apply_verified": true
@@ -54,7 +55,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -78,7 +79,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "martech"
+      "martech",
+      "crm marketing"
     ],
     "found_at": "2026-12-25T00:52:33Z",
     "apply_verified": true
@@ -94,7 +96,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -104,6 +106,26 @@
       "paid social"
     ],
     "found_at": "2026-12-25T03:47:52Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505209867",
+    "title": "Marketing Director",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-director-at-haystack-4505209867",
+    "posted_at": "2026-12-24T22:58:21Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "found_at": "2026-12-25T06:58:21Z",
     "apply_verified": true
   },
   {
@@ -228,6 +250,26 @@
       "demand generation"
     ],
     "found_at": "2026-12-24T22:37:46Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4505211659",
+    "title": "Marketing Specialist",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-haystack-4505211659",
+    "posted_at": "2026-12-24T19:58:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-25T06:58:23Z",
     "apply_verified": true
   },
   {
@@ -654,7 +696,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-stu-s-home-improvement-outlet-4505207515",
     "posted_at": "2026-12-24T17:37:48Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -1823,6 +1865,26 @@
     "apply_verified": true
   },
   {
+    "id": "li-4464646880",
+    "title": "Sr Manager, CRM & Customer Engagement Strategy",
+    "company": "CosmoProf Beauty",
+    "location": "Plano, TX",
+    "url": "https://www.linkedin.com/jobs/view/sr-manager-crm-customer-engagement-strategy-at-cosmoprof-beauty-4464646880",
+    "posted_at": "2026-12-24T10:00:25Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-25T07:00:25Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4496995151",
     "title": "Sr. Associate, Paid Search",
     "company": "Omnicom Media",
@@ -2118,6 +2180,67 @@
     "apply_verified": true
   },
   {
+    "id": "li-4504964333",
+    "title": "Senior Manager, Audience Journey Marketing",
+    "company": "Lincoln Center for the Performing Arts",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-audience-journey-marketing-at-lincoln-center-for-the-performing-arts-4504964333",
+    "posted_at": "2026-12-24T07:00:25Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-25T07:00:25Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4504962079",
+    "title": "Lifecycle Marketing Operations Manager",
+    "company": "Aquent",
+    "location": "New City, NY",
+    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-operations-manager-at-aquent-4504962079",
+    "posted_at": "2026-12-24T06:58:24Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-25T06:58:24Z",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4501325058",
+    "title": "Product Marketing Manager — B2B Thermal Solutions",
+    "company": "Cooler Master Solutions",
+    "location": "Fremont, CA",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-%E2%80%94-b2b-thermal-solutions-at-cooler-master-solutions-4501325058",
+    "posted_at": "2026-12-24T06:58:20Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-25T06:58:20Z",
+    "apply_verified": true
+  },
+  {
     "id": "li-4506153244",
     "title": "Online Marketing Specialist",
     "company": "STERIS",
@@ -2175,7 +2298,8 @@
       "crm marketing",
       "marketing automation",
       "martech",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "email marketing"
     ],
     "found_at": "2026-12-24T08:07:14Z",
     "apply_verified": true
@@ -3235,7 +3359,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "account-based marketing"
+      "account-based marketing",
+      "b2b marketing"
     ],
     "found_at": "2026-12-24T22:37:46Z",
     "apply_verified": true
@@ -3695,7 +3820,8 @@
     "source": "linkedin",
     "keywords": [
       "retention marketing",
-      "growth marketing"
+      "growth marketing",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-24T00:52:13Z",
     "apply_verified": true
@@ -5573,7 +5699,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "performance marketing",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-23T18:45:18Z",
     "apply_verified": true
@@ -5698,7 +5825,8 @@
       "growth marketing",
       "performance marketing",
       "meta ads",
-      "digital advertising"
+      "digital advertising",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-23T14:48:37Z",
     "apply_verified": true
@@ -6086,7 +6214,8 @@
     "keywords": [
       "pinterest ads",
       "paid social",
-      "paid media"
+      "paid media",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-23T13:34:35Z",
     "apply_verified": true
@@ -6550,108 +6679,6 @@
       "b2b marketing"
     ],
     "found_at": "2026-12-23T08:03:53Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4113029557",
-    "title": "Ecommerce and Digital Marketing Manager",
-    "company": "Blinds To Go",
-    "location": "Paramus, NJ",
-    "url": "https://www.linkedin.com/jobs/view/ecommerce-and-digital-marketing-manager-at-blinds-to-go-4113029557",
-    "posted_at": "2026-12-23T06:56:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-24T06:56:38Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504493915",
-    "title": "eCommerce Marketing Coordinator",
-    "company": "Benton Lane",
-    "location": "Fayetteville, AR",
-    "url": "https://www.linkedin.com/jobs/view/ecommerce-marketing-coordinator-at-benton-lane-4504493915",
-    "posted_at": "2026-12-23T06:56:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-24T06:56:37Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504650522",
-    "title": "VP, Global Demand Generation",
-    "company": "Jobgether",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/vp-global-demand-generation-at-jobgether-4504650522",
-    "posted_at": "2026-12-23T06:21:58Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 4,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "found_at": "2026-12-23T06:56:58Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505673171",
-    "title": "Senior Paid Media Strategist",
-    "company": "Digital Reach Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-paid-media-strategist-at-digital-reach-agency-4505673171",
-    "posted_at": "2026-12-23T06:20:03Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media",
-      "microsoft ads"
-    ],
-    "found_at": "2026-12-23T10:20:03Z",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504637745",
-    "title": "Demand Generation Manager - Industrial Drones",
-    "company": "Nolvis",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/demand-generation-manager-industrial-drones-at-nolvis-4504637745",
-    "posted_at": "2026-12-23T05:56:58Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation",
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-23T06:56:58Z",
     "apply_verified": true
   }
 ]
