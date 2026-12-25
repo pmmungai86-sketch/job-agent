@@ -1,5 +1,47 @@
 [
   {
+    "id": "li-4482182952",
+    "title": "Sr. Salesforce Marketing Cloud Automation Specialist",
+    "company": "Gallagher",
+    "location": "Bradenton, FL",
+    "url": "https://www.linkedin.com/jobs/view/sr-salesforce-marketing-cloud-automation-specialist-at-gallagher-4482182952",
+    "posted_at": "2026-12-25T17:22:38Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-25T19:22:38Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4498247177",
+    "title": "Senior Manager, Demand Generation & Professional Channel Marketing",
+    "company": "Dermalogica",
+    "location": "Carson, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-demand-generation-professional-channel-marketing-at-dermalogica-4498247177",
+    "posted_at": "2026-12-25T17:20:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "found_at": "2026-12-25T19:20:36Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506363237",
     "title": "Growth Associate",
     "company": "talentpluto",
@@ -42,6 +84,48 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4490058773",
+    "title": "Omnichannel Shopper Marketing Specialist",
+    "company": "Ferrero",
+    "location": "Parsippany, NJ",
+    "url": "https://www.linkedin.com/jobs/view/omnichannel-shopper-marketing-specialist-at-ferrero-4490058773",
+    "posted_at": "2026-12-25T16:22:37Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retail media"
+    ],
+    "found_at": "2026-12-25T19:22:37Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4489998673",
+    "title": "Director, Product Marketing",
+    "company": "Lantern",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/director-product-marketing-at-lantern-4489998673",
+    "posted_at": "2026-12-25T16:20:35Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-25T19:20:35Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506352776",
     "title": "Marketing Manager (Field + Brand)",
     "company": "TAC Security",
@@ -52,12 +136,13 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "marketing manager",
-      "account-based marketing"
+      "account-based marketing",
+      "b2b marketing"
     ],
     "found_at": "2026-12-25T17:13:34Z",
     "apply_verified": true,
@@ -83,7 +168,10 @@
       "lead generation",
       "growth marketing",
       "user acquisition",
-      "account-based marketing"
+      "account-based marketing",
+      "b2b marketing",
+      "email marketing",
+      "crm marketing"
     ],
     "found_at": "2026-12-25T17:11:33Z",
     "apply_verified": true,
@@ -149,7 +237,8 @@
       "demand generation",
       "lead generation",
       "growth marketing",
-      "account-based marketing"
+      "account-based marketing",
+      "b2b marketing"
     ],
     "found_at": "2026-12-25T18:03:31Z",
     "apply_verified": true,
@@ -177,6 +266,48 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4489255153",
+    "title": "Senior Manager of Customer Engagement Operations",
+    "company": "ECI Software Solutions",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-of-customer-engagement-operations-at-eci-software-solutions-4489255153",
+    "posted_at": "2026-12-25T15:24:40Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-25T19:24:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4462976554",
+    "title": "Head of Lifecycle Marketing",
+    "company": "Manychat",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/head-of-lifecycle-marketing-at-manychat-4462976554",
+    "posted_at": "2026-12-25T15:24:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-25T19:24:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4464170490",
     "title": "Associate Director, Retail Media",
     "company": "CommerceIQ",
@@ -191,9 +322,31 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "pinterest ads"
+      "pinterest ads",
+      "retail media"
     ],
     "found_at": "2026-12-25T16:15:38Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4488578241",
+    "title": "Sr. Director, Marketing",
+    "company": "OpenText",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/sr-director-marketing-at-opentext-4488578241",
+    "posted_at": "2026-12-25T15:20:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-25T19:20:35Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -433,7 +586,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-25T17:11:33Z",
     "apply_verified": true,
@@ -604,12 +758,14 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "ppc",
-      "paid acquisition"
+      "paid acquisition",
+      "ecommerce marketing",
+      "retail media"
     ],
     "found_at": "2026-12-25T15:14:20Z",
     "employer_type": "direct",
@@ -689,7 +845,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -715,7 +871,8 @@
     "source": "linkedin",
     "keywords": [
       "account-based marketing",
-      "hubspot marketing"
+      "hubspot marketing",
+      "b2b marketing"
     ],
     "found_at": "2026-12-25T14:19:40Z",
     "apply_verified": true,
@@ -817,7 +974,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1049,7 +1206,9 @@
       "ai marketing",
       "digital performance",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "b2b marketing",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-25T13:27:27Z",
     "apply_verified": true,
@@ -1116,7 +1275,8 @@
       "hubspot marketing",
       "digital marketing",
       "demand generation",
-      "growth marketing"
+      "growth marketing",
+      "b2b marketing"
     ],
     "found_at": "2026-12-25T14:40:59Z",
     "apply_verified": true,
@@ -1290,7 +1450,8 @@
       "b2b marketing"
     ],
     "found_at": "2026-12-25T14:19:40Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4308055724",
@@ -1310,7 +1471,8 @@
       "b2b marketing"
     ],
     "found_at": "2026-12-25T14:19:40Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4498271802",
@@ -1648,7 +1810,8 @@
     "source": "linkedin",
     "keywords": [
       "crm marketing",
-      "marketing manager"
+      "marketing manager",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-25T14:31:36Z",
     "apply_verified": true,
@@ -1713,7 +1876,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1843,7 +2006,8 @@
     "source": "linkedin",
     "keywords": [
       "account-based marketing",
-      "ai marketing"
+      "ai marketing",
+      "b2b marketing"
     ],
     "found_at": "2026-12-25T14:19:40Z",
     "apply_verified": true,
@@ -2046,7 +2210,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2181,7 +2345,8 @@
     "keywords": [
       "account-based marketing",
       "ai marketing",
-      "linkedin ads"
+      "linkedin ads",
+      "b2b marketing"
     ],
     "found_at": "2026-12-25T14:19:40Z",
     "apply_verified": true,
@@ -2205,7 +2370,8 @@
       "b2b marketing"
     ],
     "found_at": "2026-12-25T14:19:40Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4489922739",
@@ -2520,7 +2686,8 @@
     "keywords": [
       "email marketing",
       "marketing automation",
-      "hubspot marketing"
+      "hubspot marketing",
+      "crm marketing"
     ],
     "found_at": "2026-12-25T14:31:35Z",
     "apply_verified": true,
@@ -2655,6 +2822,27 @@
       "martech"
     ],
     "found_at": "2026-12-25T14:33:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506322381",
+    "title": "Product Marketing Manager",
+    "company": "Procare HR",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-at-procare-hr-4506322381",
+    "posted_at": "2026-12-25T00:20:35Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-25T19:20:35Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -3124,7 +3312,7 @@
     "url": "https://www.linkedin.com/jobs/view/tiktok-shop-%E2%80%93-integrated-marketing-manager-at-tiktok-4505217381",
     "posted_at": "2026-12-24T19:32:49Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 5,
@@ -3158,483 +3346,6 @@
       "tiktok ads"
     ],
     "found_at": "2026-12-24T19:45:15Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504225510",
-    "title": "Growth Marketing Specialist",
-    "company": "AppCard, Inc.",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketing-specialist-at-appcard-inc-4504225510",
-    "posted_at": "2026-12-24T19:19:42Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing",
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "digital marketing",
-      "demand generation",
-      "growth marketing",
-      "user acquisition"
-    ],
-    "found_at": "2026-12-25T14:19:42Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505216380",
-    "title": "Associate Paid Media Manager (Private Brands)",
-    "company": "The Home Depot",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/associate-paid-media-manager-private-brands-at-the-home-depot-4505216380",
-    "posted_at": "2026-12-24T19:19:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retail media"
-    ],
-    "found_at": "2026-12-25T14:19:42Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504078101",
-    "title": "Paid Social Strategist, Creative",
-    "company": "24 Seven Talent",
-    "location": "Los Angeles Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-strategist-creative-at-24-seven-talent-4504078101",
-    "posted_at": "2026-12-24T19:17:18Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads",
-      "meta ads",
-      "paid social"
-    ],
-    "found_at": "2026-12-25T11:17:18Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4506198574",
-    "title": "Senior Director of Digital Marketing (Remote, New Orleans)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-director-of-digital-marketing-remote-new-orleans-at-blacksmith-agency-4506198574",
-    "posted_at": "2026-12-24T18:54:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-25T14:54:40Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506301560",
-    "title": "Senior Director of Digital Marketing (Remote, Indianapolis)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-director-of-digital-marketing-remote-indianapolis-at-blacksmith-agency-4506301560",
-    "posted_at": "2026-12-24T18:54:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-25T14:54:40Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4479459427",
-    "title": "SEM Senior Manager",
-    "company": "PMG",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/sem-senior-manager-at-pmg-4479459427",
-    "posted_at": "2026-12-24T18:54:39Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search",
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-25T14:54:39Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506193590",
-    "title": "Director, Biddable (Paid Social and Retail Media)",
-    "company": "Mile Marker",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/director-biddable-paid-social-and-retail-media-at-mile-marker-4506193590",
-    "posted_at": "2026-12-24T18:47:54Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-25T03:47:54Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506301620",
-    "title": "Growth Marketing Manager",
-    "company": "Raydar",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-raydar-4506301620",
-    "posted_at": "2026-12-24T18:43:13Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "user acquisition",
-      "growth marketing",
-      "facebook ads",
-      "digital marketing",
-      "performance marketing",
-      "paid media",
-      "media buyer",
-      "linkedin ads",
-      "paid social",
-      "digital advertising",
-      "paid acquisition",
-      "demand generation"
-    ],
-    "found_at": "2026-12-24T19:43:13Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4496948715",
-    "title": "Senior Marketing Operations Manager",
-    "company": "Insperity",
-    "location": "Houston, TX",
-    "url": "https://www.linkedin.com/jobs/view/senior-marketing-operations-manager-at-insperity-4496948715",
-    "posted_at": "2026-12-24T18:38:06Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-24T23:38:06Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505211582",
-    "title": "Omnichannel Marketing Manager",
-    "company": "Adecco",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/omnichannel-marketing-manager-at-adecco-4505211582",
-    "posted_at": "2026-12-24T18:37:49Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retail media"
-    ],
-    "found_at": "2026-12-24T22:37:49Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4504220641",
-    "title": "Affiliate & Influencer Marketing Manager @MYTHERESA",
-    "company": "Mytheresa",
-    "location": "Albany, New York Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/affiliate-influencer-marketing-manager-%40mytheresa-at-mytheresa-4504220641",
-    "posted_at": "2026-12-24T18:37:48Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing",
-      "digital marketing"
-    ],
-    "found_at": "2026-12-24T22:37:48Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4478919347",
-    "title": "Associate Digital Marketing Manager - CRM",
-    "company": "Interstate Batteries",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/associate-digital-marketing-manager-crm-at-interstate-batteries-4478919347",
-    "posted_at": "2026-12-24T18:36:03Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "marketing automation",
-      "lifecycle marketing"
-    ],
-    "found_at": "2026-12-24T23:36:03Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4500157569",
-    "title": "Director, Data Strategy & B2B Marketing Analytics",
-    "company": "Dale WorkForce Solutions",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-data-strategy-b2b-marketing-analytics-at-dale-workforce-solutions-4500157569",
-    "posted_at": "2026-12-24T18:33:41Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations",
-      "martech"
-    ],
-    "found_at": "2026-12-25T14:33:41Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4496968693",
-    "title": "Marketing Manager, Diner Marketing (Hybrid)",
-    "company": "OpenTable",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-diner-marketing-hybrid-at-opentable-4496968693",
-    "posted_at": "2026-12-24T18:32:49Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-24T21:32:49Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4444010565",
-    "title": "Brand Marketing Manager",
-    "company": "CRG",
-    "location": "Knoxville, TN",
-    "url": "https://www.linkedin.com/jobs/view/brand-marketing-manager-at-crg-4444010565",
-    "posted_at": "2026-12-24T18:32:49Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-24T21:32:49Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506131239",
-    "title": "Marketing Analyst",
-    "company": "Financial Integrity Resources Management, LLC.",
-    "location": "Philadelphia, PA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-analyst-at-financial-integrity-resources-management-llc-4506131239",
-    "posted_at": "2026-12-24T18:31:36Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-25T14:31:36Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506303261",
-    "title": "Senior Product Marketing Manager - Wholesale",
-    "company": "Blue Mantis",
-    "location": "Massachusetts, United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-wholesale-at-blue-mantis-4506303261",
-    "posted_at": "2026-12-24T18:19:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-25T14:19:40Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4424817339",
-    "title": "Paid Social Senior Lead",
-    "company": "PMG",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-senior-lead-at-pmg-4424817339",
-    "posted_at": "2026-12-24T18:17:39Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid social",
-      "social media advertising"
-    ],
-    "found_at": "2026-12-25T16:17:39Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4489491482",
-    "title": "Senior Analyst, Paid Search (Hybrid)",
-    "company": "Enova International",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/senior-analyst-paid-search-hybrid-at-enova-international-4489491482",
-    "posted_at": "2026-12-24T18:13:20Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 4,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search",
-      "search engine marketing",
-      "google shopping",
-      "user acquisition",
-      "media buyer",
-      "google ads",
-      "paid acquisition",
-      "digital performance"
-    ],
-    "found_at": "2026-12-24T18:41:20Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506186875",
-    "title": "Marketing Lead",
-    "company": "The SeventhHire LLC",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-lead-at-the-seventhhire-llc-4506186875",
-    "posted_at": "2026-12-24T18:11:33Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "found_at": "2026-12-25T17:11:33Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505208467",
-    "title": "Marketing Operations Manager",
-    "company": "Neros Technologies",
-    "location": "Torrance, CA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-neros-technologies-4505208467",
-    "posted_at": "2026-12-24T18:10:44Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-25T08:10:44Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
