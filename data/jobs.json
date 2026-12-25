@@ -10,13 +10,55 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "fractional marketing"
     ],
     "found_at": "2026-12-25T21:07:37Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506379075",
+    "title": "Performance Marketing Specialist",
+    "company": "Clients Blackbox, Inc.",
+    "location": "United, LA",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-specialist-at-clients-blackbox-inc-4506379075",
+    "posted_at": "2026-12-25T20:08:43Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads"
+    ],
+    "found_at": "2026-12-25T23:08:43Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506357957",
+    "title": "Account Strategist, Paid Media",
+    "company": "Clients Blackbox, Inc.",
+    "location": "United, LA",
+    "url": "https://www.linkedin.com/jobs/view/account-strategist-paid-media-at-clients-blackbox-inc-4506357957",
+    "posted_at": "2026-12-25T20:08:43Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads"
+    ],
+    "found_at": "2026-12-25T23:08:43Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -39,7 +81,8 @@
       "performance marketing",
       "paid search",
       "search engine marketing",
-      "google ads"
+      "google ads",
+      "microsoft ads"
     ],
     "found_at": "2026-12-25T20:07:32Z",
     "apply_verified": true,
@@ -60,7 +103,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google ads"
+      "google ads",
+      "microsoft ads"
     ],
     "found_at": "2026-12-25T22:10:10Z",
     "apply_verified": true,
@@ -81,7 +125,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google ads"
+      "google ads",
+      "microsoft ads"
     ],
     "found_at": "2026-12-25T22:10:10Z",
     "apply_verified": true,
@@ -165,7 +210,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google ads"
+      "google ads",
+      "microsoft ads"
     ],
     "found_at": "2026-12-25T22:10:10Z",
     "apply_verified": true,
@@ -234,6 +280,28 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4490058147",
+    "title": "Senior Manager, Paid Social",
+    "company": "DEPT®",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-paid-social-at-dept%C2%AE-4490058147",
+    "posted_at": "2026-12-25T19:08:42Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "facebook ads"
+    ],
+    "found_at": "2026-12-25T23:08:42Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506354859",
     "title": "PPC Manager, HVAC (Remote, Salt Lake City)",
     "company": "Blacksmith Agency",
@@ -249,7 +317,8 @@
     "source": "linkedin",
     "keywords": [
       "search engine marketing",
-      "google ads"
+      "google ads",
+      "microsoft ads"
     ],
     "found_at": "2026-12-25T22:08:08Z",
     "apply_verified": true,
@@ -329,7 +398,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -481,13 +550,55 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "marketing operations"
     ],
     "found_at": "2026-12-25T20:05:30Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506364394",
+    "title": "PPC Manager, HVAC (Remote, San Diego)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-hvac-remote-san-diego-at-blacksmith-agency-4506364394",
+    "posted_at": "2026-12-25T19:04:40Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "microsoft ads"
+    ],
+    "found_at": "2026-12-25T23:04:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506373144",
+    "title": "PPC Manager, HVAC (Remote, Dallas)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-hvac-remote-dallas-at-blacksmith-agency-4506373144",
+    "posted_at": "2026-12-25T19:04:40Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "microsoft ads"
+    ],
+    "found_at": "2026-12-25T23:04:40Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -618,7 +729,11 @@
       "paid search",
       "search engine marketing",
       "google ads",
-      "google shopping"
+      "google shopping",
+      "microsoft ads",
+      "youtube ads",
+      "meta ads",
+      "facebook ads"
     ],
     "found_at": "2026-12-25T21:07:39Z",
     "apply_verified": true,
@@ -942,7 +1057,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "retention marketing"
+      "retention marketing",
+      "meta ads"
     ],
     "found_at": "2026-12-25T20:05:29Z",
     "apply_verified": true,
@@ -1621,6 +1737,26 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4480719238",
+    "title": "Analytics Manager, Lifecycle Marketing",
+    "company": "PrizePicks",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/analytics-manager-lifecycle-marketing-at-prizepicks-4480719238",
+    "posted_at": "2026-12-25T14:04:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance max"
+    ],
+    "found_at": "2026-12-25T23:04:39Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4498264810",
     "title": "Senior Partner and Field Marketing Manager",
     "company": "HG Insights",
@@ -2068,7 +2204,8 @@
       "growth marketing",
       "b2b marketing",
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "microsoft ads"
     ],
     "found_at": "2026-12-25T14:40:59Z",
     "apply_verified": true,
@@ -2372,7 +2509,8 @@
       "performance marketing",
       "paid media",
       "google shopping",
-      "paid search"
+      "paid search",
+      "microsoft ads"
     ],
     "found_at": "2026-12-25T14:54:41Z",
     "apply_verified": true,
@@ -2437,7 +2575,8 @@
     "source": "linkedin",
     "keywords": [
       "martech",
-      "ai marketing"
+      "ai marketing",
+      "microsoft ads"
     ],
     "found_at": "2026-12-25T14:40:57Z",
     "apply_verified": true,
@@ -2586,7 +2725,8 @@
       "paid media",
       "media buyer",
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "facebook ads"
     ],
     "found_at": "2026-12-25T12:10:02Z",
     "apply_verified": true,
@@ -3317,7 +3457,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing manager"
+      "marketing manager",
+      "facebook ads"
     ],
     "found_at": "2026-12-25T17:13:34Z",
     "apply_verified": true,
@@ -3351,7 +3492,8 @@
       "linkedin ads",
       "digital advertising",
       "digital performance",
-      "digital marketing"
+      "digital marketing",
+      "meta ads"
     ],
     "found_at": "2026-12-25T09:15:50Z",
     "apply_verified": true,
@@ -3570,7 +3712,8 @@
     "source": "linkedin",
     "keywords": [
       "tiktok ads",
-      "user acquisition"
+      "user acquisition",
+      "meta ads"
     ],
     "found_at": "2026-12-25T11:17:18Z",
     "apply_verified": true,
@@ -3661,7 +3804,8 @@
       "social media advertising",
       "tiktok ads",
       "meta ads",
-      "paid social"
+      "paid social",
+      "facebook ads"
     ],
     "found_at": "2026-12-25T03:47:56Z",
     "apply_verified": true,
@@ -3784,7 +3928,8 @@
       "pinterest ads",
       "digital advertising",
       "paid acquisition",
-      "digital performance"
+      "digital performance",
+      "facebook ads"
     ],
     "found_at": "2026-12-25T01:56:47Z",
     "apply_verified": true,
@@ -3878,168 +4023,6 @@
       "retention marketing"
     ],
     "found_at": "2026-12-25T14:31:36Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505209867",
-    "title": "Marketing Director",
-    "company": "Haystack",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-director-at-haystack-4505209867",
-    "posted_at": "2026-12-24T22:58:21Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-25T06:58:21Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4505210848",
-    "title": "Digital Marketing Director",
-    "company": "Haystack",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-director-at-haystack-4505210848",
-    "posted_at": "2026-12-24T22:53:49Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "user acquisition",
-      "performance marketing",
-      "linkedin ads",
-      "digital performance",
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-25T05:53:49Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4506316175",
-    "title": "Marketing Manager - North America Retail",
-    "company": "PIP Global Safety",
-    "location": "Sharonville, OH",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-north-america-retail-at-pip-global-safety-4506316175",
-    "posted_at": "2026-12-24T22:51:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-25T04:51:48Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504228475",
-    "title": "Senior Digital Marketing Manager",
-    "company": "Grant Cardone Enterprises",
-    "location": "Aventura, FL",
-    "url": "https://www.linkedin.com/jobs/view/senior-digital-marketing-manager-at-grant-cardone-enterprises-4504228475",
-    "posted_at": "2026-12-24T22:49:58Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 4,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads",
-      "digital marketing"
-    ],
-    "found_at": "2026-12-25T02:49:58Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504238083",
-    "title": "Director Marketing Operations",
-    "company": "Avetta",
-    "location": "Lehi, UT",
-    "url": "https://www.linkedin.com/jobs/view/director-marketing-operations-at-avetta-4504238083",
-    "posted_at": "2026-12-24T22:38:06Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-24T23:38:06Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505228093",
-    "title": "CRM & Lifecycle Marketing Lead – Chinese Market",
-    "company": "Yami",
-    "location": "Brea, CA",
-    "url": "https://www.linkedin.com/jobs/view/crm-lifecycle-marketing-lead-%E2%80%93-chinese-market-at-yami-4505228093",
-    "posted_at": "2026-12-24T22:36:03Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 5,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "manychat",
-      "ecommerce marketing",
-      "email marketing",
-      "marketing automation",
-      "marketing operations"
-    ],
-    "found_at": "2026-12-24T23:36:03Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506313264",
-    "title": "Revenue Marketing Manager",
-    "company": "QAD",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/revenue-marketing-manager-at-qad-4506313264",
-    "posted_at": "2026-12-24T22:14:46Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 5,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "demand generation",
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-24T22:37:46Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
