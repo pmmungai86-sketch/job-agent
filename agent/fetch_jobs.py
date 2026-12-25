@@ -137,6 +137,9 @@ def fetch_linkedin_search(keyword, location, hours, easy_only, start=0):
         "f_TPR": f"r{hours * 3600}",
         "start": start,
     }
+    geo_id = str(CONFIG.get("geo_id", "")).strip()
+    if geo_id:
+        params["geoId"] = geo_id
     if easy_only:
         params["f_AL"] = "true"
     try:

@@ -100,6 +100,7 @@
   <div class="controls">
     <input type="search" id="search" placeholder="Search title, company, location…" />
     <select id="applyFilter">
+      <option value="easy">Easy Apply only</option>
       <option value="new">New jobs</option>
       <option value="applied">Applied</option>
       <option value="all">All jobs</option>
@@ -109,6 +110,7 @@
       <option value="all">Any time</option>
       <option value="1">Last 1 hour</option>
       <option value="3">Last 3 hours</option>
+      <option value="6">Last 6 hours</option>
       <option value="12">Last 12 hours</option>
       <option value="24">Last 24 hours</option>
       <option value="48">Last 48 hours</option>
@@ -130,7 +132,7 @@
 <script>
 const APPLIED_KEY = "ja-applied";
 const state = {
-  jobs: [], runs: [], query: "", apply: "new", time: "all", keyword: "all",
+  jobs: [], runs: [], query: "", apply: "easy", time: "all", keyword: "all",
   applied: new Set(JSON.parse(localStorage.getItem(APPLIED_KEY) || "[]"))
 };
 
@@ -169,6 +171,7 @@ function renderJobs() {
   const q = state.query.toLowerCase();
   const list = state.jobs.filter(j => {
     const isApplied = state.applied.has(j.id);
+    if (state.apply === "easy" && (!j.easy_apply || isApplied || j.remote === false)) return false;
     if (state.apply === "new" && (isApplied || j.remote === false)) return false;
     if (state.apply === "all" && j.remote === false) return false;
     if (state.apply === "applied" && !isApplied) return false;
@@ -261,11 +264,12 @@ function renderChips() {
 function updateStatus() {
   const last = state.runs[state.runs.length - 1];
   const remoteCount = state.jobs.filter(j => j.remote === true).length;
+  const easyCount = state.jobs.filter(j => j.easy_apply === true).length;
   const pendingCount = state.jobs.filter(j => j.remote !== true && j.remote !== false).length;
   const el = document.getElementById("status");
   el.textContent = (last
     ? `Last checked ${timeAgo(last.run_at)} · ` : "")
-    + `${remoteCount} remote jobs · ${state.applied.size} applied · ${pendingCount} pending check`;
+    + `${easyCount} easy apply · ${remoteCount} remote jobs · ${state.applied.size} applied · ${pendingCount} pending check`;
   const age = statusAge();
   el.className = "status " + (age === null ? "" : (age < 2 ? "fresh" : "stale"));
 }

@@ -49,9 +49,10 @@
   "keywords_per_run": 6,
   "location": "United States",
   "remote_only": true,
-  "posted_within_hours": 48,
+  "posted_within_hours": 24,
   "include_remote_boards": true,
   "max_pages_per_keyword": 4,
   "verify_max": 8,
-  "strict_title_match": true
+  "strict_title_match": true,
+  "geo_id": "103644278"
 }
