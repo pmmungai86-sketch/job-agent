@@ -1,5 +1,30 @@
 [
   {
+    "id": "li-4506372888",
+    "title": "Performance Marketing Lead",
+    "company": "FrontrowMD",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-lead-at-frontrowmd-4506372888",
+    "posted_at": "2026-12-26T03:43:34Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing",
+      "paid media",
+      "media buyer",
+      "paid search",
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-26T04:43:34Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505266749",
     "title": "Marketing Manager",
     "company": "The Agent Guild",
@@ -31,7 +56,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -41,6 +66,27 @@
     "found_at": "2026-12-26T02:47:17Z",
     "apply_verified": true,
     "employer_type": "agency"
+  },
+  {
+    "id": "li-4498211522",
+    "title": "Marketing Performance Associate",
+    "company": "Hospital for Special Surgery",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/marketing-performance-associate-at-hospital-for-special-surgery-4498211522",
+    "posted_at": "2026-12-25T23:51:38Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-26T04:51:38Z",
+    "apply_verified": true,
+    "employer_type": "direct"
   },
   {
     "id": "li-4506373427",
@@ -53,7 +99,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -427,7 +473,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -881,7 +927,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -902,7 +948,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -965,7 +1011,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1130,7 +1176,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1539,7 +1585,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2049,7 +2095,8 @@
       "ecommerce marketing",
       "retail media",
       "performance marketing",
-      "search engine marketing"
+      "search engine marketing",
+      "media buyer"
     ],
     "found_at": "2026-12-25T15:14:20Z",
     "employer_type": "direct",
@@ -4208,30 +4255,6 @@
       "meta ads"
     ],
     "found_at": "2026-12-25T11:17:18Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4504247404",
-    "title": "Marketing Account Manager",
-    "company": "Pavago",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-account-manager-at-pavago-4504247404",
-    "posted_at": "2026-12-25T04:31:35Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "marketing automation",
-      "hubspot marketing",
-      "crm marketing"
-    ],
-    "found_at": "2026-12-25T14:31:35Z",
     "apply_verified": true,
     "employer_type": "agency"
   }
