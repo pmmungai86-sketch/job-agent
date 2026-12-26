@@ -31,11 +31,12 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing operations"
+      "marketing operations",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-26T02:47:17Z",
     "apply_verified": true,
@@ -52,13 +53,34 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "email marketing"
     ],
     "found_at": "2026-12-26T02:45:14Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505257770",
+    "title": "Freelance Associate Producer – Marketing & Outreach (i miss you: a play about a baby carrot)",
+    "company": "Au Jus Entertainment",
+    "location": "Los Angeles, CA",
+    "url": "https://www.linkedin.com/jobs/view/freelance-associate-producer-%E2%80%93-marketing-outreach-i-miss-you-a-play-about-a-baby-carrot-at-au-jus-entertainment-4505257770",
+    "posted_at": "2026-12-25T21:41:52Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-26T03:41:52Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -178,6 +200,27 @@
       "digital performance"
     ],
     "found_at": "2026-12-25T23:59:38Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506369498",
+    "title": "SEO and Content Marketing Strategist - Contract",
+    "company": "Digital Reach Agency",
+    "location": "Washington, DC",
+    "url": "https://www.linkedin.com/jobs/view/seo-and-content-marketing-strategist-contract-at-digital-reach-agency-4506369498",
+    "posted_at": "2026-12-25T19:41:52Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-26T03:41:52Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -580,7 +623,7 @@
     "url": "https://www.linkedin.com/jobs/view/enterprise-growth-manager-major-dealer-accounts-at-openlane-4483223788",
     "posted_at": "2026-12-25T19:07:36Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -887,7 +930,8 @@
       "ai marketing"
     ],
     "found_at": "2026-12-25T20:07:31Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4481739451",
@@ -949,7 +993,8 @@
       "email marketing",
       "marketing automation",
       "marketing operations",
-      "crm marketing"
+      "crm marketing",
+      "martech"
     ],
     "found_at": "2026-12-25T19:22:38Z",
     "apply_verified": true,
@@ -1040,7 +1085,7 @@
     "url": "https://www.linkedin.com/jobs/view/fractional-chief-commercial-officer-gtm-growth-at-gl%C3%B4bel-4505251606",
     "posted_at": "2026-12-25T17:07:36Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -1071,7 +1116,8 @@
       "ai marketing"
     ],
     "found_at": "2026-12-25T20:07:31Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4488244478",
@@ -1196,7 +1242,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "ai marketing"
     ],
     "found_at": "2026-12-25T19:20:35Z",
     "apply_verified": true,
@@ -1357,7 +1404,8 @@
       "ai marketing"
     ],
     "found_at": "2026-12-25T20:07:31Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4504225510",
@@ -1382,7 +1430,8 @@
       "user acquisition",
       "ecommerce marketing",
       "email marketing",
-      "crm marketing"
+      "crm marketing",
+      "manychat"
     ],
     "found_at": "2026-12-25T20:05:29Z",
     "apply_verified": true,
@@ -2014,7 +2063,7 @@
     "url": "https://www.linkedin.com/jobs/view/enterprise-marketing-copywriter-b2b-abm-at-creative-circle-4504271297",
     "posted_at": "2026-12-25T14:13:58Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -2129,7 +2178,8 @@
       "account-based marketing",
       "hubspot marketing",
       "b2b marketing",
-      "marketing manager"
+      "marketing manager",
+      "gohighlevel"
     ],
     "found_at": "2026-12-25T14:19:40Z",
     "apply_verified": true,
@@ -2848,7 +2898,8 @@
       "ai marketing"
     ],
     "found_at": "2026-12-25T20:07:31Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4482159293",
@@ -3422,7 +3473,8 @@
     "keywords": [
       "account-based marketing",
       "ai marketing",
-      "b2b marketing"
+      "b2b marketing",
+      "gohighlevel"
     ],
     "found_at": "2026-12-25T14:19:40Z",
     "apply_verified": true,
@@ -3935,7 +3987,8 @@
       "ai marketing"
     ],
     "found_at": "2026-12-25T20:07:31Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4504255435",
