@@ -1,38 +1,5 @@
 [
   {
-    "run_at": "2026-12-24T17:46:54Z",
-    "keywords": [
-      "gohighlevel",
-      "manychat",
-      "fractional marketing",
-      "performance marketing",
-      "paid media",
-      "media buyer"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "gohighlevel": 10,
-      "manychat": 10,
-      "fractional marketing": 10,
-      "performance marketing": 10,
-      "paid media": 10,
-      "media buyer": 10
-    },
-    "new_jobs": 25,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 21,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 7,
-    "easy_apply_total": 115,
-    "total_jobs_tracked": 318,
-    "errors": [
-      "[gohighlevel f_AL] HTTP 429"
-    ]
-  },
-  {
     "run_at": "2026-12-24T18:45:40Z",
     "keywords": [
       "paid search",
@@ -1712,6 +1679,42 @@
     "total_jobs_tracked": 170,
     "errors": [
       "[lead generation f_AL] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-26T16:13:52Z",
+    "keywords": [
+      "customer acquisition",
+      "user acquisition",
+      "account-based marketing",
+      "b2b marketing",
+      "ecommerce marketing",
+      "retail media"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "customer acquisition": 10,
+      "user acquisition": 10,
+      "account-based marketing": 10,
+      "b2b marketing": 10,
+      "ecommerce marketing": 10,
+      "retail media": 10
+    },
+    "new_jobs": 38,
+    "verified_this_run": 2,
+    "remote_ok": 39,
+    "remote_rejected": 115,
+    "pruned_stale": 30,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 3,
+    "remote_classified_by_location": 26,
+    "agency_jobs": 8,
+    "easy_apply_total": 41,
+    "total_jobs_tracked": 175,
+    "errors": [
+      "[user acquisition f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
 ]
