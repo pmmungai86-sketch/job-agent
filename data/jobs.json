@@ -21,6 +21,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4504702773",
+    "title": "Enterprise Marketing Copywriter  ( B2B / ABM )",
+    "company": "Creative Circle",
+    "location": "Stamford, CT",
+    "url": "https://www.linkedin.com/jobs/view/enterprise-marketing-copywriter-b2b-abm-at-creative-circle-4504702773",
+    "posted_at": "2026-12-26T20:35:37Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-26T23:35:37Z",
+    "apply_verified": true,
+    "employer_type": "agency"
+  },
+  {
     "id": "li-4505298553",
     "title": "Card Growth Strategy Product Manager - Global Payment",
     "company": "ByteDance",
@@ -39,7 +60,8 @@
       "demand generation",
       "growth marketing",
       "user acquisition",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-26T20:31:25Z",
     "apply_verified": true,
@@ -83,7 +105,10 @@
     "keywords": [
       "email marketing",
       "crm marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing automation",
+      "marketing operations"
     ],
     "found_at": "2026-12-26T22:59:40Z",
     "apply_verified": true,
@@ -100,7 +125,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -132,6 +157,47 @@
     ],
     "found_at": "2026-12-26T19:37:03Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4398182837",
+    "title": "Technical Product Marketing Manager - Healthcare and Life Sciences",
+    "company": "NVIDIA",
+    "location": "Santa Clara, CA",
+    "url": "https://www.linkedin.com/jobs/view/technical-product-marketing-manager-healthcare-and-life-sciences-at-nvidia-4398182837",
+    "posted_at": "2026-12-26T18:35:37Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-26T23:35:37Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4489852957",
+    "title": "Salesforce Marketing Cloud – Application Development Lead Analyst, Vice President",
+    "company": "Citi",
+    "location": "Irving, TX",
+    "url": "https://www.linkedin.com/jobs/view/salesforce-marketing-cloud-%E2%80%93-application-development-lead-analyst-vice-president-at-citi-4489852957",
+    "posted_at": "2026-12-26T18:35:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-26T23:35:36Z",
     "employer_type": "direct"
   },
   {
@@ -274,6 +340,27 @@
       "google shopping"
     ],
     "found_at": "2026-12-26T19:35:00Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4490553485",
+    "title": "Startup Lifecycle Marketing Lead",
+    "company": "MongoDB",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/startup-lifecycle-marketing-lead-at-mongodb-4490553485",
+    "posted_at": "2026-12-26T18:33:34Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "found_at": "2026-12-26T23:33:34Z",
+    "apply_verified": true,
     "employer_type": "direct"
   },
   {
@@ -802,7 +889,8 @@
       "meta ads",
       "demand generation",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "retention marketing"
     ],
     "found_at": "2026-12-26T18:41:39Z",
     "apply_verified": true,
@@ -952,7 +1040,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "ai marketing"
     ],
     "found_at": "2026-12-26T22:59:38Z",
     "apply_verified": true,
@@ -1093,7 +1182,8 @@
       "lifecycle marketing",
       "retention marketing",
       "hubspot marketing",
-      "email marketing"
+      "email marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-26T17:07:39Z",
     "apply_verified": true,
@@ -1156,7 +1246,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "hubspot marketing"
+      "hubspot marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-26T17:58:37Z",
     "apply_verified": true,
@@ -1180,7 +1271,8 @@
       "ai marketing"
     ],
     "found_at": "2026-12-26T17:58:36Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4482175026",
@@ -1573,7 +1665,8 @@
       "email marketing",
       "crm marketing",
       "lifecycle marketing",
-      "retention marketing"
+      "retention marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-26T17:05:38Z",
     "apply_verified": true,
@@ -1735,7 +1828,8 @@
       "ai marketing"
     ],
     "found_at": "2026-12-26T17:58:36Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4486050997",
@@ -1768,6 +1862,27 @@
       "digital advertising"
     ],
     "found_at": "2026-12-26T15:01:07Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4490370490",
+    "title": "Sales & Marketing Intelligence Analyst (GTM, AI, & Automation)",
+    "company": "SPS",
+    "location": "Nashville, TN",
+    "url": "https://www.linkedin.com/jobs/view/sales-marketing-intelligence-analyst-gtm-ai-automation-at-sps-4490370490",
+    "posted_at": "2026-12-26T14:35:37Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-26T23:35:37Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1809,7 +1924,8 @@
     "keywords": [
       "crm marketing",
       "lifecycle marketing",
-      "hubspot marketing"
+      "hubspot marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-26T17:07:39Z",
     "apply_verified": true,
@@ -1856,7 +1972,8 @@
       "crm marketing",
       "lifecycle marketing",
       "retention marketing",
-      "marketing automation"
+      "marketing automation",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-26T16:06:38Z",
     "apply_verified": true,
@@ -2093,7 +2210,8 @@
     "source": "linkedin",
     "keywords": [
       "account-based marketing",
-      "b2b marketing"
+      "b2b marketing",
+      "ai marketing"
     ],
     "found_at": "2026-12-26T16:02:36Z",
     "apply_verified": true,
@@ -2275,6 +2393,27 @@
       "digital advertising"
     ],
     "found_at": "2026-12-26T18:41:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4504291892",
+    "title": "Buzz Lead (Builder Marketing), San Francisco",
+    "company": "Neywa Labs",
+    "location": "San Francisco Bay Area",
+    "url": "https://www.linkedin.com/jobs/view/buzz-lead-builder-marketing-san-francisco-at-neywa-labs-4504291892",
+    "posted_at": "2026-12-26T13:35:37Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-26T23:35:37Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -2666,7 +2805,8 @@
       "ai marketing"
     ],
     "found_at": "2026-12-26T17:58:36Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4498811015",
@@ -2686,7 +2826,8 @@
       "ai marketing"
     ],
     "found_at": "2026-12-26T17:58:36Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4492301220",
@@ -2706,7 +2847,8 @@
       "ai marketing"
     ],
     "found_at": "2026-12-26T17:58:36Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4465600828",
@@ -3046,7 +3188,8 @@
       "marketing manager",
       "account-based marketing",
       "b2b marketing",
-      "demand generation"
+      "demand generation",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-26T15:03:08Z",
     "apply_verified": true,
@@ -3089,7 +3232,8 @@
     "source": "linkedin",
     "keywords": [
       "account-based marketing",
-      "b2b marketing"
+      "b2b marketing",
+      "ai marketing"
     ],
     "found_at": "2026-12-26T16:02:36Z",
     "apply_verified": true,
@@ -3194,7 +3338,8 @@
       "ai marketing"
     ],
     "found_at": "2026-12-26T17:58:36Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4489657731",
@@ -3355,10 +3500,12 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "account-based marketing"
+      "account-based marketing",
+      "ai marketing"
     ],
     "found_at": "2026-12-26T22:07:43Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4492760557",
@@ -4209,7 +4356,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-advertising-coordinator-at-advertising-specialty-institute-4498822177",
     "posted_at": "2026-12-26T09:46:08Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
