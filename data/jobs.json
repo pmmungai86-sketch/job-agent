@@ -41,7 +41,10 @@
       "meta ads",
       "linkedin ads",
       "pinterest ads",
-      "paid social"
+      "paid social",
+      "digital advertising",
+      "paid acquisition",
+      "digital marketing"
     ],
     "found_at": "2026-12-26T05:40:23Z",
     "apply_verified": true,
@@ -64,7 +67,8 @@
     "keywords": [
       "meta ads",
       "facebook ads",
-      "paid social"
+      "paid social",
+      "social media advertising"
     ],
     "found_at": "2026-12-26T06:48:41Z",
     "apply_verified": true,
@@ -98,7 +102,12 @@
       "tiktok ads",
       "linkedin ads",
       "pinterest ads",
-      "paid social"
+      "paid social",
+      "social media advertising",
+      "digital advertising",
+      "paid acquisition",
+      "digital performance",
+      "digital marketing"
     ],
     "found_at": "2026-12-26T04:43:34Z",
     "apply_verified": true,
@@ -119,7 +128,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "email marketing"
+      "email marketing",
+      "digital marketing"
     ],
     "found_at": "2026-12-26T02:45:14Z",
     "apply_verified": true,
@@ -136,7 +146,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -201,7 +211,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -323,7 +333,8 @@
       "demand generation",
       "growth marketing",
       "user acquisition",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "digital performance"
     ],
     "found_at": "2026-12-25T20:07:32Z",
     "apply_verified": true,
@@ -1036,7 +1047,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1684,7 +1695,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-demand-generation-manager-at-lastpass-4482114903",
     "posted_at": "2026-12-25T16:03:31Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -2473,6 +2484,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4463593573",
+    "title": "Senior Paid Search Manager",
+    "company": "Finix",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-search-manager-at-finix-4463593573",
+    "posted_at": "2026-12-25T13:53:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid acquisition"
+    ],
+    "found_at": "2026-12-26T07:53:30Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4490362933",
     "title": "Sales & Marketing Intelligence Analyst (GTM, AI, & Automation)",
     "company": "SPS",
@@ -2846,7 +2878,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-marketing-at-versique-4506356264",
     "posted_at": "2026-12-25T12:40:59Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -4343,98 +4375,6 @@
       "paid social"
     ],
     "found_at": "2026-12-25T23:59:38Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4504261206",
-    "title": "Director, Integrated Marketing (USA)",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-integrated-marketing-usa-at-talenthop-4504261206",
-    "posted_at": "2026-12-25T07:40:58Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-25T14:40:58Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4504958946",
-    "title": "Senior Marketing Technology Specialist",
-    "company": "Domino's",
-    "location": "Ann Arbor, MI",
-    "url": "https://www.linkedin.com/jobs/view/senior-marketing-technology-specialist-at-domino-s-4504958946",
-    "posted_at": "2026-12-25T07:31:35Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "marketing automation",
-      "marketing operations",
-      "martech"
-    ],
-    "found_at": "2026-12-25T14:31:35Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504253447",
-    "title": "Marketing Director",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-director-at-talenthop-4504253447",
-    "posted_at": "2026-12-25T07:19:41Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-25T14:19:41Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4504251638",
-    "title": "Senior Growth Manager",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-growth-manager-at-talenthop-4504251638",
-    "posted_at": "2026-12-25T07:17:18Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads",
-      "user acquisition",
-      "meta ads"
-    ],
-    "found_at": "2026-12-25T11:17:18Z",
     "apply_verified": true,
     "employer_type": "agency"
   }

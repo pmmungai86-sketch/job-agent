@@ -1,41 +1,5 @@
 [
   {
-    "run_at": "2026-12-24T08:13:33Z",
-    "keywords": [
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "marketing automation",
-      "marketing operations"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "email marketing": 10,
-      "crm marketing": 10,
-      "lifecycle marketing": 10,
-      "retention marketing": 0,
-      "marketing automation": 10,
-      "marketing operations": 10
-    },
-    "new_jobs": 18,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 8,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 6,
-    "easy_apply_total": 124,
-    "total_jobs_tracked": 347,
-    "errors": [
-      "[lifecycle marketing f_AL] HTTP 429",
-      "[retention marketing p0] HTTP 429",
-      "[marketing automation f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-24T09:23:43Z",
     "keywords": [
       "martech",
@@ -1681,6 +1645,43 @@
     "total_jobs_tracked": 195,
     "errors": [
       "[facebook ads f_AL] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-26T08:04:04Z",
+    "keywords": [
+      "social media advertising",
+      "digital advertising",
+      "paid acquisition",
+      "digital performance",
+      "digital marketing",
+      "marketing manager"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "social media advertising": 10,
+      "digital advertising": 10,
+      "paid acquisition": 10,
+      "digital performance": 10,
+      "digital marketing": 10,
+      "marketing manager": 10
+    },
+    "new_jobs": 13,
+    "verified_this_run": 0,
+    "remote_ok": 48,
+    "remote_rejected": 118,
+    "pruned_stale": 10,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 6,
+    "remote_classified_by_location": 1,
+    "agency_jobs": 10,
+    "easy_apply_total": 41,
+    "total_jobs_tracked": 192,
+    "errors": [
+      "[social media advertising f_AL] HTTP 429",
+      "[marketing manager f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
 ]
