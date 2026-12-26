@@ -1,38 +1,5 @@
 [
   {
-    "run_at": "2026-12-24T00:58:40Z",
-    "keywords": [
-      "retention marketing",
-      "marketing automation",
-      "marketing operations",
-      "martech",
-      "ai marketing",
-      "hubspot marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "retention marketing": 10,
-      "marketing automation": 10,
-      "marketing operations": 10,
-      "martech": 10,
-      "ai marketing": 10,
-      "hubspot marketing": 10
-    },
-    "new_jobs": 25,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 24,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 10,
-    "easy_apply_total": 118,
-    "total_jobs_tracked": 348,
-    "errors": [
-      "[retention marketing f_AL] HTTP 429"
-    ]
-  },
-  {
     "run_at": "2026-12-24T02:03:42Z",
     "keywords": [
       "gohighlevel",
@@ -1659,5 +1626,41 @@
     "easy_apply_total": 43,
     "total_jobs_tracked": 184,
     "errors": []
+  },
+  {
+    "run_at": "2026-12-26T01:05:37Z",
+    "keywords": [
+      "digital performance",
+      "digital marketing",
+      "marketing manager",
+      "demand generation",
+      "lead generation",
+      "growth marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "digital performance": 10,
+      "digital marketing": 10,
+      "marketing manager": 10,
+      "demand generation": 10,
+      "lead generation": 10,
+      "growth marketing": 10
+    },
+    "new_jobs": 17,
+    "verified_this_run": 0,
+    "remote_ok": 45,
+    "remote_rejected": 110,
+    "pruned_stale": 11,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 8,
+    "remote_classified_by_location": 2,
+    "agency_jobs": 13,
+    "easy_apply_total": 42,
+    "total_jobs_tracked": 182,
+    "errors": [
+      "[digital performance f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
   }
 ]

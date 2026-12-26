@@ -10,7 +10,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -35,7 +35,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "facebook ads"
+      "facebook ads",
+      "digital performance"
     ],
     "found_at": "2026-12-25T23:08:43Z",
     "apply_verified": true,
@@ -84,7 +85,10 @@
       "search engine marketing",
       "google ads",
       "microsoft ads",
-      "digital advertising"
+      "digital advertising",
+      "digital marketing",
+      "demand generation",
+      "growth marketing"
     ],
     "found_at": "2026-12-25T20:07:32Z",
     "apply_verified": true,
@@ -105,7 +109,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid social"
+      "paid social",
+      "digital performance"
     ],
     "found_at": "2026-12-25T23:59:38Z",
     "apply_verified": true,
@@ -314,7 +319,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -365,7 +370,8 @@
     "source": "linkedin",
     "keywords": [
       "search engine marketing",
-      "digital advertising"
+      "digital advertising",
+      "digital marketing"
     ],
     "found_at": "2026-12-25T22:08:08Z",
     "apply_verified": true,
@@ -424,7 +430,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -732,6 +738,48 @@
       "linkedin ads"
     ],
     "found_at": "2026-12-25T23:59:36Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4497399405",
+    "title": "Marketing Manager, GeForce Global Campaigns",
+    "company": "NVIDIA",
+    "location": "Santa Clara, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-geforce-global-campaigns-at-nvidia-4497399405",
+    "posted_at": "2026-12-25T18:58:58Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-26T00:58:58Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4482719553",
+    "title": "Senior Growth Marketing Manager - Business & Government",
+    "company": "Blackboard",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-growth-marketing-manager-business-government-at-blackboard-4482719553",
+    "posted_at": "2026-12-25T18:58:58Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "found_at": "2026-12-26T00:58:58Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1237,7 +1285,10 @@
     "source": "linkedin",
     "keywords": [
       "retention marketing",
-      "meta ads"
+      "meta ads",
+      "digital marketing",
+      "demand generation",
+      "growth marketing"
     ],
     "found_at": "2026-12-25T20:05:29Z",
     "apply_verified": true,
@@ -1283,7 +1334,9 @@
       "lead generation",
       "growth marketing",
       "account-based marketing",
-      "b2b marketing"
+      "b2b marketing",
+      "digital marketing",
+      "marketing manager"
     ],
     "found_at": "2026-12-25T18:03:31Z",
     "apply_verified": true,
@@ -1307,6 +1360,27 @@
       "demand generation"
     ],
     "found_at": "2026-12-25T18:03:30Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506356595",
+    "title": "Retail Marketing Manager",
+    "company": "CEO Inc.",
+    "location": "Selma, NC",
+    "url": "https://www.linkedin.com/jobs/view/retail-marketing-manager-at-ceo-inc-4506356595",
+    "posted_at": "2026-12-25T15:58:58Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-26T00:58:58Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1946,7 +2020,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-partner-and-field-marketing-manager-at-hg-insights-4498264810",
     "posted_at": "2026-12-25T14:03:40Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 6,
@@ -1955,7 +2029,8 @@
     "keywords": [
       "account-based marketing",
       "hubspot marketing",
-      "b2b marketing"
+      "b2b marketing",
+      "marketing manager"
     ],
     "found_at": "2026-12-25T14:19:40Z",
     "apply_verified": true,
@@ -2805,7 +2880,8 @@
     "source": "linkedin",
     "keywords": [
       "ecommerce marketing",
-      "retail media"
+      "retail media",
+      "marketing manager"
     ],
     "found_at": "2026-12-25T14:19:41Z",
     "apply_verified": true,
@@ -3986,7 +4062,7 @@
     "url": "https://www.linkedin.com/jobs/view/corporate-marketing-manager-at-century-communities-inc-nyse-ccs-4506314621",
     "posted_at": "2026-12-25T01:13:34Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -4017,118 +4093,6 @@
       "demand generation"
     ],
     "found_at": "2026-12-25T18:03:30Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505232027",
-    "title": "Senior Paid Social Creative Director",
-    "company": "Naked Sundays SPF",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-paid-social-creative-director-at-naked-sundays-spf-4505232027",
-    "posted_at": "2026-12-25T00:47:56Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "pinterest ads",
-      "social media advertising",
-      "tiktok ads",
-      "meta ads",
-      "paid social",
-      "facebook ads"
-    ],
-    "found_at": "2026-12-25T03:47:56Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506326389",
-    "title": "Marketing Manager",
-    "company": "JohnHart Real Estate",
-    "location": "Oxnard, CA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-johnhart-real-estate-4506326389",
-    "posted_at": "2026-12-25T00:40:59Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing",
-      "marketing manager"
-    ],
-    "found_at": "2026-12-25T14:40:59Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4492301220",
-    "title": "Product Marketing Manager",
-    "company": "Sciforium",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-at-sciforium-4492301220",
-    "posted_at": "2026-12-25T00:40:57Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-25T14:40:57Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4476547717",
-    "title": "Senior Analyst Marketing",
-    "company": "Bank of Hawaii",
-    "location": "Honolulu, HI",
-    "url": "https://www.linkedin.com/jobs/view/senior-analyst-marketing-at-bank-of-hawaii-4476547717",
-    "posted_at": "2026-12-25T00:33:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations",
-      "martech"
-    ],
-    "found_at": "2026-12-25T14:33:40Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506322381",
-    "title": "Product Marketing Manager",
-    "company": "Procare HR",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-at-procare-hr-4506322381",
-    "posted_at": "2026-12-25T00:20:35Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-25T19:20:35Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
