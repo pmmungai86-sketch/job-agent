@@ -1,5 +1,48 @@
 [
   {
+    "id": "li-4463563205",
+    "title": "Sr Manager, CRM & Customer Engagement Strategy",
+    "company": "Sally Beauty",
+    "location": "Plano, TX",
+    "url": "https://www.linkedin.com/jobs/view/sr-manager-crm-customer-engagement-strategy-at-sally-beauty-4463563205",
+    "posted_at": "2026-12-26T09:15:59Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing",
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-26T09:34:59Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4454903661",
+    "title": "Product Marketing Director, Veeam Intelligent ResOps",
+    "company": "Veeam Software",
+    "location": "Seattle, WA",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-director-veeam-intelligent-resops-at-veeam-software-4454903661",
+    "posted_at": "2026-12-26T09:05:56Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-26T09:32:56Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506383473",
     "title": "Senior Director, Performance Marketing, LillyDirect",
     "company": "Eli Lilly and Company",
@@ -111,7 +154,8 @@
       "digital marketing",
       "demand generation",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-26T04:43:34Z",
     "apply_verified": true,
@@ -338,7 +382,9 @@
       "growth marketing",
       "user acquisition",
       "ecommerce marketing",
-      "digital performance"
+      "digital performance",
+      "crm marketing",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-25T20:07:32Z",
     "apply_verified": true,
@@ -1051,7 +1097,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1142,6 +1188,27 @@
       "google shopping"
     ],
     "found_at": "2026-12-26T05:42:24Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506366278",
+    "title": "Product & Content Marketing Manager",
+    "company": "talentpluto",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/product-content-marketing-manager-at-talentpluto-4506366278",
+    "posted_at": "2026-12-25T18:37:00Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-26T09:37:00Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1664,7 +1731,8 @@
       "ecommerce marketing",
       "email marketing",
       "crm marketing",
-      "manychat"
+      "manychat",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-25T20:05:29Z",
     "apply_verified": true,
@@ -1783,6 +1851,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4472166389",
+    "title": "Field Marketing Manager / Senior Manager",
+    "company": "Veeva Systems",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-senior-manager-at-veeva-systems-4472166389",
+    "posted_at": "2026-12-25T15:32:56Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-26T09:32:56Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4489255153",
     "title": "Senior Manager of Customer Engagement Operations",
     "company": "ECI Software Solutions",
@@ -1799,7 +1888,8 @@
     "keywords": [
       "lifecycle marketing",
       "retention marketing",
-      "marketing operations"
+      "marketing operations",
+      "crm marketing"
     ],
     "found_at": "2026-12-25T19:24:40Z",
     "apply_verified": true,
@@ -3048,7 +3138,8 @@
     "source": "linkedin",
     "keywords": [
       "account-based marketing",
-      "demand generation"
+      "demand generation",
+      "b2b marketing"
     ],
     "found_at": "2026-12-25T14:19:40Z",
     "apply_verified": true,
@@ -3422,7 +3513,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-marketing-associate-r-20086-at-dun-bradstreet-4498233776",
     "posted_at": "2026-12-25T11:10:02Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 2,
@@ -3621,7 +3712,7 @@
     "url": "https://www.linkedin.com/jobs/view/manager-digital-marketing-at-covista-4472194191",
     "posted_at": "2026-12-25T10:31:35Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 6,
@@ -4016,261 +4107,5 @@
     "found_at": "2026-12-25T14:40:56Z",
     "apply_verified": true,
     "employer_type": "direct"
-  },
-  {
-    "id": "li-4495464980",
-    "title": "Demand Generation Marketing Strategist - Industrial",
-    "company": "Eaton",
-    "location": "Waukesha, WI",
-    "url": "https://www.linkedin.com/jobs/view/demand-generation-marketing-strategist-industrial-at-eaton-4495464980",
-    "posted_at": "2026-12-25T09:27:27Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation",
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-25T13:27:27Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4495480391",
-    "title": "Demand Generation Marketing Strategist, Residential and MOEM Segment",
-    "company": "Eaton",
-    "location": "Waukesha, WI",
-    "url": "https://www.linkedin.com/jobs/view/demand-generation-marketing-strategist-residential-and-moem-segment-at-eaton-4495480391",
-    "posted_at": "2026-12-25T09:27:27Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "found_at": "2026-12-25T13:27:27Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4497104450",
-    "title": "Demand Generation Manager, SMB",
-    "company": "Trimble Inc.",
-    "location": "Lake Oswego, OR",
-    "url": "https://www.linkedin.com/jobs/view/demand-generation-manager-smb-at-trimble-inc-4497104450",
-    "posted_at": "2026-12-25T09:27:27Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "found_at": "2026-12-25T13:27:27Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504254452",
-    "title": "Digital Marketing Manager - Remote USA",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-remote-usa-at-talenthop-4504254452",
-    "posted_at": "2026-12-25T09:19:41Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing",
-      "digital performance",
-      "growth marketing"
-    ],
-    "found_at": "2026-12-25T14:19:41Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4490359696",
-    "title": "Principal Product Marketing Manager, Portfolio & Commercial GTM - LinkedIn Sales Solutions",
-    "company": "LinkedIn",
-    "location": "Sunnyvale, CA",
-    "url": "https://www.linkedin.com/jobs/view/principal-product-marketing-manager-portfolio-commercial-gtm-linkedin-sales-solutions-at-linkedin-4490359696",
-    "posted_at": "2026-12-25T09:19:40Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "ai marketing",
-      "linkedin ads",
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-25T14:19:40Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4482413785",
-    "title": "Staff Product Marketing Manager - Data Security",
-    "company": "Proofpoint",
-    "location": "Draper, UT",
-    "url": "https://www.linkedin.com/jobs/view/staff-product-marketing-manager-data-security-at-proofpoint-4482413785",
-    "posted_at": "2026-12-25T09:19:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-25T14:19:40Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4489922739",
-    "title": "Senior Analyst – Customer Marketing Analytics",
-    "company": "OneMain Financial",
-    "location": "Wilmington, DE",
-    "url": "https://www.linkedin.com/jobs/view/senior-analyst-%E2%80%93-customer-marketing-analytics-at-onemain-financial-4489922739",
-    "posted_at": "2026-12-25T09:16:23Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance max"
-    ],
-    "found_at": "2026-12-25T15:16:23Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4498253542",
-    "title": "Associate, Paid Media",
-    "company": "J.Crew Factory",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/associate-paid-media-at-j-crew-factory-4498253542",
-    "posted_at": "2026-12-25T09:15:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "pinterest ads"
-    ],
-    "found_at": "2026-12-25T16:15:38Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4495704983",
-    "title": "Marketing Manager",
-    "company": "Jobot",
-    "location": "St. Petersburg, FL",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-jobot-4495704983",
-    "posted_at": "2026-12-25T09:13:34Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager",
-      "facebook ads",
-      "linkedin ads",
-      "social media advertising",
-      "meta ads"
-    ],
-    "found_at": "2026-12-25T17:13:34Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4485378224",
-    "title": "Performance Marketing Specialist, Paid Media",
-    "company": "Culligan",
-    "location": "Rosemont, IL",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-specialist-paid-media-at-culligan-4485378224",
-    "posted_at": "2026-12-25T09:08:50Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 4,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "paid media",
-      "media buyer",
-      "ppc",
-      "paid acquisition",
-      "user acquisition",
-      "paid search",
-      "search engine marketing",
-      "google ads",
-      "google shopping",
-      "linkedin ads",
-      "digital advertising",
-      "digital performance",
-      "digital marketing",
-      "meta ads",
-      "pinterest ads"
-    ],
-    "found_at": "2026-12-25T09:15:50Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505245196",
-    "title": "Sr. Advisor, Product Marketing - AI Solutions",
-    "company": "Dell Technologies",
-    "location": "Round Rock, TX",
-    "url": "https://www.linkedin.com/jobs/view/sr-advisor-product-marketing-ai-solutions-at-dell-technologies-4505245196",
-    "posted_at": "2026-12-25T09:07:31Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-25T20:07:31Z",
-    "employer_type": "direct",
-    "apply_verified": true
   }
 ]
