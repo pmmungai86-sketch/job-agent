@@ -44,7 +44,8 @@
       "paid social",
       "digital advertising",
       "paid acquisition",
-      "digital marketing"
+      "digital marketing",
+      "user acquisition"
     ],
     "found_at": "2026-12-26T05:40:23Z",
     "apply_verified": true,
@@ -107,7 +108,10 @@
       "digital advertising",
       "paid acquisition",
       "digital performance",
-      "digital marketing"
+      "digital marketing",
+      "demand generation",
+      "growth marketing",
+      "user acquisition"
     ],
     "found_at": "2026-12-26T04:43:34Z",
     "apply_verified": true,
@@ -211,7 +215,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1047,7 +1051,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1089,7 +1093,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1695,7 +1699,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-demand-generation-manager-at-lastpass-4482114903",
     "posted_at": "2026-12-25T16:03:31Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -1754,6 +1758,27 @@
       "marketing manager"
     ],
     "found_at": "2026-12-26T00:58:58Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4496100691",
+    "title": "Integrated Marketing Manager",
+    "company": "Gainsight",
+    "location": "Jefferson City, MO",
+    "url": "https://www.linkedin.com/jobs/view/integrated-marketing-manager-at-gainsight-4496100691",
+    "posted_at": "2026-12-25T15:40:08Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "found_at": "2026-12-26T08:40:08Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -3460,7 +3485,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-product-manager-growth-at-midi-health-4481730451",
     "posted_at": "2026-12-25T11:03:33Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -4247,135 +4272,5 @@
     "found_at": "2026-12-25T20:07:31Z",
     "employer_type": "direct",
     "apply_verified": true
-  },
-  {
-    "id": "li-4504255435",
-    "title": "Marketing Operations Manager, Web & MarTech",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-web-martech-at-talenthop-4504255435",
-    "posted_at": "2026-12-25T08:41:00Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "gohighlevel"
-    ],
-    "found_at": "2026-12-25T14:41:00Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4504252512",
-    "title": "Paid Acquisition Manager",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-acquisition-manager-at-talenthop-4504252512",
-    "posted_at": "2026-12-25T08:17:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ppc",
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-25T10:17:11Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4506353011",
-    "title": "Content Marketing Writer (100% Remote)",
-    "company": "Torentify",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/content-marketing-writer-100%25-remote-at-torentify-4506353011",
-    "posted_at": "2026-12-25T08:15:49Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-25T09:15:49Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504256422",
-    "title": "Paid Social Strategist",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-strategist-at-talenthop-4504256422",
-    "posted_at": "2026-12-25T08:11:34Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "tiktok ads",
-      "paid social"
-    ],
-    "found_at": "2026-12-25T16:11:34Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4504263088",
-    "title": "Senior Demand Generation Manager",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-demand-generation-manager-at-talenthop-4504263088",
-    "posted_at": "2026-12-25T08:03:30Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "found_at": "2026-12-25T18:03:30Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4504260184",
-    "title": "Account Strategist, Paid Media",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/account-strategist-paid-media-at-talenthop-4504260184",
-    "posted_at": "2026-12-25T07:59:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid social"
-    ],
-    "found_at": "2026-12-25T23:59:38Z",
-    "apply_verified": true,
-    "employer_type": "agency"
   }
 ]
