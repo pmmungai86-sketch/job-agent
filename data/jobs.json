@@ -14,7 +14,10 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "meta ads"
+      "meta ads",
+      "demand generation",
+      "growth marketing",
+      "user acquisition"
     ],
     "found_at": "2026-12-26T20:31:25Z",
     "apply_verified": true,
@@ -499,7 +502,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing manager"
+      "marketing manager",
+      "account-based marketing"
     ],
     "found_at": "2026-12-26T21:08:29Z",
     "employer_type": "direct"
@@ -546,6 +550,70 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4481609251",
+    "title": "Sr. Growth Marketing Specialist",
+    "company": "OpenGov Inc.",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/sr-growth-marketing-specialist-at-opengov-inc-4481609251",
+    "posted_at": "2026-12-26T18:03:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation",
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-26T22:03:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4497544966",
+    "title": "Field Marketing Specialist",
+    "company": "Avaap",
+    "location": "Columbus, OH",
+    "url": "https://www.linkedin.com/jobs/view/field-marketing-specialist-at-avaap-4497544966",
+    "posted_at": "2026-12-26T18:03:39Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "found_at": "2026-12-26T22:03:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4490365697",
+    "title": "Product Marketing Manager - Online",
+    "company": "Esri",
+    "location": "Redlands, CA",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-online-at-esri-4490365697",
+    "posted_at": "2026-12-26T18:03:39Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "found_at": "2026-12-26T22:03:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505500379",
     "title": "Performance Marketing Manager",
     "company": "FPT Automotive Career",
@@ -556,7 +624,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -579,7 +647,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -616,7 +684,9 @@
       "facebook ads",
       "linkedin ads",
       "pinterest ads",
-      "paid acquisition"
+      "paid acquisition",
+      "demand generation",
+      "user acquisition"
     ],
     "found_at": "2026-12-26T18:41:39Z",
     "apply_verified": true,
@@ -640,7 +710,10 @@
       "performance marketing",
       "search engine marketing",
       "google ads",
-      "meta ads"
+      "meta ads",
+      "demand generation",
+      "growth marketing",
+      "user acquisition"
     ],
     "found_at": "2026-12-26T18:41:39Z",
     "apply_verified": true,
@@ -685,6 +758,27 @@
       "hubspot marketing"
     ],
     "found_at": "2026-12-26T17:58:37Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4473561460",
+    "title": "Growth Marketing Lead",
+    "company": "Alchemy",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-lead-at-alchemy-4473561460",
+    "posted_at": "2026-12-26T17:07:41Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "found_at": "2026-12-26T22:07:41Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -748,7 +842,8 @@
     "source": "linkedin",
     "keywords": [
       "hubspot marketing",
-      "digital performance"
+      "digital performance",
+      "user acquisition"
     ],
     "found_at": "2026-12-26T17:58:37Z",
     "apply_verified": true,
@@ -775,7 +870,10 @@
       "ppc",
       "google ads",
       "microsoft ads",
-      "linkedin ads"
+      "linkedin ads",
+      "demand generation",
+      "growth marketing",
+      "user acquisition"
     ],
     "found_at": "2026-12-26T17:58:37Z",
     "apply_verified": true,
@@ -869,6 +967,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4497588045",
+    "title": "Senior Director of Revenue Marketing",
+    "company": "Seerist",
+    "location": "Reston, VA",
+    "url": "https://www.linkedin.com/jobs/view/senior-director-of-revenue-marketing-at-seerist-4497588045",
+    "posted_at": "2026-12-26T16:03:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "found_at": "2026-12-26T22:03:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4497577834",
     "title": "Influencer Marketing Manager",
     "company": "Manychat",
@@ -921,7 +1040,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -983,7 +1102,8 @@
       "social media advertising",
       "digital advertising",
       "digital performance",
-      "digital marketing"
+      "digital marketing",
+      "user acquisition"
     ],
     "found_at": "2026-12-26T18:41:39Z",
     "apply_verified": true,
@@ -1018,7 +1138,8 @@
       "paid social",
       "social media advertising",
       "digital advertising",
-      "digital performance"
+      "digital performance",
+      "user acquisition"
     ],
     "found_at": "2026-12-26T18:41:39Z",
     "apply_verified": true,
@@ -1455,10 +1576,12 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "user acquisition"
+      "user acquisition",
+      "growth marketing"
     ],
     "found_at": "2026-12-26T16:00:35Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4472639750",
@@ -2296,7 +2419,8 @@
     "source": "linkedin",
     "keywords": [
       "account-based marketing",
-      "b2b marketing"
+      "b2b marketing",
+      "demand generation"
     ],
     "found_at": "2026-12-26T16:02:36Z",
     "apply_verified": true,
@@ -2569,7 +2693,8 @@
       "paid social",
       "social media advertising",
       "growth marketing",
-      "digital performance"
+      "digital performance",
+      "user acquisition"
     ],
     "found_at": "2026-12-26T13:21:50Z",
     "apply_verified": true,
@@ -2764,7 +2889,8 @@
     "keywords": [
       "marketing manager",
       "account-based marketing",
-      "b2b marketing"
+      "b2b marketing",
+      "demand generation"
     ],
     "found_at": "2026-12-26T15:03:08Z",
     "apply_verified": true,
@@ -2864,7 +2990,9 @@
       "paid media",
       "media buyer",
       "meta ads",
-      "digital marketing"
+      "digital marketing",
+      "growth marketing",
+      "user acquisition"
     ],
     "found_at": "2026-12-26T12:04:05Z",
     "apply_verified": true,
@@ -3057,6 +3185,26 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4493054811",
+    "title": "Customer Marketing Manager",
+    "company": "Cognition",
+    "location": "New York City Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/customer-marketing-manager-at-cognition-4493054811",
+    "posted_at": "2026-12-26T11:07:43Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-26T22:07:43Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4492760557",
     "title": "Vice President, Trade Marketing",
     "company": "Keter",
@@ -3227,7 +3375,8 @@
       "digital performance",
       "digital marketing",
       "performance marketing",
-      "paid media"
+      "paid media",
+      "user acquisition"
     ],
     "found_at": "2026-12-26T11:30:45Z",
     "apply_verified": true,
@@ -3524,7 +3673,8 @@
       "growth marketing",
       "ecommerce marketing",
       "retail media",
-      "meta ads"
+      "meta ads",
+      "user acquisition"
     ],
     "found_at": "2026-12-26T11:30:43Z",
     "apply_verified": true,
@@ -3558,7 +3708,9 @@
       "digital marketing",
       "ecommerce marketing",
       "retail media",
-      "pinterest ads"
+      "pinterest ads",
+      "growth marketing",
+      "user acquisition"
     ],
     "found_at": "2026-12-26T11:30:43Z",
     "apply_verified": true,
@@ -4173,7 +4325,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-brand-specialist-on-site-at-gpac-4502575273",
     "posted_at": "2026-12-26T05:31:23Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -4380,27 +4532,6 @@
       "email marketing"
     ],
     "found_at": "2026-12-26T02:45:14Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505257770",
-    "title": "Freelance Associate Producer – Marketing & Outreach (i miss you: a play about a baby carrot)",
-    "company": "Au Jus Entertainment",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/freelance-associate-producer-%E2%80%93-marketing-outreach-i-miss-you-a-play-about-a-baby-carrot-at-au-jus-entertainment-4505257770",
-    "posted_at": "2026-12-25T21:41:52Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-26T03:41:52Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
