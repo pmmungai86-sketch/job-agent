@@ -1,5 +1,48 @@
 [
   {
+    "id": "li-4490503228",
+    "title": "Senior Paid Social Specialist",
+    "company": "Attentive",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-social-specialist-at-attentive-4490503228",
+    "posted_at": "2026-12-26T12:01:05Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "ppc"
+    ],
+    "found_at": "2026-12-26T12:04:05Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4489657731",
+    "title": "Director, Paid Search",
+    "company": "dentsu",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/director-paid-search-at-dentsu-4489657731",
+    "posted_at": "2026-12-26T11:55:05Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "found_at": "2026-12-26T12:04:05Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4490844441",
     "title": "Senior Media Buyer",
     "company": "AXRA",
@@ -35,7 +78,10 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "media buyer"
+      "media buyer",
+      "paid search",
+      "search engine marketing",
+      "ppc"
     ],
     "found_at": "2026-12-26T11:30:45Z",
     "apply_verified": true,
@@ -56,7 +102,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "media buyer"
+      "media buyer",
+      "ppc"
     ],
     "found_at": "2026-12-26T11:30:45Z",
     "apply_verified": true,
@@ -207,7 +254,12 @@
     "keywords": [
       "performance marketing",
       "paid media",
-      "media buyer"
+      "media buyer",
+      "paid search",
+      "search engine marketing",
+      "ppc",
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-26T11:30:43Z",
     "apply_verified": true,
@@ -230,7 +282,11 @@
     "keywords": [
       "performance marketing",
       "paid media",
-      "media buyer"
+      "media buyer",
+      "paid search",
+      "search engine marketing",
+      "ppc",
+      "google ads"
     ],
     "found_at": "2026-12-26T11:30:43Z",
     "apply_verified": true,
@@ -247,7 +303,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -296,6 +352,29 @@
       "marketing automation"
     ],
     "found_at": "2026-12-26T10:33:07Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4497548539",
+    "title": "Manager, Paid Search",
+    "company": "Omnicom Media",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/manager-paid-search-at-omnicom-media-4497548539",
+    "posted_at": "2026-12-26T10:04:04Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search",
+      "search engine marketing",
+      "ppc"
+    ],
+    "found_at": "2026-12-26T12:04:04Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -400,7 +479,10 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "media buyer"
+      "media buyer",
+      "paid search",
+      "search engine marketing",
+      "ppc"
     ],
     "found_at": "2026-12-26T11:30:45Z",
     "apply_verified": true,
@@ -423,7 +505,10 @@
     "keywords": [
       "performance marketing",
       "paid media",
-      "media buyer"
+      "media buyer",
+      "paid search",
+      "search engine marketing",
+      "ppc"
     ],
     "found_at": "2026-12-26T11:30:44Z",
     "apply_verified": true,
@@ -584,7 +669,10 @@
       "digital marketing",
       "user acquisition",
       "paid media",
-      "media buyer"
+      "media buyer",
+      "paid search",
+      "search engine marketing",
+      "ppc"
     ],
     "found_at": "2026-12-26T05:40:23Z",
     "apply_verified": true,
@@ -1124,7 +1212,8 @@
       "ppc"
     ],
     "found_at": "2026-12-25T22:10:09Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4490058147",
@@ -1430,7 +1519,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "microsoft ads"
+      "microsoft ads",
+      "google shopping"
     ],
     "found_at": "2026-12-25T23:04:40Z",
     "apply_verified": true,
@@ -1636,7 +1726,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2139,7 +2229,8 @@
       "ppc"
     ],
     "found_at": "2026-12-25T22:10:09Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4437843485",
@@ -2616,7 +2707,8 @@
       "social media advertising",
       "digital advertising",
       "paid acquisition",
-      "user acquisition"
+      "user acquisition",
+      "ppc"
     ],
     "found_at": "2026-12-25T16:11:35Z",
     "apply_verified": true,
@@ -2996,7 +3088,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -3064,7 +3156,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -3430,6 +3522,28 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4495742350",
+    "title": "Marketing Manager SEO/SEM  (Iowa)",
+    "company": "Vylor",
+    "location": "Johnston, IA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-seo-sem-iowa-at-vylor-4495742350",
+    "posted_at": "2026-12-25T13:04:05Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing",
+      "google shopping"
+    ],
+    "found_at": "2026-12-26T12:04:05Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4498251105",
     "title": "Head of Growth",
     "company": "Re:Build",
@@ -3514,7 +3628,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-marketing-at-versique-4506356264",
     "posted_at": "2026-12-25T12:40:59Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3783,7 +3897,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -3813,126 +3927,5 @@
     "found_at": "2026-12-25T20:07:31Z",
     "employer_type": "direct",
     "apply_verified": true
-  },
-  {
-    "id": "li-4482159293",
-    "title": "Growth Marketing Lead",
-    "company": "ClassDojo",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketing-lead-at-classdojo-4482159293",
-    "posted_at": "2026-12-25T12:03:32Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing",
-      "user acquisition"
-    ],
-    "found_at": "2026-12-25T18:03:32Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4482160492",
-    "title": "Vice President, Paid Media & Digital Strategy",
-    "company": "Avōq",
-    "location": "Washington, DC",
-    "url": "https://www.linkedin.com/jobs/view/vice-president-paid-media-digital-strategy-at-av%C5%8Dq-4482160492",
-    "posted_at": "2026-12-25T11:54:41Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing",
-      "google ads",
-      "youtube ads",
-      "digital advertising",
-      "paid acquisition",
-      "performance marketing",
-      "paid media",
-      "google shopping",
-      "paid search",
-      "microsoft ads",
-      "paid social",
-      "social media advertising"
-    ],
-    "found_at": "2026-12-25T14:54:41Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4495746198",
-    "title": "Marketing Manager SEO/SEM  (Iowa)",
-    "company": "Vylor",
-    "location": "Des Moines, IA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-seo-sem-iowa-at-vylor-4495746198",
-    "posted_at": "2026-12-25T11:54:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing",
-      "google shopping",
-      "google ads"
-    ],
-    "found_at": "2026-12-25T14:54:40Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4479422477",
-    "title": "Manager, Growth Marketing",
-    "company": "HighLevel",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/manager-growth-marketing-at-highlevel-4479422477",
-    "posted_at": "2026-12-25T11:41:00Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "gohighlevel"
-    ],
-    "found_at": "2026-12-25T14:41:00Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4375552220",
-    "title": "Director of Marketing Science Analytics & Commercial Intelligence (Customer Engagement Team)",
-    "company": "Analytic Partners",
-    "location": "Charlottesville, VA",
-    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-science-analytics-commercial-intelligence-customer-engagement-team-at-analytic-partners-4375552220",
-    "posted_at": "2026-12-25T11:40:57Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech",
-      "ai marketing",
-      "microsoft ads"
-    ],
-    "found_at": "2026-12-25T14:40:57Z",
-    "apply_verified": true,
-    "employer_type": "direct"
   }
 ]
