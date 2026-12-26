@@ -1,36 +1,5 @@
 [
   {
-    "run_at": "2026-12-25T01:57:11Z",
-    "keywords": [
-      "performance marketing",
-      "paid media",
-      "media buyer",
-      "paid search",
-      "search engine marketing",
-      "sem"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "performance marketing": 10,
-      "paid media": 10,
-      "media buyer": 10,
-      "paid search": 10,
-      "search engine marketing": 10,
-      "sem": 10
-    },
-    "new_jobs": 13,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 12,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 5,
-    "easy_apply_total": 113,
-    "total_jobs_tracked": 317,
-    "errors": []
-  },
-  {
     "run_at": "2026-12-25T02:54:09Z",
     "keywords": [
       "ppc",
@@ -1737,6 +1706,41 @@
     "total_jobs_tracked": 199,
     "errors": [
       "[account-based marketing f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-26T23:06:33Z",
+    "keywords": [
+      "b2b marketing",
+      "ecommerce marketing",
+      "retail media",
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "b2b marketing": 10,
+      "ecommerce marketing": 10,
+      "retail media": 10,
+      "email marketing": 10,
+      "crm marketing": 10,
+      "lifecycle marketing": 10
+    },
+    "new_jobs": 14,
+    "verified_this_run": 1,
+    "remote_ok": 42,
+    "remote_rejected": 143,
+    "pruned_stale": 6,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 2,
+    "remote_classified_by_location": 4,
+    "agency_jobs": 13,
+    "easy_apply_total": 49,
+    "total_jobs_tracked": 205,
+    "errors": [
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }

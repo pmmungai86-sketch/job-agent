@@ -1,5 +1,26 @@
 [
   {
+    "id": "li-4506606906",
+    "title": "Social Media and Email Marketing Manager",
+    "company": "Clover and Oaks",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/social-media-and-email-marketing-manager-at-clover-and-oaks-4506606906",
+    "posted_at": "2026-12-26T22:58:40Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-26T22:59:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505298553",
     "title": "Card Growth Strategy Product Manager - Global Payment",
     "company": "ByteDance",
@@ -17,7 +38,8 @@
       "meta ads",
       "demand generation",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-26T20:31:25Z",
     "apply_verified": true,
@@ -45,6 +67,50 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4497556996",
+    "title": "Marketing Automation Specialist",
+    "company": "IDR, Inc.",
+    "location": "San Jose, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-automation-specialist-at-idr-inc-4497556996",
+    "posted_at": "2026-12-26T18:59:40Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-26T22:59:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4497706668",
+    "title": "Sr. MarTech Platform Strategist, Integrated Programs",
+    "company": "Instacart",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/sr-martech-platform-strategist-integrated-programs-at-instacart-4497706668",
+    "posted_at": "2026-12-26T18:59:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retail media"
+    ],
+    "found_at": "2026-12-26T22:59:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4491006673",
     "title": "Organic Social & Affiliate Marketing Manager",
     "company": "IDR, Inc.",
@@ -61,7 +127,8 @@
     "keywords": [
       "youtube ads",
       "social media advertising",
-      "digital marketing"
+      "digital marketing",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-26T19:37:03Z",
     "apply_verified": true,
@@ -586,7 +653,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "demand generation"
+      "demand generation",
+      "b2b marketing"
     ],
     "found_at": "2026-12-26T22:03:39Z",
     "apply_verified": true,
@@ -624,7 +692,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -647,7 +715,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -656,6 +724,27 @@
       "search engine marketing"
     ],
     "found_at": "2026-12-26T18:41:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4490785546",
+    "title": "Customer Marketing Manager",
+    "company": "Honeywell Technologies",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/customer-marketing-manager-at-honeywell-technologies-4490785546",
+    "posted_at": "2026-12-26T17:59:41Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing"
+    ],
+    "found_at": "2026-12-26T22:59:41Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -799,7 +888,8 @@
     "keywords": [
       "digital advertising",
       "digital performance",
-      "digital marketing"
+      "digital marketing",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-26T21:06:26Z",
     "apply_verified": true,
@@ -823,6 +913,48 @@
       "fractional marketing"
     ],
     "found_at": "2026-12-26T18:02:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506617011",
+    "title": "Marketing Specialist",
+    "company": "TaskVerse",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-taskverse-4506617011",
+    "posted_at": "2026-12-26T16:59:40Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-26T22:59:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4496146740",
+    "title": "Sr. Director, Product Marketing - Auth0",
+    "company": "Okta",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/sr-director-product-marketing-auth0-at-okta-4496146740",
+    "posted_at": "2026-12-26T16:59:38Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-26T22:59:38Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -960,7 +1092,8 @@
       "crm marketing",
       "lifecycle marketing",
       "retention marketing",
-      "hubspot marketing"
+      "hubspot marketing",
+      "email marketing"
     ],
     "found_at": "2026-12-26T17:07:39Z",
     "apply_verified": true,
@@ -1513,7 +1646,8 @@
       "marketing automation",
       "marketing operations",
       "hubspot marketing",
-      "gohighlevel"
+      "gohighlevel",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-26T17:05:38Z",
     "apply_verified": true,
@@ -1886,7 +2020,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-partner-marketing-manager-at-braze-4456772317",
     "posted_at": "2026-12-26T14:03:08Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -1908,7 +2042,7 @@
     "url": "https://www.linkedin.com/jobs/view/sr-marketing-lead-agrigold-at-gdm-4498834258",
     "posted_at": "2026-12-26T14:03:08Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -2002,9 +2136,31 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "account-based marketing"
+      "account-based marketing",
+      "crm marketing"
     ],
     "found_at": "2026-12-26T16:02:36Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4497570775",
+    "title": "Senior Manager, Product Marketing, Retail Media",
+    "company": "Circle K",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-product-marketing-retail-media-at-circle-k-4497570775",
+    "posted_at": "2026-12-26T13:59:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retail media"
+    ],
+    "found_at": "2026-12-26T22:59:39Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -4511,27 +4667,6 @@
       "facebook ads"
     ],
     "found_at": "2026-12-26T05:40:23Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506373427",
-    "title": "Marketing Specialist",
-    "company": "TaskVerse",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-taskverse-4506373427",
-    "posted_at": "2026-12-25T22:45:14Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing"
-    ],
-    "found_at": "2026-12-26T02:45:14Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
