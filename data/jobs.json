@@ -1,5 +1,28 @@
 [
   {
+    "id": "li-4502575273",
+    "title": "Marketing & Brand Specialist / On-site",
+    "company": "gpac",
+    "location": "Milwaukee, WI",
+    "url": "https://www.linkedin.com/jobs/view/marketing-brand-specialist-on-site-at-gpac-4502575273",
+    "posted_at": "2026-12-26T05:31:23Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads",
+      "google shopping",
+      "microsoft ads"
+    ],
+    "found_at": "2026-12-26T05:40:23Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506372888",
     "title": "Performance Marketing Lead",
     "company": "FrontrowMD",
@@ -18,7 +41,10 @@
       "paid media",
       "media buyer",
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "ppc",
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-26T04:43:34Z",
     "apply_verified": true,
@@ -56,7 +82,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -89,6 +115,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505259767",
+    "title": "Head of Growth – Subscription & Customer Acquisition",
+    "company": "The Crown Macro Letter",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/head-of-growth-%E2%80%93-subscription-customer-acquisition-at-the-crown-macro-letter-4505259767",
+    "posted_at": "2026-12-25T23:40:23Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-26T05:40:23Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506373427",
     "title": "Marketing Specialist",
     "company": "TaskVerse",
@@ -99,7 +146,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -309,7 +356,8 @@
     "source": "linkedin",
     "keywords": [
       "google ads",
-      "microsoft ads"
+      "microsoft ads",
+      "google shopping"
     ],
     "found_at": "2026-12-25T22:10:10Z",
     "apply_verified": true,
@@ -330,7 +378,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-25T22:10:10Z",
     "apply_verified": true,
@@ -372,7 +421,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-25T22:10:10Z",
     "apply_verified": true,
@@ -394,7 +444,8 @@
     "source": "linkedin",
     "keywords": [
       "google ads",
-      "microsoft ads"
+      "microsoft ads",
+      "google shopping"
     ],
     "found_at": "2026-12-25T22:10:10Z",
     "apply_verified": true,
@@ -473,7 +524,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -502,7 +553,8 @@
       "search engine marketing",
       "google ads",
       "microsoft ads",
-      "linkedin ads"
+      "linkedin ads",
+      "google shopping"
     ],
     "found_at": "2026-12-25T22:08:08Z",
     "apply_verified": true,
@@ -699,7 +751,8 @@
     "keywords": [
       "paid search",
       "search engine marketing",
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-25T22:06:07Z",
     "apply_verified": true,
@@ -721,7 +774,8 @@
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "ppc"
+      "ppc",
+      "google ads"
     ],
     "found_at": "2026-12-25T22:06:07Z",
     "apply_verified": true,
@@ -955,6 +1009,48 @@
       "retention marketing"
     ],
     "found_at": "2026-12-26T02:45:16Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506365340",
+    "title": "PPC Manager, HVAC (Remote, New York)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-hvac-remote-new-york-at-blacksmith-agency-4506365340",
+    "posted_at": "2026-12-25T18:42:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "found_at": "2026-12-26T05:42:24Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506372289",
+    "title": "PPC Manager, HVAC (Remote, Boston)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-hvac-remote-boston-at-blacksmith-agency-4506372289",
+    "posted_at": "2026-12-25T18:42:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "found_at": "2026-12-26T05:42:24Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1725,7 +1821,8 @@
     "keywords": [
       "linkedin ads",
       "digital advertising",
-      "paid acquisition"
+      "paid acquisition",
+      "google ads"
     ],
     "found_at": "2026-12-25T16:13:37Z",
     "apply_verified": true,
@@ -2096,7 +2193,8 @@
       "retail media",
       "performance marketing",
       "search engine marketing",
-      "media buyer"
+      "media buyer",
+      "google ads"
     ],
     "found_at": "2026-12-25T15:14:20Z",
     "employer_type": "direct",
@@ -2205,7 +2303,8 @@
       "performance max"
     ],
     "found_at": "2026-12-25T23:04:39Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4498264810",
@@ -3018,7 +3117,8 @@
     "source": "linkedin",
     "keywords": [
       "search engine marketing",
-      "google shopping"
+      "google shopping",
+      "google ads"
     ],
     "found_at": "2026-12-25T14:54:40Z",
     "apply_verified": true,
@@ -3279,7 +3379,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "social media advertising"
+      "social media advertising",
+      "youtube ads"
     ],
     "found_at": "2026-12-25T23:59:39Z",
     "apply_verified": true,
