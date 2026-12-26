@@ -1,39 +1,5 @@
 [
   {
-    "run_at": "2026-12-24T23:42:29Z",
-    "keywords": [
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "marketing automation",
-      "marketing operations"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "email marketing": 10,
-      "crm marketing": 10,
-      "lifecycle marketing": 10,
-      "retention marketing": 10,
-      "marketing automation": 0,
-      "marketing operations": 10
-    },
-    "new_jobs": 16,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 12,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 5,
-    "easy_apply_total": 114,
-    "total_jobs_tracked": 321,
-    "errors": [
-      "[email marketing f_AL] HTTP 429",
-      "[marketing automation p0] HTTP 429"
-    ]
-  },
-  {
     "run_at": "2026-12-25T00:58:59Z",
     "keywords": [
       "martech",
@@ -1731,6 +1697,42 @@
       "[meta ads p0] HTTP 429",
       "[tiktok ads f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-26T21:16:05Z",
+    "keywords": [
+      "social media advertising",
+      "digital advertising",
+      "paid acquisition",
+      "digital performance",
+      "digital marketing",
+      "marketing manager"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "social media advertising": 10,
+      "digital advertising": 10,
+      "paid acquisition": 10,
+      "digital performance": 10,
+      "digital marketing": 10,
+      "marketing manager": 10
+    },
+    "new_jobs": 16,
+    "verified_this_run": 2,
+    "remote_ok": 41,
+    "remote_rejected": 135,
+    "pruned_stale": 6,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 1,
+    "remote_classified_by_location": 10,
+    "agency_jobs": 13,
+    "easy_apply_total": 47,
+    "total_jobs_tracked": 194,
+    "errors": [
+      "[paid acquisition f_AL] HTTP 429",
+      "[marketing manager f_AL] HTTP 429"
     ]
   }
 ]

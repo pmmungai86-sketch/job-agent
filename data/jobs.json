@@ -21,6 +21,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4506615175",
+    "title": "Performance Marketing Specialist (Remote, Minneapolis)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-specialist-remote-minneapolis-at-blacksmith-agency-4506615175",
+    "posted_at": "2026-12-26T19:06:28Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital performance"
+    ],
+    "found_at": "2026-12-26T21:06:28Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4491006673",
     "title": "Organic Social & Affiliate Marketing Manager",
     "company": "IDR, Inc.",
@@ -35,7 +56,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "youtube ads"
+      "youtube ads",
+      "social media advertising",
+      "digital marketing"
     ],
     "found_at": "2026-12-26T19:37:03Z",
     "apply_verified": true,
@@ -116,7 +139,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google shopping"
+      "google shopping",
+      "paid acquisition"
     ],
     "found_at": "2026-12-26T19:35:00Z",
     "employer_type": "direct"
@@ -136,7 +160,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google shopping"
+      "google shopping",
+      "paid acquisition"
     ],
     "found_at": "2026-12-26T19:35:00Z",
     "employer_type": "direct"
@@ -218,7 +243,8 @@
     "source": "linkedin",
     "keywords": [
       "pinterest ads",
-      "paid social"
+      "paid social",
+      "social media advertising"
     ],
     "found_at": "2026-12-26T20:33:28Z",
     "apply_verified": true,
@@ -459,6 +485,67 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4481607343",
+    "title": "Growth Marketing Manager",
+    "company": "OpenGov Inc.",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-opengov-inc-4481607343",
+    "posted_at": "2026-12-26T18:08:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-26T21:08:29Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4488569685",
+    "title": "Manager - Marketing",
+    "company": "Rich Products Corporation",
+    "location": "Buffalo, NY",
+    "url": "https://www.linkedin.com/jobs/view/manager-marketing-at-rich-products-corporation-4488569685",
+    "posted_at": "2026-12-26T18:08:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-26T21:08:29Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506397954",
+    "title": "Sr. Specialist, Digital Advertising",
+    "company": "Advance Local",
+    "location": "Hilton Head Island, SC",
+    "url": "https://www.linkedin.com/jobs/view/sr-specialist-digital-advertising-at-advance-local-4506397954",
+    "posted_at": "2026-12-26T18:06:28Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital performance"
+    ],
+    "found_at": "2026-12-26T21:06:28Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505500379",
     "title": "Performance Marketing Manager",
     "company": "FPT Automotive Career",
@@ -469,7 +556,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -492,7 +579,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -528,7 +615,8 @@
       "microsoft ads",
       "facebook ads",
       "linkedin ads",
-      "pinterest ads"
+      "pinterest ads",
+      "paid acquisition"
     ],
     "found_at": "2026-12-26T18:41:39Z",
     "apply_verified": true,
@@ -601,6 +689,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4489829541",
+    "title": "Performance Marketing Coordinator",
+    "company": "Bonobos",
+    "location": "Columbus, Ohio Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-coordinator-at-bonobos-4489829541",
+    "posted_at": "2026-12-26T17:06:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital advertising",
+      "digital performance",
+      "digital marketing"
+    ],
+    "found_at": "2026-12-26T21:06:26Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505290757",
     "title": "Founding Growth & Content Lead",
     "company": "Hatch",
@@ -636,7 +747,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "hubspot marketing"
+      "hubspot marketing",
+      "digital performance"
     ],
     "found_at": "2026-12-26T17:58:37Z",
     "apply_verified": true,
@@ -708,6 +820,27 @@
       "marketing operations"
     ],
     "found_at": "2026-12-26T17:11:42Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4497588758",
+    "title": "Digital Marketing Manager",
+    "company": "Empower Brands",
+    "location": "Alpharetta, GA",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-empower-brands-4497588758",
+    "posted_at": "2026-12-26T16:08:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-26T21:08:29Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -788,7 +921,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -846,7 +979,11 @@
       "facebook ads",
       "linkedin ads",
       "pinterest ads",
-      "paid social"
+      "paid social",
+      "social media advertising",
+      "digital advertising",
+      "digital performance",
+      "digital marketing"
     ],
     "found_at": "2026-12-26T18:41:39Z",
     "apply_verified": true,
@@ -878,7 +1015,10 @@
       "facebook ads",
       "linkedin ads",
       "pinterest ads",
-      "paid social"
+      "paid social",
+      "social media advertising",
+      "digital advertising",
+      "digital performance"
     ],
     "found_at": "2026-12-26T18:41:39Z",
     "apply_verified": true,
@@ -1004,7 +1144,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "digital marketing"
     ],
     "found_at": "2026-12-26T16:06:38Z",
     "apply_verified": true,
@@ -1075,6 +1216,46 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4472385527",
+    "title": "Marketing Manager",
+    "company": "Ascension",
+    "location": "Milwaukee, WI",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-ascension-4472385527",
+    "posted_at": "2026-12-26T15:08:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-26T21:08:29Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4489834312",
+    "title": "Marketing Manager I/II, Consumer – Parkinson’s Disease",
+    "company": "AbbVie",
+    "location": "Florham Park, NJ",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-i-ii-consumer-%E2%80%93-parkinson%E2%80%99s-disease-at-abbvie-4489834312",
+    "posted_at": "2026-12-26T15:08:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-26T21:08:29Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4475034388",
     "title": "Lifecycle Marketing Manager, Campaign Strategy & Execution",
     "company": "Notion",
@@ -1113,7 +1294,8 @@
     "source": "linkedin",
     "keywords": [
       "ecommerce marketing",
-      "pinterest ads"
+      "pinterest ads",
+      "digital advertising"
     ],
     "found_at": "2026-12-26T16:06:38Z",
     "apply_verified": true,
@@ -1324,7 +1506,9 @@
       "meta ads",
       "facebook ads",
       "pinterest ads",
-      "paid social"
+      "paid social",
+      "social media advertising",
+      "digital advertising"
     ],
     "found_at": "2026-12-26T15:01:07Z",
     "apply_verified": true,
@@ -1808,7 +1992,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid media"
+      "paid media",
+      "digital advertising"
     ],
     "found_at": "2026-12-26T18:41:39Z",
     "apply_verified": true,
@@ -1825,7 +2010,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1900,6 +2085,27 @@
       "retention marketing"
     ],
     "found_at": "2026-12-26T17:09:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4455786542",
+    "title": "Account Strategist, Paid Media (Remote US) - Future Opening",
+    "company": "Directive",
+    "location": "Richmond, VA",
+    "url": "https://www.linkedin.com/jobs/view/account-strategist-paid-media-remote-us-future-opening-at-directive-4455786542",
+    "posted_at": "2026-12-26T13:06:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital advertising"
+    ],
+    "found_at": "2026-12-26T21:06:26Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -2043,7 +2249,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2149,7 +2355,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2191,9 +2397,9 @@
     "posted_at": "2026-12-26T12:58:36Z",
     "posted_date_only": false,
     "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2260,9 +2466,9 @@
     "posted_at": "2026-12-26T12:41:40Z",
     "posted_date_only": false,
     "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2362,7 +2568,8 @@
       "youtube ads",
       "paid social",
       "social media advertising",
-      "growth marketing"
+      "growth marketing",
+      "digital performance"
     ],
     "found_at": "2026-12-26T13:21:50Z",
     "apply_verified": true,
@@ -2656,7 +2863,8 @@
       "performance marketing",
       "paid media",
       "media buyer",
-      "meta ads"
+      "meta ads",
+      "digital marketing"
     ],
     "found_at": "2026-12-26T12:04:05Z",
     "apply_verified": true,
@@ -2768,7 +2976,8 @@
       "meta ads",
       "growth marketing",
       "user acquisition",
-      "performance marketing"
+      "performance marketing",
+      "digital advertising"
     ],
     "found_at": "2026-12-26T13:21:50Z",
     "apply_verified": true,
@@ -2827,6 +3036,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4489295464",
+    "title": "Marketing Coordinator",
+    "company": "Landscape Workshop",
+    "location": "Birmingham, AL",
+    "url": "https://www.linkedin.com/jobs/view/marketing-coordinator-at-landscape-workshop-4489295464",
+    "posted_at": "2026-12-26T11:08:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-26T21:08:29Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4492760557",
     "title": "Vice President, Trade Marketing",
     "company": "Keter",
@@ -2862,7 +3092,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "digital marketing"
     ],
     "found_at": "2026-12-26T16:06:38Z",
     "apply_verified": true,
@@ -3536,7 +3767,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "digital advertising"
     ],
     "found_at": "2026-12-26T15:01:07Z",
     "apply_verified": true,
@@ -4169,27 +4401,6 @@
       "fractional marketing"
     ],
     "found_at": "2026-12-26T03:41:52Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506367582",
-    "title": "Marketing Manager (US ONLY)",
-    "company": "Maker Mindz",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-us-only-at-maker-mindz-4506367582",
-    "posted_at": "2026-12-25T20:58:37Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-25T21:07:37Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
