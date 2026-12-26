@@ -1,5 +1,26 @@
 [
   {
+    "id": "li-4506383473",
+    "title": "Senior Director, Performance Marketing, LillyDirect",
+    "company": "Eli Lilly and Company",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-director-performance-marketing-lillydirect-at-eli-lilly-and-company-4506383473",
+    "posted_at": "2026-12-26T05:50:44Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-26T06:50:44Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4502575273",
     "title": "Marketing & Brand Specialist / On-site",
     "company": "gpac",
@@ -16,9 +37,36 @@
     "keywords": [
       "google ads",
       "google shopping",
-      "microsoft ads"
+      "microsoft ads",
+      "meta ads",
+      "linkedin ads",
+      "pinterest ads",
+      "paid social"
     ],
     "found_at": "2026-12-26T05:40:23Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4504284501",
+    "title": "Paid Social Manager",
+    "company": "WPP Media",
+    "location": "New York, United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-manager-at-wpp-media-4504284501",
+    "posted_at": "2026-12-26T04:48:41Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "facebook ads",
+      "paid social"
+    ],
+    "found_at": "2026-12-26T06:48:41Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -44,7 +92,13 @@
       "search engine marketing",
       "ppc",
       "google ads",
-      "google shopping"
+      "google shopping",
+      "meta ads",
+      "facebook ads",
+      "tiktok ads",
+      "linkedin ads",
+      "pinterest ads",
+      "paid social"
     ],
     "found_at": "2026-12-26T04:43:34Z",
     "apply_verified": true,
@@ -82,7 +136,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -129,7 +183,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google ads"
+      "google ads",
+      "meta ads"
     ],
     "found_at": "2026-12-26T05:40:23Z",
     "apply_verified": true,
@@ -146,7 +201,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -981,13 +1036,34 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "demand generation"
     ],
     "found_at": "2026-12-26T00:58:58Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506377087",
+    "title": "Director of Performance Marketing (Remote, Las Vegas)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/director-of-performance-marketing-remote-las-vegas-at-blacksmith-agency-4506377087",
+    "posted_at": "2026-12-25T18:50:44Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-26T06:50:44Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1002,7 +1078,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1107,7 +1183,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2194,7 +2270,8 @@
       "performance marketing",
       "search engine marketing",
       "media buyer",
-      "google ads"
+      "google ads",
+      "pinterest ads"
     ],
     "found_at": "2026-12-25T15:14:20Z",
     "employer_type": "direct",
@@ -2296,7 +2373,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2363,7 +2440,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2769,7 +2846,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-marketing-at-versique-4506356264",
     "posted_at": "2026-12-25T12:40:59Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3016,7 +3093,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -4075,7 +4152,8 @@
       "marketing manager",
       "facebook ads",
       "linkedin ads",
-      "social media advertising"
+      "social media advertising",
+      "meta ads"
     ],
     "found_at": "2026-12-25T17:13:34Z",
     "apply_verified": true,
@@ -4174,7 +4252,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ppc"
+      "ppc",
+      "linkedin ads"
     ],
     "found_at": "2026-12-25T10:17:11Z",
     "apply_verified": true,
