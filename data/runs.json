@@ -1,36 +1,5 @@
 [
   {
-    "run_at": "2026-12-24T02:58:42Z",
-    "keywords": [
-      "paid search",
-      "search engine marketing",
-      "sem",
-      "ppc",
-      "google ads",
-      "google shopping"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "paid search": 10,
-      "search engine marketing": 10,
-      "sem": 10,
-      "ppc": 10,
-      "google ads": 10,
-      "google shopping": 10
-    },
-    "new_jobs": 10,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 13,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 4,
-    "easy_apply_total": 122,
-    "total_jobs_tracked": 342,
-    "errors": []
-  },
-  {
     "run_at": "2026-12-24T03:57:44Z",
     "keywords": [
       "performance max",
@@ -1664,6 +1633,44 @@
     "errors": [
       "[account-based marketing p0] HTTP 429",
       "[b2b marketing f_AL] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-26T02:53:31Z",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing automation",
+      "marketing operations"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "email marketing": 10,
+      "crm marketing": 10,
+      "lifecycle marketing": 10,
+      "retention marketing": 10,
+      "marketing automation": 0,
+      "marketing operations": 10
+    },
+    "new_jobs": 13,
+    "verified_this_run": 0,
+    "remote_ok": 45,
+    "remote_rejected": 110,
+    "pruned_stale": 6,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 3,
+    "remote_classified_by_location": 1,
+    "agency_jobs": 14,
+    "easy_apply_total": 43,
+    "total_jobs_tracked": 185,
+    "errors": [
+      "[lifecycle marketing f_AL] HTTP 429",
+      "[marketing automation p0] HTTP 429",
+      "[marketing automation f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
 ]

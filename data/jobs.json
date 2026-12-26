@@ -1,5 +1,68 @@
 [
   {
+    "id": "li-4505266749",
+    "title": "Marketing Manager",
+    "company": "The Agent Guild",
+    "location": "Palm Harbor, FL",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-the-agent-guild-4505266749",
+    "posted_at": "2026-12-26T02:31:14Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-26T02:45:14Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505267610",
+    "title": "Marketing Operations Manager",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-haystack-4505267610",
+    "posted_at": "2026-12-26T01:47:17Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-26T02:47:17Z",
+    "apply_verified": true,
+    "employer_type": "agency"
+  },
+  {
+    "id": "li-4506373427",
+    "title": "Marketing Specialist",
+    "company": "TaskVerse",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-taskverse-4506373427",
+    "posted_at": "2026-12-25T22:45:14Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-26T02:45:14Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506367582",
     "title": "Marketing Manager (US ONLY)",
     "company": "Maker Mindz",
@@ -786,6 +849,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4488285482",
+    "title": "Promo and Loyalty, Marketing Specialist",
+    "company": "NVA General Practice",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/promo-and-loyalty-marketing-specialist-at-nva-general-practice-4488285482",
+    "posted_at": "2026-12-25T18:45:16Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "found_at": "2026-12-26T02:45:16Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4489545375",
     "title": "Principal LPU Technical Product Marketing Manager",
     "company": "NVIDIA",
@@ -864,7 +948,8 @@
     "keywords": [
       "email marketing",
       "marketing automation",
-      "marketing operations"
+      "marketing operations",
+      "crm marketing"
     ],
     "found_at": "2026-12-25T19:22:38Z",
     "apply_verified": true,
@@ -1004,7 +1089,9 @@
     "source": "linkedin",
     "keywords": [
       "marketing automation",
-      "hubspot marketing"
+      "hubspot marketing",
+      "crm marketing",
+      "marketing operations"
     ],
     "found_at": "2026-12-25T20:05:29Z",
     "apply_verified": true,
@@ -1162,7 +1249,8 @@
       "b2b marketing",
       "email marketing",
       "crm marketing",
-      "hubspot marketing"
+      "hubspot marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-25T17:11:33Z",
     "apply_verified": true,
@@ -1292,7 +1380,9 @@
       "demand generation",
       "growth marketing",
       "user acquisition",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "email marketing",
+      "crm marketing"
     ],
     "found_at": "2026-12-25T20:05:29Z",
     "apply_verified": true,
@@ -2231,7 +2321,8 @@
     "keywords": [
       "marketing automation",
       "martech",
-      "marketing operations"
+      "marketing operations",
+      "crm marketing"
     ],
     "found_at": "2026-12-25T14:33:39Z",
     "apply_verified": true,
@@ -2255,7 +2346,8 @@
       "email marketing",
       "lifecycle marketing",
       "retention marketing",
-      "hubspot marketing"
+      "hubspot marketing",
+      "crm marketing"
     ],
     "found_at": "2026-12-25T14:31:35Z",
     "apply_verified": true,
@@ -2445,7 +2537,8 @@
     "source": "linkedin",
     "keywords": [
       "growth marketing",
-      "retention marketing"
+      "retention marketing",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-25T13:31:29Z",
     "apply_verified": true,
@@ -2559,7 +2652,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing operations"
+      "marketing operations",
+      "crm marketing"
     ],
     "found_at": "2026-12-25T14:33:41Z",
     "apply_verified": true,
@@ -2580,7 +2674,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-25T14:31:37Z",
     "apply_verified": true,
