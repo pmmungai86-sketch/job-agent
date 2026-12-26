@@ -1,5 +1,131 @@
 [
   {
+    "id": "li-4472308038",
+    "title": "SVP, Marketing Technology & Customer Lifecycle Strategy",
+    "company": "PIMCO",
+    "location": "Newport Beach, CA",
+    "url": "https://www.linkedin.com/jobs/view/svp-marketing-technology-customer-lifecycle-strategy-at-pimco-4472308038",
+    "posted_at": "2026-12-26T17:25:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-26T17:58:36Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4481600774",
+    "title": "Senior Marketing Manager - Cell Discovery",
+    "company": "Lonza",
+    "location": "Durham, NC",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-manager-cell-discovery-at-lonza-4481600774",
+    "posted_at": "2026-12-26T17:22:37Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-26T17:58:37Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505290757",
+    "title": "Founding Growth & Content Lead",
+    "company": "Hatch",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/founding-growth-content-lead-at-hatch-4505290757",
+    "posted_at": "2026-12-26T17:02:40Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-26T18:02:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4473576015",
+    "title": "Senior Director, Digital Marketing",
+    "company": "Hippocratic AI",
+    "location": "Menlo Park, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-director-digital-marketing-at-hippocratic-ai-4473576015",
+    "posted_at": "2026-12-26T16:58:37Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-26T17:58:37Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4482729132",
+    "title": "Digital Growth Marketing Manager",
+    "company": "SolarWinds",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/digital-growth-marketing-manager-at-solarwinds-4482729132",
+    "posted_at": "2026-12-26T16:58:37Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-26T17:58:37Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4480078234",
+    "title": "MarTech Architect (REMOTE)",
+    "company": "Signet Jewelers",
+    "location": "Greater Cleveland",
+    "url": "https://www.linkedin.com/jobs/view/martech-architect-remote-at-signet-jewelers-4480078234",
+    "posted_at": "2026-12-26T16:58:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-26T17:58:36Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4497556039",
     "title": "Strategic Marketing Operations Lead",
     "company": "MilliporeSigma",
@@ -37,10 +163,73 @@
     "keywords": [
       "crm marketing",
       "lifecycle marketing",
-      "retention marketing"
+      "retention marketing",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-26T17:07:39Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4497577834",
+    "title": "Influencer Marketing Manager",
+    "company": "Manychat",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/influencer-marketing-manager-at-manychat-4497577834",
+    "posted_at": "2026-12-26T16:00:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "manychat"
+    ],
+    "found_at": "2026-12-26T18:00:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4497708894",
+    "title": "Marketing Operations Manager",
+    "company": "Vercel",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-vercel-4497708894",
+    "posted_at": "2026-12-26T15:58:37Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-26T17:58:37Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4496140513",
+    "title": "Product Marketing Manager, Technical",
+    "company": "Vanta",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-technical-at-vanta-4496140513",
+    "posted_at": "2026-12-26T15:58:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-26T17:58:36Z",
     "employer_type": "direct"
   },
   {
@@ -160,7 +349,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -367,9 +556,32 @@
       "crm marketing",
       "retention marketing",
       "marketing automation",
-      "marketing operations"
+      "marketing operations",
+      "hubspot marketing",
+      "gohighlevel"
     ],
     "found_at": "2026-12-26T17:05:38Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4462525264",
+    "title": "Unpaid - Integrated Marketing & Business Development Intern",
+    "company": "Moomoo",
+    "location": "Jersey City, NJ",
+    "url": "https://www.linkedin.com/jobs/view/unpaid-integrated-marketing-business-development-intern-at-moomoo-4462525264",
+    "posted_at": "2026-12-26T15:02:40Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-26T18:02:40Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -415,6 +627,26 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4472639750",
+    "title": "Vice President, Product Marketing",
+    "company": "C3 AI",
+    "location": "Redwood City, CA",
+    "url": "https://www.linkedin.com/jobs/view/vice-president-product-marketing-at-c3-ai-4472639750",
+    "posted_at": "2026-12-26T14:58:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-26T17:58:36Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4486050997",
     "title": "Senior Campaign Manager, Paid Social (Pacific Time Hours)",
     "company": "GR0",
@@ -425,7 +657,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -473,7 +705,8 @@
     "source": "linkedin",
     "keywords": [
       "crm marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-26T17:07:39Z",
     "apply_verified": true,
@@ -601,7 +834,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -719,6 +952,27 @@
     "found_at": "2026-12-26T15:03:08Z",
     "apply_verified": true,
     "employer_type": "direct"
+  },
+  {
+    "id": "li-4498833978",
+    "title": "SaaS Marketing Assistant",
+    "company": "Scion Technology Staffing",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/saas-marketing-assistant-at-scion-technology-staffing-4498833978",
+    "posted_at": "2026-12-26T14:02:40Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-26T18:02:40Z",
+    "apply_verified": true,
+    "employer_type": "agency"
   },
   {
     "id": "li-4497583653",
@@ -1065,6 +1319,48 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4496136950",
+    "title": "Salesforce Marketing Cloud Email Specialist",
+    "company": "Creative Circle",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/salesforce-marketing-cloud-email-specialist-at-creative-circle-4496136950",
+    "posted_at": "2026-12-26T13:02:40Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-26T18:02:40Z",
+    "apply_verified": true,
+    "employer_type": "agency"
+  },
+  {
+    "id": "li-4489601853",
+    "title": "Marketing Specialist II",
+    "company": "PTR Global",
+    "location": "Providence, RI",
+    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-ii-at-ptr-global-4489601853",
+    "posted_at": "2026-12-26T13:02:40Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-26T18:02:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4497397518",
     "title": "Field Marketing Manager, US",
     "company": "Archer",
@@ -1118,7 +1414,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1145,10 +1441,71 @@
     "keywords": [
       "digital performance",
       "marketing automation",
-      "marketing operations"
+      "marketing operations",
+      "martech"
     ],
     "found_at": "2026-12-26T15:01:07Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4497538042",
+    "title": "Product Marketing Manager, AI Safety, Global AI Marketing",
+    "company": "Google",
+    "location": "Mountain View, CA",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-ai-safety-global-ai-marketing-at-google-4497538042",
+    "posted_at": "2026-12-26T12:58:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-26T17:58:36Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4498811015",
+    "title": "Sr. Product Marketing Manager - AI Detection and Response",
+    "company": "Abnormal AI",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/sr-product-marketing-manager-ai-detection-and-response-at-abnormal-ai-4498811015",
+    "posted_at": "2026-12-26T12:58:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-26T17:58:36Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4492301220",
+    "title": "Product Marketing Manager",
+    "company": "Sciforium",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-at-sciforium-4492301220",
+    "posted_at": "2026-12-26T12:58:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-26T17:58:36Z",
     "employer_type": "direct"
   },
   {
@@ -1433,7 +1790,8 @@
     "source": "linkedin",
     "keywords": [
       "demand generation",
-      "growth marketing"
+      "growth marketing",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-26T15:03:09Z",
     "apply_verified": true,
@@ -1555,6 +1913,47 @@
     ],
     "found_at": "2026-12-26T12:04:05Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4491020579",
+    "title": "Director of Social & Influencer Marketing",
+    "company": "Best Choice Products",
+    "location": "Newport Beach, CA",
+    "url": "https://www.linkedin.com/jobs/view/director-of-social-influencer-marketing-at-best-choice-products-4491020579",
+    "posted_at": "2026-12-26T12:00:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "manychat"
+    ],
+    "found_at": "2026-12-26T18:00:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4472820780",
+    "title": "Senior Product & Solution Marketing Manager",
+    "company": "Lightning AI",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-product-solution-marketing-manager-at-lightning-ai-4472820780",
+    "posted_at": "2026-12-26T11:58:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-26T17:58:36Z",
     "employer_type": "direct"
   },
   {
@@ -1849,6 +2248,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4497582231",
+    "title": "Customer Marketing Manager",
+    "company": "Protingent",
+    "location": "Durham, NC",
+    "url": "https://www.linkedin.com/jobs/view/customer-marketing-manager-at-protingent-4497582231",
+    "posted_at": "2026-12-26T11:02:40Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-26T18:02:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4488587908",
     "title": "Sr Field Marketing Manager",
     "company": "Fireworks AI",
@@ -1908,6 +2328,48 @@
       "customer acquisition"
     ],
     "found_at": "2026-12-26T16:00:35Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4504286965",
+    "title": "Field & Partner Marketing Specialist - AMER",
+    "company": "Funnel",
+    "location": "Boston, KY",
+    "url": "https://www.linkedin.com/jobs/view/field-partner-marketing-specialist-amer-at-funnel-4504286965",
+    "posted_at": "2026-12-26T10:58:37Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-26T17:58:37Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4497583403",
+    "title": "Lead Marketing Systems Architect",
+    "company": "Klaviyo",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/lead-marketing-systems-architect-at-klaviyo-4497583403",
+    "posted_at": "2026-12-26T10:58:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-26T17:58:36Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -2228,7 +2690,9 @@
       "email marketing",
       "crm marketing",
       "lifecycle marketing",
-      "marketing operations"
+      "marketing operations",
+      "martech",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-26T10:33:07Z",
     "apply_verified": true,
@@ -2365,9 +2829,52 @@
       "email marketing",
       "crm marketing",
       "lifecycle marketing",
-      "marketing automation"
+      "marketing automation",
+      "martech"
     ],
     "found_at": "2026-12-26T10:33:07Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4474724961",
+    "title": "Senior Consultant, Salesforce Data 360 & Marketing AI",
+    "company": "Deloitte",
+    "location": "Minneapolis, MN",
+    "url": "https://www.linkedin.com/jobs/view/senior-consultant-salesforce-data-360-marketing-ai-at-deloitte-4474724961",
+    "posted_at": "2026-12-26T09:58:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-26T17:58:36Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506389590",
+    "title": "CRM Marketing Cloud Architect",
+    "company": "Purdue Information Technology",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/crm-marketing-cloud-architect-at-purdue-information-technology-4506389590",
+    "posted_at": "2026-12-26T09:58:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-26T17:58:36Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -2894,7 +3401,7 @@
     "url": "https://www.linkedin.com/jobs/view/freelance-associate-producer-%E2%80%93-marketing-outreach-i-miss-you-a-play-about-a-baby-carrot-at-au-jus-entertainment-4505257770",
     "posted_at": "2026-12-25T21:41:52Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3873,74 +4380,6 @@
       "marketing operations"
     ],
     "found_at": "2026-12-25T20:05:30Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505246748",
-    "title": "Meta Ads Account Manager",
-    "company": "Remote Hunter",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/meta-ads-account-manager-at-remote-hunter-4505246748",
-    "posted_at": "2026-12-25T17:59:36Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-25T23:59:36Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4482182952",
-    "title": "Sr. Salesforce Marketing Cloud Automation Specialist",
-    "company": "Gallagher",
-    "location": "Bradenton, FL",
-    "url": "https://www.linkedin.com/jobs/view/sr-salesforce-marketing-cloud-automation-specialist-at-gallagher-4482182952",
-    "posted_at": "2026-12-25T17:22:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "marketing automation",
-      "marketing operations",
-      "crm marketing",
-      "martech"
-    ],
-    "found_at": "2026-12-25T19:22:38Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4498247177",
-    "title": "Senior Manager, Demand Generation & Professional Channel Marketing",
-    "company": "Dermalogica",
-    "location": "Carson, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-demand-generation-professional-channel-marketing-at-dermalogica-4498247177",
-    "posted_at": "2026-12-25T17:20:36Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-25T19:20:36Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
