@@ -1,38 +1,5 @@
 [
   {
-    "run_at": "2026-12-24T02:03:42Z",
-    "keywords": [
-      "gohighlevel",
-      "manychat",
-      "fractional marketing",
-      "performance marketing",
-      "paid media",
-      "media buyer"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "gohighlevel": 10,
-      "manychat": 10,
-      "fractional marketing": 10,
-      "performance marketing": 10,
-      "paid media": 10,
-      "media buyer": 10
-    },
-    "new_jobs": 24,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 18,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 5,
-    "easy_apply_total": 121,
-    "total_jobs_tracked": 349,
-    "errors": [
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-24T02:58:42Z",
     "keywords": [
       "paid search",
@@ -1661,6 +1628,42 @@
     "errors": [
       "[digital performance f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-26T02:00:23Z",
+    "keywords": [
+      "customer acquisition",
+      "user acquisition",
+      "account-based marketing",
+      "b2b marketing",
+      "ecommerce marketing",
+      "retail media"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "customer acquisition": 10,
+      "user acquisition": 10,
+      "account-based marketing": 0,
+      "b2b marketing": 10,
+      "ecommerce marketing": 10,
+      "retail media": 10
+    },
+    "new_jobs": 11,
+    "verified_this_run": 0,
+    "remote_ok": 45,
+    "remote_rejected": 109,
+    "pruned_stale": 8,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 4,
+    "remote_classified_by_location": 0,
+    "agency_jobs": 13,
+    "easy_apply_total": 42,
+    "total_jobs_tracked": 181,
+    "errors": [
+      "[account-based marketing p0] HTTP 429",
+      "[b2b marketing f_AL] HTTP 429"
     ]
   }
 ]

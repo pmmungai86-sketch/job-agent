@@ -10,7 +10,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -88,7 +88,9 @@
       "digital advertising",
       "digital marketing",
       "demand generation",
-      "growth marketing"
+      "growth marketing",
+      "user acquisition",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-25T20:07:32Z",
     "apply_verified": true,
@@ -319,7 +321,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -430,7 +432,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -584,7 +586,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -773,7 +775,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -835,7 +837,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -997,7 +999,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1288,7 +1290,9 @@
       "meta ads",
       "digital marketing",
       "demand generation",
-      "growth marketing"
+      "growth marketing",
+      "user acquisition",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-25T20:05:29Z",
     "apply_verified": true,
@@ -1336,7 +1340,8 @@
       "account-based marketing",
       "b2b marketing",
       "digital marketing",
-      "marketing manager"
+      "marketing manager",
+      "user acquisition"
     ],
     "found_at": "2026-12-25T18:03:31Z",
     "apply_verified": true,
@@ -1395,7 +1400,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1629,7 +1634,8 @@
       "media buyer",
       "social media advertising",
       "digital advertising",
-      "paid acquisition"
+      "paid acquisition",
+      "user acquisition"
     ],
     "found_at": "2026-12-25T16:11:35Z",
     "apply_verified": true,
@@ -1652,7 +1658,8 @@
     "keywords": [
       "meta ads",
       "facebook ads",
-      "manychat"
+      "manychat",
+      "user acquisition"
     ],
     "found_at": "2026-12-25T16:11:34Z",
     "apply_verified": true,
@@ -1876,7 +1883,8 @@
     "source": "linkedin",
     "keywords": [
       "google ads",
-      "digital performance"
+      "digital performance",
+      "user acquisition"
     ],
     "found_at": "2026-12-25T15:14:21Z",
     "apply_verified": true,
@@ -1986,7 +1994,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "hubspot marketing"
+      "hubspot marketing",
+      "b2b marketing"
     ],
     "found_at": "2026-12-25T14:40:58Z",
     "apply_verified": true,
@@ -2054,6 +2063,27 @@
       "growth marketing"
     ],
     "found_at": "2026-12-25T18:03:32Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4455369181",
+    "title": "Manager, Affiliate & Performance Marketing Partnerships",
+    "company": "SKIMS",
+    "location": "Los Angeles Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/manager-affiliate-performance-marketing-partnerships-at-skims-4455369181",
+    "posted_at": "2026-12-25T13:58:51Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "found_at": "2026-12-26T01:58:51Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -2392,7 +2422,8 @@
       "ecommerce marketing",
       "hubspot marketing",
       "search engine marketing",
-      "linkedin ads"
+      "linkedin ads",
+      "customer acquisition"
     ],
     "found_at": "2026-12-25T13:27:27Z",
     "apply_verified": true,
@@ -2739,7 +2770,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "growth marketing"
+      "growth marketing",
+      "user acquisition"
     ],
     "found_at": "2026-12-25T18:03:32Z",
     "apply_verified": true,
@@ -2990,7 +3022,8 @@
       "paid search",
       "search engine marketing",
       "facebook ads",
-      "social media advertising"
+      "social media advertising",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-25T12:10:02Z",
     "apply_verified": true,
@@ -4053,47 +4086,5 @@
     "found_at": "2026-12-25T14:31:35Z",
     "apply_verified": true,
     "employer_type": "agency"
-  },
-  {
-    "id": "li-4506314621",
-    "title": "Corporate Marketing Manager",
-    "company": "Century Communities, Inc. (NYSE:CCS)",
-    "location": "Greenwood Village, CO",
-    "url": "https://www.linkedin.com/jobs/view/corporate-marketing-manager-at-century-communities-inc-nyse-ccs-4506314621",
-    "posted_at": "2026-12-25T01:13:34Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-25T17:13:34Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4499395360",
-    "title": "Director, Demand Generation",
-    "company": "Remote",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-demand-generation-at-remote-4499395360",
-    "posted_at": "2026-12-25T01:03:30Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "found_at": "2026-12-25T18:03:30Z",
-    "apply_verified": true,
-    "employer_type": "direct"
   }
 ]
