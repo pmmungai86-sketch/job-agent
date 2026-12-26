@@ -10,7 +10,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -56,7 +56,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "facebook ads"
+      "facebook ads",
+      "paid social"
     ],
     "found_at": "2026-12-25T23:08:43Z",
     "apply_verified": true,
@@ -82,9 +83,31 @@
       "paid search",
       "search engine marketing",
       "google ads",
-      "microsoft ads"
+      "microsoft ads",
+      "digital advertising"
     ],
     "found_at": "2026-12-25T20:07:32Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506374342",
+    "title": "Performance Marketing Strategist",
+    "company": "Clients Blackbox, Inc.",
+    "location": "United, LA",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-strategist-at-clients-blackbox-inc-4506374342",
+    "posted_at": "2026-12-25T19:59:38Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-25T23:59:38Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -104,7 +127,8 @@
     "source": "linkedin",
     "keywords": [
       "google ads",
-      "microsoft ads"
+      "microsoft ads",
+      "linkedin ads"
     ],
     "found_at": "2026-12-25T22:10:10Z",
     "apply_verified": true,
@@ -290,7 +314,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -318,7 +342,8 @@
     "keywords": [
       "search engine marketing",
       "google ads",
-      "microsoft ads"
+      "microsoft ads",
+      "linkedin ads"
     ],
     "found_at": "2026-12-25T22:08:08Z",
     "apply_verified": true,
@@ -339,7 +364,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "search engine marketing"
+      "search engine marketing",
+      "digital advertising"
     ],
     "found_at": "2026-12-25T22:08:08Z",
     "apply_verified": true,
@@ -398,12 +424,13 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "paid media",
-      "paid search"
+      "paid search",
+      "paid acquisition"
     ],
     "found_at": "2026-12-25T21:07:39Z",
     "apply_verified": true,
@@ -425,7 +452,8 @@
     "source": "linkedin",
     "keywords": [
       "paid media",
-      "ppc"
+      "ppc",
+      "digital advertising"
     ],
     "found_at": "2026-12-25T21:07:39Z",
     "apply_verified": true,
@@ -550,7 +578,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -603,6 +631,111 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4506358689",
+    "title": "PPC Manager, Senior Living (Remote, Chicago)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-senior-living-remote-chicago-at-blacksmith-agency-4506358689",
+    "posted_at": "2026-12-25T18:59:40Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid acquisition"
+    ],
+    "found_at": "2026-12-25T23:59:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506353999",
+    "title": "Digital Advertising Manager (Remote, Dallas)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-advertising-manager-remote-dallas-at-blacksmith-agency-4506353999",
+    "posted_at": "2026-12-25T18:59:40Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid acquisition"
+    ],
+    "found_at": "2026-12-25T23:59:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506373149",
+    "title": "PPC Manager, Multifamily (Remote, Salt Lake City)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-multifamily-remote-salt-lake-city-at-blacksmith-agency-4506373149",
+    "posted_at": "2026-12-25T18:59:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-25T23:59:36Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506357808",
+    "title": "PPC Manager, Multifamily (Remote, Detroit)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-multifamily-remote-detroit-at-blacksmith-agency-4506357808",
+    "posted_at": "2026-12-25T18:59:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-25T23:59:36Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506364351",
+    "title": "PPC Manager, Multifamily (Remote, Houston)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-multifamily-remote-houston-at-blacksmith-agency-4506364351",
+    "posted_at": "2026-12-25T18:59:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-25T23:59:36Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4489545375",
     "title": "Principal LPU Technical Product Marketing Manager",
     "company": "NVIDIA",
@@ -640,6 +773,27 @@
       "marketing operations"
     ],
     "found_at": "2026-12-25T20:05:30Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505246748",
+    "title": "Meta Ads Account Manager",
+    "company": "Remote Hunter",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/meta-ads-account-manager-at-remote-hunter-4505246748",
+    "posted_at": "2026-12-25T17:59:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-25T23:59:36Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -733,7 +887,11 @@
       "microsoft ads",
       "youtube ads",
       "meta ads",
-      "facebook ads"
+      "facebook ads",
+      "linkedin ads",
+      "pinterest ads",
+      "paid social",
+      "paid acquisition"
     ],
     "found_at": "2026-12-25T21:07:39Z",
     "apply_verified": true,
@@ -791,7 +949,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -841,6 +999,27 @@
       "lead generation"
     ],
     "found_at": "2026-12-25T18:03:32Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4471798575",
+    "title": "Associate Marketing Manager (Global Apparel)",
+    "company": "Polaris Inc.",
+    "location": "Rigby, ID",
+    "url": "https://www.linkedin.com/jobs/view/associate-marketing-manager-global-apparel-at-polaris-inc-4471798575",
+    "posted_at": "2026-12-25T16:59:39Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "social media advertising"
+    ],
+    "found_at": "2026-12-25T23:59:39Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1142,7 +1321,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1208,9 +1387,9 @@
     "posted_at": "2026-12-25T15:20:35Z",
     "posted_date_only": false,
     "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1373,7 +1552,10 @@
       "paid social",
       "performance marketing",
       "paid media",
-      "media buyer"
+      "media buyer",
+      "social media advertising",
+      "digital advertising",
+      "paid acquisition"
     ],
     "found_at": "2026-12-25T16:11:35Z",
     "apply_verified": true,
@@ -2134,7 +2316,8 @@
       "b2b marketing",
       "ecommerce marketing",
       "hubspot marketing",
-      "search engine marketing"
+      "search engine marketing",
+      "linkedin ads"
     ],
     "found_at": "2026-12-25T13:27:27Z",
     "apply_verified": true,
@@ -2205,7 +2388,8 @@
       "b2b marketing",
       "paid search",
       "search engine marketing",
-      "microsoft ads"
+      "microsoft ads",
+      "paid social"
     ],
     "found_at": "2026-12-25T14:40:59Z",
     "apply_verified": true,
@@ -2510,7 +2694,9 @@
       "paid media",
       "google shopping",
       "paid search",
-      "microsoft ads"
+      "microsoft ads",
+      "paid social",
+      "social media advertising"
     ],
     "found_at": "2026-12-25T14:54:41Z",
     "apply_verified": true,
@@ -2690,7 +2876,8 @@
       "social media advertising"
     ],
     "found_at": "2026-12-25T17:11:29Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4498233776",
@@ -2726,7 +2913,8 @@
       "media buyer",
       "paid search",
       "search engine marketing",
-      "facebook ads"
+      "facebook ads",
+      "social media advertising"
     ],
     "found_at": "2026-12-25T12:10:02Z",
     "apply_verified": true,
@@ -2771,6 +2959,27 @@
       "growth marketing"
     ],
     "found_at": "2026-12-25T18:03:33Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4498207106",
+    "title": "Social Media Marketing Associate",
+    "company": "RVO Health",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/social-media-marketing-associate-at-rvo-health-4498207106",
+    "posted_at": "2026-12-25T10:59:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "social media advertising"
+    ],
+    "found_at": "2026-12-25T23:59:39Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -3199,7 +3408,9 @@
       "digital performance",
       "performance marketing",
       "paid media",
-      "paid search"
+      "paid search",
+      "social media advertising",
+      "paid acquisition"
     ],
     "found_at": "2026-12-25T12:08:00Z",
     "apply_verified": true,
@@ -3458,7 +3669,9 @@
     "source": "linkedin",
     "keywords": [
       "marketing manager",
-      "facebook ads"
+      "facebook ads",
+      "linkedin ads",
+      "social media advertising"
     ],
     "found_at": "2026-12-25T17:13:34Z",
     "apply_verified": true,
@@ -3493,7 +3706,8 @@
       "digital advertising",
       "digital performance",
       "digital marketing",
-      "meta ads"
+      "meta ads",
+      "pinterest ads"
     ],
     "found_at": "2026-12-25T09:15:50Z",
     "apply_verified": true,
@@ -3624,6 +3838,27 @@
       "demand generation"
     ],
     "found_at": "2026-12-25T18:03:30Z",
+    "apply_verified": true,
+    "employer_type": "agency"
+  },
+  {
+    "id": "li-4504260184",
+    "title": "Account Strategist, Paid Media",
+    "company": "TalentHop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/account-strategist-paid-media-at-talenthop-4504260184",
+    "posted_at": "2026-12-25T07:59:38Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "found_at": "2026-12-25T23:59:38Z",
     "apply_verified": true,
     "employer_type": "agency"
   },
@@ -3793,7 +4028,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-paid-social-creative-director-at-naked-sundays-spf-4505232027",
     "posted_at": "2026-12-25T00:47:56Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 6,
@@ -3894,135 +4129,6 @@
       "b2b marketing"
     ],
     "found_at": "2026-12-25T19:20:35Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505228174",
-    "title": "Senior Media Buyer JN -122026-185307",
-    "company": "Goodwin Recruiting",
-    "location": "San Ramon, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-media-buyer-jn-122026-185307-at-goodwin-recruiting-4505228174",
-    "posted_at": "2026-12-24T23:56:47Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media",
-      "media buyer",
-      "google shopping",
-      "youtube ads",
-      "retail media",
-      "user acquisition",
-      "ecommerce marketing",
-      "performance marketing",
-      "paid search",
-      "search engine marketing",
-      "google ads",
-      "meta ads",
-      "linkedin ads",
-      "pinterest ads",
-      "digital advertising",
-      "paid acquisition",
-      "digital performance",
-      "facebook ads"
-    ],
-    "found_at": "2026-12-25T01:56:47Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4500340890",
-    "title": "Account-Based Marketing Integrated Campaign Specialist",
-    "company": "Backblaze",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/account-based-marketing-integrated-campaign-specialist-at-backblaze-4500340890",
-    "posted_at": "2026-12-24T23:53:50Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 4,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-25T05:53:50Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506318487",
-    "title": "Marketing Campaign Analyst (Hybrid)",
-    "company": "Mayo Clinic",
-    "location": "Rochester, MN",
-    "url": "https://www.linkedin.com/jobs/view/marketing-campaign-analyst-hybrid-at-mayo-clinic-4506318487",
-    "posted_at": "2026-12-24T23:52:33Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech",
-      "crm marketing",
-      "retention marketing"
-    ],
-    "found_at": "2026-12-25T00:52:33Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505223297",
-    "title": "Digital Marketing Manager",
-    "company": "Haystack",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-haystack-4505223297",
-    "posted_at": "2026-12-24T23:47:52Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "linkedin ads",
-      "paid social"
-    ],
-    "found_at": "2026-12-25T03:47:52Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4506308783",
-    "title": "Marketing Enablement Lead",
-    "company": "PNC",
-    "location": "Philadelphia, PA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-enablement-lead-at-pnc-4506308783",
-    "posted_at": "2026-12-24T23:31:36Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing"
-    ],
-    "found_at": "2026-12-25T14:31:36Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
