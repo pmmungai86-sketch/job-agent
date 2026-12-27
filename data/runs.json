@@ -1,40 +1,5 @@
 [
   {
-    "run_at": "2026-12-25T12:14:25Z",
-    "keywords": [
-      "linkedin ads",
-      "pinterest ads",
-      "paid social",
-      "social media advertising",
-      "digital advertising",
-      "paid acquisition"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "linkedin ads": 10,
-      "pinterest ads": 10,
-      "paid social": 10,
-      "social media advertising": 0,
-      "digital advertising": 10,
-      "paid acquisition": 10
-    },
-    "new_jobs": 16,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 14,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 5,
-    "easy_apply_total": 109,
-    "total_jobs_tracked": 317,
-    "errors": [
-      "[linkedin ads f_AL] HTTP 429",
-      "[social media advertising p0] HTTP 429",
-      "[social media advertising f_AL] HTTP 429"
-    ]
-  },
-  {
     "run_at": "2026-12-25T13:35:51Z",
     "keywords": [
       "digital performance",
@@ -1771,6 +1736,44 @@
     "errors": [
       "[ai marketing f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-27T08:49:48Z",
+    "keywords": [
+      "performance marketing",
+      "paid media",
+      "media buyer",
+      "paid search",
+      "search engine marketing",
+      "sem"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "performance marketing": 10,
+      "paid media": 10,
+      "media buyer": 10,
+      "paid search": 10,
+      "search engine marketing": 10,
+      "sem": 0
+    },
+    "new_jobs": 5,
+    "verified_this_run": 0,
+    "remote_ok": 44,
+    "remote_rejected": 154,
+    "pruned_stale": 5,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 0,
+    "remote_classified_by_location": 0,
+    "agency_jobs": 15,
+    "easy_apply_total": 52,
+    "total_jobs_tracked": 220,
+    "errors": [
+      "[paid search f_AL] HTTP 429",
+      "[sem p0] HTTP 429",
+      "[sem f_AL] HTTP 429",
+      "[verify li-4506389590] HTTP 404"
     ]
   }
 ]

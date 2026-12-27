@@ -77,7 +77,10 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "hubspot marketing"
+      "hubspot marketing",
+      "performance marketing",
+      "media buyer",
+      "search engine marketing"
     ],
     "found_at": "2026-12-27T07:50:00Z",
     "apply_verified": true,
@@ -345,7 +348,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1301,7 +1304,7 @@
     "url": "https://www.linkedin.com/jobs/view/founding-growth-marketer-at-talentpluto-4506620096",
     "posted_at": "2026-12-26T17:41:39Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -1403,7 +1406,8 @@
       "digital advertising",
       "digital performance",
       "digital marketing",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "performance marketing"
     ],
     "found_at": "2026-12-26T21:06:26Z",
     "apply_verified": true,
@@ -1558,7 +1562,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2515,7 +2519,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "growth marketing"
+      "growth marketing",
+      "performance marketing"
     ],
     "found_at": "2026-12-26T15:03:10Z",
     "apply_verified": true,
@@ -3686,7 +3691,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -4002,7 +4007,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -4151,7 +4156,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -4587,7 +4592,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -4825,7 +4830,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
