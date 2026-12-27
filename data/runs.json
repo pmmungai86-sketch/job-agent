@@ -1,37 +1,5 @@
 [
   {
-    "run_at": "2026-12-25T14:48:41Z",
-    "keywords": [
-      "martech",
-      "ai marketing",
-      "hubspot marketing",
-      "gohighlevel",
-      "manychat",
-      "fractional marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "martech": 10,
-      "ai marketing": 10,
-      "hubspot marketing": 10,
-      "gohighlevel": 10,
-      "manychat": 10,
-      "fractional marketing": 10
-    },
-    "new_jobs": 36,
-    "verified_this_run": 2,
-    "remote_ok": 9,
-    "remote_rejected": 113,
-    "pruned_stale": 7,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 2,
-    "remote_classified_by_location": 21,
-    "easy_apply_total": 54,
-    "total_jobs_tracked": 155,
-    "errors": []
-  },
-  {
     "run_at": "2026-12-25T14:56:19Z",
     "keywords": [
       "performance marketing",
@@ -1787,6 +1755,43 @@
     "total_jobs_tracked": 188,
     "errors": [
       "[digital advertising f_AL] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-27T12:51:57Z",
+    "keywords": [
+      "demand generation",
+      "lead generation",
+      "growth marketing",
+      "customer acquisition",
+      "user acquisition",
+      "account-based marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "demand generation": 0,
+      "lead generation": 10,
+      "growth marketing": 10,
+      "customer acquisition": 10,
+      "user acquisition": 0,
+      "account-based marketing": 10
+    },
+    "new_jobs": 15,
+    "verified_this_run": 0,
+    "remote_ok": 43,
+    "remote_rejected": 111,
+    "pruned_stale": 28,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 2,
+    "remote_classified_by_location": 7,
+    "agency_jobs": 16,
+    "easy_apply_total": 45,
+    "total_jobs_tracked": 173,
+    "errors": [
+      "[demand generation p0] HTTP 429",
+      "[demand generation f_AL] HTTP 429",
+      "[user acquisition p0] HTTP 429"
     ]
   }
 ]
