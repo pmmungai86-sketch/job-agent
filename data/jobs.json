@@ -14,7 +14,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "fractional marketing"
+      "fractional marketing",
+      "search engine marketing"
     ],
     "found_at": "2026-12-27T00:51:18Z",
     "apply_verified": true,
@@ -57,7 +58,8 @@
     "source": "linkedin",
     "keywords": [
       "paid media",
-      "media buyer"
+      "media buyer",
+      "ppc"
     ],
     "found_at": "2026-12-27T00:53:19Z",
     "apply_verified": true,
@@ -116,7 +118,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -210,13 +212,55 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "retail media"
     ],
     "found_at": "2026-12-26T22:59:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506619235",
+    "title": "PPC Manager, Urgent Care (Remote, San Diego)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-urgent-care-remote-san-diego-at-blacksmith-agency-4506619235",
+    "posted_at": "2026-12-26T18:56:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-27T01:56:45Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506620354",
+    "title": "PPC Manager, Urgent Care (Remote, Los Angeles)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-urgent-care-remote-los-angeles-at-blacksmith-agency-4506620354",
+    "posted_at": "2026-12-26T18:56:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "found_at": "2026-12-27T01:56:45Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -300,10 +344,12 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google shopping"
+      "google shopping",
+      "google ads"
     ],
     "found_at": "2026-12-26T19:35:00Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4506617266",
@@ -340,10 +386,13 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google shopping"
+      "google shopping",
+      "ppc",
+      "google ads"
     ],
     "found_at": "2026-12-26T19:35:00Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4506605826",
@@ -361,10 +410,13 @@
     "source": "linkedin",
     "keywords": [
       "google shopping",
-      "paid acquisition"
+      "paid acquisition",
+      "ppc",
+      "google ads"
     ],
     "found_at": "2026-12-26T19:35:00Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4506613364",
@@ -382,10 +434,13 @@
     "source": "linkedin",
     "keywords": [
       "google shopping",
-      "paid acquisition"
+      "paid acquisition",
+      "paid search",
+      "google ads"
     ],
     "found_at": "2026-12-26T19:35:00Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4506609543",
@@ -402,10 +457,13 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google shopping"
+      "google shopping",
+      "paid search",
+      "google ads"
     ],
     "found_at": "2026-12-26T19:35:00Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4506617192",
@@ -422,10 +480,12 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google shopping"
+      "google shopping",
+      "google ads"
     ],
     "found_at": "2026-12-26T19:35:00Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4490553485",
@@ -635,7 +695,8 @@
     "source": "linkedin",
     "keywords": [
       "search engine marketing",
-      "google shopping"
+      "google shopping",
+      "google ads"
     ],
     "found_at": "2026-12-26T18:41:42Z",
     "apply_verified": true,
@@ -884,7 +945,7 @@
     "url": "https://www.linkedin.com/jobs/view/meta-ads-conversion-optimization-specialist-at-jl-closets-4505288869",
     "posted_at": "2026-12-26T18:00:39Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 6,
@@ -1100,7 +1161,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1449,7 +1510,8 @@
       "social media advertising",
       "digital advertising",
       "digital performance",
-      "user acquisition"
+      "user acquisition",
+      "search engine marketing"
     ],
     "found_at": "2026-12-26T18:41:39Z",
     "apply_verified": true,
@@ -2492,7 +2554,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2513,7 +2575,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2563,7 +2625,8 @@
       "media buyer",
       "paid search",
       "search engine marketing",
-      "google shopping"
+      "google shopping",
+      "google ads"
     ],
     "found_at": "2026-12-26T14:10:03Z",
     "apply_verified": true,
@@ -2859,7 +2922,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -3201,7 +3264,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -3266,7 +3329,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -3764,7 +3827,8 @@
       "digital marketing",
       "performance marketing",
       "paid media",
-      "user acquisition"
+      "user acquisition",
+      "paid search"
     ],
     "found_at": "2026-12-26T11:30:45Z",
     "apply_verified": true,
@@ -4835,27 +4899,5 @@
     "found_at": "2026-12-26T02:45:14Z",
     "apply_verified": true,
     "employer_type": "direct"
-  },
-  {
-    "id": "li-4505267610",
-    "title": "Marketing Operations Manager",
-    "company": "Haystack",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-haystack-4505267610",
-    "posted_at": "2026-12-26T01:47:17Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-26T02:47:17Z",
-    "apply_verified": true,
-    "employer_type": "agency"
   }
 ]
