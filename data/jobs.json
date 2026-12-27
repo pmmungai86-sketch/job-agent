@@ -17,7 +17,12 @@
       "microsoft ads",
       "digital marketing",
       "marketing manager",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "crm marketing",
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing automation",
+      "marketing operations"
     ],
     "found_at": "2026-12-27T02:45:12Z",
     "apply_verified": true,
@@ -192,7 +197,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1064,6 +1069,48 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4497710768",
+    "title": "Marketing Operations Director",
+    "company": "HealthTrust Performance Group",
+    "location": "Nashville, TN",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-director-at-healthtrust-performance-group-4497710768",
+    "posted_at": "2026-12-26T17:54:43Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-27T06:54:43Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4429893438",
+    "title": "Marketing Operations Manager",
+    "company": "Wilton Brands",
+    "location": "Naperville, IL",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-wilton-brands-4429893438",
+    "posted_at": "2026-12-26T17:54:43Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-27T06:54:43Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4472572525",
     "title": "Director of Paid Search, EDU",
     "company": "Zeta Global",
@@ -1104,7 +1151,7 @@
     "url": "https://www.linkedin.com/jobs/view/founding-growth-marketer-at-talentpluto-4506620096",
     "posted_at": "2026-12-26T17:41:39Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -1351,6 +1398,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505291750",
+    "title": "Marketing Operations Manager",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-haystack-4505291750",
+    "posted_at": "2026-12-26T16:54:43Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-27T06:54:43Z",
+    "apply_verified": true,
+    "employer_type": "agency"
+  },
+  {
     "id": "li-4480071658",
     "title": "Marketing Manager",
     "company": "AVI Foodsystems",
@@ -1497,7 +1565,8 @@
     "source": "linkedin",
     "keywords": [
       "hubspot marketing",
-      "marketing automation"
+      "marketing automation",
+      "marketing operations"
     ],
     "found_at": "2026-12-26T17:58:37Z",
     "apply_verified": true,
@@ -2689,7 +2758,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -3401,7 +3470,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -3466,7 +3535,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -3782,7 +3851,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -3931,7 +4000,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -4367,7 +4436,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -4398,7 +4467,8 @@
       "marketing automation",
       "crm marketing",
       "lifecycle marketing",
-      "retention marketing"
+      "retention marketing",
+      "email marketing"
     ],
     "found_at": "2026-12-26T10:33:07Z",
     "employer_type": "direct",
@@ -4648,7 +4718,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-advertising-coordinator-at-advertising-specialty-institute-4498822177",
     "posted_at": "2026-12-26T09:46:08Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -4866,49 +4936,6 @@
       "paid social"
     ],
     "found_at": "2026-12-26T13:21:51Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504266320",
-    "title": "Senior Product Marketing Manager [AQ-32449]",
-    "company": "Aquent",
-    "location": "Seattle, WA",
-    "url": "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-aq-32449-at-aquent-4504266320",
-    "posted_at": "2026-12-26T06:30:43Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-26T11:30:43Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4506383473",
-    "title": "Senior Director, Performance Marketing, LillyDirect",
-    "company": "Eli Lilly and Company",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-director-performance-marketing-lillydirect-at-eli-lilly-and-company-4506383473",
-    "posted_at": "2026-12-26T05:50:44Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "linkedin ads",
-      "performance marketing"
-    ],
-    "found_at": "2026-12-26T06:50:44Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
