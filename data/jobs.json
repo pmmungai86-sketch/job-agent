@@ -104,7 +104,12 @@
       "ppc",
       "meta ads",
       "facebook ads",
-      "tiktok ads"
+      "tiktok ads",
+      "linkedin ads",
+      "pinterest ads",
+      "social media advertising",
+      "digital advertising",
+      "paid acquisition"
     ],
     "found_at": "2026-12-27T00:53:19Z",
     "apply_verified": true,
@@ -163,7 +168,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -257,7 +262,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1522,7 +1527,8 @@
       "digital performance",
       "digital marketing",
       "user acquisition",
-      "tiktok ads"
+      "tiktok ads",
+      "paid acquisition"
     ],
     "found_at": "2026-12-26T18:41:39Z",
     "apply_verified": true,
@@ -1559,7 +1565,8 @@
       "digital advertising",
       "digital performance",
       "user acquisition",
-      "search engine marketing"
+      "search engine marketing",
+      "paid acquisition"
     ],
     "found_at": "2026-12-26T18:41:39Z",
     "apply_verified": true,
@@ -2055,7 +2062,8 @@
       "paid social",
       "social media advertising",
       "digital advertising",
-      "tiktok ads"
+      "tiktok ads",
+      "paid acquisition"
     ],
     "found_at": "2026-12-26T15:01:07Z",
     "apply_verified": true,
@@ -4182,7 +4190,8 @@
       "retail media",
       "meta ads",
       "user acquisition",
-      "tiktok ads"
+      "tiktok ads",
+      "pinterest ads"
     ],
     "found_at": "2026-12-26T11:30:43Z",
     "apply_verified": true,
@@ -4887,50 +4896,6 @@
       "social media advertising"
     ],
     "found_at": "2026-12-26T06:48:41Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506372888",
-    "title": "Performance Marketing Lead",
-    "company": "FrontrowMD",
-    "location": "Austin, TX",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-lead-at-frontrowmd-4506372888",
-    "posted_at": "2026-12-26T03:43:34Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "paid media",
-      "media buyer",
-      "paid search",
-      "search engine marketing",
-      "ppc",
-      "google ads",
-      "google shopping",
-      "meta ads",
-      "facebook ads",
-      "tiktok ads",
-      "linkedin ads",
-      "pinterest ads",
-      "paid social",
-      "social media advertising",
-      "digital advertising",
-      "paid acquisition",
-      "digital performance",
-      "digital marketing",
-      "demand generation",
-      "growth marketing",
-      "user acquisition",
-      "ecommerce marketing",
-      "youtube ads"
-    ],
-    "found_at": "2026-12-26T04:43:34Z",
     "apply_verified": true,
     "employer_type": "direct"
   }

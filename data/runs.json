@@ -1,38 +1,5 @@
 [
   {
-    "run_at": "2026-12-25T07:04:38Z",
-    "keywords": [
-      "b2b marketing",
-      "ecommerce marketing",
-      "retail media",
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "b2b marketing": 10,
-      "ecommerce marketing": 10,
-      "retail media": 10,
-      "email marketing": 10,
-      "crm marketing": 10,
-      "lifecycle marketing": 10
-    },
-    "new_jobs": 15,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 11,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 3,
-    "easy_apply_total": 112,
-    "total_jobs_tracked": 319,
-    "errors": [
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-25T08:18:48Z",
     "keywords": [
       "retention marketing",
@@ -1760,6 +1727,43 @@
     "errors": [
       "[youtube ads f_AL] HTTP 429",
       "[tiktok ads p0] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-27T03:56:12Z",
+    "keywords": [
+      "linkedin ads",
+      "pinterest ads",
+      "paid social",
+      "social media advertising",
+      "digital advertising",
+      "paid acquisition"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "linkedin ads": 10,
+      "pinterest ads": 10,
+      "paid social": 10,
+      "social media advertising": 10,
+      "digital advertising": 10,
+      "paid acquisition": 0
+    },
+    "new_jobs": 8,
+    "verified_this_run": 0,
+    "remote_ok": 45,
+    "remote_rejected": 148,
+    "pruned_stale": 6,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 3,
+    "remote_classified_by_location": 0,
+    "agency_jobs": 13,
+    "easy_apply_total": 52,
+    "total_jobs_tracked": 214,
+    "errors": [
+      "[paid social f_AL] HTTP 429",
+      "[paid acquisition p0] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
 ]
