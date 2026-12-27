@@ -1,38 +1,5 @@
 [
   {
-    "run_at": "2026-12-25T14:20:05Z",
-    "keywords": [
-      "customer acquisition",
-      "user acquisition",
-      "account-based marketing",
-      "b2b marketing",
-      "ecommerce marketing",
-      "retail media"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "customer acquisition": 10,
-      "user acquisition": 10,
-      "account-based marketing": 10,
-      "b2b marketing": 10,
-      "ecommerce marketing": 10,
-      "retail media": 10
-    },
-    "new_jobs": 33,
-    "verified_this_run": 0,
-    "remote_ok": 0,
-    "remote_rejected": 0,
-    "pruned_stale": 243,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 2,
-    "easy_apply_total": 35,
-    "total_jobs_tracked": 109,
-    "errors": [
-      "[b2b marketing f_AL] HTTP 429"
-    ]
-  },
-  {
     "run_at": "2026-12-25T14:40:45Z",
     "keywords": [
       "email marketing",
@@ -1781,6 +1748,43 @@
       "[google shopping f_AL] HTTP 429",
       "[microsoft ads p0] HTTP 429",
       "[youtube ads f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-27T10:45:52Z",
+    "keywords": [
+      "meta ads",
+      "facebook ads",
+      "tiktok ads",
+      "linkedin ads",
+      "pinterest ads",
+      "paid social"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "meta ads": 10,
+      "facebook ads": 10,
+      "tiktok ads": 0,
+      "linkedin ads": 10,
+      "pinterest ads": 10,
+      "paid social": 10
+    },
+    "new_jobs": 11,
+    "verified_this_run": 0,
+    "remote_ok": 45,
+    "remote_rejected": 129,
+    "pruned_stale": 27,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 2,
+    "remote_classified_by_location": 1,
+    "agency_jobs": 17,
+    "easy_apply_total": 46,
+    "total_jobs_tracked": 197,
+    "errors": [
+      "[tiktok ads p0] HTTP 429",
+      "[tiktok ads f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
