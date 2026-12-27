@@ -1,5 +1,48 @@
 [
   {
+    "id": "li-4505963194",
+    "title": "Head of Marketing & Growth",
+    "company": "eCommerce Placement",
+    "location": "Los Angeles Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/head-of-marketing-growth-at-ecommerce-placement-4505963194",
+    "posted_at": "2026-12-27T19:54:11Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing",
+      "retention marketing"
+    ],
+    "found_at": "2026-12-27T20:30:11Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505533326",
+    "title": "Marketing Coordinator",
+    "company": "Roylo Partners",
+    "location": "Cincinnati, OH",
+    "url": "https://www.linkedin.com/jobs/view/marketing-coordinator-at-roylo-partners-4505533326",
+    "posted_at": "2026-12-27T18:34:15Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-27T20:34:15Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506669047",
     "title": "Performance Marketing Specialist (Remote, San Francisco)",
     "company": "Blacksmith Agency",
@@ -83,6 +126,28 @@
       "b2b marketing"
     ],
     "found_at": "2026-12-27T18:45:52Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4490779862",
+    "title": "Customer Marketing Manager",
+    "company": "Honeywell Technologies",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/customer-marketing-manager-at-honeywell-technologies-4490779862",
+    "posted_at": "2026-12-27T17:30:10Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing",
+      "marketing automation"
+    ],
+    "found_at": "2026-12-27T20:30:10Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -213,6 +278,48 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4453805032",
+    "title": "Director Business Operations - Digital Marketing",
+    "company": "Palo Alto Networks",
+    "location": "Santa Clara, CA",
+    "url": "https://www.linkedin.com/jobs/view/director-business-operations-digital-marketing-at-palo-alto-networks-4453805032",
+    "posted_at": "2026-12-27T16:34:14Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-27T20:34:14Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4465110880",
+    "title": "AVP Marketing Strategy & Analytics",
+    "company": "Horace Mann",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/avp-marketing-strategy-analytics-at-horace-mann-4465110880",
+    "posted_at": "2026-12-27T16:34:14Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-27T20:34:14Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4483137257",
     "title": "Growth Marketing Manager",
     "company": "Owner",
@@ -234,6 +341,75 @@
       "ecommerce marketing"
     ],
     "found_at": "2026-12-27T17:04:42Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505524556",
+    "title": "Senior Marketing Operations Specialist",
+    "company": "Comcast",
+    "location": "Centennial, CO",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-operations-specialist-at-comcast-4505524556",
+    "posted_at": "2026-12-27T16:30:10Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing",
+      "marketing automation",
+      "marketing operations"
+    ],
+    "found_at": "2026-12-27T20:30:10Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4483143733",
+    "title": "Senior Manager, Lifecycle Marketing",
+    "company": "Bilt",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-lifecycle-marketing-at-bilt-4483143733",
+    "posted_at": "2026-12-27T16:30:09Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing automation"
+    ],
+    "found_at": "2026-12-27T20:30:09Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506644799",
+    "title": "Marketing Specialist",
+    "company": "TaskVerse",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-taskverse-4506644799",
+    "posted_at": "2026-12-27T16:30:09Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "marketing automation"
+    ],
+    "found_at": "2026-12-27T20:30:09Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -396,7 +572,11 @@
       "growth marketing",
       "user acquisition",
       "account-based marketing",
-      "b2b marketing"
+      "b2b marketing",
+      "email marketing",
+      "crm marketing",
+      "retention marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-27T18:01:24Z",
     "apply_verified": true,
@@ -455,7 +635,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -529,6 +709,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4491030075",
+    "title": "Marketing Operations Manager",
+    "company": "Versaterm",
+    "location": "Mesa, AZ",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-versaterm-4491030075",
+    "posted_at": "2026-12-27T15:34:14Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-27T20:34:14Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4457369824",
     "title": "PPC Manager (Remote US) - Future Opening",
     "company": "Directive",
@@ -562,7 +763,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -722,6 +923,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4482802824",
+    "title": "Sr. Manager, Customer and Lifecycle Marketing",
+    "company": "Royal Caribbean Group",
+    "location": "Miami, FL",
+    "url": "https://www.linkedin.com/jobs/view/sr-manager-customer-and-lifecycle-marketing-at-royal-caribbean-group-4482802824",
+    "posted_at": "2026-12-27T14:30:09Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing",
+      "retention marketing"
+    ],
+    "found_at": "2026-12-27T20:30:09Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4456254400",
     "title": "Product Marketing Manager, Life Sciences",
     "company": "Tempus AI",
@@ -849,7 +1074,10 @@
     "keywords": [
       "retention marketing",
       "marketing automation",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-27T14:29:55Z",
     "apply_verified": true,
@@ -944,7 +1172,8 @@
       "google ads",
       "google shopping",
       "microsoft ads",
-      "demand generation"
+      "demand generation",
+      "marketing automation"
     ],
     "found_at": "2026-12-27T13:43:17Z",
     "apply_verified": true,
@@ -992,7 +1221,8 @@
       "youtube ads",
       "digital advertising",
       "digital marketing",
-      "marketing manager"
+      "marketing manager",
+      "marketing automation"
     ],
     "found_at": "2026-12-27T13:45:19Z",
     "apply_verified": true,
@@ -1208,7 +1438,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1233,7 +1463,10 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "email marketing"
+      "email marketing",
+      "crm marketing",
+      "retention marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-27T13:45:19Z",
     "apply_verified": true,
@@ -1326,6 +1559,69 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4480694823",
+    "title": "Senior Marketing Operations Specialist",
+    "company": "Motive",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-operations-specialist-at-motive-4480694823",
+    "posted_at": "2026-12-27T12:34:14Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-27T20:34:14Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4504043840",
+    "title": "Marketing Operations Analyst",
+    "company": "KeyBank",
+    "location": "Brooklyn, OH",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-analyst-at-keybank-4504043840",
+    "posted_at": "2026-12-27T12:34:14Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-27T20:34:14Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4488941860",
+    "title": "Marketing and IT Support Systems Administrator",
+    "company": "elliquence",
+    "location": "Woodbury, NY",
+    "url": "https://www.linkedin.com/jobs/view/marketing-and-it-support-systems-administrator-at-elliquence-4488941860",
+    "posted_at": "2026-12-27T12:30:09Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-27T20:30:09Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4456411141",
     "title": "Senior Lifecycle Marketing Manager",
     "company": "Fireworks AI",
@@ -1341,7 +1637,8 @@
     "source": "linkedin",
     "keywords": [
       "retention marketing",
-      "ai marketing"
+      "ai marketing",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-27T14:29:55Z",
     "apply_verified": true,
@@ -1504,7 +1801,8 @@
     "keywords": [
       "email marketing",
       "crm marketing",
-      "marketing automation"
+      "marketing automation",
+      "retention marketing"
     ],
     "found_at": "2026-12-27T13:45:19Z",
     "apply_verified": true,
@@ -1525,7 +1823,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "email marketing"
+      "email marketing",
+      "retention marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-27T13:45:19Z",
     "apply_verified": true,
@@ -1609,7 +1909,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1768,7 +2068,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "email marketing"
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-27T13:45:19Z",
     "apply_verified": true,
@@ -1900,7 +2202,8 @@
     "source": "linkedin",
     "keywords": [
       "crm marketing",
-      "retention marketing"
+      "retention marketing",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-27T13:47:20Z",
     "apply_verified": true,
@@ -1945,7 +2248,8 @@
     "source": "linkedin",
     "keywords": [
       "digital marketing",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "email marketing"
     ],
     "found_at": "2026-12-27T11:40:45Z",
     "apply_verified": true,
@@ -2058,6 +2362,50 @@
       "user acquisition"
     ],
     "found_at": "2026-12-27T19:34:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4464586400",
+    "title": "Sr. Manager, Email Marketing",
+    "company": "RS Americas",
+    "location": "Fort Worth, TX",
+    "url": "https://www.linkedin.com/jobs/view/sr-manager-email-marketing-at-rs-americas-4464586400",
+    "posted_at": "2026-12-27T09:30:09Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-27T20:30:09Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4464591410",
+    "title": "Sr. Manager, Email Marketing",
+    "company": "RS",
+    "location": "Fort Worth, TX",
+    "url": "https://www.linkedin.com/jobs/view/sr-manager-email-marketing-at-rs-4464591410",
+    "posted_at": "2026-12-27T09:30:09Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-27T20:30:09Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -2261,7 +2609,8 @@
       "paid social",
       "digital advertising",
       "demand generation",
-      "b2b marketing"
+      "b2b marketing",
+      "retention marketing"
     ],
     "found_at": "2026-12-27T07:50:00Z",
     "apply_verified": true,
@@ -2371,6 +2720,27 @@
     "found_at": "2026-12-27T07:50:00Z",
     "apply_verified": true,
     "employer_type": "direct"
+  },
+  {
+    "id": "li-4505501700",
+    "title": "Marketing Operations Manager",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-haystack-4505501700",
+    "posted_at": "2026-12-27T02:34:14Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-27T20:34:14Z",
+    "apply_verified": true,
+    "employer_type": "agency"
   },
   {
     "id": "li-4505293994",
@@ -2496,7 +2866,8 @@
       "digital marketing",
       "demand generation",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "crm marketing"
     ],
     "found_at": "2026-12-27T14:29:56Z",
     "apply_verified": true,
@@ -2631,98 +3002,5 @@
     "found_at": "2026-12-26T23:35:37Z",
     "apply_verified": true,
     "employer_type": "agency"
-  },
-  {
-    "id": "li-4505266791",
-    "title": "Marketing Specialist",
-    "company": "Real Estate Investment Services",
-    "location": "San Diego, CA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-real-estate-investment-services-4505266791",
-    "posted_at": "2026-12-26T19:51:18Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-27T00:51:18Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505510047",
-    "title": "Digital Marketing Specialist",
-    "company": "MemCare Solutions",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-memcare-solutions-4505510047",
-    "posted_at": "2026-12-26T19:51:18Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing",
-      "pinterest ads",
-      "meta ads"
-    ],
-    "found_at": "2026-12-27T00:51:18Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504722060",
-    "title": "Junior Marketing Associate",
-    "company": "TriMkt",
-    "location": "Raleigh-Durham-Chapel Hill Area",
-    "url": "https://www.linkedin.com/jobs/view/junior-marketing-associate-at-trimkt-4504722060",
-    "posted_at": "2026-12-26T19:40:18Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-27T05:40:18Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505298553",
-    "title": "Card Growth Strategy Product Manager - Global Payment",
-    "company": "ByteDance",
-    "location": "San Jose, CA",
-    "url": "https://www.linkedin.com/jobs/view/card-growth-strategy-product-manager-global-payment-at-bytedance-4505298553",
-    "posted_at": "2026-12-26T19:39:25Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "demand generation",
-      "growth marketing",
-      "user acquisition",
-      "lifecycle marketing",
-      "retention marketing",
-      "marketing manager",
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-26T20:31:25Z",
-    "apply_verified": true,
-    "employer_type": "direct"
   }
 ]
