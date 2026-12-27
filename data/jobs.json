@@ -1,5 +1,47 @@
 [
   {
+    "id": "li-4506648986",
+    "title": "Marketing Specialist",
+    "company": "Deluxe Nail Salon & Spa",
+    "location": "Cincinnati, OH",
+    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-deluxe-nail-salon-spa-4506648986",
+    "posted_at": "2026-12-27T20:31:48Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-27T21:08:48Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506656496",
+    "title": "Spring 2027 Marketing Communications Internship",
+    "company": "Virtual, Inc.",
+    "location": "Wakefield, MA",
+    "url": "https://www.linkedin.com/jobs/view/spring-2027-marketing-communications-internship-at-virtual-inc-4506656496",
+    "posted_at": "2026-12-27T20:08:50Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-27T21:08:50Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505963194",
     "title": "Head of Marketing & Growth",
     "company": "eCommerce Placement",
@@ -10,16 +52,38 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "crm marketing",
-      "retention marketing"
+      "retention marketing",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-27T20:30:11Z",
     "apply_verified": true,
     "employer_type": "direct"
+  },
+  {
+    "id": "li-4504734822",
+    "title": "Enterprise Marketing Copywriter  ( B2B / ABM )",
+    "company": "Creative Circle",
+    "location": "Stamford, CT",
+    "url": "https://www.linkedin.com/jobs/view/enterprise-marketing-copywriter-b2b-abm-at-creative-circle-4504734822",
+    "posted_at": "2026-12-27T19:08:47Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-27T21:08:47Z",
+    "apply_verified": true,
+    "employer_type": "agency"
   },
   {
     "id": "li-4505533326",
@@ -60,6 +124,48 @@
       "digital performance"
     ],
     "found_at": "2026-12-27T18:43:50Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4472821785",
+    "title": "Director, Product Marketing, Ecosystems and Growth",
+    "company": "Illumio",
+    "location": "Sunnyvale, CA",
+    "url": "https://www.linkedin.com/jobs/view/director-product-marketing-ecosystems-and-growth-at-illumio-4472821785",
+    "posted_at": "2026-12-27T18:08:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-27T21:08:47Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505518880",
+    "title": "Digital Marketing Manager",
+    "company": "Superworq",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-superworq-4505518880",
+    "posted_at": "2026-12-27T18:08:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-27T21:08:47Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -145,9 +251,31 @@
     "source": "linkedin",
     "keywords": [
       "crm marketing",
-      "marketing automation"
+      "marketing automation",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-27T20:30:10Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4502950899",
+    "title": "Product Marketing Manager( B2B SaaS) Remote",
+    "company": "TCWGlobal",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-b2b-saas-remote-at-tcwglobal-4502950899",
+    "posted_at": "2026-12-27T17:08:50Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-27T21:08:50Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -361,7 +489,8 @@
     "keywords": [
       "crm marketing",
       "marketing automation",
-      "marketing operations"
+      "marketing operations",
+      "martech"
     ],
     "found_at": "2026-12-27T20:30:10Z",
     "apply_verified": true,
@@ -407,7 +536,8 @@
     "source": "linkedin",
     "keywords": [
       "email marketing",
-      "marketing automation"
+      "marketing automation",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-27T20:30:09Z",
     "apply_verified": true,
@@ -431,7 +561,8 @@
       "youtube ads",
       "meta ads",
       "digital advertising",
-      "paid acquisition"
+      "paid acquisition",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-27T17:04:42Z",
     "apply_verified": true,
@@ -576,7 +707,8 @@
       "email marketing",
       "crm marketing",
       "retention marketing",
-      "marketing automation"
+      "marketing automation",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-27T18:01:24Z",
     "apply_verified": true,
@@ -639,7 +771,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid search"
+      "paid search",
+      "fractional marketing"
     ],
     "found_at": "2026-12-27T16:02:07Z",
     "apply_verified": true,
@@ -702,7 +835,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "ai marketing"
     ],
     "found_at": "2026-12-27T19:34:41Z",
     "apply_verified": true,
@@ -723,7 +857,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing operations"
+      "marketing operations",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-27T20:34:14Z",
     "apply_verified": true,
@@ -749,6 +884,27 @@
       "paid acquisition"
     ],
     "found_at": "2026-12-27T16:02:08Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4434812457",
+    "title": "Sr. Director, Product & Technology Marketing— Custom Cloud & XPU Solutions",
+    "company": "Marvell Technology",
+    "location": "San Diego, CA",
+    "url": "https://www.linkedin.com/jobs/view/sr-director-product-technology-marketing%E2%80%94-custom-cloud-xpu-solutions-at-marvell-technology-4434812457",
+    "posted_at": "2026-12-27T15:08:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-27T21:08:47Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1033,7 +1189,8 @@
       "fractional marketing"
     ],
     "found_at": "2026-12-27T15:07:31Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4475053064",
@@ -1173,7 +1330,8 @@
       "google shopping",
       "microsoft ads",
       "demand generation",
-      "marketing automation"
+      "marketing automation",
+      "ai marketing"
     ],
     "found_at": "2026-12-27T13:43:17Z",
     "apply_verified": true,
@@ -1350,7 +1508,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-and-realtor-asssitant-at-dluxuss-group-by-denice-landaeta-4506650226",
     "posted_at": "2026-12-27T13:07:31Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -1360,7 +1518,8 @@
       "fractional marketing"
     ],
     "found_at": "2026-12-27T15:07:31Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4504740356",
@@ -1400,7 +1559,8 @@
     "keywords": [
       "account-based marketing",
       "b2b marketing",
-      "marketing manager"
+      "marketing manager",
+      "ai marketing"
     ],
     "found_at": "2026-12-27T12:48:12Z",
     "apply_verified": true,
@@ -1615,7 +1775,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "email marketing"
+      "email marketing",
+      "martech"
     ],
     "found_at": "2026-12-27T20:30:09Z",
     "apply_verified": true,
@@ -1714,6 +1875,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4469498514",
+    "title": "Sr. Lead MarTech & AI Solutions Architect",
+    "company": "Klaviyo",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/sr-lead-martech-ai-solutions-architect-at-klaviyo-4469498514",
+    "posted_at": "2026-12-27T12:08:46Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-27T21:08:46Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4355191702",
     "title": "Product Marketing Manager",
     "company": "Basis",
@@ -1802,7 +1984,8 @@
       "email marketing",
       "crm marketing",
       "marketing automation",
-      "retention marketing"
+      "retention marketing",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-27T13:45:19Z",
     "apply_verified": true,
@@ -1955,7 +2138,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "martech"
+      "martech",
+      "ai marketing"
     ],
     "found_at": "2026-12-27T14:29:59Z",
     "apply_verified": true,
@@ -1979,7 +2163,8 @@
       "ai marketing"
     ],
     "found_at": "2026-12-27T14:29:59Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4456414106",
@@ -2034,6 +2219,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4473165966",
+    "title": "Tech Lead Manager, Machine Learning, Growth and Marketing",
+    "company": "Chime",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/tech-lead-manager-machine-learning-growth-and-marketing-at-chime-4473165966",
+    "posted_at": "2026-12-27T11:08:49Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "manychat"
+    ],
+    "found_at": "2026-12-27T21:08:49Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4473159916",
     "title": "Digital Marketing Intern - Spring 2027",
     "company": "RF-SMART",
@@ -2051,7 +2257,8 @@
       "fractional marketing"
     ],
     "found_at": "2026-12-27T15:07:31Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4498934379",
@@ -2180,7 +2387,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "account-based marketing"
+      "account-based marketing",
+      "ai marketing"
     ],
     "found_at": "2026-12-27T12:48:12Z",
     "apply_verified": true,
@@ -2226,7 +2434,8 @@
     "keywords": [
       "growth marketing",
       "lifecycle marketing",
-      "retention marketing"
+      "retention marketing",
+      "martech"
     ],
     "found_at": "2026-12-27T12:46:09Z",
     "apply_verified": true,
@@ -2555,7 +2764,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-social-lead-%E2%80%93-health-amp-wellness-sk-32559-at-skill-4504703359",
     "posted_at": "2026-12-27T06:52:03Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -2634,7 +2843,8 @@
       "ai marketing"
     ],
     "found_at": "2026-12-27T07:49:59Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4498211522",
@@ -2867,7 +3077,9 @@
       "demand generation",
       "growth marketing",
       "user acquisition",
-      "crm marketing"
+      "crm marketing",
+      "martech",
+      "ai marketing"
     ],
     "found_at": "2026-12-27T14:29:56Z",
     "apply_verified": true,
@@ -2881,7 +3093,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-ribus-inc-4505507264",
     "posted_at": "2026-12-26T23:45:12Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": true,
     "verified": true,
     "verify_attempts": 1,
@@ -2958,49 +3170,5 @@
     "found_at": "2026-12-27T00:53:19Z",
     "apply_verified": true,
     "employer_type": "direct"
-  },
-  {
-    "id": "li-4505500470",
-    "title": "Social Media Marketing Manager",
-    "company": "Self-Made BIZ",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/social-media-marketing-manager-at-self-made-biz-4505500470",
-    "posted_at": "2026-12-26T20:36:42Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "social media advertising",
-      "paid social"
-    ],
-    "found_at": "2026-12-27T11:36:42Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504702773",
-    "title": "Enterprise Marketing Copywriter  ( B2B / ABM )",
-    "company": "Creative Circle",
-    "location": "Stamford, CT",
-    "url": "https://www.linkedin.com/jobs/view/enterprise-marketing-copywriter-b2b-abm-at-creative-circle-4504702773",
-    "posted_at": "2026-12-26T20:35:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing",
-      "linkedin ads"
-    ],
-    "found_at": "2026-12-26T23:35:37Z",
-    "apply_verified": true,
-    "employer_type": "agency"
   }
 ]
