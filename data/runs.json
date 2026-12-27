@@ -1,43 +1,5 @@
 [
   {
-    "run_at": "2026-12-25T20:14:07Z",
-    "keywords": [
-      "retention marketing",
-      "marketing automation",
-      "marketing operations",
-      "martech",
-      "ai marketing",
-      "hubspot marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "retention marketing": 10,
-      "marketing automation": 10,
-      "marketing operations": 10,
-      "martech": 0,
-      "ai marketing": 10,
-      "hubspot marketing": 10
-    },
-    "new_jobs": 21,
-    "verified_this_run": 0,
-    "remote_ok": 19,
-    "remote_rejected": 107,
-    "pruned_stale": 14,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 4,
-    "remote_classified_by_location": 9,
-    "agency_jobs": 16,
-    "easy_apply_total": 40,
-    "total_jobs_tracked": 152,
-    "errors": [
-      "[marketing automation f_AL] HTTP 429",
-      "[martech p0] HTTP 429",
-      "[ai marketing f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-25T21:15:21Z",
     "keywords": [
       "gohighlevel",
@@ -1803,6 +1765,41 @@
     "total_jobs_tracked": 134,
     "errors": [
       "[linkedin ads p0] HTTP 429",
+      "[verify li-4505514875] HTTP 404"
+    ]
+  },
+  {
+    "run_at": "2026-12-27T18:47:18Z",
+    "keywords": [
+      "digital performance",
+      "digital marketing",
+      "marketing manager",
+      "demand generation",
+      "lead generation",
+      "growth marketing"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "digital performance": 10,
+      "digital marketing": 10,
+      "marketing manager": 10,
+      "demand generation": 10,
+      "lead generation": 10,
+      "growth marketing": 10
+    },
+    "new_jobs": 21,
+    "verified_this_run": 1,
+    "remote_ok": 19,
+    "remote_rejected": 85,
+    "pruned_stale": 40,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 0,
+    "remote_classified_by_location": 14,
+    "agency_jobs": 10,
+    "easy_apply_total": 41,
+    "total_jobs_tracked": 115,
+    "errors": [
       "[verify li-4505514875] HTTP 404"
     ]
   }
