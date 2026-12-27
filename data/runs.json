@@ -1,41 +1,5 @@
 [
   {
-    "run_at": "2026-12-25T16:24:21Z",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "tiktok ads",
-      "linkedin ads",
-      "pinterest ads",
-      "paid social"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "meta ads": 10,
-      "facebook ads": 10,
-      "tiktok ads": 10,
-      "linkedin ads": 10,
-      "pinterest ads": 10,
-      "paid social": 10
-    },
-    "new_jobs": 20,
-    "verified_this_run": 2,
-    "remote_ok": 17,
-    "remote_rejected": 117,
-    "pruned_stale": 22,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 2,
-    "remote_classified_by_location": 9,
-    "agency_jobs": 24,
-    "easy_apply_total": 52,
-    "total_jobs_tracked": 164,
-    "errors": [
-      "[facebook ads f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-25T17:15:14Z",
     "keywords": [
       "social media advertising",
@@ -1795,6 +1759,42 @@
     "total_jobs_tracked": 157,
     "errors": [
       "[ai marketing f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-27T15:16:10Z",
+    "keywords": [
+      "gohighlevel",
+      "manychat",
+      "fractional marketing",
+      "performance marketing",
+      "paid media",
+      "media buyer"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "gohighlevel": 10,
+      "manychat": 10,
+      "fractional marketing": 9,
+      "performance marketing": 10,
+      "paid media": 10,
+      "media buyer": 10
+    },
+    "new_jobs": 18,
+    "verified_this_run": 0,
+    "remote_ok": 35,
+    "remote_rejected": 104,
+    "pruned_stale": 22,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 0,
+    "remote_classified_by_location": 11,
+    "agency_jobs": 11,
+    "easy_apply_total": 44,
+    "total_jobs_tracked": 153,
+    "errors": [
+      "[fractional marketing f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
