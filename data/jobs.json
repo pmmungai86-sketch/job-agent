@@ -18,7 +18,9 @@
       "paid media",
       "media buyer",
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "ppc",
+      "google ads"
     ],
     "found_at": "2026-12-27T22:04:44Z",
     "apply_verified": true,
@@ -83,7 +85,9 @@
     "keywords": [
       "performance marketing",
       "paid media",
-      "search engine marketing"
+      "search engine marketing",
+      "ppc",
+      "youtube ads"
     ],
     "found_at": "2026-12-27T22:04:44Z",
     "apply_verified": true,
@@ -100,7 +104,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -134,6 +138,93 @@
     "employer_type": "agency"
   },
   {
+    "id": "li-4506668079",
+    "title": "Vice President of Digital Marketing (Remote, Washington)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/vice-president-of-digital-marketing-remote-washington-at-blacksmith-agency-4506668079",
+    "posted_at": "2026-12-27T19:07:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "found_at": "2026-12-27T23:07:26Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506648707",
+    "title": "Paid Media Manager, Roofing (Remote, Washington)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-roofing-remote-washington-at-blacksmith-agency-4506648707",
+    "posted_at": "2026-12-27T19:05:25Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads",
+      "google shopping"
+    ],
+    "found_at": "2026-12-27T23:05:25Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506664018",
+    "title": "Paid Media Manager, Roofing (Remote, Portland)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-roofing-remote-portland-at-blacksmith-agency-4506664018",
+    "posted_at": "2026-12-27T19:05:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc",
+      "google ads"
+    ],
+    "found_at": "2026-12-27T23:05:24Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506655320",
+    "title": "Paid Media Manager, Roofing (Remote, Seattle)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-roofing-remote-seattle-at-blacksmith-agency-4506655320",
+    "posted_at": "2026-12-27T19:05:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc",
+      "google ads"
+    ],
+    "found_at": "2026-12-27T23:05:24Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506669040",
     "title": "Senior Director of Digital Marketing (Remote, Seattle)",
     "company": "Blacksmith Agency",
@@ -148,7 +239,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "search engine marketing"
+      "search engine marketing",
+      "google shopping"
     ],
     "found_at": "2026-12-27T22:04:47Z",
     "apply_verified": true,
@@ -233,7 +325,8 @@
     "source": "linkedin",
     "keywords": [
       "digital performance",
-      "media buyer"
+      "media buyer",
+      "google ads"
     ],
     "found_at": "2026-12-27T18:43:50Z",
     "apply_verified": true,
@@ -297,7 +390,10 @@
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "ppc",
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-27T22:04:46Z",
     "apply_verified": true,
@@ -601,7 +697,8 @@
       "growth marketing",
       "user acquisition",
       "ecommerce marketing",
-      "paid media"
+      "paid media",
+      "ppc"
     ],
     "found_at": "2026-12-27T17:04:42Z",
     "apply_verified": true,
@@ -697,7 +794,8 @@
       "meta ads",
       "digital advertising",
       "paid acquisition",
-      "hubspot marketing"
+      "hubspot marketing",
+      "microsoft ads"
     ],
     "found_at": "2026-12-27T17:04:42Z",
     "apply_verified": true,
@@ -1041,7 +1139,8 @@
       "search engine marketing",
       "ppc",
       "paid acquisition",
-      "paid search"
+      "paid search",
+      "google ads"
     ],
     "found_at": "2026-12-27T16:02:08Z",
     "apply_verified": true,
@@ -1398,6 +1497,27 @@
     "apply_verified": true
   },
   {
+    "id": "li-4473369066",
+    "title": "Marketing Specialist",
+    "company": "ProMach",
+    "location": "Grafton, WI",
+    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-promach-4473369066",
+    "posted_at": "2026-12-27T14:07:27Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance max"
+    ],
+    "found_at": "2026-12-27T23:07:27Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4475053064",
     "title": "Senior Manager, Paid Search",
     "company": "Grainger",
@@ -1413,7 +1533,9 @@
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-27T16:02:07Z",
     "apply_verified": true,
@@ -1571,7 +1693,7 @@
     "url": "https://www.linkedin.com/jobs/view/us-marketing-manager-at-breedr-4506651267",
     "posted_at": "2026-12-27T13:24:19Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -1631,7 +1753,8 @@
       "media buyer",
       "paid search",
       "search engine marketing",
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-27T15:09:33Z",
     "apply_verified": true,
@@ -1686,7 +1809,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-marketing-at-frontline-source-group-nationwide-staffing-executive-search-4482702491",
     "posted_at": "2026-12-27T13:09:20Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -1803,7 +1926,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1934,7 +2057,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2074,7 +2197,9 @@
       "ppc",
       "youtube ads",
       "meta ads",
-      "paid search"
+      "paid search",
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-27T15:09:33Z",
     "apply_verified": true,
@@ -2319,7 +2444,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2366,7 +2491,8 @@
     "source": "linkedin",
     "keywords": [
       "martech",
-      "ai marketing"
+      "ai marketing",
+      "microsoft ads"
     ],
     "found_at": "2026-12-27T14:29:59Z",
     "apply_verified": true,
@@ -2795,7 +2921,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "user acquisition"
+      "user acquisition",
+      "google shopping"
     ],
     "found_at": "2026-12-27T19:34:39Z",
     "apply_verified": true,
@@ -3090,7 +3217,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital performance"
+      "digital performance",
+      "google shopping"
     ],
     "found_at": "2026-12-27T11:38:44Z",
     "apply_verified": true,
@@ -3171,7 +3299,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -3243,7 +3371,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-growth-marketer-multichannel-digital-advertising-at-firstlight-home-care-of-frisco-4506616724",
     "posted_at": "2026-12-27T00:25:18Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3251,7 +3379,9 @@
     "source": "linkedin",
     "keywords": [
       "fractional marketing",
-      "search engine marketing"
+      "search engine marketing",
+      "google ads",
+      "youtube ads"
     ],
     "found_at": "2026-12-27T00:51:18Z",
     "apply_verified": true,
@@ -3279,7 +3409,10 @@
       "performance marketing",
       "media buyer",
       "paid search",
-      "search engine marketing"
+      "search engine marketing",
+      "ppc",
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-27T18:01:26Z",
     "apply_verified": true,
@@ -3327,7 +3460,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-ribus-inc-4505507264",
     "posted_at": "2026-12-26T23:45:12Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": true,
     "verified": true,
     "verify_attempts": 1,
@@ -3339,52 +3472,6 @@
       "google shopping"
     ],
     "found_at": "2026-12-27T02:45:12Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505290989",
-    "title": "Senior Marketing Specialist, Corporate Locations",
-    "company": "Little Diggers",
-    "location": "Dublin, OH",
-    "url": "https://www.linkedin.com/jobs/view/senior-marketing-specialist-corporate-locations-at-little-diggers-4505290989",
-    "posted_at": "2026-12-26T23:04:46Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer"
-    ],
-    "found_at": "2026-12-27T22:04:46Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506606906",
-    "title": "Social Media and Email Marketing Manager",
-    "company": "Clover and Oaks",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/social-media-and-email-marketing-manager-at-clover-and-oaks-4506606906",
-    "posted_at": "2026-12-26T22:58:40Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "ecommerce marketing",
-      "crm marketing",
-      "lifecycle marketing",
-      "digital marketing"
-    ],
-    "found_at": "2026-12-26T22:59:40Z",
     "apply_verified": true,
     "employer_type": "direct"
   }

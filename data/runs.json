@@ -1,41 +1,5 @@
 [
   {
-    "run_at": "2026-12-26T01:05:37Z",
-    "keywords": [
-      "digital performance",
-      "digital marketing",
-      "marketing manager",
-      "demand generation",
-      "lead generation",
-      "growth marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "digital performance": 10,
-      "digital marketing": 10,
-      "marketing manager": 10,
-      "demand generation": 10,
-      "lead generation": 10,
-      "growth marketing": 10
-    },
-    "new_jobs": 17,
-    "verified_this_run": 0,
-    "remote_ok": 45,
-    "remote_rejected": 110,
-    "pruned_stale": 11,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 8,
-    "remote_classified_by_location": 2,
-    "agency_jobs": 13,
-    "easy_apply_total": 42,
-    "total_jobs_tracked": 182,
-    "errors": [
-      "[digital performance f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-26T02:00:23Z",
     "keywords": [
       "customer acquisition",
@@ -1804,6 +1768,41 @@
     "total_jobs_tracked": 146,
     "errors": [
       "[performance marketing p0] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-27T23:18:28Z",
+    "keywords": [
+      "ppc",
+      "google ads",
+      "google shopping",
+      "performance max",
+      "microsoft ads",
+      "youtube ads"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "ppc": 10,
+      "google ads": 10,
+      "google shopping": 10,
+      "performance max": 10,
+      "microsoft ads": 10,
+      "youtube ads": 0
+    },
+    "new_jobs": 10,
+    "verified_this_run": 0,
+    "remote_ok": 27,
+    "remote_rejected": 110,
+    "pruned_stale": 7,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 0,
+    "remote_classified_by_location": 5,
+    "agency_jobs": 11,
+    "easy_apply_total": 45,
+    "total_jobs_tracked": 149,
+    "errors": [
+      "[youtube ads p0] HTTP 429"
     ]
   }
 ]
