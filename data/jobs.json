@@ -16,7 +16,8 @@
     "keywords": [
       "microsoft ads",
       "digital marketing",
-      "marketing manager"
+      "marketing manager",
+      "ecommerce marketing"
     ],
     "found_at": "2026-12-27T02:45:12Z",
     "apply_verified": true,
@@ -170,13 +171,34 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "fractional marketing"
     ],
     "found_at": "2026-12-27T00:51:18Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4504722060",
+    "title": "Junior Marketing Associate",
+    "company": "TriMkt",
+    "location": "Raleigh-Durham-Chapel Hill Area",
+    "url": "https://www.linkedin.com/jobs/view/junior-marketing-associate-at-trimkt-4504722060",
+    "posted_at": "2026-12-26T19:40:18Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "found_at": "2026-12-27T05:40:18Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -944,7 +966,8 @@
     "source": "linkedin",
     "keywords": [
       "demand generation",
-      "b2b marketing"
+      "b2b marketing",
+      "account-based marketing"
     ],
     "found_at": "2026-12-26T22:03:39Z",
     "apply_verified": true,
@@ -966,7 +989,8 @@
     "source": "linkedin",
     "keywords": [
       "demand generation",
-      "marketing manager"
+      "marketing manager",
+      "account-based marketing"
     ],
     "found_at": "2026-12-26T22:03:39Z",
     "apply_verified": true,
@@ -1094,7 +1118,8 @@
       "demand generation",
       "growth marketing",
       "user acquisition",
-      "retention marketing"
+      "retention marketing",
+      "account-based marketing"
     ],
     "found_at": "2026-12-26T18:41:39Z",
     "apply_verified": true,
@@ -1219,7 +1244,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2392,7 +2417,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-partner-marketing-manager-at-braze-4456772317",
     "posted_at": "2026-12-26T14:03:08Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -2414,7 +2439,7 @@
     "url": "https://www.linkedin.com/jobs/view/sr-marketing-lead-agrigold-at-gdm-4498834258",
     "posted_at": "2026-12-26T14:03:08Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -2502,7 +2527,7 @@
     "url": "https://www.linkedin.com/jobs/view/sales-marketing-business-development-specialist-at-scientific-games-4496133115",
     "posted_at": "2026-12-26T14:02:36Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -2664,7 +2689,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -3376,7 +3401,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -3441,7 +3466,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -3708,7 +3733,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-roylo-partners-4505288409",
     "posted_at": "2026-12-26T11:10:02Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3757,7 +3782,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -3906,7 +3931,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -4315,7 +4340,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-account-executive-growth-mid-market-linkedin-marketing-solutions-at-linkedin-4498594456",
     "posted_at": "2026-12-26T10:21:50Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -4884,45 +4909,6 @@
       "performance marketing"
     ],
     "found_at": "2026-12-26T06:50:44Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4502575273",
-    "title": "Marketing & Brand Specialist / On-site",
-    "company": "gpac",
-    "location": "Milwaukee, WI",
-    "url": "https://www.linkedin.com/jobs/view/marketing-brand-specialist-on-site-at-gpac-4502575273",
-    "posted_at": "2026-12-26T05:31:23Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google ads",
-      "google shopping",
-      "microsoft ads",
-      "meta ads",
-      "linkedin ads",
-      "pinterest ads",
-      "paid social",
-      "digital advertising",
-      "paid acquisition",
-      "digital marketing",
-      "user acquisition",
-      "paid media",
-      "media buyer",
-      "paid search",
-      "search engine marketing",
-      "ppc",
-      "youtube ads",
-      "facebook ads",
-      "social media advertising"
-    ],
-    "found_at": "2026-12-26T05:40:23Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
