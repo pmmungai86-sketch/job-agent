@@ -14,7 +14,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "microsoft ads"
+      "microsoft ads",
+      "digital marketing",
+      "marketing manager"
     ],
     "found_at": "2026-12-27T02:45:12Z",
     "apply_verified": true,
@@ -168,7 +170,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -198,7 +200,8 @@
       "growth marketing",
       "user acquisition",
       "lifecycle marketing",
-      "retention marketing"
+      "retention marketing",
+      "marketing manager"
     ],
     "found_at": "2026-12-26T20:31:25Z",
     "apply_verified": true,
@@ -858,7 +861,8 @@
       "account-based marketing"
     ],
     "found_at": "2026-12-26T21:08:29Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4488569685",
@@ -878,7 +882,8 @@
       "marketing manager"
     ],
     "found_at": "2026-12-26T21:08:29Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4506397954",
@@ -960,7 +965,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "demand generation"
+      "demand generation",
+      "marketing manager"
     ],
     "found_at": "2026-12-26T22:03:39Z",
     "apply_verified": true,
@@ -1074,7 +1080,7 @@
     "url": "https://www.linkedin.com/jobs/view/founding-growth-marketer-at-talentpluto-4506620096",
     "posted_at": "2026-12-26T17:41:39Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -1213,7 +1219,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1316,6 +1322,27 @@
       "martech"
     ],
     "found_at": "2026-12-26T17:58:36Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4480071658",
+    "title": "Marketing Manager",
+    "company": "AVI Foodsystems",
+    "location": "Oberlin, OH",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-avi-foodsystems-4480071658",
+    "posted_at": "2026-12-26T16:48:54Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-27T04:48:54Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1495,6 +1522,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4506393968",
+    "title": "Retail Marketing Manager",
+    "company": "CEO Inc.",
+    "location": "Selma, NC",
+    "url": "https://www.linkedin.com/jobs/view/retail-marketing-manager-at-ceo-inc-4506393968",
+    "posted_at": "2026-12-26T15:48:54Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-27T04:48:54Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4476746166",
     "title": "Performance Marketing Specialist Paid Media Manager",
     "company": "Robert Half",
@@ -1566,7 +1614,8 @@
       "digital performance",
       "user acquisition",
       "search engine marketing",
-      "paid acquisition"
+      "paid acquisition",
+      "marketing manager"
     ],
     "found_at": "2026-12-26T18:41:39Z",
     "apply_verified": true,
@@ -1781,7 +1830,8 @@
       "marketing manager"
     ],
     "found_at": "2026-12-26T21:08:29Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4489834312",
@@ -1801,7 +1851,8 @@
       "marketing manager"
     ],
     "found_at": "2026-12-26T21:08:29Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4475034388",
@@ -2341,7 +2392,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-partner-marketing-manager-at-braze-4456772317",
     "posted_at": "2026-12-26T14:03:08Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -2363,7 +2414,7 @@
     "url": "https://www.linkedin.com/jobs/view/sr-marketing-lead-agrigold-at-gdm-4498834258",
     "posted_at": "2026-12-26T14:03:08Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -2613,7 +2664,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2634,7 +2685,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -3325,7 +3376,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -3390,7 +3441,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -3706,7 +3757,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -3832,9 +3883,9 @@
     "posted_at": "2026-12-26T11:03:10Z",
     "posted_date_only": false,
     "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -4872,30 +4923,6 @@
       "social media advertising"
     ],
     "found_at": "2026-12-26T05:40:23Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504284501",
-    "title": "Paid Social Manager",
-    "company": "WPP Media",
-    "location": "New York, United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-manager-at-wpp-media-4504284501",
-    "posted_at": "2026-12-26T04:48:41Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "paid social",
-      "social media advertising"
-    ],
-    "found_at": "2026-12-26T06:48:41Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
