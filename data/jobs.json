@@ -1,5 +1,26 @@
 [
   {
+    "id": "li-4506616724",
+    "title": "Senior Growth Marketer (Multichannel Digital Advertising)",
+    "company": "FirstLight Home Care of Frisco",
+    "location": "Frisco, TX",
+    "url": "https://www.linkedin.com/jobs/view/senior-growth-marketer-multichannel-digital-advertising-at-firstlight-home-care-of-frisco-4506616724",
+    "posted_at": "2026-12-27T00:25:18Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-27T00:51:18Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506606906",
     "title": "Social Media and Email Marketing Manager",
     "company": "Clover and Oaks",
@@ -17,6 +38,28 @@
       "email marketing"
     ],
     "found_at": "2026-12-26T22:59:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506611608",
+    "title": "Paid Social Media Coordinator",
+    "company": "City Lifestyle",
+    "location": "Kansas City, MO",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-media-coordinator-at-city-lifestyle-4506611608",
+    "posted_at": "2026-12-26T21:53:19Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media",
+      "media buyer"
+    ],
+    "found_at": "2026-12-27T00:53:19Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -40,6 +83,48 @@
     "found_at": "2026-12-26T23:35:37Z",
     "apply_verified": true,
     "employer_type": "agency"
+  },
+  {
+    "id": "li-4505266791",
+    "title": "Marketing Specialist",
+    "company": "Real Estate Investment Services",
+    "location": "San Diego, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-real-estate-investment-services-4505266791",
+    "posted_at": "2026-12-26T19:51:18Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-27T00:51:18Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505510047",
+    "title": "Digital Marketing Specialist",
+    "company": "MemCare Solutions",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-memcare-solutions-4505510047",
+    "posted_at": "2026-12-26T19:51:18Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-27T00:51:18Z",
+    "apply_verified": true,
+    "employer_type": "direct"
   },
   {
     "id": "li-4505298553",
@@ -125,7 +210,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -991,7 +1076,7 @@
     "url": "https://www.linkedin.com/jobs/view/founding-growth-content-lead-at-hatch-4505290757",
     "posted_at": "2026-12-26T17:02:40Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": true,
     "verified": true,
     "verify_attempts": 1,
@@ -1015,7 +1100,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1754,7 +1839,7 @@
     "url": "https://www.linkedin.com/jobs/view/unpaid-integrated-marketing-business-development-intern-at-moomoo-4462525264",
     "posted_at": "2026-12-26T15:02:40Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -2407,7 +2492,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2428,7 +2513,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2667,7 +2752,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2685,7 +2770,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-specialist-ii-at-ptr-global-4489601853",
     "posted_at": "2026-12-26T13:02:40Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -2774,7 +2859,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2933,7 +3018,7 @@
     "url": "https://www.linkedin.com/jobs/view/lead-paid-social-at-ross-stores-inc-4495795730",
     "posted_at": "2026-12-26T12:21:51Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3693,7 +3778,7 @@
     "url": "https://www.linkedin.com/jobs/view/customer-marketing-manager-at-protingent-4497582231",
     "posted_at": "2026-12-26T11:02:40Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3784,7 +3869,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "hubspot marketing"
+      "hubspot marketing",
+      "gohighlevel"
     ],
     "found_at": "2026-12-26T17:58:37Z",
     "apply_verified": true,
@@ -4159,7 +4245,8 @@
       "paid search",
       "search engine marketing",
       "ppc",
-      "paid acquisition"
+      "paid acquisition",
+      "paid media"
     ],
     "found_at": "2026-12-26T12:04:04Z",
     "apply_verified": true,
@@ -4628,7 +4715,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-brand-specialist-on-site-at-gpac-4502575273",
     "posted_at": "2026-12-26T05:31:23Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -4770,51 +4857,5 @@
     "found_at": "2026-12-26T02:47:17Z",
     "apply_verified": true,
     "employer_type": "agency"
-  },
-  {
-    "id": "li-4498211522",
-    "title": "Marketing Performance Associate",
-    "company": "Hospital for Special Surgery",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/marketing-performance-associate-at-hospital-for-special-surgery-4498211522",
-    "posted_at": "2026-12-25T23:51:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing",
-      "digital performance"
-    ],
-    "found_at": "2026-12-26T04:51:38Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505259767",
-    "title": "Head of Growth – Subscription & Customer Acquisition",
-    "company": "The Crown Macro Letter",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/head-of-growth-%E2%80%93-subscription-customer-acquisition-at-the-crown-macro-letter-4505259767",
-    "posted_at": "2026-12-25T23:40:23Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google ads",
-      "meta ads",
-      "youtube ads",
-      "facebook ads"
-    ],
-    "found_at": "2026-12-26T05:40:23Z",
-    "apply_verified": true,
-    "employer_type": "direct"
   }
 ]
