@@ -1,5 +1,26 @@
 [
   {
+    "id": "li-4504721190",
+    "title": "Marketing Manager",
+    "company": "Fine Fettle",
+    "location": "Hartford, CT",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-fine-fettle-4504721190",
+    "posted_at": "2026-12-27T00:45:12Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "microsoft ads"
+    ],
+    "found_at": "2026-12-27T02:45:12Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506616724",
     "title": "Senior Growth Marketer (Multichannel Digital Advertising)",
     "company": "FirstLight Home Care of Frisco",
@@ -18,6 +39,27 @@
       "search engine marketing"
     ],
     "found_at": "2026-12-27T00:51:18Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505507264",
+    "title": "Marketing Manager",
+    "company": "RIBUS, Inc.",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-ribus-inc-4505507264",
+    "posted_at": "2026-12-26T23:45:12Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "microsoft ads"
+    ],
+    "found_at": "2026-12-27T02:45:12Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -59,7 +101,10 @@
     "keywords": [
       "paid media",
       "media buyer",
-      "ppc"
+      "ppc",
+      "meta ads",
+      "facebook ads",
+      "tiktok ads"
     ],
     "found_at": "2026-12-27T00:53:19Z",
     "apply_verified": true,
@@ -118,7 +163,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -212,7 +257,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -589,7 +634,8 @@
     "source": "linkedin",
     "keywords": [
       "facebook ads",
-      "paid social"
+      "paid social",
+      "meta ads"
     ],
     "found_at": "2026-12-26T20:31:25Z",
     "apply_verified": true,
@@ -673,7 +719,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "facebook ads"
+      "facebook ads",
+      "meta ads"
     ],
     "found_at": "2026-12-26T20:31:25Z",
     "apply_verified": true,
@@ -1022,7 +1069,7 @@
     "url": "https://www.linkedin.com/jobs/view/founding-growth-marketer-at-talentpluto-4506620096",
     "posted_at": "2026-12-26T17:41:39Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -1161,7 +1208,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1474,7 +1521,8 @@
       "digital advertising",
       "digital performance",
       "digital marketing",
-      "user acquisition"
+      "user acquisition",
+      "tiktok ads"
     ],
     "found_at": "2026-12-26T18:41:39Z",
     "apply_verified": true,
@@ -2006,7 +2054,8 @@
       "pinterest ads",
       "paid social",
       "social media advertising",
-      "digital advertising"
+      "digital advertising",
+      "tiktok ads"
     ],
     "found_at": "2026-12-26T15:01:07Z",
     "apply_verified": true,
@@ -2467,7 +2516,8 @@
     "keywords": [
       "linkedin ads",
       "facebook ads",
-      "paid social"
+      "paid social",
+      "meta ads"
     ],
     "found_at": "2026-12-26T14:05:58Z",
     "apply_verified": true,
@@ -2515,7 +2565,8 @@
     "keywords": [
       "social media advertising",
       "facebook ads",
-      "tiktok ads"
+      "tiktok ads",
+      "meta ads"
     ],
     "found_at": "2026-12-26T14:08:01Z",
     "apply_verified": true,
@@ -2554,7 +2605,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2575,14 +2626,15 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "tiktok ads"
     ],
     "found_at": "2026-12-26T20:31:26Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4497581740",
@@ -2922,7 +2974,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -3081,7 +3133,7 @@
     "url": "https://www.linkedin.com/jobs/view/lead-paid-social-at-ross-stores-inc-4495795730",
     "posted_at": "2026-12-26T12:21:51Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3140,7 +3192,8 @@
       "social media advertising",
       "growth marketing",
       "digital performance",
-      "user acquisition"
+      "user acquisition",
+      "tiktok ads"
     ],
     "found_at": "2026-12-26T13:21:50Z",
     "apply_verified": true,
@@ -3264,7 +3317,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -3528,7 +3581,8 @@
     "keywords": [
       "media buyer",
       "facebook ads",
-      "meta ads"
+      "meta ads",
+      "tiktok ads"
     ],
     "found_at": "2026-12-26T11:30:45Z",
     "apply_verified": true,
@@ -4127,7 +4181,8 @@
       "ecommerce marketing",
       "retail media",
       "meta ads",
-      "user acquisition"
+      "user acquisition",
+      "tiktok ads"
     ],
     "found_at": "2026-12-26T11:30:43Z",
     "apply_verified": true,
@@ -4163,7 +4218,8 @@
       "retail media",
       "pinterest ads",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "facebook ads"
     ],
     "found_at": "2026-12-26T11:30:43Z",
     "apply_verified": true,
@@ -4507,7 +4563,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-advertising-coordinator-at-advertising-specialty-institute-4498822177",
     "posted_at": "2026-12-26T09:46:08Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -4875,28 +4931,6 @@
       "youtube ads"
     ],
     "found_at": "2026-12-26T04:43:34Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505266749",
-    "title": "Marketing Manager",
-    "company": "The Agent Guild",
-    "location": "Palm Harbor, FL",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-the-agent-guild-4505266749",
-    "posted_at": "2026-12-26T02:31:14Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "digital marketing"
-    ],
-    "found_at": "2026-12-26T02:45:14Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
