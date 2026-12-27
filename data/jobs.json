@@ -1,5 +1,89 @@
 [
   {
+    "id": "li-4490756690",
+    "title": "Brand Marketing Manager",
+    "company": "Aesthetic Partners",
+    "location": "North Raleigh, NC",
+    "url": "https://www.linkedin.com/jobs/view/brand-marketing-manager-at-aesthetic-partners-4490756690",
+    "posted_at": "2026-12-27T11:40:46Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-27T11:42:46Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4456414106",
+    "title": "Senior Paid Growth Marketer",
+    "company": "Fireworks AI",
+    "location": "San Mateo, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-growth-marketer-at-fireworks-ai-4456414106",
+    "posted_at": "2026-12-27T11:22:42Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital advertising"
+    ],
+    "found_at": "2026-12-27T11:36:42Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4446876635",
+    "title": "Manager, Paid Acquisition",
+    "company": "Stepful",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/manager-paid-acquisition-at-stepful-4446876635",
+    "posted_at": "2026-12-27T11:13:42Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital advertising",
+      "paid acquisition"
+    ],
+    "found_at": "2026-12-27T11:36:42Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4482801281",
+    "title": "Product Marketing Manager_AI/Datacenter",
+    "company": "Monolithic Power Systems",
+    "location": "Kirkland, WA",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-ai-datacenter-at-monolithic-power-systems-4482801281",
+    "posted_at": "2026-12-27T10:42:46Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-27T11:42:46Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4489892708",
     "title": "Supervisor, Biddable Media (Paid Social)",
     "company": "Omnicom Media",
@@ -10,7 +94,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -18,6 +102,90 @@
       "paid social"
     ],
     "found_at": "2026-12-27T10:35:33Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4429115411",
+    "title": "Digital Marketing Specialist- Flow Control",
+    "company": "Hayward Holdings, Inc.",
+    "location": "Clemmons, NC",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-flow-control-at-hayward-holdings-inc-4429115411",
+    "posted_at": "2026-12-27T09:40:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-27T11:40:45Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4474588626",
+    "title": "Digital Marketing Manager, Brand",
+    "company": "Trinchero Family Wine and Spirits",
+    "location": "Napa, CA",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-brand-at-trinchero-family-wine-and-spirits-4474588626",
+    "posted_at": "2026-12-27T09:40:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-27T11:40:45Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4482789254",
+    "title": "Senior Digital Marketing Insights Analyst",
+    "company": "Milwaukee Tool",
+    "location": "Milwaukee, WI",
+    "url": "https://www.linkedin.com/jobs/view/senior-digital-marketing-insights-analyst-at-milwaukee-tool-4482789254",
+    "posted_at": "2026-12-27T09:38:44Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital performance"
+    ],
+    "found_at": "2026-12-27T11:38:44Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4481381574",
+    "title": "Paid Search Manager",
+    "company": "Omnicom Media",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/paid-search-manager-at-omnicom-media-4481381574",
+    "posted_at": "2026-12-27T09:36:43Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid acquisition"
+    ],
+    "found_at": "2026-12-27T11:36:43Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -43,7 +211,9 @@
       "facebook ads",
       "linkedin ads",
       "pinterest ads",
-      "paid social"
+      "paid social",
+      "paid acquisition",
+      "digital performance"
     ],
     "found_at": "2026-12-27T09:37:06Z",
     "apply_verified": true,
@@ -65,7 +235,9 @@
     "source": "linkedin",
     "keywords": [
       "fractional marketing",
-      "pinterest ads"
+      "pinterest ads",
+      "paid acquisition",
+      "marketing manager"
     ],
     "found_at": "2026-12-27T07:52:03Z",
     "apply_verified": true,
@@ -136,7 +308,10 @@
       "google ads",
       "microsoft ads",
       "facebook ads",
-      "linkedin ads"
+      "linkedin ads",
+      "paid acquisition",
+      "digital performance",
+      "digital marketing"
     ],
     "found_at": "2026-12-27T07:50:00Z",
     "apply_verified": true,
@@ -160,6 +335,48 @@
       "ai marketing"
     ],
     "found_at": "2026-12-27T07:49:59Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4498211522",
+    "title": "Marketing Performance Associate",
+    "company": "Hospital for Special Surgery",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/marketing-performance-associate-at-hospital-for-special-surgery-4498211522",
+    "posted_at": "2026-12-27T06:38:44Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital performance"
+    ],
+    "found_at": "2026-12-27T11:38:44Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505512317",
+    "title": "Digital Marketing Specialist - Patient Recruitment",
+    "company": "TWU-Center for Women Entrepreneurs",
+    "location": "Omaha, NE",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-patient-recruitment-at-twu-center-for-women-entrepreneurs-4505512317",
+    "posted_at": "2026-12-27T05:40:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-27T11:40:45Z",
+    "apply_verified": true,
     "employer_type": "direct"
   },
   {
@@ -215,7 +432,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -346,9 +563,31 @@
       "social media advertising",
       "digital advertising",
       "paid acquisition",
-      "paid social"
+      "paid social",
+      "digital performance"
     ],
     "found_at": "2026-12-27T00:53:19Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505500470",
+    "title": "Social Media Marketing Manager",
+    "company": "Self-Made BIZ",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/social-media-marketing-manager-at-self-made-biz-4505500470",
+    "posted_at": "2026-12-26T20:36:42Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "social media advertising"
+    ],
+    "found_at": "2026-12-27T11:36:42Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -427,7 +666,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -572,6 +811,27 @@
       "google ads"
     ],
     "found_at": "2026-12-27T01:56:45Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4482313516",
+    "title": "Associate Marketing Manager I, Paid Media",
+    "company": "Learning Resources",
+    "location": "Vernon Hills, IL",
+    "url": "https://www.linkedin.com/jobs/view/associate-marketing-manager-i-paid-media-at-learning-resources-4482313516",
+    "posted_at": "2026-12-26T18:38:44Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital performance"
+    ],
+    "found_at": "2026-12-27T11:38:44Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1138,7 +1398,8 @@
     "source": "linkedin",
     "keywords": [
       "marketing manager",
-      "account-based marketing"
+      "account-based marketing",
+      "digital marketing"
     ],
     "found_at": "2026-12-26T21:08:29Z",
     "employer_type": "direct",
@@ -1271,7 +1532,8 @@
     "keywords": [
       "performance marketing",
       "ppc",
-      "pinterest ads"
+      "pinterest ads",
+      "digital performance"
     ],
     "found_at": "2026-12-26T18:41:38Z",
     "apply_verified": true,
@@ -1421,7 +1683,8 @@
       "user acquisition",
       "retention marketing",
       "account-based marketing",
-      "facebook ads"
+      "facebook ads",
+      "digital marketing"
     ],
     "found_at": "2026-12-26T18:41:39Z",
     "apply_verified": true,
@@ -1596,7 +1859,8 @@
     "keywords": [
       "hubspot marketing",
       "digital performance",
-      "user acquisition"
+      "user acquisition",
+      "digital advertising"
     ],
     "found_at": "2026-12-26T17:58:37Z",
     "apply_verified": true,
@@ -1626,7 +1890,9 @@
       "linkedin ads",
       "demand generation",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "paid acquisition",
+      "digital marketing"
     ],
     "found_at": "2026-12-26T17:58:37Z",
     "apply_verified": true,
@@ -1664,7 +1930,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2245,7 +2511,8 @@
     "keywords": [
       "ecommerce marketing",
       "pinterest ads",
-      "digital advertising"
+      "digital advertising",
+      "digital performance"
     ],
     "found_at": "2026-12-26T16:06:38Z",
     "apply_verified": true,
@@ -2744,7 +3011,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-partner-marketing-manager-at-braze-4456772317",
     "posted_at": "2026-12-26T14:03:08Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -2766,7 +3033,7 @@
     "url": "https://www.linkedin.com/jobs/view/sr-marketing-lead-agrigold-at-gdm-4498834258",
     "posted_at": "2026-12-26T14:03:08Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -2999,7 +3266,8 @@
     "source": "linkedin",
     "keywords": [
       "paid media",
-      "digital advertising"
+      "digital advertising",
+      "paid acquisition"
     ],
     "found_at": "2026-12-26T18:41:39Z",
     "apply_verified": true,
@@ -3523,7 +3791,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -3565,7 +3833,7 @@
     "url": "https://www.linkedin.com/jobs/view/lead-paid-social-at-ross-stores-inc-4495795730",
     "posted_at": "2026-12-26T12:21:51Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3990,482 +4258,10 @@
     "source": "linkedin",
     "keywords": [
       "search engine marketing",
-      "paid search"
+      "paid search",
+      "paid acquisition"
     ],
     "found_at": "2026-12-26T12:04:05Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4490844441",
-    "title": "Senior Media Buyer",
-    "company": "AXRA",
-    "location": "Miami, FL",
-    "url": "https://www.linkedin.com/jobs/view/senior-media-buyer-at-axra-4490844441",
-    "posted_at": "2026-12-26T11:22:45Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "facebook ads",
-      "meta ads",
-      "tiktok ads",
-      "paid social"
-    ],
-    "found_at": "2026-12-26T11:30:45Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4491012440",
-    "title": "Senior Manager, Growth Marketing",
-    "company": "Stepful",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-growth-marketing-at-stepful-4491012440",
-    "posted_at": "2026-12-26T11:21:50Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads",
-      "meta ads",
-      "growth marketing",
-      "user acquisition",
-      "performance marketing",
-      "digital advertising"
-    ],
-    "found_at": "2026-12-26T13:21:50Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4496144621",
-    "title": "Media Buyer",
-    "company": "Centerfield",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/media-buyer-at-centerfield-4496144621",
-    "posted_at": "2026-12-26T11:15:45Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "paid search",
-      "search engine marketing",
-      "ppc",
-      "paid acquisition",
-      "user acquisition",
-      "paid media"
-    ],
-    "found_at": "2026-12-26T11:30:45Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505288409",
-    "title": "Digital Marketing Specialist",
-    "company": "Roylo Partners",
-    "location": "Houston, TX",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-roylo-partners-4505288409",
-    "posted_at": "2026-12-26T11:10:02Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital advertising",
-      "digital performance",
-      "digital marketing",
-      "ecommerce marketing",
-      "youtube ads"
-    ],
-    "found_at": "2026-12-26T14:10:02Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4489295464",
-    "title": "Marketing Coordinator",
-    "company": "Landscape Workshop",
-    "location": "Birmingham, AL",
-    "url": "https://www.linkedin.com/jobs/view/marketing-coordinator-at-landscape-workshop-4489295464",
-    "posted_at": "2026-12-26T11:08:29Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "found_at": "2026-12-26T21:08:29Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4493054811",
-    "title": "Customer Marketing Manager",
-    "company": "Cognition",
-    "location": "New York City Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/customer-marketing-manager-at-cognition-4493054811",
-    "posted_at": "2026-12-26T11:07:43Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 4,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "ai marketing"
-    ],
-    "found_at": "2026-12-26T22:07:43Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4492760557",
-    "title": "Vice President, Trade Marketing",
-    "company": "Keter",
-    "location": "Alpharetta, GA",
-    "url": "https://www.linkedin.com/jobs/view/vice-president-trade-marketing-at-keter-4492760557",
-    "posted_at": "2026-12-26T11:06:39Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retail media"
-    ],
-    "found_at": "2026-12-26T16:06:39Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4498860888",
-    "title": "Sr. Digital Marketing Manager, eCommerce",
-    "company": "Supermicro",
-    "location": "San Jose, CA",
-    "url": "https://www.linkedin.com/jobs/view/sr-digital-marketing-manager-ecommerce-at-supermicro-4498860888",
-    "posted_at": "2026-12-26T11:06:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing",
-      "digital marketing"
-    ],
-    "found_at": "2026-12-26T16:06:38Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4497398465",
-    "title": "Director-Segment Marketing Strategist-Government",
-    "company": "Archer",
-    "location": "Washington, DC",
-    "url": "https://www.linkedin.com/jobs/view/director-segment-marketing-strategist-government-at-archer-4497398465",
-    "posted_at": "2026-12-26T11:04:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-26T16:04:37Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4434580007",
-    "title": "Events & Field Marketing Manager",
-    "company": "Legora",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/events-field-marketing-manager-at-legora-4434580007",
-    "posted_at": "2026-12-26T11:04:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-26T16:04:37Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4482774712",
-    "title": "Vice President, Growth Marketing",
-    "company": "MSC Cruises",
-    "location": "Miami, FL",
-    "url": "https://www.linkedin.com/jobs/view/vice-president-growth-marketing-at-msc-cruises-4482774712",
-    "posted_at": "2026-12-26T11:03:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "found_at": "2026-12-26T15:03:10Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4472631611",
-    "title": "Lead, Growth Marketing",
-    "company": "Redis",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/lead-growth-marketing-at-redis-4472631611",
-    "posted_at": "2026-12-26T11:03:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "found_at": "2026-12-26T15:03:10Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4472997115",
-    "title": "Principal Demand Generation Manager, Campaign Development",
-    "company": "Databricks",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/principal-demand-generation-manager-campaign-development-at-databricks-4472997115",
-    "posted_at": "2026-12-26T11:03:09Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "found_at": "2026-12-26T15:03:09Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4498865742",
-    "title": "Paid Media Associate",
-    "company": "RVO Health",
-    "location": "Charlotte, NC",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-associate-at-rvo-health-4498865742",
-    "posted_at": "2026-12-26T11:02:45Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "ppc",
-      "youtube ads",
-      "digital advertising",
-      "paid acquisition",
-      "digital performance",
-      "digital marketing",
-      "performance marketing",
-      "paid media",
-      "user acquisition",
-      "paid search"
-    ],
-    "found_at": "2026-12-26T11:30:45Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4497582231",
-    "title": "Customer Marketing Manager",
-    "company": "Protingent",
-    "location": "Durham, NC",
-    "url": "https://www.linkedin.com/jobs/view/customer-marketing-manager-at-protingent-4497582231",
-    "posted_at": "2026-12-26T11:02:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-26T18:02:40Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4488587908",
-    "title": "Sr Field Marketing Manager",
-    "company": "Fireworks AI",
-    "location": "New York, United States",
-    "url": "https://www.linkedin.com/jobs/view/sr-field-marketing-manager-at-fireworks-ai-4488587908",
-    "posted_at": "2026-12-26T11:02:36Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-26T16:02:36Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4490782117",
-    "title": "Field Marketing Manager",
-    "company": "Navan",
-    "location": "Austin, TX",
-    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-at-navan-4490782117",
-    "posted_at": "2026-12-26T11:02:36Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-26T16:02:36Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4482182876",
-    "title": "Director, Strategic Growth & Business Development",
-    "company": "DaVita Kidney Care",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/director-strategic-growth-business-development-at-davita-kidney-care-4482182876",
-    "posted_at": "2026-12-26T11:00:35Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "customer acquisition"
-    ],
-    "found_at": "2026-12-26T16:00:35Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504286965",
-    "title": "Field & Partner Marketing Specialist - AMER",
-    "company": "Funnel",
-    "location": "Boston, KY",
-    "url": "https://www.linkedin.com/jobs/view/field-partner-marketing-specialist-amer-at-funnel-4504286965",
-    "posted_at": "2026-12-26T10:58:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing",
-      "gohighlevel"
-    ],
-    "found_at": "2026-12-26T17:58:37Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4497583403",
-    "title": "Lead Marketing Systems Architect",
-    "company": "Klaviyo",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/lead-marketing-systems-architect-at-klaviyo-4497583403",
-    "posted_at": "2026-12-26T10:58:36Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech"
-    ],
-    "found_at": "2026-12-26T17:58:36Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506394614",
-    "title": "Temporary Marketing Coordinator - LBJ School of Public Affairs - (UTEMPS)",
-    "company": "The University of Texas at Austin",
-    "location": "Austin, TX",
-    "url": "https://www.linkedin.com/jobs/view/temporary-marketing-coordinator-lbj-school-of-public-affairs-utemps-at-the-university-of-texas-at-austin-4506394614",
-    "posted_at": "2026-12-26T10:57:43Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-26T11:30:43Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
