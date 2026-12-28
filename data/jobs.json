@@ -1,5 +1,104 @@
 [
   {
+    "id": "li-4505577162",
+    "title": "Paid Media Specialist",
+    "company": "RightHand",
+    "location": "Madrid, Community of Madrid, Spain",
+    "url": "https://es.linkedin.com/jobs/view/paid-media-specialist-at-righthand-4505577162",
+    "posted_at": "2026-12-28T10:16:00Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads",
+      "google shopping"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T10:18:00Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506689663",
+    "title": "Growth Marketing Manager",
+    "company": "Built Different",
+    "location": "Amsterdam, North Holland, Netherlands",
+    "url": "https://nl.linkedin.com/jobs/view/growth-marketing-manager-at-built-different-4506689663",
+    "posted_at": "2026-12-28T10:15:01Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T10:18:01Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506694445",
+    "title": "Senior Performance Marketing Manager",
+    "company": "Azul Solutions",
+    "location": "Hamburg, Germany",
+    "url": "https://de.linkedin.com/jobs/view/senior-performance-marketing-manager-at-azul-solutions-4506694445",
+    "posted_at": "2026-12-28T10:05:00Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads",
+      "google shopping",
+      "microsoft ads"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T10:18:00Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4476330586",
+    "title": "Organic Growth Manager (m/w/d) — ASO, SEO & AI Search - Remote (Deutschlandweit)",
+    "company": "Next Lotto",
+    "location": "Germany",
+    "url": "https://de.linkedin.com/jobs/view/organic-growth-manager-m-w-d-%E2%80%94-aso-seo-ai-search-remote-deutschlandweit-at-next-lotto-4476330586",
+    "posted_at": "2026-12-28T09:52:01Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T10:18:01Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4471805337",
     "title": "B2B Paid Media & Performance Associate",
     "company": "Holman",
@@ -14,7 +113,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid search"
+      "paid search",
+      "microsoft ads"
     ],
     "region": [
       "usa"
@@ -46,6 +146,53 @@
     "found_at": "2026-12-28T09:56:00Z",
     "apply_verified": true,
     "employer_type": "agency"
+  },
+  {
+    "id": "li-4504779652",
+    "title": "Head of Digital Marketing",
+    "company": "LEXIA",
+    "location": "Greater Milan Metropolitan Area",
+    "url": "https://it.linkedin.com/jobs/view/head-of-digital-marketing-at-lexia-4504779652",
+    "posted_at": "2026-12-28T09:18:02Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "microsoft ads"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T10:18:02Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505561503",
+    "title": "Chief Marketing Officer",
+    "company": "MultiPass",
+    "location": "Riga, Latvia",
+    "url": "https://lv.linkedin.com/jobs/view/chief-marketing-officer-at-multipass-4505561503",
+    "posted_at": "2026-12-28T09:18:01Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance max"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T10:18:01Z",
+    "employer_type": "direct"
   },
   {
     "id": "li-4504772952",
@@ -82,14 +229,17 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "media buyer",
       "paid search",
       "search engine marketing",
-      "ppc"
+      "ppc",
+      "google ads",
+      "google shopping",
+      "microsoft ads"
     ],
     "region": [
       "europe"
@@ -116,7 +266,8 @@
       "paid media",
       "paid search",
       "search engine marketing",
-      "ppc"
+      "ppc",
+      "google ads"
     ],
     "region": [
       "europe"
@@ -173,7 +324,9 @@
       "paid search",
       "search engine marketing",
       "sem",
-      "ppc"
+      "ppc",
+      "google ads",
+      "google shopping"
     ],
     "region": [
       "europe"
@@ -202,7 +355,9 @@
       "media buyer",
       "paid search",
       "search engine marketing",
-      "ppc"
+      "ppc",
+      "google ads",
+      "google shopping"
     ],
     "region": [
       "europe"
@@ -295,7 +450,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -319,7 +474,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -343,7 +498,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -353,6 +508,30 @@
       "usa"
     ],
     "found_at": "2026-12-28T09:30:52Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4503585515",
+    "title": "Digital Marketing Lead WDS:lle – Kokenut digimarkkinoija – älä seuraa digimarkkinoinnin murrosta sivusta",
+    "company": "Markkinointitoimisto WDS Oy",
+    "location": "Helsinki, Uusimaa, Finland",
+    "url": "https://fi.linkedin.com/jobs/view/digital-marketing-lead-wds-lle-%E2%80%93-kokenut-digimarkkinoija-%E2%80%93-%C3%A4l%C3%A4-seuraa-digimarkkinoinnin-murrosta-sivusta-at-markkinointitoimisto-wds-oy-4503585515",
+    "posted_at": "2026-12-28T07:18:02Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "microsoft ads"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T10:18:02Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -408,7 +587,10 @@
       "media buyer",
       "paid search",
       "search engine marketing",
-      "ppc"
+      "ppc",
+      "google ads",
+      "google shopping",
+      "microsoft ads"
     ],
     "region": [
       "europe"
@@ -529,7 +711,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -965,7 +1147,9 @@
       "fractional marketing",
       "microsoft ads",
       "youtube ads",
-      "paid search"
+      "paid search",
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-28T06:01:10Z",
     "apply_verified": true,
@@ -1350,7 +1534,8 @@
       "paid media",
       "media buyer",
       "search engine marketing",
-      "ppc"
+      "ppc",
+      "microsoft ads"
     ],
     "region": [
       "europe"
@@ -1903,7 +2088,8 @@
       "ppc",
       "google ads",
       "google shopping",
-      "paid acquisition"
+      "paid acquisition",
+      "microsoft ads"
     ],
     "found_at": "2026-12-27T22:04:46Z",
     "apply_verified": true,
@@ -2436,7 +2622,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "media buyer"
+      "media buyer",
+      "microsoft ads"
     ],
     "found_at": "2026-12-27T22:04:45Z",
     "apply_verified": true,
@@ -2561,7 +2748,8 @@
       "paid acquisition",
       "digital performance",
       "digital marketing",
-      "performance marketing"
+      "performance marketing",
+      "microsoft ads"
     ],
     "found_at": "2026-12-27T18:01:25Z",
     "apply_verified": true,
@@ -2803,7 +2991,8 @@
     "source": "linkedin",
     "keywords": [
       "performance marketing",
-      "search engine marketing"
+      "search engine marketing",
+      "google shopping"
     ],
     "region": [
       "europe"
@@ -2880,7 +3069,8 @@
       "paid acquisition",
       "paid search",
       "google ads",
-      "linkedin ads"
+      "linkedin ads",
+      "microsoft ads"
     ],
     "found_at": "2026-12-27T16:02:08Z",
     "apply_verified": true,
@@ -3585,7 +3775,7 @@
     "url": "https://www.linkedin.com/jobs/view/vice-president-marketing-at-m3-4490741077",
     "posted_at": "2026-12-27T13:39:17Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3658,7 +3848,9 @@
       "media buyer",
       "paid search",
       "search engine marketing",
-      "ppc"
+      "ppc",
+      "google ads",
+      "google shopping"
     ],
     "region": [
       "europe"
@@ -3714,7 +3906,8 @@
     "source": "linkedin",
     "keywords": [
       "paid media",
-      "digital advertising"
+      "digital advertising",
+      "microsoft ads"
     ],
     "found_at": "2026-12-27T15:09:33Z",
     "apply_verified": true,
@@ -3804,7 +3997,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-marketing-at-frontline-source-group-nationwide-staffing-executive-search-4482702491",
     "posted_at": "2026-12-27T13:09:20Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -4299,6 +4492,30 @@
     ]
   },
   {
+    "id": "li-4498211522",
+    "title": "Marketing Performance Associate",
+    "company": "Hospital for Special Surgery",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/marketing-performance-associate-at-hospital-for-special-surgery-4498211522",
+    "posted_at": "2026-12-27T12:15:58Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T10:15:58Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4409636021",
     "title": "Global Paid Media Specialist",
     "company": "Gaia, Inc.",
@@ -4653,7 +4870,9 @@
       "performance marketing",
       "media buyer",
       "search engine marketing",
-      "ppc"
+      "ppc",
+      "google ads",
+      "google shopping"
     ],
     "region": [
       "europe"
@@ -4889,60 +5108,6 @@
       "b2b marketing"
     ],
     "found_at": "2026-12-27T19:34:40Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4489892708",
-    "title": "Supervisor, Biddable Media (Paid Social)",
-    "company": "Omnicom Media",
-    "location": "New York City Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/supervisor-biddable-media-paid-social-at-omnicom-media-4489892708",
-    "posted_at": "2026-12-27T10:02:33Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads",
-      "paid social",
-      "paid media",
-      "media buyer",
-      "ppc",
-      "social media advertising",
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-27T10:35:33Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4497363093",
-    "title": "Search Marketing Specialist",
-    "company": "MediaNews Group",
-    "location": "Denver, CO",
-    "url": "https://www.linkedin.com/jobs/view/search-marketing-specialist-at-medianews-group-4497363093",
-    "posted_at": "2026-12-27T10:02:08Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-27T16:02:08Z",
     "apply_verified": true,
     "employer_type": "direct",
     "region": [

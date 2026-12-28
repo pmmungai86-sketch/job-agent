@@ -1,38 +1,5 @@
 [
   {
-    "run_at": "2026-12-26T12:11:05Z",
-    "keywords": [
-      "paid search",
-      "search engine marketing",
-      "sem",
-      "ppc",
-      "google ads",
-      "google shopping"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "paid search": 10,
-      "search engine marketing": 10,
-      "sem": 10,
-      "ppc": 10,
-      "google ads": 10,
-      "google shopping": 10
-    },
-    "new_jobs": 10,
-    "verified_this_run": 0,
-    "remote_ok": 44,
-    "remote_rejected": 109,
-    "pruned_stale": 10,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 1,
-    "remote_classified_by_location": 4,
-    "agency_jobs": 5,
-    "easy_apply_total": 40,
-    "total_jobs_tracked": 174,
-    "errors": []
-  },
-  {
     "run_at": "2026-12-26T13:28:32Z",
     "keywords": [
       "performance max",
@@ -1817,6 +1784,52 @@
     "errors": [
       "[europe/paid search f_AL] HTTP 429",
       "[europe/sem f_AL] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-28T10:25:16Z",
+    "keywords": [
+      "google ads",
+      "google shopping",
+      "performance max",
+      "microsoft ads"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "google ads@usa": 10,
+      "google shopping@usa": 10,
+      "performance max@usa": 0,
+      "microsoft ads@usa": 10,
+      "google ads@europe": 10,
+      "google shopping@europe": 10,
+      "performance max@europe": 10,
+      "microsoft ads@europe": 10
+    },
+    "new_jobs": 12,
+    "verified_this_run": 0,
+    "remote_ok": 37,
+    "remote_rejected": 132,
+    "pruned_stale": 6,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 0,
+    "remote_classified_by_location": 7,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 170,
+      "europe": 28
+    },
+    "agency_jobs": 19,
+    "easy_apply_total": 68,
+    "total_jobs_tracked": 195,
+    "errors": [
+      "[usa/performance max p0] HTTP 429",
+      "[usa/microsoft ads f_AL] HTTP 429",
+      "[europe/performance max f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
 ]
