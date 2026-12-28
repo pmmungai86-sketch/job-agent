@@ -1,5 +1,28 @@
 [
   {
+    "id": "li-4490996750",
+    "title": "Digital Paid Media Director",
+    "company": "The Academies of Math and Science",
+    "location": "Tempe, AZ",
+    "url": "https://www.linkedin.com/jobs/view/digital-paid-media-director-at-the-academies-of-math-and-science-4490996750",
+    "posted_at": "2026-12-28T22:57:13Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T23:39:13Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506868413",
     "title": "Google Ads/PPC Manager",
     "company": "Real Estate Bees",
@@ -10,7 +33,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -34,7 +57,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -70,6 +93,57 @@
     "found_at": "2026-12-28T22:40:34Z",
     "apply_verified": true,
     "employer_type": "agency"
+  },
+  {
+    "id": "li-4506852307",
+    "title": "Digital Marketing Specialist · Social Ads",
+    "company": "Agencia Sheridan",
+    "location": "Madrid, Community of Madrid, Spain",
+    "url": "https://es.linkedin.com/jobs/view/digital-marketing-specialist-%C2%B7-social-ads-at-agencia-sheridan-4506852307",
+    "posted_at": "2026-12-28T21:41:15Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "facebook ads",
+      "linkedin ads"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T23:41:15Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505820092",
+    "title": "Paid Social Marketing Manager",
+    "company": "Add3",
+    "location": "Seattle, WA",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-marketing-manager-at-add3-4505820092",
+    "posted_at": "2026-12-28T21:39:13Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads",
+      "linkedin ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T23:39:13Z",
+    "apply_verified": true,
+    "employer_type": "direct"
   },
   {
     "id": "li-4506304799",
@@ -145,7 +219,9 @@
       "search engine marketing",
       "ppc",
       "google ads",
-      "youtube ads"
+      "youtube ads",
+      "facebook ads",
+      "linkedin ads"
     ],
     "region": [
       "usa"
@@ -258,6 +334,29 @@
     ],
     "found_at": "2026-12-28T21:40:30Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4503077459",
+    "title": "Performance Marketing Manager",
+    "company": "Ramsey Solutions",
+    "location": "Nashville, TN",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-ramsey-solutions-4503077459",
+    "posted_at": "2026-12-28T19:39:13Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T23:39:13Z",
     "employer_type": "direct"
   },
   {
@@ -419,7 +518,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "media buyer"
+      "media buyer",
+      "meta ads",
+      "tiktok ads"
     ],
     "region": [
       "europe"
@@ -446,7 +547,8 @@
       "paid media",
       "media buyer",
       "ppc",
-      "microsoft ads"
+      "microsoft ads",
+      "linkedin ads"
     ],
     "region": [
       "europe"
@@ -794,6 +896,52 @@
     ],
     "found_at": "2026-12-28T21:40:29Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506848160",
+    "title": "Paid Social Media Manager (Remote, Miami)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-media-manager-remote-miami-at-blacksmith-agency-4506848160",
+    "posted_at": "2026-12-28T18:39:13Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T23:39:13Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506838602",
+    "title": "Paid Social Media Manager (Remote, Minneapolis)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-media-manager-remote-minneapolis-at-blacksmith-agency-4506838602",
+    "posted_at": "2026-12-28T18:39:13Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T23:39:13Z",
     "employer_type": "direct"
   },
   {
@@ -1313,7 +1461,8 @@
     "source": "linkedin",
     "keywords": [
       "ai marketing",
-      "google ads"
+      "google ads",
+      "linkedin ads"
     ],
     "region": [
       "europe"
@@ -1637,7 +1786,8 @@
       "performance marketing",
       "paid media",
       "ppc",
-      "youtube ads"
+      "youtube ads",
+      "linkedin ads"
     ],
     "region": [
       "usa"
@@ -1665,7 +1815,8 @@
       "performance marketing",
       "media buyer",
       "search engine marketing",
-      "youtube ads"
+      "youtube ads",
+      "linkedin ads"
     ],
     "region": [
       "usa"
@@ -1894,6 +2045,31 @@
       "usa"
     ],
     "found_at": "2026-12-28T17:43:34Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506826035",
+    "title": "Paid Social Consultant",
+    "company": "Making Science",
+    "location": "Madrid, Community of Madrid, Spain",
+    "url": "https://es.linkedin.com/jobs/view/paid-social-consultant-at-making-science-4506826035",
+    "posted_at": "2026-12-28T16:41:15Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "facebook ads"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T23:41:15Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -2205,7 +2381,8 @@
       "account-based marketing",
       "b2b marketing",
       "ai marketing",
-      "search engine marketing"
+      "search engine marketing",
+      "linkedin ads"
     ],
     "region": [
       "usa"
@@ -2450,7 +2627,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "youtube ads"
+      "youtube ads",
+      "tiktok ads"
     ],
     "region": [
       "europe"
@@ -2531,7 +2709,8 @@
       "search engine marketing",
       "ppc",
       "google ads",
-      "google shopping"
+      "google shopping",
+      "linkedin ads"
     ],
     "region": [
       "europe"
@@ -2687,7 +2866,8 @@
     "source": "linkedin",
     "keywords": [
       "digital marketing",
-      "gohighlevel"
+      "gohighlevel",
+      "linkedin ads"
     ],
     "region": [
       "europe"
@@ -2750,7 +2930,8 @@
       "user acquisition",
       "performance marketing",
       "paid media",
-      "ppc"
+      "ppc",
+      "facebook ads"
     ],
     "region": [
       "usa"
@@ -3023,7 +3204,8 @@
     "keywords": [
       "paid acquisition",
       "google ads",
-      "google shopping"
+      "google shopping",
+      "linkedin ads"
     ],
     "region": [
       "europe"
@@ -3524,7 +3706,9 @@
     "source": "linkedin",
     "keywords": [
       "paid social",
-      "social media advertising"
+      "social media advertising",
+      "meta ads",
+      "tiktok ads"
     ],
     "region": [
       "europe"
@@ -4661,7 +4845,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-coordinator-at-lai-turner-law-firm-pllc-4505005025",
     "posted_at": "2026-12-28T11:59:58Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -5475,7 +5659,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-marketing-associate-at-moritz-4505560888",
     "posted_at": "2026-12-28T10:59:58Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -7459,6 +7643,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505811816",
+    "title": "Paid Digital Marketing Specialist",
+    "company": "Zumub",
+    "location": "Lisbon, Lisbon, Portugal",
+    "url": "https://pt.linkedin.com/jobs/view/paid-digital-marketing-specialist-at-zumub-4505811816",
+    "posted_at": "2026-12-28T00:43:16Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "tiktok ads"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T23:43:16Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4497266336",
     "title": "Sr. Marketing Operations Specialist",
     "company": "Pulmonx Corporation",
@@ -7553,162 +7760,6 @@
       "google shopping"
     ],
     "found_at": "2026-12-28T06:01:10Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4505523957",
-    "title": "Manager, Marketing & Personalization Technology",
-    "company": "Ledgent Technology",
-    "location": "Katy, TX",
-    "url": "https://www.linkedin.com/jobs/view/manager-marketing-personalization-technology-at-ledgent-technology-4505523957",
-    "posted_at": "2026-12-27T23:20:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "marketing operations",
-      "martech"
-    ],
-    "found_at": "2026-12-28T03:20:42Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4506672155",
-    "title": "Head of Product Marketing",
-    "company": "AegisAI Security",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/head-of-product-marketing-at-aegisai-security-4506672155",
-    "posted_at": "2026-12-27T23:20:39Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing",
-      "ai marketing"
-    ],
-    "found_at": "2026-12-28T03:20:39Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4504753218",
-    "title": "Marketing Data Analyst",
-    "company": "Independence Pet Group",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/marketing-data-analyst-at-independence-pet-group-4504753218",
-    "posted_at": "2026-12-27T23:05:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital performance"
-    ],
-    "found_at": "2026-12-28T01:05:37Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4505536350",
-    "title": "Social Media Marketing Manager",
-    "company": "Engtal",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/social-media-marketing-manager-at-engtal-4505536350",
-    "posted_at": "2026-12-27T23:05:35Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "social media advertising"
-    ],
-    "found_at": "2026-12-28T01:05:35Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4504742661",
-    "title": "Digital Marketing Manager",
-    "company": "Zipie",
-    "location": "Lexington, KY",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-zipie-4504742661",
-    "posted_at": "2026-12-27T22:59:52Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "pinterest ads",
-      "digital advertising",
-      "digital marketing"
-    ],
-    "found_at": "2026-12-27T23:59:52Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4505541144",
-    "title": "Head of Growth",
-    "company": "raizz",
-    "location": "San Francisco Bay Area",
-    "url": "https://www.linkedin.com/jobs/view/head-of-growth-at-raizz-4505541144",
-    "posted_at": "2026-12-27T22:59:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "paid social",
-      "growth marketing",
-      "user acquisition",
-      "retention marketing",
-      "performance marketing"
-    ],
-    "found_at": "2026-12-27T23:59:48Z",
     "apply_verified": true,
     "employer_type": "direct",
     "region": [
