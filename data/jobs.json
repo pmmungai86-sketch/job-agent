@@ -1,5 +1,48 @@
 [
   {
+    "id": "li-4504742661",
+    "title": "Digital Marketing Manager",
+    "company": "Zipie",
+    "location": "Lexington, KY",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-zipie-4504742661",
+    "posted_at": "2026-12-27T22:59:52Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "pinterest ads"
+    ],
+    "found_at": "2026-12-27T23:59:52Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505541144",
+    "title": "Head of Growth",
+    "company": "raizz",
+    "location": "San Francisco Bay Area",
+    "url": "https://www.linkedin.com/jobs/view/head-of-growth-at-raizz-4505541144",
+    "posted_at": "2026-12-27T22:59:48Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "paid social"
+    ],
+    "found_at": "2026-12-27T23:59:48Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505530606",
     "title": "Head of Digital Growth (Paid)",
     "company": "Naked Sundays SPF",
@@ -20,7 +63,13 @@
       "paid search",
       "search engine marketing",
       "ppc",
-      "google ads"
+      "google ads",
+      "meta ads",
+      "facebook ads",
+      "tiktok ads",
+      "linkedin ads",
+      "pinterest ads",
+      "paid social"
     ],
     "found_at": "2026-12-27T22:04:44Z",
     "apply_verified": true,
@@ -87,9 +136,35 @@
       "paid media",
       "search engine marketing",
       "ppc",
-      "youtube ads"
+      "youtube ads",
+      "meta ads",
+      "facebook ads",
+      "tiktok ads",
+      "pinterest ads",
+      "paid social"
     ],
     "found_at": "2026-12-27T22:04:44Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506665270",
+    "title": "Performance Marketing Strategist",
+    "company": "Clients Blackbox, Inc.",
+    "location": "Frisco, TX",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-strategist-at-clients-blackbox-inc-4506665270",
+    "posted_at": "2026-12-27T19:59:49Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads"
+    ],
+    "found_at": "2026-12-27T23:59:49Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -104,7 +179,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -124,14 +199,15 @@
     "url": "https://www.linkedin.com/jobs/view/enterprise-marketing-copywriter-b2b-abm-at-creative-circle-4504734822",
     "posted_at": "2026-12-27T19:08:47Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ai marketing"
+      "ai marketing",
+      "linkedin ads"
     ],
     "found_at": "2026-12-27T21:08:47Z",
     "apply_verified": true,
@@ -285,6 +361,69 @@
       "media buyer"
     ],
     "found_at": "2026-12-27T22:04:45Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506665022",
+    "title": "Director of Growth Marketing (Remote, Las Vegas)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/director-of-growth-marketing-remote-las-vegas-at-blacksmith-agency-4506665022",
+    "posted_at": "2026-12-27T18:59:51Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-27T23:59:51Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506659195",
+    "title": "Senior Director of Digital Marketing (Remote, Las Vegas)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-director-of-digital-marketing-remote-las-vegas-at-blacksmith-agency-4506659195",
+    "posted_at": "2026-12-27T18:59:51Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-27T23:59:51Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506669143",
+    "title": "Founding Marketing Lead",
+    "company": "Raydar",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/founding-marketing-lead-at-raydar-4506669143",
+    "posted_at": "2026-12-27T18:59:48Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads"
+    ],
+    "found_at": "2026-12-27T23:59:48Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -698,7 +837,9 @@
       "user acquisition",
       "ecommerce marketing",
       "paid media",
-      "ppc"
+      "ppc",
+      "facebook ads",
+      "tiktok ads"
     ],
     "found_at": "2026-12-27T17:04:42Z",
     "apply_verified": true,
@@ -783,7 +924,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-coordinator-growth-performance-at-elysian-head-spa-4505537011",
     "posted_at": "2026-12-27T16:24:42Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -830,7 +971,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-ff-inc-4505516926",
     "posted_at": "2026-12-27T16:04:43Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -939,7 +1080,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-sfos-at-addepar-4430147909",
     "posted_at": "2026-12-27T16:01:24Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -985,7 +1126,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "social media advertising"
+      "social media advertising",
+      "tiktok ads"
     ],
     "found_at": "2026-12-27T18:01:24Z",
     "apply_verified": true,
@@ -1140,7 +1282,8 @@
       "ppc",
       "paid acquisition",
       "paid search",
-      "google ads"
+      "google ads",
+      "linkedin ads"
     ],
     "found_at": "2026-12-27T16:02:08Z",
     "apply_verified": true,
@@ -1229,7 +1372,8 @@
       "meta ads",
       "facebook ads",
       "pinterest ads",
-      "paid social"
+      "paid social",
+      "tiktok ads"
     ],
     "found_at": "2026-12-27T17:04:41Z",
     "apply_verified": true,
@@ -1263,6 +1407,50 @@
     "found_at": "2026-12-27T15:09:32Z",
     "apply_verified": true,
     "employer_type": "direct"
+  },
+  {
+    "id": "li-4505535003",
+    "title": "Meta Ads Account Manager",
+    "company": "Remote Hunter",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/meta-ads-account-manager-at-remote-hunter-4505535003",
+    "posted_at": "2026-12-27T14:59:51Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "found_at": "2026-12-27T23:59:51Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4490794547",
+    "title": "Paid Social Supervisor - Agency",
+    "company": "Method Recruiting, a 3x Inc. 5000 company",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-supervisor-agency-at-method-recruiting-a-3x-inc-5000-company-4490794547",
+    "posted_at": "2026-12-27T14:59:49Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads",
+      "tiktok ads",
+      "paid social"
+    ],
+    "found_at": "2026-12-27T23:59:49Z",
+    "apply_verified": true,
+    "employer_type": "agency"
   },
   {
     "id": "li-4489834311",
@@ -1448,7 +1636,8 @@
       "youtube ads",
       "social media advertising",
       "digital advertising",
-      "paid media"
+      "paid media",
+      "meta ads"
     ],
     "found_at": "2026-12-27T15:09:33Z",
     "apply_verified": true,
@@ -1564,6 +1753,30 @@
       "lifecycle marketing"
     ],
     "found_at": "2026-12-27T14:29:55Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505513861",
+    "title": "Paid Social Manager",
+    "company": "Remote Hunter",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-manager-at-remote-hunter-4505513861",
+    "posted_at": "2026-12-27T13:59:48Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "facebook ads",
+      "linkedin ads",
+      "paid social"
+    ],
+    "found_at": "2026-12-27T23:59:48Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1795,7 +2008,8 @@
       "digital marketing",
       "demand generation",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "tiktok ads"
     ],
     "found_at": "2026-12-27T15:09:32Z",
     "apply_verified": true,
@@ -1926,7 +2140,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2057,7 +2271,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2444,7 +2658,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2565,7 +2779,9 @@
       "youtube ads",
       "meta ads",
       "paid social",
-      "user acquisition"
+      "user acquisition",
+      "facebook ads",
+      "tiktok ads"
     ],
     "found_at": "2026-12-27T11:36:42Z",
     "apply_verified": true,
@@ -2698,7 +2914,8 @@
       "paid media",
       "media buyer",
       "ppc",
-      "social media advertising"
+      "social media advertising",
+      "tiktok ads"
     ],
     "found_at": "2026-12-27T10:35:33Z",
     "apply_verified": true,
@@ -2922,7 +3139,8 @@
     "source": "linkedin",
     "keywords": [
       "user acquisition",
-      "google shopping"
+      "google shopping",
+      "meta ads"
     ],
     "found_at": "2026-12-27T19:34:39Z",
     "apply_verified": true,
@@ -3050,7 +3268,8 @@
       "google shopping",
       "youtube ads",
       "digital advertising",
-      "demand generation"
+      "demand generation",
+      "tiktok ads"
     ],
     "found_at": "2026-12-27T09:37:06Z",
     "apply_verified": true,
@@ -3120,7 +3339,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-social-lead-%E2%80%93-health-amp-wellness-sk-32559-at-skill-4504703359",
     "posted_at": "2026-12-27T06:52:03Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3129,7 +3348,8 @@
     "keywords": [
       "fractional marketing",
       "pinterest ads",
-      "paid social"
+      "paid social",
+      "tiktok ads"
     ],
     "found_at": "2026-12-27T07:52:03Z",
     "apply_verified": true,
@@ -3384,94 +3604,6 @@
       "youtube ads"
     ],
     "found_at": "2026-12-27T00:51:18Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4491021214",
-    "title": "SEM Specialist, Homes.com",
-    "company": "Homes.com",
-    "location": "Irvine, CA",
-    "url": "https://www.linkedin.com/jobs/view/sem-specialist-homes-com-at-homes-com-4491021214",
-    "posted_at": "2026-12-27T00:00:00Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid acquisition",
-      "digital performance",
-      "demand generation",
-      "user acquisition",
-      "performance marketing",
-      "media buyer",
-      "paid search",
-      "search engine marketing",
-      "ppc",
-      "google ads",
-      "google shopping"
-    ],
-    "found_at": "2026-12-27T18:01:26Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4489864443",
-    "title": "Digital Marketing Lead Analyst",
-    "company": "Citi",
-    "location": "Charlotte, NC",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-lead-analyst-at-citi-4489864443",
-    "posted_at": "2026-12-27T00:00:00Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retention marketing",
-      "marketing automation",
-      "marketing operations",
-      "search engine marketing",
-      "digital advertising",
-      "digital performance",
-      "digital marketing",
-      "demand generation",
-      "growth marketing",
-      "user acquisition",
-      "crm marketing",
-      "martech",
-      "ai marketing",
-      "performance marketing"
-    ],
-    "found_at": "2026-12-27T14:29:56Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505507264",
-    "title": "Marketing Manager",
-    "company": "RIBUS, Inc.",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-ribus-inc-4505507264",
-    "posted_at": "2026-12-26T23:45:12Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "microsoft ads",
-      "hubspot marketing",
-      "google shopping"
-    ],
-    "found_at": "2026-12-27T02:45:12Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
