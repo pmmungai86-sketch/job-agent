@@ -1,41 +1,5 @@
 [
   {
-    "run_at": "2026-12-26T18:10:11Z",
-    "keywords": [
-      "martech",
-      "ai marketing",
-      "hubspot marketing",
-      "gohighlevel",
-      "manychat",
-      "fractional marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "martech": 10,
-      "ai marketing": 10,
-      "hubspot marketing": 10,
-      "gohighlevel": 10,
-      "manychat": 10,
-      "fractional marketing": 10
-    },
-    "new_jobs": 32,
-    "verified_this_run": 1,
-    "remote_ok": 43,
-    "remote_rejected": 131,
-    "pruned_stale": 8,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 3,
-    "remote_classified_by_location": 19,
-    "agency_jobs": 11,
-    "easy_apply_total": 43,
-    "total_jobs_tracked": 196,
-    "errors": [
-      "[ai marketing f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-26T18:48:27Z",
     "keywords": [
       "performance marketing",
@@ -1871,6 +1835,50 @@
     "errors": [
       "[europe/tiktok ads p0] HTTP 429",
       "[europe/tiktok ads f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-28T15:10:15Z",
+    "keywords": [
+      "pinterest ads",
+      "paid social",
+      "social media advertising",
+      "digital advertising"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "pinterest ads@usa": 10,
+      "paid social@usa": 10,
+      "social media advertising@usa": 10,
+      "digital advertising@usa": 10,
+      "pinterest ads@europe": 10,
+      "paid social@europe": 10,
+      "social media advertising@europe": 0,
+      "digital advertising@europe": 10
+    },
+    "new_jobs": 20,
+    "verified_this_run": 2,
+    "remote_ok": 38,
+    "remote_rejected": 99,
+    "pruned_stale": 18,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 4,
+    "remote_classified_by_location": 9,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 128,
+      "europe": 42
+    },
+    "agency_jobs": 17,
+    "easy_apply_total": 65,
+    "total_jobs_tracked": 166,
+    "errors": [
+      "[europe/social media advertising p0] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
