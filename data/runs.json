@@ -1,40 +1,5 @@
 [
   {
-    "run_at": "2026-12-26T13:28:32Z",
-    "keywords": [
-      "performance max",
-      "microsoft ads",
-      "youtube ads",
-      "meta ads",
-      "facebook ads",
-      "tiktok ads"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "performance max": 10,
-      "microsoft ads": 10,
-      "youtube ads": 10,
-      "meta ads": 10,
-      "facebook ads": 10,
-      "tiktok ads": 10
-    },
-    "new_jobs": 21,
-    "verified_this_run": 0,
-    "remote_ok": 42,
-    "remote_rejected": 102,
-    "pruned_stale": 28,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 4,
-    "remote_classified_by_location": 12,
-    "agency_jobs": 3,
-    "easy_apply_total": 39,
-    "total_jobs_tracked": 163,
-    "errors": [
-      "[meta ads f_AL] HTTP 429"
-    ]
-  },
-  {
     "run_at": "2026-12-26T14:16:33Z",
     "keywords": [
       "linkedin ads",
@@ -1831,5 +1796,46 @@
       "[europe/performance max f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
+  },
+  {
+    "run_at": "2026-12-28T11:01:57Z",
+    "keywords": [
+      "youtube ads",
+      "meta ads",
+      "facebook ads",
+      "tiktok ads"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "youtube ads@usa": 10,
+      "meta ads@usa": 10,
+      "facebook ads@usa": 10,
+      "tiktok ads@usa": 10,
+      "youtube ads@europe": 10,
+      "meta ads@europe": 10,
+      "facebook ads@europe": 10,
+      "tiktok ads@europe": 10
+    },
+    "new_jobs": 10,
+    "verified_this_run": 2,
+    "remote_ok": 39,
+    "remote_rejected": 133,
+    "pruned_stale": 7,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 0,
+    "remote_classified_by_location": 4,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 169,
+      "europe": 32
+    },
+    "agency_jobs": 21,
+    "easy_apply_total": 69,
+    "total_jobs_tracked": 198,
+    "errors": []
   }
 ]
