@@ -41,6 +41,15 @@ CATEGORIES = [
     ("suggestion", re.compile(r"jobs? you may be (?:interested in)|job alert|new jobs? (?:match|for) your|recommended jobs?", re.I)),
 ]
 
+# Never shown, even if they look job-related: auto-responses and LinkedIn's
+# own confirmations/teasers the user explicitly filtered out.
+NOISE = re.compile(
+    r"automatic reply|auto-reply|autoreply|out of office|"
+    r"you applied to|application (?:was )?sent to|your application (?:was )?sent|"
+    r"application (?:was )?viewed|viewed your application",
+    re.I,
+)
+
 # A message is job-related if it matches any of these signals
 RELEVANT = re.compile(
     r"job|offer|interview|applicat|position|role|hiring|recruit|candidate|"
@@ -51,6 +60,8 @@ RELEVANT_SENDERS = re.compile(r"linkedin\.com|@(?:glassdoor|indeed|ziprecruiter|
 
 
 def categorize(subject, frm, body):
+    if NOISE.search(subject or "") or NOISE.search(body[:300]):
+        return None
     haystack = f"{subject} {body[:600]}"
     for name, rx in CATEGORIES:
         if rx.search(subject) or rx.search(body[:600]):
@@ -113,6 +124,8 @@ def main():
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     emails = load(EMAILS_FILE, [])
+    # also drop previously collected emails that are now on the noise list
+    emails = [e for e in emails if not NOISE.search(e.get("subject", ""))]
     state = load(STATE_FILE, {})
     seen_ids = {e.get("message_id") for e in emails}
     last_uid = int(state.get("last_uid", 0))
@@ -157,6 +170,11 @@ def main():
         if status != "OK" or not msg_data or msg_data[0] is None:
             continue
         msg = email.message_from_bytes(msg_data[0][1])
+        # machine-generated auto-responses (vacation replies etc.)
+        auto_submitted = (msg.get("Auto-Submitted") or "").strip().lower()
+        if auto_submitted and auto_submitted != "no":
+            max_uid = max(max_uid, uid)
+            continue
         subject = decode(msg.get("Subject", ""))
         frm = decode(msg.get("From", ""))
         date = msg.get("Date", "")
