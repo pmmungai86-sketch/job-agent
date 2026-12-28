@@ -129,20 +129,35 @@
   </div>
   <div class="filters" id="keywordChips"></div>
 
-  <section id="jobsSection">
-    <h2>Jobs found</h2>
-    <div id="jobs"></div>
-  </section>
+  <div class="filters" id="tabs">
+    <button class="chip active" id="tabJobs">💼 Jobs</button>
+    <button class="chip" id="tabEmails">📧 Job emails <span id="emailCount"></span></button>
+  </div>
 
-  <section>
-    <h2>Agent run history</h2>
-    <div id="runs"></div>
-  </section>
+  <div id="jobsView">
+    <section id="jobsSection">
+      <h2>Jobs found</h2>
+      <div id="jobs"></div>
+    </section>
+
+    <section>
+      <h2>Agent run history</h2>
+      <div id="runs"></div>
+    </section>
+  </div>
+
+  <div id="emailsView" style="display:none">
+    <section>
+      <h2>Job-related emails</h2>
+      <p class="status" id="emailStatus"></p>
+      <div id="emails"></div>
+    </section>
+  </div>
 
 <script>
 const APPLIED_KEY = "ja-applied";
 const state = {
-  jobs: [], runs: [], query: "", apply: "easy", time: "all", keyword: "all", employer: "all", region: "all",
+  jobs: [], runs: [], emails: [], query: "", apply: "easy", time: "all", keyword: "all", employer: "all", region: "all",
   applied: new Set(JSON.parse(localStorage.getItem(APPLIED_KEY) || "[]"))
 };
 
@@ -308,8 +323,15 @@ async function load() {
   } catch (e) {
     document.getElementById("status").textContent = "Could not load data files.";
   }
+  try {
+    const emailsRes = await fetch("data/emails.json?t=" + Date.now());
+    if (emailsRes.ok) {
+      state.emails = await emailsRes.json();
+      state.emails.sort((a, b) => (b.date || b.found_at || "").localeCompare(a.date || a.found_at || ""));
+    }
+  } catch (e) { /* Emails tab stays empty until Gmail is configured */ }
   updateStatus();
-  renderChips(); renderJobs(); renderRuns();
+  renderChips(); renderJobs(); renderRuns(); renderEmails();
   btn.disabled = false;
   btn.textContent = "↻ Refresh";
 }
@@ -321,6 +343,42 @@ function statusAge() {
 }
 
 document.getElementById("search").addEventListener("input", e => { state.query = e.target.value; renderJobs(); });
+
+document.getElementById("tabJobs").addEventListener("click", () => setTab("jobs"));
+document.getElementById("tabEmails").addEventListener("click", () => setTab("emails"));
+
+function setTab(tab) {
+  document.getElementById("jobsView").style.display = tab === "jobs" ? "" : "none";
+  document.getElementById("emailsView").style.display = tab === "emails" ? "" : "none";
+  document.getElementById("tabJobs").classList.toggle("active", tab === "jobs");
+  document.getElementById("tabEmails").classList.toggle("active", tab === "emails");
+}
+
+function renderEmails() {
+  const el = document.getElementById("emails");
+  const emails = state.emails || [];
+  document.getElementById("emailCount").textContent = emails.length ? `(${emails.length})` : "";
+  document.getElementById("emailStatus").textContent = emails.length
+    ? "Newest first · click an email to open it in Gmail"
+    : "No job-related emails collected yet. Add the Gmail secrets (GMAIL_ADDRESS, GMAIL_APP_PASSWORD) and the next run fills this tab.";
+  const labels = { offer: "🎉 Offer", interview: "📅 Interview", response: "✉️ Response", rejection: "❌ Rejection", suggestion: "💡 Job idea" };
+  const colors = { offer: "var(--green)", interview: "var(--accent)", response: "var(--amber)", rejection: "#e05252", suggestion: "var(--muted)" };
+  el.innerHTML = emails.length === 0
+    ? `<div class="empty">Nothing here yet.</div>`
+    : emails.map(e => `
+      <div class="job">
+        <div class="info">
+          <div class="title">${e.gmail_link ? `<a href="${esc(e.gmail_link)}" target="_blank" rel="noopener">${esc(e.subject)}</a>` : esc(e.subject)}</div>
+          <div class="meta">
+            <span>${esc(e.from_name)}</span>
+            ${e.date ? `<span>·</span><span>${timeAgo(e.date)}</span>` : ""}
+          </div>
+        </div>
+        <div class="actions">
+          <span class="badge" style="background:rgba(0,0,0,.06);color:${colors[e.category] || "var(--muted)"}">${labels[e.category] || e.category}</span>
+        </div>
+      </div>`).join("");
+}
 document.getElementById("applyFilter").addEventListener("change", e => { state.apply = e.target.value; renderJobs(); });
 document.getElementById("employerFilter").addEventListener("change", e => { state.employer = e.target.value; renderJobs(); });
 document.getElementById("regionFilter").addEventListener("change", e => { state.region = e.target.value; renderJobs(); });

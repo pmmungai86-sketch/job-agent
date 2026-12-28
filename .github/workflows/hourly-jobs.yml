@@ -28,6 +28,13 @@ jobs:
       - name: Fetch jobs
         run: python agent/fetch_jobs.py
 
+      - name: Check Gmail for job emails
+        env:
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python agent/check_email.py
+        continue-on-error: true
+
       - name: Commit updated data
         run: |
           git config user.name "job-agent-bot"

@@ -35,6 +35,25 @@ dashboard, click, and apply.
   description scan for strong remote phrases during page verification. Jobs that
   expose neither stay "remote check pending".
 
+## Gmail job-email checking (optional)
+
+The workflow also runs `agent/check_email.py`, which reads your Gmail over IMAP
+and collects **job-related** emails (offers, interview invites, application
+responses, rejections, job suggestions) into `data/emails.json`, shown in the
+dashboard's **Job emails** tab.
+
+Setup (never use your real password — Google blocks it anyway):
+
+1. Turn on 2-Step Verification: <https://myaccount.google.com/security>
+2. Create an App Password: <https://myaccount.google.com/apppasswords>
+3. Add two GitHub Secrets: <https://github.com/pmmungai86-sketch/job-agent/settings/secrets/actions/new>
+   - `GMAIL_ADDRESS` = your Gmail address
+   - `GMAIL_APP_PASSWORD` = the 16-character app password
+
+Without these secrets the step skips silently. Note: this repository is public,
+so `data/emails.json` (subjects, sender names, short snippets) is publicly
+readable. Only minimal metadata is stored; delete the secrets to stop collecting.
+
 ## Running it
 
 ### Hourly, automatically (recommended)
