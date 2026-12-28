@@ -1,5 +1,77 @@
 [
   {
+    "id": "li-4506868413",
+    "title": "Google Ads/PPC Manager",
+    "company": "Real Estate Bees",
+    "location": "Poland",
+    "url": "https://pl.linkedin.com/jobs/view/google-ads-ppc-manager-at-real-estate-bees-4506868413",
+    "posted_at": "2026-12-28T22:30:37Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T22:40:37Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505033623",
+    "title": "Digital Marketing Strategist",
+    "company": "EducationDynamics",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-strategist-at-educationdynamics-4505033623",
+    "posted_at": "2026-12-28T22:11:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T22:40:36Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505811561",
+    "title": "Paid & AI Search Specialist",
+    "company": "24 Seven Talent",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-ai-search-specialist-at-24-seven-talent-4505811561",
+    "posted_at": "2026-12-28T21:50:34Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T22:40:34Z",
+    "apply_verified": true,
+    "employer_type": "agency"
+  },
+  {
     "id": "li-4506304799",
     "title": "Marketing Director",
     "company": "Hawkins Service Company",
@@ -15,7 +87,9 @@
     "source": "linkedin",
     "keywords": [
       "search engine marketing",
-      "google ads"
+      "google ads",
+      "google shopping",
+      "microsoft ads"
     ],
     "region": [
       "usa"
@@ -70,7 +144,8 @@
       "media buyer",
       "search engine marketing",
       "ppc",
-      "google ads"
+      "google ads",
+      "youtube ads"
     ],
     "region": [
       "usa"
@@ -90,7 +165,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -144,13 +219,14 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "paid search",
       "search engine marketing",
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "region": [
       "europe"
@@ -174,7 +250,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "region": [
       "usa"
@@ -368,7 +445,8 @@
     "keywords": [
       "paid media",
       "media buyer",
-      "ppc"
+      "ppc",
+      "microsoft ads"
     ],
     "region": [
       "europe"
@@ -392,12 +470,157 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid media"
+      "paid media",
+      "youtube ads"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2026-12-28T20:40:48Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505037138",
+    "title": "Vice President, Consumer Performance Marketing",
+    "company": "CarGurus",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/vice-president-consumer-performance-marketing-at-cargurus-4505037138",
+    "posted_at": "2026-12-28T18:40:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T22:40:36Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506848240",
+    "title": "PPC Manager, HVAC (Remote, Washington)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-hvac-remote-washington-at-blacksmith-agency-4506848240",
+    "posted_at": "2026-12-28T18:40:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "microsoft ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T22:40:35Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506828937",
+    "title": "Search Marketing Manager (Remote, Orlando)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-orlando-at-blacksmith-agency-4506828937",
+    "posted_at": "2026-12-28T18:40:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T22:40:33Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506842451",
+    "title": "Search Marketing Manager (Remote, Philadelphia)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-philadelphia-at-blacksmith-agency-4506842451",
+    "posted_at": "2026-12-28T18:40:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T22:40:33Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506839521",
+    "title": "Search Marketing Manager (Remote, Portland)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-portland-at-blacksmith-agency-4506839521",
+    "posted_at": "2026-12-28T18:40:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T22:40:33Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506825903",
+    "title": "Search Marketing Manager (Remote, Denver)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-denver-at-blacksmith-agency-4506825903",
+    "posted_at": "2026-12-28T18:40:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T22:40:33Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -416,7 +639,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "region": [
       "usa"
@@ -440,7 +664,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "region": [
       "usa"
@@ -488,7 +713,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "region": [
       "usa"
@@ -512,7 +738,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "region": [
       "usa"
@@ -611,7 +838,8 @@
       "media buyer",
       "paid search",
       "search engine marketing",
-      "ppc"
+      "ppc",
+      "google shopping"
     ],
     "region": [
       "usa"
@@ -637,7 +865,8 @@
     "keywords": [
       "paid search",
       "ppc",
-      "google ads"
+      "google ads",
+      "microsoft ads"
     ],
     "region": [
       "usa"
@@ -662,7 +891,8 @@
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "google ads"
+      "google ads",
+      "microsoft ads"
     ],
     "region": [
       "usa"
@@ -787,7 +1017,8 @@
     "source": "linkedin",
     "keywords": [
       "search engine marketing",
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "region": [
       "usa"
@@ -1077,7 +1308,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1102,7 +1333,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1126,7 +1357,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1253,7 +1484,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "region": [
       "usa"
@@ -1302,7 +1534,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "user acquisition"
+      "user acquisition",
+      "google shopping"
     ],
     "region": [
       "europe"
@@ -1403,7 +1636,8 @@
       "user acquisition",
       "performance marketing",
       "paid media",
-      "ppc"
+      "ppc",
+      "youtube ads"
     ],
     "region": [
       "usa"
@@ -1430,7 +1664,8 @@
       "user acquisition",
       "performance marketing",
       "media buyer",
-      "search engine marketing"
+      "search engine marketing",
+      "youtube ads"
     ],
     "region": [
       "usa"
@@ -1677,7 +1912,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "media buyer"
+      "media buyer",
+      "youtube ads"
     ],
     "region": [
       "usa"
@@ -2200,6 +2436,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4490283561",
+    "title": "Senior Creative Strategist – Paid Social / Online Video (m/f/d)",
+    "company": "AutoScout24",
+    "location": "Berlin, Berlin, Germany",
+    "url": "https://de.linkedin.com/jobs/view/senior-creative-strategist-%E2%80%93-paid-social-online-video-m-f-d-at-autoscout24-4490283561",
+    "posted_at": "2026-12-28T15:40:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T22:40:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505590322",
     "title": "Patient Marketing Manager",
     "company": "Serenity Healthcare",
@@ -2270,7 +2530,8 @@
       "paid search",
       "search engine marketing",
       "ppc",
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "region": [
       "europe"
@@ -2455,7 +2716,8 @@
       "user acquisition",
       "paid media",
       "media buyer",
-      "paid search"
+      "paid search",
+      "youtube ads"
     ],
     "region": [
       "europe"
@@ -2701,7 +2963,9 @@
       "performance marketing",
       "paid search",
       "search engine marketing",
-      "google ads"
+      "google ads",
+      "google shopping",
+      "youtube ads"
     ],
     "region": [
       "europe"
@@ -2732,7 +2996,8 @@
       "paid media",
       "paid search",
       "search engine marketing",
-      "ppc"
+      "ppc",
+      "youtube ads"
     ],
     "region": [
       "europe"
@@ -2757,7 +3022,8 @@
     "source": "linkedin",
     "keywords": [
       "paid acquisition",
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "region": [
       "europe"
@@ -3089,6 +3355,54 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505008453",
+    "title": "Entry Level Marketing and Sales",
+    "company": "Pace Marketing Inc.",
+    "location": "Wilmington, DE",
+    "url": "https://www.linkedin.com/jobs/view/entry-level-marketing-and-sales-at-pace-marketing-inc-4505008453",
+    "posted_at": "2026-12-28T14:40:34Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance max"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T22:40:34Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505007561",
+    "title": "Marketing Campaign Specialist -Entry Level",
+    "company": "Pace Marketing Inc.",
+    "location": "Newark, DE",
+    "url": "https://www.linkedin.com/jobs/view/marketing-campaign-specialist-entry-level-at-pace-marketing-inc-4505007561",
+    "posted_at": "2026-12-28T14:40:34Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance max"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T22:40:34Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4504798947",
     "title": "Google Ads Manager - 100% remote (m/w/d)",
     "company": "Schülerhilfe GmbH & Co. KG",
@@ -3103,7 +3417,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "region": [
       "europe"
@@ -3155,7 +3470,9 @@
     "source": "linkedin",
     "keywords": [
       "pinterest ads",
-      "google ads"
+      "google ads",
+      "google shopping",
+      "microsoft ads"
     ],
     "region": [
       "usa"
@@ -3239,7 +3556,8 @@
       "paid search",
       "search engine marketing",
       "ppc",
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "region": [
       "europe"
@@ -3794,7 +4112,7 @@
     "url": "https://es.linkedin.com/jobs/view/content-marketing-specialist-at-v%C3%AArtice-group-4506805527",
     "posted_at": "2026-12-28T12:51:28Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -5087,7 +5405,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-executive-nyc-at-rightangled-4482884148",
     "posted_at": "2026-12-28T11:27:54Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -5329,7 +5647,7 @@
     "url": "https://it.linkedin.com/jobs/view/media-buyer-at-sales-process-4497735378",
     "posted_at": "2026-12-28T10:26:19Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -5384,7 +5702,7 @@
     "url": "https://nl.linkedin.com/jobs/view/growth-marketing-manager-at-built-different-4506689663",
     "posted_at": "2026-12-28T10:15:01Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -5439,7 +5757,7 @@
     "url": "https://de.linkedin.com/jobs/view/senior-performance-marketing-manager-at-azul-solutions-4506694445",
     "posted_at": "2026-12-28T10:05:00Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -6022,7 +6340,8 @@
       "meta ads",
       "facebook ads",
       "tiktok ads",
-      "paid social"
+      "paid social",
+      "microsoft ads"
     ],
     "region": [
       "europe"
@@ -6427,7 +6746,7 @@
     "url": "https://gr.linkedin.com/jobs/view/google-ads-ai-growth-performance-manager-at-digital-publications-group-4504765910",
     "posted_at": "2026-12-28T06:30:54Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -6824,7 +7143,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-trade-knives-4504406078",
     "posted_at": "2026-12-28T02:42:39Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -6862,7 +7181,7 @@
     "url": "https://www.linkedin.com/jobs/view/technical-account-manager-%E2%80%93-advertising-ai-cloud-at-vaudit-4505532745",
     "posted_at": "2026-12-28T02:41:37Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -6937,7 +7256,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-national-floors-direct-4506675278",
     "posted_at": "2026-12-28T02:01:11Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -7390,90 +7709,6 @@
       "performance marketing"
     ],
     "found_at": "2026-12-27T23:59:48Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4505542107",
-    "title": "Email Marketing Manager",
-    "company": "Haystack",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/email-marketing-manager-at-haystack-4505542107",
-    "posted_at": "2026-12-27T22:20:41Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 5,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "marketing automation"
-    ],
-    "found_at": "2026-12-28T03:20:41Z",
-    "apply_verified": true,
-    "employer_type": "agency",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4499434955",
-    "title": "CRM Campaign Manager - Samsung",
-    "company": "Cheil USA",
-    "location": "Plano, TX",
-    "url": "https://www.linkedin.com/jobs/view/crm-campaign-manager-samsung-at-cheil-usa-4499434955",
-    "posted_at": "2026-12-27T22:20:41Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing",
-      "marketing automation",
-      "martech"
-    ],
-    "found_at": "2026-12-28T03:20:41Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4506652840",
-    "title": "Coordinator, Digital Marketing",
-    "company": "Mobile Healthcare Association",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/coordinator-digital-marketing-at-mobile-healthcare-association-4506652840",
-    "posted_at": "2026-12-27T22:07:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing",
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "marketing operations",
-      "hubspot marketing",
-      "manychat"
-    ],
-    "found_at": "2026-12-28T01:07:38Z",
     "apply_verified": true,
     "employer_type": "direct",
     "region": [
