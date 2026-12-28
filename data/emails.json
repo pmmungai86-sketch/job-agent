@@ -1,5 +1,27 @@
 [
   {
+    "message_id": "<010001a2bdfe5c9c-7be3dc22-e665-4398-bcd7-d8aab7ae7647-000000@email.amazonses.com>",
+    "uid": 49982,
+    "category": "interview",
+    "from_name": "Aevius Labs Hiring Team",
+    "subject": "Thanks for applying to Aevius Labs!",
+    "snippet": "Hi Patrick, Thank you for applying for the Marketing Lead role at Aevius Labs! We appreciate your interest in joining the team. We will review your application and get back to you if there are next steps. All the best, A…",
+    "date": "2026-12-28T18:51:33Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3C010001a2bdfe5c9c-7be3dc22-e665-4398-bcd7-d8aab7ae7647-000000%40email.amazonses.com%3E",
+    "found_at": "2026-12-28T18:56:19Z"
+  },
+  {
+    "message_id": "<99805094.57417272.1798480364460@lor1-app135943.prod.linkedin.com>",
+    "uid": 49980,
+    "category": "suggestion",
+    "from_name": "LinkedIn",
+    "subject": "N2 Digital Head of Digital Products & Operations recently posted",
+    "snippet": "Suggested for you Jess Espeseth shared a post: I’m hiring! 👀 I'm looking for a Paid Social Product Manager to join my team at N2 Digital and lead our Facebook Lead Generation program. This… LIKE PRAISE EMPATHY 27, 7 Comm…",
+    "date": "2026-12-28T17:52:44Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3C99805094.57417272.1798480364460%40lor1-app135943.prod.linkedin.com%3E",
+    "found_at": "2026-12-28T18:56:20Z"
+  },
+  {
     "message_id": "<6b3296fe.9692d519.3d7e71.e5e5SMTPIN_ADDED_BROKEN@mx.google.com>",
     "uid": 49979,
     "category": "response",
