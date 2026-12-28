@@ -1,40 +1,5 @@
 [
   {
-    "run_at": "2026-12-26T06:55:16Z",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "tiktok ads",
-      "linkedin ads",
-      "pinterest ads",
-      "paid social"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "meta ads": 10,
-      "facebook ads": 10,
-      "tiktok ads": 10,
-      "linkedin ads": 10,
-      "pinterest ads": 10,
-      "paid social": 10
-    },
-    "new_jobs": 12,
-    "verified_this_run": 0,
-    "remote_ok": 48,
-    "remote_rejected": 118,
-    "pruned_stale": 6,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 3,
-    "remote_classified_by_location": 3,
-    "agency_jobs": 13,
-    "easy_apply_total": 42,
-    "total_jobs_tracked": 195,
-    "errors": [
-      "[facebook ads f_AL] HTTP 429"
-    ]
-  },
-  {
     "run_at": "2026-12-26T08:04:04Z",
     "keywords": [
       "social media advertising",
@@ -1799,6 +1764,43 @@
     "errors": [
       "[retention marketing p0] HTTP 429",
       "[marketing automation f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-28T06:09:50Z",
+    "keywords": [
+      "gohighlevel",
+      "manychat",
+      "fractional marketing",
+      "performance marketing",
+      "paid media",
+      "media buyer"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "gohighlevel": 10,
+      "manychat": 10,
+      "fractional marketing": 10,
+      "performance marketing": 10,
+      "paid media": 0,
+      "media buyer": 10
+    },
+    "new_jobs": 13,
+    "verified_this_run": 2,
+    "remote_ok": 34,
+    "remote_rejected": 123,
+    "pruned_stale": 6,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 1,
+    "remote_classified_by_location": 5,
+    "agency_jobs": 17,
+    "easy_apply_total": 50,
+    "total_jobs_tracked": 176,
+    "errors": [
+      "[paid media p0] HTTP 429",
+      "[media buyer f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }

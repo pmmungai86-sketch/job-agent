@@ -1,5 +1,47 @@
 [
   {
+    "id": "li-4498881896",
+    "title": "Marketing Director - Remote",
+    "company": "YO HR Consultancy",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-director-remote-at-yo-hr-consultancy-4498881896",
+    "posted_at": "2026-12-28T05:43:10Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-28T06:01:10Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4496430522",
+    "title": "Growth Marketing Manager - Remote",
+    "company": "YO HR Consultancy",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-remote-at-yo-hr-consultancy-4496430522",
+    "posted_at": "2026-12-28T05:34:10Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-28T06:01:10Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505556016",
     "title": "Customer Marketing Manager",
     "company": "Remote Hunter",
@@ -10,7 +52,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -19,6 +61,27 @@
     "found_at": "2026-12-28T04:41:39Z",
     "apply_verified": true,
     "employer_type": "direct"
+  },
+  {
+    "id": "li-4505536777",
+    "title": "Digital Marketing Director",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-director-at-haystack-4505536777",
+    "posted_at": "2026-12-28T04:01:11Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "found_at": "2026-12-28T06:01:11Z",
+    "apply_verified": true,
+    "employer_type": "agency"
   },
   {
     "id": "li-4505537579",
@@ -40,6 +103,26 @@
     "found_at": "2026-12-28T04:41:38Z",
     "apply_verified": true,
     "employer_type": "direct"
+  },
+  {
+    "id": "li-4505554041",
+    "title": "Digital Marketing Specialist",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-haystack-4505554041",
+    "posted_at": "2026-12-28T03:03:12Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "found_at": "2026-12-28T06:03:12Z",
+    "employer_type": "agency"
   },
   {
     "id": "li-4505542427",
@@ -78,7 +161,8 @@
     "source": "linkedin",
     "keywords": [
       "ecommerce marketing",
-      "retail media"
+      "retail media",
+      "paid media"
     ],
     "found_at": "2026-12-28T03:20:39Z",
     "apply_verified": true,
@@ -148,6 +232,28 @@
     "employer_type": "agency"
   },
   {
+    "id": "li-4506675278",
+    "title": "Marketing Manager",
+    "company": "National Floors Direct",
+    "location": "Boca Raton, FL",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-national-floors-direct-4506675278",
+    "posted_at": "2026-12-28T02:01:11Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing",
+      "paid media"
+    ],
+    "found_at": "2026-12-28T06:01:11Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505548032",
     "title": "Junior Marketing Associate",
     "company": "Virtus Collective",
@@ -207,6 +313,48 @@
       "marketing operations"
     ],
     "found_at": "2026-12-28T04:41:36Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4504732552",
+    "title": "Marketing Specialist (Senior) [AQ-32742]",
+    "company": "Aquent",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-senior-aq-32742-at-aquent-4504732552",
+    "posted_at": "2026-12-28T00:00:00Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-28T06:01:10Z",
+    "apply_verified": true,
+    "employer_type": "agency"
+  },
+  {
+    "id": "li-4504734488",
+    "title": "Paid Search (PPC) Campaign Specialist [SK-32739]",
+    "company": "Skill",
+    "location": "Oakland, CA",
+    "url": "https://www.linkedin.com/jobs/view/paid-search-ppc-campaign-specialist-sk-32739-at-skill-4504734488",
+    "posted_at": "2026-12-28T00:00:00Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "found_at": "2026-12-28T06:01:10Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -341,7 +489,8 @@
       "paid social",
       "growth marketing",
       "user acquisition",
-      "retention marketing"
+      "retention marketing",
+      "performance marketing"
     ],
     "found_at": "2026-12-27T23:59:48Z",
     "apply_verified": true,
@@ -415,7 +564,8 @@
       "lifecycle marketing",
       "retention marketing",
       "marketing operations",
-      "hubspot marketing"
+      "hubspot marketing",
+      "manychat"
     ],
     "found_at": "2026-12-28T01:07:38Z",
     "apply_verified": true,
@@ -477,7 +627,8 @@
     "source": "linkedin",
     "keywords": [
       "hubspot marketing",
-      "social media advertising"
+      "social media advertising",
+      "gohighlevel"
     ],
     "found_at": "2026-12-27T21:08:48Z",
     "apply_verified": true,
@@ -585,7 +736,8 @@
       "user acquisition",
       "ecommerce marketing",
       "email marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "gohighlevel"
     ],
     "found_at": "2026-12-27T20:30:11Z",
     "apply_verified": true,
@@ -932,7 +1084,8 @@
     "keywords": [
       "digital performance",
       "digital marketing",
-      "user acquisition"
+      "user acquisition",
+      "performance marketing"
     ],
     "found_at": "2026-12-28T01:05:37Z",
     "apply_verified": true,
@@ -1265,7 +1418,8 @@
       "paid media",
       "ppc",
       "facebook ads",
-      "tiktok ads"
+      "tiktok ads",
+      "performance marketing"
     ],
     "found_at": "2026-12-27T17:04:42Z",
     "apply_verified": true,
@@ -1494,7 +1648,8 @@
       "digital advertising",
       "paid acquisition",
       "digital performance",
-      "digital marketing"
+      "digital marketing",
+      "performance marketing"
     ],
     "found_at": "2026-12-27T18:01:25Z",
     "apply_verified": true,
@@ -2000,7 +2155,8 @@
       "digital marketing",
       "user acquisition",
       "ecommerce marketing",
-      "paid search"
+      "paid search",
+      "performance marketing"
     ],
     "found_at": "2026-12-27T15:09:33Z",
     "apply_verified": true,
@@ -2639,7 +2795,7 @@
     "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-video-games-at-creative-circle-4480089781",
     "posted_at": "2026-12-27T12:45:19Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -2649,7 +2805,8 @@
       "email marketing",
       "crm marketing",
       "retention marketing",
-      "marketing automation"
+      "marketing automation",
+      "fractional marketing"
     ],
     "found_at": "2026-12-27T13:45:19Z",
     "apply_verified": true,
@@ -3786,7 +3943,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-manager-iii-aq-32553-at-aquent-4504701361",
     "posted_at": "2026-12-27T06:52:03Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3821,7 +3978,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-manager-senior-aq-32592-at-aquent-4504294742",
     "posted_at": "2026-12-27T06:52:03Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3842,7 +3999,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-social-lead-%E2%80%93-health-amp-wellness-sk-32559-at-skill-4504703359",
     "posted_at": "2026-12-27T06:52:03Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3866,7 +4023,7 @@
     "url": "https://www.linkedin.com/jobs/view/demand-generation-manager-industrial-drones-at-nolvis-4504637745",
     "posted_at": "2026-12-27T06:50:00Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3945,27 +4102,6 @@
       "google shopping"
     ],
     "found_at": "2026-12-27T11:38:44Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505512317",
-    "title": "Digital Marketing Specialist - Patient Recruitment",
-    "company": "TWU-Center for Women Entrepreneurs",
-    "location": "Omaha, NE",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-patient-recruitment-at-twu-center-for-women-entrepreneurs-4505512317",
-    "posted_at": "2026-12-27T05:40:45Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "found_at": "2026-12-27T11:40:45Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
