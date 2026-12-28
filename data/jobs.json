@@ -1,5 +1,47 @@
 [
   {
+    "id": "li-4505556016",
+    "title": "Customer Marketing Manager",
+    "company": "Remote Hunter",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/customer-marketing-manager-at-remote-hunter-4505556016",
+    "posted_at": "2026-12-28T04:13:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-28T04:41:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505537579",
+    "title": "Product Marketing Manager",
+    "company": "IncForm",
+    "location": "Santa Monica, CA",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-at-incform-4505537579",
+    "posted_at": "2026-12-28T03:41:38Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "found_at": "2026-12-28T04:41:38Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505542427",
     "title": "Director of Marketing",
     "company": "Haystack",
@@ -43,6 +85,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505532745",
+    "title": "Technical Account Manager – Advertising / AI & Cloud",
+    "company": "Vaudit",
+    "location": "Irvine, CA",
+    "url": "https://www.linkedin.com/jobs/view/technical-account-manager-%E2%80%93-advertising-ai-cloud-at-vaudit-4505532745",
+    "posted_at": "2026-12-28T02:41:37Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "martech"
+    ],
+    "found_at": "2026-12-28T04:41:37Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505538493",
     "title": "Amazon Marketing Specialist - Americas",
     "company": "Remote Hunter",
@@ -53,7 +116,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -77,7 +140,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "email marketing"
+      "email marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-28T03:20:41Z",
     "apply_verified": true,
@@ -126,6 +190,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4497266336",
+    "title": "Sr. Marketing Operations Specialist",
+    "company": "Pulmonx Corporation",
+    "location": "Redwood City, CA",
+    "url": "https://www.linkedin.com/jobs/view/sr-marketing-operations-specialist-at-pulmonx-corporation-4497266336",
+    "posted_at": "2026-12-28T00:41:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-28T04:41:36Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505523957",
     "title": "Manager, Marketing & Personalization Technology",
     "company": "Ledgent Technology",
@@ -141,7 +226,10 @@
     "source": "linkedin",
     "keywords": [
       "crm marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing operations",
+      "martech"
     ],
     "found_at": "2026-12-28T03:20:42Z",
     "apply_verified": true,
@@ -158,11 +246,12 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "ai marketing"
     ],
     "found_at": "2026-12-28T03:20:39Z",
     "apply_verified": true,
@@ -251,7 +340,8 @@
       "meta ads",
       "paid social",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "retention marketing"
     ],
     "found_at": "2026-12-27T23:59:48Z",
     "apply_verified": true,
@@ -272,7 +362,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "email marketing"
+      "email marketing",
+      "marketing automation"
     ],
     "found_at": "2026-12-28T03:20:41Z",
     "apply_verified": true,
@@ -295,7 +386,9 @@
     "keywords": [
       "email marketing",
       "crm marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "marketing automation",
+      "martech"
     ],
     "found_at": "2026-12-28T03:20:41Z",
     "apply_verified": true,
@@ -319,7 +412,10 @@
       "digital marketing",
       "email marketing",
       "crm marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing operations",
+      "hubspot marketing"
     ],
     "found_at": "2026-12-28T01:07:38Z",
     "apply_verified": true,
@@ -1663,7 +1759,10 @@
       "digital marketing",
       "growth marketing",
       "crm marketing",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing operations",
+      "ai marketing"
     ],
     "found_at": "2026-12-28T01:05:36Z",
     "apply_verified": true,
@@ -2205,6 +2304,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4446974179",
+    "title": "Insomniac - Marketing Technology Specialist",
+    "company": "Insomniac Events",
+    "location": "Calabasas, CA",
+    "url": "https://www.linkedin.com/jobs/view/insomniac-marketing-technology-specialist-at-insomniac-events-4446974179",
+    "posted_at": "2026-12-27T13:41:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "found_at": "2026-12-28T04:41:36Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4490741077",
     "title": "Vice President, Marketing",
     "company": "M3",
@@ -2519,7 +2639,7 @@
     "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-video-games-at-creative-circle-4480089781",
     "posted_at": "2026-12-27T12:45:19Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -2620,6 +2740,27 @@
     "found_at": "2026-12-27T13:43:16Z",
     "apply_verified": true,
     "employer_type": "direct"
+  },
+  {
+    "id": "li-4488976094",
+    "title": "Marketing & Communications Coordinator (Junior-Level)",
+    "company": "Creative Circle",
+    "location": "Cincinnati, OH",
+    "url": "https://www.linkedin.com/jobs/view/marketing-communications-coordinator-junior-level-at-creative-circle-4488976094",
+    "posted_at": "2026-12-27T12:41:39Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "hubspot marketing"
+    ],
+    "found_at": "2026-12-28T04:41:39Z",
+    "apply_verified": true,
+    "employer_type": "agency"
   },
   {
     "id": "li-4480694823",
@@ -3312,7 +3453,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-lead-at-base44-4506634492",
     "posted_at": "2026-12-27T09:48:12Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
