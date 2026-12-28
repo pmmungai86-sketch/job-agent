@@ -218,16 +218,16 @@ def is_stale(job, window_hours):
     return age_hours(job) > window_hours + tolerance
 
 
-def fetch_linkedin_search(keyword, location, hours, easy_only, start=0):
+def fetch_linkedin_search(keyword, location, hours, easy_only, start=0, geo_id=None):
     params = {
         "keywords": keyword,
         "location": location,
         "f_TPR": f"r{hours * 3600}",
         "start": start,
     }
-    geo_id = str(CONFIG.get("geo_id", "")).strip()
-    if geo_id:
-        params["geoId"] = geo_id
+    gid = str(geo_id if geo_id is not None else CONFIG.get("geo_id", "")).strip()
+    if gid:
+        params["geoId"] = gid
     if easy_only:
         params["f_AL"] = "true"
     try:
@@ -241,7 +241,7 @@ def fetch_linkedin_search(keyword, location, hours, easy_only, start=0):
     return resp.text, None
 
 
-def parse_linkedin_cards(html, keyword, easy_apply):
+def parse_linkedin_cards(html, keyword, easy_apply, region="usa"):
     soup = BeautifulSoup(html, "html.parser")
     jobs = []
     for card in soup.select("li div.base-card"):
@@ -274,6 +274,7 @@ def parse_linkedin_cards(html, keyword, easy_apply):
                 "apply_url": "",
                 "source": "linkedin",
                 "keywords": [keyword],
+                "region": [region],
                 "found_at": now_iso(),
             }
         )
@@ -378,10 +379,12 @@ def fetch_remotive(keyword):
         return [], "invalid JSON"
 
     us_markers = ("united states", "usa", "us only", "us remote", "anywhere")
+    global_markers = ("anywhere", "remote worldwide", "global")
     jobs = []
     for item in payload.get("jobs", []):
         candidate_type = item.get("candidate_required_location", "") or ""
-        if not any(marker in candidate_type.lower() for marker in us_markers):
+        lowered = candidate_type.lower()
+        if not any(marker in lowered for marker in us_markers):
             continue
         job_id = item.get("id")
         url = item.get("url") or item.get("job_url", "")
@@ -403,6 +406,7 @@ def fetch_remotive(keyword):
                 "apply_url": "",
                 "source": "remotive",
                 "keywords": [keyword],
+                "region": ["usa", "europe"] if any(m in lowered for m in global_markers) else ["usa"],
                 "found_at": now_iso(),
             }
         )
@@ -414,7 +418,16 @@ def load_jobs():
         try:
             jobs = json.loads(JOBS_FILE.read_text(encoding="utf-8"))
             if isinstance(jobs, list):
-                return {job["id"]: job for job in jobs if isinstance(job, dict) and job.get("id")}
+                store = {
+                    job["id"]: job
+                    for job in jobs
+                    if isinstance(job, dict) and job.get("id")
+                }
+                # migrate pre-region records: they all came from the USA search
+                for job in store.values():
+                    if not job.get("region"):
+                        job["region"] = ["usa"]
+                return store
         except ValueError:
             pass
     return {}
@@ -433,6 +446,9 @@ def merge_candidate(store, candidate):
     for keyword in candidate.get("keywords", []):
         if keyword not in current.setdefault("keywords", []):
             current["keywords"].append(keyword)
+    for region in candidate.get("region", []):
+        if region not in current.setdefault("region", []):
+            current["region"].append(region)
     if current.get("posted_date_only") and candidate.get("posted_at") and not candidate.get("posted_date_only"):
         current["posted_at"] = candidate["posted_at"]
         current["posted_date_only"] = False
@@ -480,6 +496,9 @@ def dedupe_store(store):
             for keyword in other.get("keywords", []):
                 if keyword not in best.setdefault("keywords", []):
                     best["keywords"].append(keyword)
+            for region in other.get("region", []):
+                if region not in best.setdefault("region", []):
+                    best["region"].append(region)
             if other.get("easy_apply"):
                 best["easy_apply"] = True
             if other.get("apply_verified"):
@@ -539,68 +558,82 @@ def main():
     store = load_jobs()
     total_new = 0
     easy_ids_all = set()
-    easy_keywords_ok = set()
+    easy_regions_ok = set()
+    easy_keywords_ok = {}  # region name -> set of keywords whose f_AL search succeeded
 
-    for keyword in active_keywords:
-        keyword_seen = 0
-        candidates = {}
-        easy_ids_kw = set()
-        easy_search_ok = False
-        for page in range(max_pages):
-            html, err = fetch_linkedin_search(
-                keyword, location, hours, easy_only=False, start=page * 25
-            )
-            if err and "429" in err and page == 0:
-                time.sleep(120)
+    regions = CONFIG.get("regions") or [
+        {"name": "usa", "geo_id": CONFIG.get("geo_id", ""), "location": location}
+    ]
+
+    for region in regions:
+        region_name = region.get("name", "usa")
+        region_geo = region.get("geo_id", "")
+        region_loc = region.get("location", location)
+        easy_keywords_ok.setdefault(region_name, set())
+        for keyword in active_keywords:
+            keyword_seen = 0
+            candidates = {}
+            easy_ids_kw = set()
+            easy_search_ok = False
+            for page in range(max_pages):
                 html, err = fetch_linkedin_search(
-                    keyword, location, hours, easy_only=False, start=0
+                    keyword, region_loc, hours, easy_only=False, start=page * 25,
+                    geo_id=region_geo,
                 )
+                if err and "429" in err and page == 0:
+                    time.sleep(120)
+                    html, err = fetch_linkedin_search(
+                        keyword, region_loc, hours, easy_only=False, start=0,
+                        geo_id=region_geo,
+                    )
+                if err:
+                    errors.append(f"[{region_name}/{keyword} p{page}] {err}")
+                    break
+                cards = parse_linkedin_cards(html, keyword, easy_apply=False, region=region_name)
+                for card in cards:
+                    if card["id"] not in candidates:
+                        candidates[card["id"]] = card
+                keyword_seen += len(cards)
+                if len(cards) < 25:
+                    break
+                time.sleep(2.0)
+            counts[f"{keyword}@{region_name}"] = keyword_seen
+
+            html, err = fetch_linkedin_search(
+                keyword, region_loc, hours, easy_only=True, start=0,
+                geo_id=region_geo,
+            )
             if err:
-                errors.append(f"[{keyword} p{page}] {err}")
-                break
-            cards = parse_linkedin_cards(html, keyword, easy_apply=False)
-            for card in cards:
-                if card["id"] not in candidates:
-                    candidates[card["id"]] = card
-            keyword_seen += len(cards)
-            if len(cards) < 25:
-                break
-            time.sleep(2.0)
-        counts[keyword] = keyword_seen
-
-        html, err = fetch_linkedin_search(
-            keyword, location, hours, easy_only=True, start=0
-        )
-        if err:
-            errors.append(f"[{keyword} f_AL] {err}")
-        else:
-            easy_search_ok = True
-            easy_keywords_ok.add(keyword)
-            for card in parse_linkedin_cards(html, keyword, easy_apply=True):
-                easy_ids_all.add(card["id"])
-                easy_ids_kw.add(card["id"])
-                if card["id"] not in candidates:
-                    candidates[card["id"]] = card
-
-        for candidate in candidates.values():
-            if is_stale(candidate, hours):
-                continue
-            if strict_title and not title_matches(candidate["title"], keywords):
-                continue
-            if easy_search_ok:
-                candidate["easy_apply"] = candidate["id"] in easy_ids_kw
-                candidate["apply_verified"] = True
-            if merge_candidate(store, candidate) == "new":
-                total_new += 1
-
-        if CONFIG.get("include_remote_boards", False):
-            remote_jobs, err = fetch_remotive(keyword)
-            if err:
-                errors.append(f"[{keyword} remotive] {err}")
+                errors.append(f"[{region_name}/{keyword} f_AL] {err}")
             else:
-                for job in remote_jobs:
-                    if merge_candidate(store, job) == "new":
-                        total_new += 1
+                easy_search_ok = True
+                easy_regions_ok.add(region_name)
+                easy_keywords_ok[region_name].add(keyword)
+                for card in parse_linkedin_cards(html, keyword, easy_apply=True, region=region_name):
+                    easy_ids_all.add(card["id"])
+                    easy_ids_kw.add(card["id"])
+                    if card["id"] not in candidates:
+                        candidates[card["id"]] = card
+
+            for candidate in candidates.values():
+                if is_stale(candidate, hours):
+                    continue
+                if strict_title and not title_matches(candidate["title"], keywords):
+                    continue
+                if easy_search_ok:
+                    candidate["easy_apply"] = candidate["id"] in easy_ids_kw
+                    candidate["apply_verified"] = True
+                if merge_candidate(store, candidate) == "new":
+                    total_new += 1
+
+            if region is regions[0] and CONFIG.get("include_remote_boards", False):
+                remote_jobs, err = fetch_remotive(keyword)
+                if err:
+                    errors.append(f"[{keyword} remotive] {err}")
+                else:
+                    for job in remote_jobs:
+                        if merge_candidate(store, job) == "new":
+                            total_new += 1
 
     stale_ids = [
         job_id
@@ -642,9 +675,14 @@ def main():
     for job in store.values():
         if job.get("source") != "linkedin":
             continue
-        if not easy_keywords_ok:
-            continue
-        if not set(job.get("keywords", [])) & easy_keywords_ok:
+        # only re-tag jobs whose keyword+region combination had a successful
+        # Easy-Apply (f_AL) search this run
+        covered = any(
+            region in easy_regions_ok
+            and set(job.get("keywords", [])) & easy_keywords_ok.get(region, set())
+            for region in job.get("region", ["usa"])
+        )
+        if not covered:
             continue
         if job["id"] in easy_ids_all:
             job["easy_apply"] = True
@@ -721,6 +759,13 @@ def main():
         "pruned_irrelevant": len(irrelevant_ids),
         "dupes_removed": dupes_removed,
         "remote_classified_by_location": loc_classified,
+        "regions": [r.get("name") for r in regions],
+        "region_jobs": {
+            r.get("name", "usa"): sum(
+                1 for j in jobs if r.get("name", "usa") in j.get("region", ["usa"])
+            )
+            for r in regions
+        },
         "agency_jobs": sum(1 for j in jobs if j.get("employer_type") == "agency"),
         "easy_apply_total": sum(1 for j in jobs if j.get("easy_apply")),
         "total_jobs_tracked": len(jobs),
@@ -737,7 +782,8 @@ def main():
         f"| irrelevant pruned: {len(irrelevant_ids)} | dupes removed: {dupes_removed} "
         f"| easy apply: {runs_payload['easy_apply_total']} "
         f"| remote by location: {loc_classified} "
-        f"| agency jobs: {runs_payload['agency_jobs']} | errors: {len(errors)}"
+        f"| agency jobs: {runs_payload['agency_jobs']} "
+        f"| per region: {runs_payload['region_jobs']} | errors: {len(errors)}"
     )
     for err in errors:
         print(f"  - {err}", file=sys.stderr)

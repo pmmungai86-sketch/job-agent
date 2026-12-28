@@ -46,7 +46,7 @@
     "manychat",
     "fractional marketing"
   ],
-  "keywords_per_run": 6,
+  "keywords_per_run": 4,
   "location": "United States",
   "remote_only": true,
   "posted_within_hours": 24,
@@ -54,5 +54,19 @@
   "max_pages_per_keyword": 4,
   "verify_max": 8,
   "strict_title_match": true,
-  "geo_id": "103644278"
+  "geo_id": "103644278",
+  "regions": [
+    {
+      "name": "usa",
+      "label": "USA",
+      "geo_id": "103644278",
+      "location": "United States"
+    },
+    {
+      "name": "europe",
+      "label": "Europe",
+      "geo_id": "",
+      "location": "European Union"
+    }
+  ]
 }

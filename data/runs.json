@@ -1,80 +1,5 @@
 [
   {
-    "run_at": "2026-12-26T09:43:11Z",
-    "keywords": [
-      "b2b marketing",
-      "ecommerce marketing",
-      "retail media",
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "b2b marketing": 10,
-      "ecommerce marketing": 10,
-      "retail media": 10,
-      "email marketing": 10,
-      "crm marketing": 10,
-      "lifecycle marketing": 10
-    },
-    "new_jobs": 16,
-    "verified_this_run": 0,
-    "remote_ok": 44,
-    "remote_rejected": 113,
-    "pruned_stale": 17,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 6,
-    "remote_classified_by_location": 4,
-    "agency_jobs": 4,
-    "easy_apply_total": 38,
-    "total_jobs_tracked": 180,
-    "errors": [
-      "[email marketing f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
-    "run_at": "2026-12-26T10:42:06Z",
-    "keywords": [
-      "retention marketing",
-      "marketing automation",
-      "marketing operations",
-      "martech",
-      "ai marketing",
-      "hubspot marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "retention marketing": 0,
-      "marketing automation": 10,
-      "marketing operations": 10,
-      "martech": 0,
-      "ai marketing": 10,
-      "hubspot marketing": 10
-    },
-    "new_jobs": 21,
-    "verified_this_run": 0,
-    "remote_ok": 43,
-    "remote_rejected": 106,
-    "pruned_stale": 25,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 5,
-    "remote_classified_by_location": 10,
-    "agency_jobs": 5,
-    "easy_apply_total": 42,
-    "total_jobs_tracked": 171,
-    "errors": [
-      "[retention marketing p0] HTTP 429",
-      "[marketing automation f_AL] HTTP 429",
-      "[martech p0] HTTP 429",
-      "[martech f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-26T11:37:32Z",
     "keywords": [
       "gohighlevel",
@@ -1796,6 +1721,93 @@
     "total_jobs_tracked": 176,
     "errors": [
       "[youtube ads p0] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-28T09:28:18Z",
+    "keywords": [
+      "ai marketing",
+      "hubspot marketing",
+      "gohighlevel",
+      "manychat"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "ai marketing@usa": 10,
+      "hubspot marketing@usa": 10,
+      "gohighlevel@usa": 10,
+      "manychat@usa": 10,
+      "ai marketing@europe": 0,
+      "hubspot marketing@europe": 0,
+      "gohighlevel@europe": 0,
+      "manychat@europe": 0
+    },
+    "new_jobs": 10,
+    "verified_this_run": 0,
+    "remote_ok": 36,
+    "remote_rejected": 121,
+    "pruned_stale": 6,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 1,
+    "remote_classified_by_location": 2,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 179,
+      "europe": 0
+    },
+    "agency_jobs": 18,
+    "easy_apply_total": 55,
+    "total_jobs_tracked": 179,
+    "errors": [
+      "[usa/gohighlevel f_AL] HTTP 429",
+      "[europe/gohighlevel f_AL] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-28T09:38:26Z",
+    "keywords": [
+      "fractional marketing",
+      "performance marketing",
+      "paid media",
+      "media buyer"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "fractional marketing@usa": 10,
+      "performance marketing@usa": 10,
+      "paid media@usa": 10,
+      "media buyer@usa": 10,
+      "fractional marketing@europe": 8,
+      "performance marketing@europe": 10,
+      "paid media@europe": 10,
+      "media buyer@europe": 10
+    },
+    "new_jobs": 32,
+    "verified_this_run": 0,
+    "remote_ok": 36,
+    "remote_rejected": 134,
+    "pruned_stale": 9,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 6,
+    "remote_classified_by_location": 17,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 178,
+      "europe": 21
+    },
+    "agency_jobs": 18,
+    "easy_apply_total": 65,
+    "total_jobs_tracked": 196,
+    "errors": [
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }

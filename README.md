@@ -12,8 +12,12 @@ dashboard, click, and apply.
 - Keywords and location come from `config.json` (edit freely). With many keywords,
   `keywords_per_run` searches a rotating batch each run (every 30 minutes) so every
   keyword is covered within a few hours without tripping LinkedIn's rate limits.
-- Every keyword search mirrors the LinkedIn UI filters: keyword + United States
-  (exact geo, `geo_id` = 103644278) + posted in the past 24 hours
+- Two regions are searched with the same keywords (see `regions` in `config.json`):
+  USA (`geo_id` 103644278) and Europe (European Union, by location text — the EU
+  geoId returns empty results inside the 24h window). Use the Region dropdown on
+  the dashboard to see them separately.
+- Every keyword search mirrors the LinkedIn UI filters: keyword + region geo +
+  posted in the past 24 hours
   (`posted_within_hours: 24` → LinkedIn's `f_TPR=r86400`) + an Easy-Apply-only
   pass (`f_AL=true`) per keyword for tagging.
 - The dashboard defaults to the **Easy Apply only** view; switch to "New jobs" or

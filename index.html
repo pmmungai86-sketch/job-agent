@@ -111,6 +111,11 @@
       <option value="direct">Direct companies only</option>
       <option value="agency">Recruiters &amp; staffing agencies</option>
     </select>
+    <select id="regionFilter">
+      <option value="all">All regions</option>
+      <option value="usa">USA only</option>
+      <option value="europe">Europe only</option>
+    </select>
     <select id="timeFilter">
       <option value="all">Any time</option>
       <option value="1">Last 1 hour</option>
@@ -137,7 +142,7 @@
 <script>
 const APPLIED_KEY = "ja-applied";
 const state = {
-  jobs: [], runs: [], query: "", apply: "easy", time: "all", keyword: "all", employer: "all",
+  jobs: [], runs: [], query: "", apply: "easy", time: "all", keyword: "all", employer: "all", region: "all",
   applied: new Set(JSON.parse(localStorage.getItem(APPLIED_KEY) || "[]"))
 };
 
@@ -184,6 +189,7 @@ function renderJobs() {
     if (state.keyword !== "all" && !(j.keywords || []).includes(state.keyword)) return false;
     if (state.employer === "direct" && j.employer_type === "agency") return false;
     if (state.employer === "agency" && j.employer_type !== "agency") return false;
+    if (state.region !== "all" && !(j.region || ["usa"]).includes(state.region)) return false;
     if (!matchesTime(j)) return false;
     if (q) {
       const hay = `${j.title} ${j.company} ${j.location}`.toLowerCase();
@@ -317,6 +323,7 @@ function statusAge() {
 document.getElementById("search").addEventListener("input", e => { state.query = e.target.value; renderJobs(); });
 document.getElementById("applyFilter").addEventListener("change", e => { state.apply = e.target.value; renderJobs(); });
 document.getElementById("employerFilter").addEventListener("change", e => { state.employer = e.target.value; renderJobs(); });
+document.getElementById("regionFilter").addEventListener("change", e => { state.region = e.target.value; renderJobs(); });
 document.getElementById("timeFilter").addEventListener("change", e => { state.time = e.target.value; renderJobs(); });
 document.getElementById("refreshBtn").addEventListener("click", () => { load(); });
 setInterval(() => { load(); }, 5 * 60 * 1000);
