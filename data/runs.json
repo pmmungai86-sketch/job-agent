@@ -1,40 +1,5 @@
 [
   {
-    "run_at": "2026-12-26T14:16:33Z",
-    "keywords": [
-      "linkedin ads",
-      "pinterest ads",
-      "paid social",
-      "social media advertising",
-      "digital advertising",
-      "paid acquisition"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "linkedin ads": 10,
-      "pinterest ads": 10,
-      "paid social": 10,
-      "social media advertising": 10,
-      "digital advertising": 10,
-      "paid acquisition": 10
-    },
-    "new_jobs": 17,
-    "verified_this_run": 3,
-    "remote_ok": 41,
-    "remote_rejected": 98,
-    "pruned_stale": 22,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 4,
-    "remote_classified_by_location": 4,
-    "agency_jobs": 6,
-    "easy_apply_total": 37,
-    "total_jobs_tracked": 154,
-    "errors": [
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-26T15:07:50Z",
     "keywords": [
       "digital performance",
@@ -1837,5 +1802,48 @@
     "easy_apply_total": 69,
     "total_jobs_tracked": 198,
     "errors": []
+  },
+  {
+    "run_at": "2026-12-28T11:40:32Z",
+    "keywords": [
+      "performance marketing",
+      "paid media",
+      "media buyer",
+      "paid search"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "performance marketing@usa": 10,
+      "paid media@usa": 10,
+      "media buyer@usa": 10,
+      "paid search@usa": 10,
+      "performance marketing@europe": 10,
+      "paid media@europe": 10,
+      "media buyer@europe": 10,
+      "paid search@europe": 10
+    },
+    "new_jobs": 8,
+    "verified_this_run": 0,
+    "remote_ok": 39,
+    "remote_rejected": 124,
+    "pruned_stale": 13,
+    "pruned_irrelevant": 2,
+    "dupes_removed": 2,
+    "remote_classified_by_location": 1,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 161,
+      "europe": 31
+    },
+    "agency_jobs": 22,
+    "easy_apply_total": 63,
+    "total_jobs_tracked": 189,
+    "errors": [
+      "[usa/performance marketing f_AL] HTTP 429"
+    ]
   }
 ]

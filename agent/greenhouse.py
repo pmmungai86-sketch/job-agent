@@ -6,17 +6,23 @@ company board exposes a free public JSON API -- no login, no API key:
 
     https://boards-api.greenhouse.io/v1/boards/<token>/jobs
 
-There is no master directory of all Greenhouse companies, so we keep a curated
-list of boards in agent/company_boards.json (tech / e-commerce firms likely to
-hire performance-marketing roles). Each run:
+There is no master directory of all Greenhouse companies, so the board list in
+agent/company_boards.json is grown automatically by agent/discover_boards.py
+(plus a curated seed list). Each run:
 
-1. fetches every board (fast, friendly API),
+1. picks which boards to check (two-tier, to stay fast as the list grows):
+   - priority boards: the curated seed + boards that produced a matching job
+     in the last 14 days (tracked in data/board_meta.json) -> every run,
+   - all remaining boards too -> once per day (tracked in
+     data/board_scan.json); with up to 2000 boards this full scan is the
+     slow part of the day and is paced politely,
 2. keeps jobs published within config "posted_within_hours" (24h),
 3. keeps only titles relevant to the role keywords (reuses fetch_jobs
    title_matches, the same filter as LinkedIn jobs),
 4. keeps only jobs whose location/title signals remote (agent is remote-only),
 5. tags regions (usa/europe) from the location text,
-6. writes data/greenhouse.json for the dashboard "Greenhouse jobs" tab.
+6. merges the results into data/greenhouse.json (pruning records older than
+   the freshness window) for the dashboard "Greenhouse jobs" tab.
 
 On any error the previous data file is left untouched and the script exits 0
 so a Greenhouse hiccup never breaks the main job run.
@@ -38,11 +44,12 @@ sys.path.insert(0, str(ROOT / "agent"))
 from fetch_jobs import (  # noqa: E402
     CONFIG,
     title_matches,
-    STRONG_REMOTE_PHRASES,
 )
 
 BOARDS_FILE = Path(__file__).resolve().parent / "company_boards.json"
 OUT_FILE = ROOT / "data" / "greenhouse.json"
+META_FILE = ROOT / "data" / "board_meta.json"
+SCAN_FILE = ROOT / "data" / "board_scan.json"
 API_URL = "https://boards-api.greenhouse.io/v1/boards/{token}/jobs"
 
 HEADERS = {
@@ -51,10 +58,12 @@ HEADERS = {
     "Accept": "application/json",
 }
 
+SCAN_SLEEP = 0.25          # pacing between board requests
+PRIORITY_DAYS = 14         # boards with a hit in this window are priority
 US_MARKERS = (
     "united states", "usa", "u.s.", " remote", "remote-", "-remote", "remote,",
     "anywhere", "new york", "san francisco", "chicago", "austin", "seattle",
-    "boston", "denver", "los angeles", "atlanta", "miami", "dallas", "denver",
+    "boston", "denver", "los angeles", "atlanta", "miami", "dallas",
     "washington, dc", "washington dc", "philadelphia", "phoenix", "houston",
 )
 EU_MARKERS = (
@@ -72,6 +81,10 @@ def now_iso():
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def today():
+    return datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+
 def parse_iso(value):
     if not value:
         return None
@@ -87,13 +100,16 @@ def age_hours(dt):
     return (datetime.now(timezone.utc) - dt).total_seconds() / 3600.0
 
 
-def load_boards():
+def load_json(path, default):
     try:
-        boards = json.loads(BOARDS_FILE.read_text(encoding="utf-8"))
-        return [b for b in boards if isinstance(b, dict) and b.get("token")]
-    except Exception as e:
-        print(f"Could not load company_boards.json: {e}")
-        return []
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return default
+
+
+def load_boards():
+    boards = load_json(BOARDS_FILE, [])
+    return [b for b in boards if isinstance(b, dict) and b.get("token")]
 
 
 def fetch_board(board):
@@ -102,6 +118,8 @@ def fetch_board(board):
         r = requests.get(API_URL.format(token=token), headers=HEADERS, timeout=20)
     except requests.RequestException as e:
         print(f"  {board.get('name', token)}: request failed ({e.__class__.__name__})")
+        return []
+    if r.status_code == 404:
         return []
     if r.status_code != 200:
         print(f"  {board.get('name', token)}: HTTP {r.status_code}")
@@ -135,18 +153,11 @@ def fetch_board(board):
 
 def text_remote_signals(text):
     low = text.lower()
-    if "remote" in low or "anywhere" in low or "work from home" in low:
-        # reject false positives like "not remote" is rare; accept the signal
-        return True
-    return False
+    return "remote" in low or "anywhere" in low or "work from home" in low
 
 
 def is_remote(job):
-    if text_remote_signals(job["location"]):
-        return True
-    if text_remote_signals(job["title"]):
-        return True
-    return False
+    return text_remote_signals(job["location"]) or text_remote_signals(job["title"])
 
 
 def job_regions(job):
@@ -163,44 +174,18 @@ def job_regions(job):
     return regions
 
 
-def main():
-    boards = load_boards()
-    if not boards:
-        print("No Greenhouse boards configured; nothing to do.")
-        return 0
-
-    hours = float(CONFIG.get("posted_within_hours", 24))
-    keywords = CONFIG.get("keywords", [])
-    print(f"Checking {len(boards)} Greenhouse boards for jobs "
-          f"posted in the last {hours:g}h ...")
-
-    candidates = []
-    for board in boards:
-        found = fetch_board(board)
-        if found:
-            print(f"  {board.get('name', board['token'])}: {len(found)} jobs on board")
-        candidates.extend(found)
-        time.sleep(0.5)  # be polite to the free API
-
-    kept, stale, irrelevant, not_remote = 0, 0, 0, 0
-    seen = set()
+def relevant_records(raw_jobs, hours, keywords):
+    """Filter raw board jobs down to relevant/remote/fresh records."""
     records = []
-    for job in candidates:
+    for job in raw_jobs:
         published = parse_iso(job.get("first_published"))
         age = age_hours(published)
         if age is None or age > hours:
-            stale += 1
             continue
         if not title_matches(job["title"], keywords):
-            irrelevant += 1
             continue
         if not is_remote(job):
-            not_remote += 1
             continue
-        key = (job["title"].lower(), job["company"].lower(), job["id"])
-        if key in seen:
-            continue
-        seen.add(key)
         records.append(
             {
                 "id": job["id"],
@@ -214,27 +199,82 @@ def main():
                 "found_at": now_iso(),
             }
         )
-        kept += 1
+    return records
 
-    records.sort(key=lambda r: (r["posted_at"] or "", r["found_at"]), reverse=True)
 
-    if not records and candidates:
-        # every board answered but nothing matched -- still write the empty
-        # result so the dashboard reflects reality
-        pass
-    if candidates or records:
-        OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
-        OUT_FILE.write_text(
-            json.dumps(records, indent=2, ensure_ascii=False) + "\n",
+def main():
+    boards = load_boards()
+    if not boards:
+        print("No Greenhouse boards configured; nothing to do.")
+        return 0
+
+    hours = float(CONFIG.get("posted_within_hours", 24))
+    keywords = CONFIG.get("keywords", [])
+    meta = load_json(META_FILE, {})          # token -> last_relevant iso
+    scan = load_json(SCAN_FILE, {})          # {"last_full_scan": date}
+    full_scan_due = scan.get("last_full_scan") != today()
+
+    priority_cutoff = time.time() - PRIORITY_DAYS * 24 * 3600
+    priority, rest = [], []
+    for b in boards:
+        token = b["token"]
+        if b.get("curated"):
+            priority.append(b)
+            continue
+        last_rel = meta.get(token)
+        ts = parse_iso(last_rel).timestamp() if last_rel else 0
+        (priority if ts >= priority_cutoff else rest).append(b)
+
+    to_check = list(boards) if full_scan_due else priority
+    print(
+        f"Checking {len(to_check)}/{len(boards)} Greenhouse boards "
+        f"(full scan {'due' if full_scan_due else 'already ran today'}) ..."
+    )
+
+    all_records = []
+    checked_tokens = set()
+    for board in to_check:
+        raw = fetch_board(board)
+        checked_tokens.add(board["token"])
+        recs = relevant_records(raw, hours, keywords)
+        if recs:
+            print(f"  {board.get('name', board['token'])}: {len(recs)} matching jobs")
+            all_records.extend(recs)
+            meta[board["token"]] = now_iso()
+        if full_scan_due:
+            time.sleep(SCAN_SLEEP)
+
+    # merge with previously stored records, prune anything older than the window
+    existing = load_json(OUT_FILE, [])
+    seen = set()
+    merged = []
+    for rec in all_records + existing:
+        key = (rec["title"].lower(), rec["company"].lower(), rec["id"])
+        if key in seen:
+            continue
+        seen.add(key)
+        published = parse_iso(rec.get("posted_at"))
+        age = age_hours(published)
+        if age is not None and age <= hours:
+            merged.append(rec)
+    merged.sort(key=lambda r: (r["posted_at"] or "", r["found_at"]), reverse=True)
+
+    OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
+    OUT_FILE.write_text(
+        json.dumps(merged, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+    )
+    META_FILE.write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
+    if full_scan_due:
+        SCAN_FILE.write_text(
+            json.dumps({"last_full_scan": today(), "boards": len(to_check)}, indent=2)
+            + "\n",
             encoding="utf-8",
         )
-    else:
-        print("All board requests failed; keeping previous data/greenhouse.json.")
 
     print(
-        f"Greenhouse: kept {kept} jobs "
-        f"(skipped: {stale} older than {hours:g}h, {irrelevant} not matching "
-        f"role titles, {not_remote} not remote)"
+        f"Greenhouse: {len(merged)} jobs in the tab "
+        f"({len(all_records)} fresh this run from {len(checked_tokens)} boards; "
+        f"full scan {'done' if full_scan_due else 'skipped'})"
     )
     return 0
 

@@ -1,5 +1,56 @@
 [
   {
+    "id": "li-4482884148",
+    "title": "Marketing Executive (NYC)",
+    "company": "Rightangled",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/marketing-executive-nyc-at-rightangled-4482884148",
+    "posted_at": "2026-12-28T11:27:54Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer",
+      "paid search"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T11:38:54Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506192319",
+    "title": "Digital Marketing Specialist",
+    "company": "Digivance Solutions",
+    "location": "San Francisco Bay Area",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-digivance-solutions-4506192319",
+    "posted_at": "2026-12-28T11:11:54Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media",
+      "media buyer",
+      "paid search"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T11:38:54Z",
+    "apply_verified": true,
+    "employer_type": "agency"
+  },
+  {
     "id": "li-4497735378",
     "title": "Media buyer",
     "company": "Sales Process",
@@ -41,7 +92,9 @@
       "google ads",
       "google shopping",
       "meta ads",
-      "facebook ads"
+      "facebook ads",
+      "media buyer",
+      "paid search"
     ],
     "region": [
       "europe"
@@ -119,7 +172,11 @@
       "google shopping",
       "microsoft ads",
       "meta ads",
-      "facebook ads"
+      "facebook ads",
+      "performance marketing",
+      "paid media",
+      "media buyer",
+      "paid search"
     ],
     "region": [
       "europe"
@@ -145,7 +202,10 @@
     "keywords": [
       "meta ads",
       "facebook ads",
-      "tiktok ads"
+      "tiktok ads",
+      "performance marketing",
+      "paid media",
+      "media buyer"
     ],
     "region": [
       "europe"
@@ -246,7 +306,10 @@
     "keywords": [
       "paid search",
       "microsoft ads",
-      "youtube ads"
+      "youtube ads",
+      "performance marketing",
+      "paid media",
+      "media buyer"
     ],
     "region": [
       "usa"
@@ -272,7 +335,8 @@
     "keywords": [
       "ppc",
       "meta ads",
-      "tiktok ads"
+      "tiktok ads",
+      "performance marketing"
     ],
     "region": [
       "usa"
@@ -292,7 +356,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -363,7 +427,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -624,7 +688,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -648,7 +712,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -693,7 +757,7 @@
     "url": "https://www.linkedin.com/jobs/view/manager-of-demand-generation-at-charityengine-4506694189",
     "posted_at": "2026-12-28T06:59:49Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -845,7 +909,8 @@
       "ppc",
       "meta ads",
       "facebook ads",
-      "tiktok ads"
+      "tiktok ads",
+      "paid media"
     ],
     "found_at": "2026-12-28T07:23:51Z",
     "apply_verified": true,
@@ -865,7 +930,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1315,7 +1380,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-search-ppc-campaign-specialist-sk-32739-at-skill-4504734488",
     "posted_at": "2026-12-28T00:00:00Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -1503,7 +1568,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1556,7 +1621,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1718,7 +1783,8 @@
       "youtube ads",
       "meta ads",
       "facebook ads",
-      "tiktok ads"
+      "tiktok ads",
+      "paid search"
     ],
     "region": [
       "europe"
@@ -2407,31 +2473,6 @@
     ]
   },
   {
-    "id": "li-4491008043",
-    "title": "Director of Retail Media",
-    "company": "The Bluebird Group",
-    "location": "Minneapolis, MN",
-    "url": "https://www.linkedin.com/jobs/view/director-of-retail-media-at-the-bluebird-group-4491008043",
-    "posted_at": "2026-12-27T17:01:25Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital advertising",
-      "retail media"
-    ],
-    "found_at": "2026-12-27T18:01:25Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
     "id": "li-4506650498",
     "title": "Retail Marketing Manager",
     "company": "CEO Inc.",
@@ -2949,7 +2990,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-sfos-at-addepar-4430147909",
     "posted_at": "2026-12-27T16:01:24Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3958,7 +3999,7 @@
     "url": "https://www.linkedin.com/jobs/view/vice-president-marketing-at-m3-4490741077",
     "posted_at": "2026-12-27T13:39:17Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -4531,7 +4572,7 @@
     "url": "https://es.linkedin.com/jobs/view/especialista-en-marketing-en-redes-sociales-y-google-ads-at-instituto-europeo-de-formaci%C3%B3n-y-cualificaci%C3%B3n-4504725849",
     "posted_at": "2026-12-27T12:30:56Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -4557,7 +4598,7 @@
     "url": "https://de.linkedin.com/jobs/view/creative-strategist-performance-marketing-m-w-d-meta-ads-direct-response-ki-at-true-nature-4506652046",
     "posted_at": "2026-12-27T12:30:54Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -4728,30 +4769,6 @@
       "search engine marketing"
     ],
     "found_at": "2026-12-27T15:09:33Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4469498514",
-    "title": "Sr. Lead MarTech & AI Solutions Architect",
-    "company": "Klaviyo",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/sr-lead-martech-ai-solutions-architect-at-klaviyo-4469498514",
-    "posted_at": "2026-12-27T12:08:46Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech"
-    ],
-    "found_at": "2026-12-27T21:08:46Z",
     "apply_verified": true,
     "employer_type": "direct",
     "region": [
@@ -4988,246 +5005,6 @@
     "found_at": "2026-12-27T11:42:46Z",
     "apply_verified": true,
     "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4482345677",
-    "title": "Manager, Product Marketing",
-    "company": "iTradeNetwork, Inc.",
-    "location": "Charlotte Metro",
-    "url": "https://www.linkedin.com/jobs/view/manager-product-marketing-at-itradenetwork-inc-4482345677",
-    "posted_at": "2026-12-27T11:34:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-27T19:34:40Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4482185366",
-    "title": "VP of Marketing",
-    "company": "LettrLabs",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/vp-of-marketing-at-lettrlabs-4482185366",
-    "posted_at": "2026-12-27T11:34:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-27T19:34:40Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4482876081",
-    "title": "Marketing Executive (Amsterdam)",
-    "company": "Rightangled",
-    "location": "Amsterdam, North Holland, Netherlands",
-    "url": "https://nl.linkedin.com/jobs/view/marketing-executive-amsterdam-at-rightangled-4482876081",
-    "posted_at": "2026-12-27T11:30:54Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "media buyer",
-      "search engine marketing",
-      "ppc",
-      "google ads",
-      "google shopping",
-      "youtube ads",
-      "meta ads",
-      "facebook ads",
-      "tiktok ads"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-28T09:30:54Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4376284268",
-    "title": "Director of Marketing Science Analytics & Commercial Intelligence (Customer Engagement Team)",
-    "company": "Analytic Partners",
-    "location": "Denver, CO",
-    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-science-analytics-commercial-intelligence-customer-engagement-team-at-analytic-partners-4376284268",
-    "posted_at": "2026-12-27T11:29:59Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "martech",
-      "ai marketing",
-      "microsoft ads"
-    ],
-    "found_at": "2026-12-27T14:29:59Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4456410144",
-    "title": "Head of Product Marketing",
-    "company": "Fireworks AI",
-    "location": "San Mateo, CA",
-    "url": "https://www.linkedin.com/jobs/view/head-of-product-marketing-at-fireworks-ai-4456410144",
-    "posted_at": "2026-12-27T11:29:59Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-27T14:29:59Z",
-    "employer_type": "direct",
-    "apply_verified": true,
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4456414106",
-    "title": "Senior Paid Growth Marketer",
-    "company": "Fireworks AI",
-    "location": "San Mateo, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-paid-growth-marketer-at-fireworks-ai-4456414106",
-    "posted_at": "2026-12-27T11:22:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital advertising",
-      "growth marketing",
-      "performance marketing",
-      "demand generation",
-      "user acquisition",
-      "paid acquisition"
-    ],
-    "found_at": "2026-12-27T11:36:42Z",
-    "employer_type": "direct",
-    "apply_verified": true,
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4446876635",
-    "title": "Manager, Paid Acquisition",
-    "company": "Stepful",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/manager-paid-acquisition-at-stepful-4446876635",
-    "posted_at": "2026-12-27T11:13:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital advertising",
-      "paid acquisition",
-      "paid media",
-      "youtube ads",
-      "meta ads",
-      "paid social",
-      "user acquisition",
-      "facebook ads",
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-27T11:36:42Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4473165966",
-    "title": "Tech Lead Manager, Machine Learning, Growth and Marketing",
-    "company": "Chime",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/tech-lead-manager-machine-learning-growth-and-marketing-at-chime-4473165966",
-    "posted_at": "2026-12-27T11:08:49Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "manychat"
-    ],
-    "found_at": "2026-12-27T21:08:49Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4473159916",
-    "title": "Digital Marketing Intern - Spring 2027",
-    "company": "RF-SMART",
-    "location": "Jacksonville, FL",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-intern-spring-2027-at-rf-smart-4473159916",
-    "posted_at": "2026-12-27T11:07:31Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-27T15:07:31Z",
-    "employer_type": "direct",
-    "apply_verified": true,
     "region": [
       "usa"
     ]

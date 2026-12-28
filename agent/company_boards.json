@@ -1,27 +1,192 @@
 [
-  {"token": "duolingo", "name": "Duolingo"},
-  {"token": "coinbase", "name": "Coinbase"},
-  {"token": "robinhood", "name": "Robinhood"},
-  {"token": "stripe", "name": "Stripe"},
-  {"token": "instacart", "name": "Instacart"},
-  {"token": "lyft", "name": "Lyft"},
-  {"token": "reddit", "name": "Reddit"},
-  {"token": "pinterest", "name": "Pinterest"},
-  {"token": "peloton", "name": "Peloton"},
-  {"token": "glossier", "name": "Glossier"},
-  {"token": "figma", "name": "Figma"},
-  {"token": "klaviyo", "name": "Klaviyo"},
-  {"token": "block", "name": "Block"},
-  {"token": "twitch", "name": "Twitch"},
-  {"token": "attentive", "name": "Attentive"},
-  {"token": "tripadvisor", "name": "Tripadvisor"},
-  {"token": "bombas", "name": "Bombas"},
-  {"token": "chime", "name": "Chime"},
-  {"token": "brex", "name": "Brex"},
-  {"token": "ramp", "name": "Ramp"},
-  {"token": "airtable", "name": "Airtable"},
-  {"token": "asana", "name": "Asana"},
-  {"token": "databricks", "name": "Databricks"},
-  {"token": "verkada", "name": "Verkada"},
-  {"token": "triplewhale", "name": "Triple Whale"}
+  {
+    "token": "duolingo",
+    "name": "Duolingo",
+    "curated": true
+  },
+  {
+    "token": "coinbase",
+    "name": "Coinbase",
+    "curated": true
+  },
+  {
+    "token": "robinhood",
+    "name": "Robinhood",
+    "curated": true
+  },
+  {
+    "token": "stripe",
+    "name": "Stripe",
+    "curated": true
+  },
+  {
+    "token": "instacart",
+    "name": "Instacart",
+    "curated": true
+  },
+  {
+    "token": "lyft",
+    "name": "Lyft",
+    "curated": true
+  },
+  {
+    "token": "reddit",
+    "name": "Reddit",
+    "curated": true
+  },
+  {
+    "token": "pinterest",
+    "name": "Pinterest",
+    "curated": true
+  },
+  {
+    "token": "peloton",
+    "name": "Peloton",
+    "curated": true
+  },
+  {
+    "token": "glossier",
+    "name": "Glossier",
+    "curated": true
+  },
+  {
+    "token": "figma",
+    "name": "Figma",
+    "curated": true
+  },
+  {
+    "token": "klaviyo",
+    "name": "Klaviyo",
+    "curated": true
+  },
+  {
+    "token": "block",
+    "name": "Block",
+    "curated": true
+  },
+  {
+    "token": "twitch",
+    "name": "Twitch",
+    "curated": true
+  },
+  {
+    "token": "attentive",
+    "name": "Attentive",
+    "curated": true
+  },
+  {
+    "token": "tripadvisor",
+    "name": "Tripadvisor",
+    "curated": true
+  },
+  {
+    "token": "bombas",
+    "name": "Bombas",
+    "curated": true
+  },
+  {
+    "token": "chime",
+    "name": "Chime",
+    "curated": true
+  },
+  {
+    "token": "brex",
+    "name": "Brex",
+    "curated": true
+  },
+  {
+    "token": "ramp",
+    "name": "Ramp",
+    "curated": true
+  },
+  {
+    "token": "airtable",
+    "name": "Airtable",
+    "curated": true
+  },
+  {
+    "token": "asana",
+    "name": "Asana",
+    "curated": true
+  },
+  {
+    "token": "databricks",
+    "name": "Databricks",
+    "curated": true
+  },
+  {
+    "token": "verkada",
+    "name": "Verkada",
+    "curated": true
+  },
+  {
+    "token": "triplewhale",
+    "name": "Triple Whale",
+    "curated": true
+  },
+  {
+    "token": "radar",
+    "name": "Radar",
+    "curated": false
+  },
+  {
+    "token": "fictiv",
+    "name": "Fictiv",
+    "curated": false
+  },
+  {
+    "token": "drsquatch",
+    "name": "Dr. Squatch",
+    "curated": false
+  },
+  {
+    "token": "versaterm",
+    "name": "Versaterm",
+    "curated": false
+  },
+  {
+    "token": "mirakl",
+    "name": "Mirakl",
+    "curated": false
+  },
+  {
+    "token": "braze",
+    "name": "Braze",
+    "curated": false
+  },
+  {
+    "token": "m3",
+    "name": "M3",
+    "curated": false
+  },
+  {
+    "token": "motive",
+    "name": "Motive",
+    "curated": false
+  },
+  {
+    "token": "staffbase",
+    "name": "Staffbase",
+    "curated": false
+  },
+  {
+    "token": "garnerhealth",
+    "name": "Garner Health",
+    "curated": false
+  },
+  {
+    "token": "itradenetworkinc",
+    "name": "iTradeNetwork, Inc.",
+    "curated": false
+  },
+  {
+    "token": "lettrlabs",
+    "name": "LettrLabs",
+    "curated": false
+  },
+  {
+    "token": "rfsmart",
+    "name": "RF-SMART",
+    "curated": false
+  }
 ]

@@ -37,14 +37,22 @@ dashboard, click, and apply.
 
 ## Greenhouse company boards (optional)
 
-The agent also checks the public job boards of ~25 companies that use the
+The agent also checks the public job boards of companies that use the
 [Greenhouse](https://www.greenhouse.com/) ATS (list in `agent/company_boards.json`).
 Greenhouse exposes a free JSON API per company — no login, no key, no throttling
 problems. Jobs are kept only if: posted within `posted_within_hours`, the title
 matches the role keywords (same `title_matches` filter as LinkedIn), and the
 location/title signals remote. Results land in `data/greenhouse.json` and the
-"🏢 Greenhouse jobs" dashboard tab. To track more companies, add their board
-token (the slug in `job-boards.greenhouse.io/<token>`) to `company_boards.json`.
+"🏢 Greenhouse jobs" dashboard tab.
+
+The board list grows itself: `agent/discover_boards.py` runs once per day,
+takes company names from free keyless sources (Remotive's public API + our own
+LinkedIn results), guesses each company's Greenhouse board token and validates
+it with one cheap request, then adds live boards (cap 2000, max 300 new per
+day). Boards that produced a matching job recently are checked every run;
+the full list is scanned once per day (`data/board_scan.json`). Curated boards
+always stay checked every run. To pin a company manually, add
+`{"token": "<slug>", "name": "<Name>", "curated": true}` to `company_boards.json`.
 
 ## Gmail job-email checking (optional)
 
