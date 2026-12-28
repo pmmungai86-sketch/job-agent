@@ -132,11 +132,12 @@ def main():
             return 0
         raise
 
-    # Gmail treats "or" groups fine; grab a generous window and filter locally
-    query = f'(SINCE "{since}" FROM "linkedin.com" OR FROM "indeed" OR SUBJECT "application" OR SUBJECT "offer" OR SUBJECT "interview" OR SUBJECT "job")' if since \
-        else '(FROM "linkedin.com" OR SUBJECT "application" OR SUBJECT "offer" OR SUBJECT "interview")'
+    # IMAP search syntax is strict (no chained ORs), so fetch everything since
+    # the checkpoint and filter relevance locally with categorize().
+    if not since:
+        since = (datetime.now(timezone.utc) - timedelta(days=30)).strftime("%d-%b-%Y")
     try:
-        status, data = mail.uid("SEARCH", None, query)
+        status, data = mail.uid("SEARCH", None, f'SINCE "{since}"')
     except imaplib.IMAP4.error as exc:
         print(f"Gmail search failed: {exc}", file=sys.stderr)
         mail.logout()
