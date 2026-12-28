@@ -130,7 +130,8 @@
   <div class="filters" id="keywordChips"></div>
 
   <div class="filters" id="tabs">
-    <button class="chip active" id="tabJobs">💼 Jobs</button>
+    <button class="chip active" id="tabJobs">💼 LinkedIn jobs</button>
+    <button class="chip" id="tabGreenhouse">🏢 Greenhouse jobs <span id="ghCount"></span></button>
     <button class="chip" id="tabEmails">📧 Job emails <span id="emailCount"></span></button>
   </div>
 
@@ -146,6 +147,14 @@
     </section>
   </div>
 
+  <div id="greenhouseView" style="display:none">
+    <section>
+      <h2>Greenhouse company boards</h2>
+      <p class="status" id="ghStatus"></p>
+      <div id="greenhouse"></div>
+    </section>
+  </div>
+
   <div id="emailsView" style="display:none">
     <section>
       <h2>Job-related emails</h2>
@@ -157,7 +166,7 @@
 <script>
 const APPLIED_KEY = "ja-applied";
 const state = {
-  jobs: [], runs: [], emails: [], query: "", apply: "easy", time: "all", keyword: "all", employer: "all", region: "all",
+  jobs: [], runs: [], emails: [], greenhouse: [], query: "", apply: "easy", time: "all", keyword: "all", employer: "all", region: "all",
   applied: new Set(JSON.parse(localStorage.getItem(APPLIED_KEY) || "[]"))
 };
 
@@ -330,8 +339,12 @@ async function load() {
       state.emails.sort((a, b) => (b.date || b.found_at || "").localeCompare(a.date || a.found_at || ""));
     }
   } catch (e) { /* Emails tab stays empty until Gmail is configured */ }
+  try {
+    const ghRes = await fetch("data/greenhouse.json?t=" + Date.now());
+    if (ghRes.ok) state.greenhouse = await ghRes.json();
+  } catch (e) { /* Greenhouse tab stays empty until the first run */ }
   updateStatus();
-  renderChips(); renderJobs(); renderRuns(); renderEmails();
+  renderChips(); renderJobs(); renderRuns(); renderEmails(); renderGreenhouse();
   btn.disabled = false;
   btn.textContent = "↻ Refresh";
 }
@@ -346,12 +359,41 @@ document.getElementById("search").addEventListener("input", e => { state.query =
 
 document.getElementById("tabJobs").addEventListener("click", () => setTab("jobs"));
 document.getElementById("tabEmails").addEventListener("click", () => setTab("emails"));
+document.getElementById("tabGreenhouse").addEventListener("click", () => setTab("greenhouse"));
 
 function setTab(tab) {
   document.getElementById("jobsView").style.display = tab === "jobs" ? "" : "none";
   document.getElementById("emailsView").style.display = tab === "emails" ? "" : "none";
+  document.getElementById("greenhouseView").style.display = tab === "greenhouse" ? "" : "none";
   document.getElementById("tabJobs").classList.toggle("active", tab === "jobs");
   document.getElementById("tabEmails").classList.toggle("active", tab === "emails");
+  document.getElementById("tabGreenhouse").classList.toggle("active", tab === "greenhouse");
+}
+
+function renderGreenhouse() {
+  const el = document.getElementById("greenhouse");
+  const jobs = state.greenhouse || [];
+  document.getElementById("ghCount").textContent = jobs.length ? `(${jobs.length})` : "";
+  document.getElementById("ghStatus").textContent = jobs.length
+    ? "Jobs posted in the last 24h at companies using Greenhouse · remote only · newest first"
+    : "No Greenhouse jobs in the last 24 hours yet. The agent checks 25 company boards every run — new matching jobs appear here automatically.";
+  el.innerHTML = jobs.length === 0
+    ? `<div class="empty">Nothing here yet.</div>`
+    : jobs.map(j => `
+      <div class="job">
+        <div class="info">
+          <div class="title"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></div>
+          <div class="meta">
+            <span>🏢 ${esc(j.company)}</span>
+            ${j.location ? `<span>·</span><span>${esc(j.location)}</span>` : ""}
+            ${j.posted_at ? `<span>·</span><span>${timeAgo(j.posted_at)}</span>` : ""}
+          </div>
+        </div>
+        <div class="actions">
+          ${(j.regions || []).map(r => `<span class="badge" style="background:rgba(0,0,0,.06);color:var(--muted)">${r === "usa" ? "🇺🇸 USA" : "🇪🇺 Europe"}</span>`).join("")}
+          <span class="badge" style="background:rgba(46,164,79,.12);color:var(--green)">✅ Remote</span>
+        </div>
+      </div>`).join("");
 }
 
 function renderEmails() {

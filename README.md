@@ -35,6 +35,17 @@ dashboard, click, and apply.
   description scan for strong remote phrases during page verification. Jobs that
   expose neither stay "remote check pending".
 
+## Greenhouse company boards (optional)
+
+The agent also checks the public job boards of ~25 companies that use the
+[Greenhouse](https://www.greenhouse.com/) ATS (list in `agent/company_boards.json`).
+Greenhouse exposes a free JSON API per company — no login, no key, no throttling
+problems. Jobs are kept only if: posted within `posted_within_hours`, the title
+matches the role keywords (same `title_matches` filter as LinkedIn), and the
+location/title signals remote. Results land in `data/greenhouse.json` and the
+"🏢 Greenhouse jobs" dashboard tab. To track more companies, add their board
+token (the slug in `job-boards.greenhouse.io/<token>`) to `company_boards.json`.
+
 ## Gmail job-email checking (optional)
 
 The workflow also runs `agent/check_email.py`, which reads your Gmail over IMAP

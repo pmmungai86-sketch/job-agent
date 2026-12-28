@@ -35,6 +35,10 @@ jobs:
         run: python agent/check_email.py
         continue-on-error: true
 
+      - name: Check Greenhouse company boards
+        run: python agent/greenhouse.py
+        continue-on-error: true
+
       - name: Commit updated data
         run: |
           git config user.name "job-agent-bot"
