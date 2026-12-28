@@ -1,5 +1,28 @@
 [
   {
+    "id": "li-4506694189",
+    "title": "Manager of Demand Generation",
+    "company": "CharityEngine",
+    "location": "Washington, DC",
+    "url": "https://www.linkedin.com/jobs/view/manager-of-demand-generation-at-charityengine-4506694189",
+    "posted_at": "2026-12-28T06:59:49Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing",
+      "google ads",
+      "google shopping"
+    ],
+    "found_at": "2026-12-28T07:21:49Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4498881896",
     "title": "Marketing Director - Remote",
     "company": "YO HR Consultancy",
@@ -42,6 +65,27 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505540669",
+    "title": "Digital Marketing Manager",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-haystack-4505540669",
+    "posted_at": "2026-12-28T05:23:51Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "found_at": "2026-12-28T07:23:51Z",
+    "apply_verified": true,
+    "employer_type": "agency"
+  },
+  {
     "id": "li-4505556016",
     "title": "Customer Marketing Manager",
     "company": "Remote Hunter",
@@ -52,7 +96,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -119,10 +163,12 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "media buyer"
+      "media buyer",
+      "google ads"
     ],
     "found_at": "2026-12-28T06:03:12Z",
-    "employer_type": "agency"
+    "employer_type": "agency",
+    "apply_verified": true
   },
   {
     "id": "li-4505542427",
@@ -162,7 +208,8 @@
     "keywords": [
       "ecommerce marketing",
       "retail media",
-      "paid media"
+      "paid media",
+      "ppc"
     ],
     "found_at": "2026-12-28T03:20:39Z",
     "apply_verified": true,
@@ -200,7 +247,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -247,9 +294,34 @@
     "source": "linkedin",
     "keywords": [
       "performance marketing",
-      "paid media"
+      "paid media",
+      "search engine marketing",
+      "ppc",
+      "google ads"
     ],
     "found_at": "2026-12-28T06:01:11Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505528896",
+    "title": "Client Success Manager - Home Services SEO & Google Ads",
+    "company": "Sustain Media",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/client-success-manager-home-services-seo-google-ads-at-sustain-media-4505528896",
+    "posted_at": "2026-12-28T01:23:50Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "sem",
+      "google shopping"
+    ],
+    "found_at": "2026-12-28T07:23:50Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -394,7 +466,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -481,7 +553,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -507,7 +579,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -554,7 +626,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1085,7 +1157,12 @@
       "digital performance",
       "digital marketing",
       "user acquisition",
-      "performance marketing"
+      "performance marketing",
+      "paid search",
+      "search engine marketing",
+      "ppc",
+      "google ads",
+      "google shopping"
     ],
     "found_at": "2026-12-28T01:05:37Z",
     "apply_verified": true,
@@ -2000,7 +2077,7 @@
     "url": "https://www.linkedin.com/jobs/view/sem-specialist-analytics-modeling-homes-com-at-homes-com-4491016417",
     "posted_at": "2026-12-27T15:04:32Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3757,7 +3834,8 @@
       "media buyer",
       "paid search",
       "search engine marketing",
-      "ppc"
+      "ppc",
+      "google ads"
     ],
     "found_at": "2026-12-27T11:36:43Z",
     "apply_verified": true,
@@ -3932,176 +4010,6 @@
       "tiktok ads"
     ],
     "found_at": "2026-12-27T09:37:06Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504701361",
-    "title": "Marketing Manager (III) [AQ-32553]",
-    "company": "Aquent",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-iii-aq-32553-at-aquent-4504701361",
-    "posted_at": "2026-12-27T06:52:03Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing",
-      "pinterest ads",
-      "paid acquisition",
-      "marketing manager",
-      "user acquisition",
-      "lifecycle marketing",
-      "retention marketing",
-      "paid search",
-      "ppc",
-      "google ads",
-      "meta ads",
-      "facebook ads",
-      "paid social",
-      "paid media",
-      "media buyer"
-    ],
-    "found_at": "2026-12-27T07:52:03Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4504294742",
-    "title": "Marketing Manager (Senior) [AQ-32592]",
-    "company": "Aquent",
-    "location": "Mountain View, CA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-senior-aq-32592-at-aquent-4504294742",
-    "posted_at": "2026-12-27T06:52:03Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-27T07:52:03Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4504703359",
-    "title": "Paid Social Lead – Health &amp; Wellness [SK-32559]",
-    "company": "Skill",
-    "location": "Belleville, MI",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-lead-%E2%80%93-health-amp-wellness-sk-32559-at-skill-4504703359",
-    "posted_at": "2026-12-27T06:52:03Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing",
-      "pinterest ads",
-      "paid social",
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-27T07:52:03Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504637745",
-    "title": "Demand Generation Manager - Industrial Drones",
-    "company": "Nolvis",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/demand-generation-manager-industrial-drones-at-nolvis-4504637745",
-    "posted_at": "2026-12-27T06:50:00Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing",
-      "performance marketing",
-      "media buyer",
-      "search engine marketing",
-      "ppc",
-      "google ads",
-      "microsoft ads",
-      "facebook ads",
-      "linkedin ads",
-      "paid acquisition",
-      "digital performance",
-      "digital marketing",
-      "growth marketing",
-      "user acquisition",
-      "account-based marketing",
-      "marketing automation",
-      "paid media",
-      "paid search",
-      "google shopping",
-      "youtube ads",
-      "meta ads",
-      "paid social",
-      "digital advertising",
-      "demand generation",
-      "b2b marketing",
-      "retention marketing",
-      "email marketing"
-    ],
-    "found_at": "2026-12-27T07:50:00Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4485281052",
-    "title": "AI Marketing Strategy & Activation, Vice President",
-    "company": "State Street",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/ai-marketing-strategy-activation-vice-president-at-state-street-4485281052",
-    "posted_at": "2026-12-27T06:49:59Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "found_at": "2026-12-27T07:49:59Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4498211522",
-    "title": "Marketing Performance Associate",
-    "company": "Hospital for Special Surgery",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/marketing-performance-associate-at-hospital-for-special-surgery-4498211522",
-    "posted_at": "2026-12-27T06:38:44Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital performance",
-      "google shopping"
-    ],
-    "found_at": "2026-12-27T11:38:44Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
