@@ -1,5 +1,105 @@
 [
   {
+    "id": "li-4506847760",
+    "title": "Performance Marketing Lead",
+    "company": "ClaimsHero",
+    "location": "Miami Beach, FL",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-lead-at-claimshero-4506847760",
+    "posted_at": "2026-12-28T20:30:44Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing",
+      "paid media",
+      "media buyer"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T20:38:44Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505806708",
+    "title": "Paid Search Manager",
+    "company": "Green Line Digital",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-search-manager-at-green-line-digital-4505806708",
+    "posted_at": "2026-12-28T20:29:46Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T20:38:46Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4504916427",
+    "title": "Amazon Advertising & Brand Growth Manager",
+    "company": "Lab Supply",
+    "location": "Fort Worth, TX",
+    "url": "https://www.linkedin.com/jobs/view/amazon-advertising-brand-growth-manager-at-lab-supply-4504916427",
+    "posted_at": "2026-12-28T20:18:44Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing",
+      "paid media",
+      "media buyer",
+      "paid search"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T20:38:44Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506855274",
+    "title": "Amazon Brand & PPC Strategist",
+    "company": "Trivium Group",
+    "location": "Poland",
+    "url": "https://pl.linkedin.com/jobs/view/amazon-brand-ppc-strategist-at-trivium-group-4506855274",
+    "posted_at": "2026-12-28T19:40:50Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T20:40:50Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505801845",
     "title": "Meta Ads & E-commerce Email Marketing Specialist",
     "company": "California Automobile Museum",
@@ -140,6 +240,271 @@
       "usa"
     ],
     "found_at": "2026-12-28T19:45:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505027624",
+    "title": "Paid Media Specialist",
+    "company": "ONE",
+    "location": "Lisbon, Lisbon, Portugal",
+    "url": "https://pt.linkedin.com/jobs/view/paid-media-specialist-at-one-4505027624",
+    "posted_at": "2026-12-28T18:40:49Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T20:40:49Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505036225",
+    "title": "Paid Media Manager",
+    "company": "InDigital",
+    "location": "Dublin, County Dublin, Ireland",
+    "url": "https://ie.linkedin.com/jobs/view/paid-media-manager-at-indigital-4505036225",
+    "posted_at": "2026-12-28T18:40:48Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media",
+      "media buyer"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T20:40:48Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506842392",
+    "title": "Media, Performance and Growth Lead, Yle markkinointi",
+    "company": "Yle",
+    "location": "Helsinki, Uusimaa, Finland",
+    "url": "https://fi.linkedin.com/jobs/view/media-performance-and-growth-lead-yle-markkinointi-at-yle-4506842392",
+    "posted_at": "2026-12-28T18:40:48Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T20:40:48Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506826937",
+    "title": "Paid Media Manager, Veterinary (Remote, Minneapolis)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-veterinary-remote-minneapolis-at-blacksmith-agency-4506826937",
+    "posted_at": "2026-12-28T18:38:46Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T20:38:46Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505807442",
+    "title": "Paid Search Manager",
+    "company": "Wag! Group Co.",
+    "location": "Miami, FL",
+    "url": "https://www.linkedin.com/jobs/view/paid-search-manager-at-wag%21-group-co-4505807442",
+    "posted_at": "2026-12-28T18:38:46Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer",
+      "paid search"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T20:38:46Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506840690",
+    "title": "PPC Manager, Urgent Care (Remote, Orlando)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-urgent-care-remote-orlando-at-blacksmith-agency-4506840690",
+    "posted_at": "2026-12-28T18:38:46Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T20:38:46Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506828862",
+    "title": "PPC Manager, Urgent Care (Remote, Detroit)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-urgent-care-remote-detroit-at-blacksmith-agency-4506828862",
+    "posted_at": "2026-12-28T18:38:46Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T20:38:46Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4399566236",
+    "title": "SEM Senior Associate",
+    "company": "PMG",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/sem-senior-associate-at-pmg-4399566236",
+    "posted_at": "2026-12-28T18:38:46Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T20:38:46Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506848169",
+    "title": "Paid Media Strategist (Remote, Cordoba)",
+    "company": "Blacksmith Agency",
+    "location": "Arkansas, United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-strategist-remote-cordoba-at-blacksmith-agency-4506848169",
+    "posted_at": "2026-12-28T18:38:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media",
+      "media buyer"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T20:38:45Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506848196",
+    "title": "Performance Marketing Manager (Remote, Cordoba)",
+    "company": "Blacksmith Agency",
+    "location": "Arkansas, United States",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-remote-cordoba-at-blacksmith-agency-4506848196",
+    "posted_at": "2026-12-28T18:38:44Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing",
+      "paid media"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T20:38:44Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506829765",
+    "title": "Performance Marketing Manager (Remote, Dallas)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-remote-dallas-at-blacksmith-agency-4506829765",
+    "posted_at": "2026-12-28T18:38:44Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T20:38:44Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -399,7 +764,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -423,7 +788,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -447,7 +812,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -557,6 +922,29 @@
     ],
     "found_at": "2026-12-28T17:43:40Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4463913777",
+    "title": "Sr. Manager, Paid Search (SEM)",
+    "company": "Ovative Group",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/sr-manager-paid-search-sem-at-ovative-group-4463913777",
+    "posted_at": "2026-12-28T17:38:46Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T20:38:46Z",
     "employer_type": "direct"
   },
   {
@@ -672,7 +1060,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "user acquisition"
+      "user acquisition",
+      "performance marketing",
+      "paid media"
     ],
     "region": [
       "usa"
@@ -692,11 +1082,13 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "user acquisition"
+      "user acquisition",
+      "performance marketing",
+      "media buyer"
     ],
     "region": [
       "usa"
@@ -862,7 +1254,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -916,12 +1308,38 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "user acquisition"
+      "user acquisition",
+      "paid media",
+      "media buyer"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2026-12-28T17:43:34Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506812780",
+    "title": "Digital Marketing Specialist",
+    "company": "The LifeWealth Group",
+    "location": "Winter Garden, FL",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-the-lifewealth-group-4506812780",
+    "posted_at": "2026-12-28T16:38:46Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T20:38:46Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -990,7 +1408,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1022,7 +1440,9 @@
     "keywords": [
       "demand generation",
       "user acquisition",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "performance marketing",
+      "media buyer"
     ],
     "region": [
       "europe"
@@ -1501,7 +1921,8 @@
     "source": "linkedin",
     "keywords": [
       "paid acquisition",
-      "user acquisition"
+      "user acquisition",
+      "paid search"
     ],
     "region": [
       "europe"
@@ -1549,7 +1970,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid acquisition"
+      "paid acquisition",
+      "paid search"
     ],
     "region": [
       "usa"
@@ -1577,7 +1999,8 @@
       "digital performance",
       "digital marketing",
       "demand generation",
-      "ai marketing"
+      "ai marketing",
+      "paid search"
     ],
     "region": [
       "europe"
@@ -1677,7 +2100,10 @@
     "keywords": [
       "pinterest ads",
       "paid acquisition",
-      "user acquisition"
+      "user acquisition",
+      "paid media",
+      "media buyer",
+      "paid search"
     ],
     "region": [
       "europe"
@@ -1707,7 +2133,9 @@
       "digital advertising",
       "paid acquisition",
       "digital performance",
-      "user acquisition"
+      "user acquisition",
+      "performance marketing",
+      "paid media"
     ],
     "region": [
       "usa"
@@ -1916,7 +2344,9 @@
       "digital performance",
       "digital marketing",
       "user acquisition",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "performance marketing",
+      "paid search"
     ],
     "region": [
       "europe"
@@ -1942,7 +2372,10 @@
     "keywords": [
       "paid acquisition",
       "digital performance",
-      "growth marketing"
+      "growth marketing",
+      "performance marketing",
+      "paid media",
+      "paid search"
     ],
     "region": [
       "europe"
@@ -1992,7 +2425,10 @@
     "keywords": [
       "paid acquisition",
       "digital performance",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "performance marketing",
+      "paid media",
+      "paid search"
     ],
     "region": [
       "europe"
@@ -2411,7 +2847,11 @@
     "source": "linkedin",
     "keywords": [
       "linkedin ads",
-      "paid acquisition"
+      "paid acquisition",
+      "performance marketing",
+      "paid media",
+      "media buyer",
+      "paid search"
     ],
     "region": [
       "europe"
@@ -2437,7 +2877,9 @@
     "keywords": [
       "paid social",
       "digital advertising",
-      "paid acquisition"
+      "paid acquisition",
+      "performance marketing",
+      "paid media"
     ],
     "region": [
       "usa"
@@ -2638,7 +3080,8 @@
     "keywords": [
       "digital performance",
       "growth marketing",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "performance marketing"
     ],
     "region": [
       "usa"
@@ -2817,6 +3260,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4457357829",
+    "title": "Paid Media Strategist (Remote US) - Future Opening",
+    "company": "Directive",
+    "location": "Miami, FL",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-strategist-remote-us-future-opening-at-directive-4457357829",
+    "posted_at": "2026-12-28T13:38:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T20:38:45Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4446941379",
     "title": "Insomniac - Digital Advertiser, Paid Social",
     "company": "Insomniac Events",
@@ -2833,7 +3300,9 @@
     "keywords": [
       "facebook ads",
       "paid social",
-      "social media advertising"
+      "social media advertising",
+      "paid media",
+      "media buyer"
     ],
     "region": [
       "usa"
@@ -2887,7 +3356,9 @@
       "paid acquisition",
       "digital performance",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "performance marketing",
+      "paid media"
     ],
     "region": [
       "europe"
@@ -2915,7 +3386,8 @@
       "pinterest ads",
       "digital performance",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "performance marketing"
     ],
     "region": [
       "usa",
@@ -2976,7 +3448,10 @@
       "paid acquisition",
       "digital performance",
       "digital marketing",
-      "user acquisition"
+      "user acquisition",
+      "performance marketing",
+      "paid media",
+      "media buyer"
     ],
     "region": [
       "usa"
@@ -3402,7 +3877,9 @@
       "facebook ads",
       "pinterest ads",
       "paid acquisition",
-      "user acquisition"
+      "user acquisition",
+      "media buyer",
+      "paid search"
     ],
     "region": [
       "europe"
@@ -3454,7 +3931,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital advertising"
+      "digital advertising",
+      "performance marketing"
     ],
     "region": [
       "usa"
@@ -3606,7 +4084,8 @@
     "keywords": [
       "linkedin ads",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "performance marketing"
     ],
     "region": [
       "usa"
@@ -4144,7 +4623,8 @@
     "keywords": [
       "search engine marketing",
       "google ads",
-      "google shopping"
+      "google shopping",
+      "paid search"
     ],
     "region": [
       "usa"
@@ -4168,7 +4648,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "search engine marketing"
+      "search engine marketing",
+      "paid search"
     ],
     "region": [
       "usa"
@@ -4245,7 +4726,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-digivance-solutions-4506192319",
     "posted_at": "2026-12-28T11:11:54Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 2,
@@ -5201,7 +5682,7 @@
     "url": "https://nl.linkedin.com/jobs/view/media-buyer-netherlands-based-at-rz-hr-studio-4505562346",
     "posted_at": "2026-12-28T08:30:54Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -6635,7 +7116,7 @@
     "url": "https://www.linkedin.com/jobs/view/head-of-digital-growth-paid-at-naked-sundays-spf-4505530606",
     "posted_at": "2026-12-27T21:04:44Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -6690,196 +7171,6 @@
       "meta ads"
     ],
     "found_at": "2026-12-28T08:49:40Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4506648986",
-    "title": "Marketing Specialist",
-    "company": "Deluxe Nail Salon & Spa",
-    "location": "Cincinnati, OH",
-    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-deluxe-nail-salon-spa-4506648986",
-    "posted_at": "2026-12-27T20:31:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing",
-      "social media advertising",
-      "gohighlevel"
-    ],
-    "found_at": "2026-12-27T21:08:48Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4504749316",
-    "title": "German Speaking Performance Marketing Manager - Meta Ads (Hybrid)",
-    "company": "juucy",
-    "location": "Greater Hamburg Area",
-    "url": "https://de.linkedin.com/jobs/view/german-speaking-performance-marketing-manager-meta-ads-hybrid-at-juucy-4504749316",
-    "posted_at": "2026-12-27T20:30:54Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "paid media",
-      "media buyer",
-      "search engine marketing",
-      "ppc",
-      "microsoft ads",
-      "youtube ads",
-      "meta ads",
-      "facebook ads",
-      "tiktok ads",
-      "paid search",
-      "linkedin ads",
-      "pinterest ads",
-      "paid social",
-      "digital advertising",
-      "paid acquisition",
-      "user acquisition"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-28T09:30:54Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506656496",
-    "title": "Spring 2027 Marketing Communications Internship",
-    "company": "Virtual, Inc.",
-    "location": "Wakefield, MA",
-    "url": "https://www.linkedin.com/jobs/view/spring-2027-marketing-communications-internship-at-virtual-inc-4506656496",
-    "posted_at": "2026-12-27T20:08:50Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-27T21:08:50Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4505949658",
-    "title": "Vice President of Growth",
-    "company": "eCommerce Placement",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/vice-president-of-growth-at-ecommerce-placement-4505949658",
-    "posted_at": "2026-12-27T20:04:44Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "paid media",
-      "search engine marketing",
-      "ppc",
-      "youtube ads",
-      "meta ads",
-      "facebook ads",
-      "tiktok ads",
-      "pinterest ads",
-      "paid social",
-      "digital advertising",
-      "digital performance",
-      "growth marketing",
-      "customer acquisition",
-      "user acquisition"
-    ],
-    "found_at": "2026-12-27T22:04:44Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4506665270",
-    "title": "Performance Marketing Strategist",
-    "company": "Clients Blackbox, Inc.",
-    "location": "Frisco, TX",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-strategist-at-clients-blackbox-inc-4506665270",
-    "posted_at": "2026-12-27T19:59:49Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads",
-      "digital performance",
-      "meta ads",
-      "paid social"
-    ],
-    "found_at": "2026-12-27T23:59:49Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4505963194",
-    "title": "Head of Marketing & Growth",
-    "company": "eCommerce Placement",
-    "location": "Los Angeles Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/head-of-marketing-growth-at-ecommerce-placement-4505963194",
-    "posted_at": "2026-12-27T19:54:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "retention marketing",
-      "hubspot marketing",
-      "digital performance",
-      "digital marketing",
-      "growth marketing",
-      "user acquisition",
-      "ecommerce marketing",
-      "email marketing",
-      "lifecycle marketing",
-      "gohighlevel",
-      "meta ads"
-    ],
-    "found_at": "2026-12-27T20:30:11Z",
     "apply_verified": true,
     "employer_type": "direct",
     "region": [

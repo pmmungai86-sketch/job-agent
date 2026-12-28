@@ -1,40 +1,5 @@
 [
   {
-    "run_at": "2026-12-26T23:06:33Z",
-    "keywords": [
-      "b2b marketing",
-      "ecommerce marketing",
-      "retail media",
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "b2b marketing": 10,
-      "ecommerce marketing": 10,
-      "retail media": 10,
-      "email marketing": 10,
-      "crm marketing": 10,
-      "lifecycle marketing": 10
-    },
-    "new_jobs": 14,
-    "verified_this_run": 1,
-    "remote_ok": 42,
-    "remote_rejected": 143,
-    "pruned_stale": 6,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 2,
-    "remote_classified_by_location": 4,
-    "agency_jobs": 13,
-    "easy_apply_total": 49,
-    "total_jobs_tracked": 205,
-    "errors": [
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-26T23:43:47Z",
     "keywords": [
       "retention marketing",
@@ -1921,6 +1886,49 @@
     "total_jobs_tracked": 266,
     "errors": [
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-28T20:45:33Z",
+    "keywords": [
+      "performance marketing",
+      "paid media",
+      "media buyer",
+      "paid search"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "performance marketing@usa": 10,
+      "paid media@usa": 10,
+      "media buyer@usa": 10,
+      "paid search@usa": 10,
+      "performance marketing@europe": 10,
+      "paid media@europe": 10,
+      "media buyer@europe": 10,
+      "paid search@europe": 10
+    },
+    "new_jobs": 26,
+    "verified_this_run": 0,
+    "remote_ok": 31,
+    "remote_rejected": 182,
+    "pruned_stale": 10,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 4,
+    "remote_classified_by_location": 16,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 171,
+      "europe": 110
+    },
+    "agency_jobs": 25,
+    "easy_apply_total": 123,
+    "total_jobs_tracked": 278,
+    "errors": [
+      "[usa/paid search f_AL] HTTP 429"
     ]
   }
 ]
