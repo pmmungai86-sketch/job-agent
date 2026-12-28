@@ -1,5 +1,68 @@
 [
   {
+    "id": "li-4504739929",
+    "title": "Global Product Marketing Manager",
+    "company": "Cooler Master",
+    "location": "City of Industry, CA",
+    "url": "https://www.linkedin.com/jobs/view/global-product-marketing-manager-at-cooler-master-4504739929",
+    "posted_at": "2026-12-28T00:46:39Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "found_at": "2026-12-28T01:09:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4504753218",
+    "title": "Marketing Data Analyst",
+    "company": "Independence Pet Group",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/marketing-data-analyst-at-independence-pet-group-4504753218",
+    "posted_at": "2026-12-27T23:05:37Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital performance"
+    ],
+    "found_at": "2026-12-28T01:05:37Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505536350",
+    "title": "Social Media Marketing Manager",
+    "company": "Engtal",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/social-media-marketing-manager-at-engtal-4505536350",
+    "posted_at": "2026-12-27T23:05:35Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "social media advertising"
+    ],
+    "found_at": "2026-12-28T01:05:35Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4504742661",
     "title": "Digital Marketing Manager",
     "company": "Zipie",
@@ -14,7 +77,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "pinterest ads"
+      "pinterest ads",
+      "digital advertising",
+      "digital marketing"
     ],
     "found_at": "2026-12-27T23:59:52Z",
     "apply_verified": true,
@@ -31,7 +96,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -39,6 +104,27 @@
       "paid social"
     ],
     "found_at": "2026-12-27T23:59:48Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506652840",
+    "title": "Coordinator, Digital Marketing",
+    "company": "Mobile Healthcare Association",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/coordinator-digital-marketing-at-mobile-healthcare-association-4506652840",
+    "posted_at": "2026-12-27T22:07:38Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "found_at": "2026-12-28T01:07:38Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -69,7 +155,10 @@
       "tiktok ads",
       "linkedin ads",
       "pinterest ads",
-      "paid social"
+      "paid social",
+      "digital advertising",
+      "digital performance",
+      "digital marketing"
     ],
     "found_at": "2026-12-27T22:04:44Z",
     "apply_verified": true,
@@ -90,7 +179,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "hubspot marketing"
+      "hubspot marketing",
+      "social media advertising"
     ],
     "found_at": "2026-12-27T21:08:48Z",
     "apply_verified": true,
@@ -141,7 +231,9 @@
       "facebook ads",
       "tiktok ads",
       "pinterest ads",
-      "paid social"
+      "paid social",
+      "digital advertising",
+      "digital performance"
     ],
     "found_at": "2026-12-27T22:04:44Z",
     "apply_verified": true,
@@ -162,7 +254,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "facebook ads"
+      "facebook ads",
+      "digital performance"
     ],
     "found_at": "2026-12-27T23:59:49Z",
     "apply_verified": true,
@@ -179,13 +272,15 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "crm marketing",
       "retention marketing",
-      "hubspot marketing"
+      "hubspot marketing",
+      "digital performance",
+      "digital marketing"
     ],
     "found_at": "2026-12-27T20:30:11Z",
     "apply_verified": true,
@@ -421,7 +516,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "meta ads"
+      "meta ads",
+      "social media advertising",
+      "digital advertising"
     ],
     "found_at": "2026-12-27T23:59:48Z",
     "apply_verified": true,
@@ -514,6 +611,28 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4491021214",
+    "title": "SEM Specialist, Homes.com",
+    "company": "Homes.com",
+    "location": "Irvine, CA",
+    "url": "https://www.linkedin.com/jobs/view/sem-specialist-homes-com-at-homes-com-4491021214",
+    "posted_at": "2026-12-27T18:05:37Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital performance",
+      "digital marketing"
+    ],
+    "found_at": "2026-12-28T01:05:37Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4463911754",
     "title": "Sr. Manager, Paid Search (SEM)",
     "company": "Ovative Group",
@@ -532,7 +651,8 @@
       "search engine marketing",
       "ppc",
       "google ads",
-      "google shopping"
+      "google shopping",
+      "paid acquisition"
     ],
     "found_at": "2026-12-27T22:04:46Z",
     "apply_verified": true,
@@ -924,7 +1044,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-coordinator-growth-performance-at-elysian-head-spa-4505537011",
     "posted_at": "2026-12-27T16:24:42Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -936,7 +1056,9 @@
       "digital advertising",
       "paid acquisition",
       "hubspot marketing",
-      "microsoft ads"
+      "microsoft ads",
+      "digital performance",
+      "digital marketing"
     ],
     "found_at": "2026-12-27T17:04:42Z",
     "apply_verified": true,
@@ -1080,7 +1202,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-sfos-at-addepar-4430147909",
     "posted_at": "2026-12-27T16:01:24Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -1311,6 +1433,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4489864443",
+    "title": "Digital Marketing Lead Analyst",
+    "company": "Citi",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-lead-analyst-at-citi-4489864443",
+    "posted_at": "2026-12-27T15:05:36Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital advertising",
+      "digital performance",
+      "digital marketing"
+    ],
+    "found_at": "2026-12-28T01:05:36Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4455774714",
     "title": "Senior Paid Media Strategist (Remote US) - Future Opening",
     "company": "Directive",
@@ -1419,7 +1564,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1440,7 +1585,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1563,7 +1708,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "marketing manager"
     ],
     "found_at": "2026-12-27T19:34:41Z",
     "apply_verified": true,
@@ -1767,7 +1913,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2271,7 +2417,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2658,7 +2804,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2752,7 +2898,8 @@
       "growth marketing",
       "performance marketing",
       "demand generation",
-      "user acquisition"
+      "user acquisition",
+      "paid acquisition"
     ],
     "found_at": "2026-12-27T11:36:42Z",
     "employer_type": "direct",
@@ -3549,62 +3696,5 @@
     "found_at": "2026-12-27T10:33:32Z",
     "apply_verified": true,
     "employer_type": "agency"
-  },
-  {
-    "id": "li-4504721190",
-    "title": "Marketing Manager",
-    "company": "Fine Fettle",
-    "location": "Hartford, CT",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-fine-fettle-4504721190",
-    "posted_at": "2026-12-27T00:45:12Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "microsoft ads",
-      "digital marketing",
-      "marketing manager",
-      "ecommerce marketing",
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "marketing automation",
-      "marketing operations",
-      "martech",
-      "hubspot marketing",
-      "email marketing",
-      "retail media"
-    ],
-    "found_at": "2026-12-27T02:45:12Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506616724",
-    "title": "Senior Growth Marketer (Multichannel Digital Advertising)",
-    "company": "FirstLight Home Care of Frisco",
-    "location": "Frisco, TX",
-    "url": "https://www.linkedin.com/jobs/view/senior-growth-marketer-multichannel-digital-advertising-at-firstlight-home-care-of-frisco-4506616724",
-    "posted_at": "2026-12-27T00:25:18Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing",
-      "search engine marketing",
-      "google ads",
-      "youtube ads"
-    ],
-    "found_at": "2026-12-27T00:51:18Z",
-    "apply_verified": true,
-    "employer_type": "direct"
   }
 ]
