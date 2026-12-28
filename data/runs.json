@@ -1,41 +1,5 @@
 [
   {
-    "run_at": "2026-12-26T11:37:32Z",
-    "keywords": [
-      "gohighlevel",
-      "manychat",
-      "fractional marketing",
-      "performance marketing",
-      "paid media",
-      "media buyer"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "gohighlevel": 10,
-      "manychat": 10,
-      "fractional marketing": 10,
-      "performance marketing": 10,
-      "paid media": 10,
-      "media buyer": 10
-    },
-    "new_jobs": 20,
-    "verified_this_run": 0,
-    "remote_ok": 44,
-    "remote_rejected": 110,
-    "pruned_stale": 15,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 1,
-    "remote_classified_by_location": 14,
-    "agency_jobs": 5,
-    "easy_apply_total": 41,
-    "total_jobs_tracked": 175,
-    "errors": [
-      "[gohighlevel f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-26T12:11:05Z",
     "keywords": [
       "paid search",
@@ -1809,6 +1773,50 @@
     "total_jobs_tracked": 196,
     "errors": [
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-28T10:05:47Z",
+    "keywords": [
+      "paid search",
+      "search engine marketing",
+      "sem",
+      "ppc"
+    ],
+    "keywords_total": 45,
+    "location": "United States",
+    "results_seen": {
+      "paid search@usa": 10,
+      "search engine marketing@usa": 10,
+      "sem@usa": 10,
+      "ppc@usa": 10,
+      "paid search@europe": 10,
+      "search engine marketing@europe": 10,
+      "sem@europe": 10,
+      "ppc@europe": 10
+    },
+    "new_jobs": 6,
+    "verified_this_run": 1,
+    "remote_ok": 36,
+    "remote_rejected": 127,
+    "pruned_stale": 13,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 0,
+    "remote_classified_by_location": 1,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 171,
+      "europe": 21
+    },
+    "agency_jobs": 19,
+    "easy_apply_total": 62,
+    "total_jobs_tracked": 189,
+    "errors": [
+      "[europe/paid search f_AL] HTTP 429",
+      "[europe/sem f_AL] HTTP 429"
     ]
   }
 ]

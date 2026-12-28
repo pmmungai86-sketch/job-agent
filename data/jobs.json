@@ -1,5 +1,53 @@
 [
   {
+    "id": "li-4471805337",
+    "title": "B2B Paid Media & Performance Associate",
+    "company": "Holman",
+    "location": "Mount Laurel, NJ",
+    "url": "https://www.linkedin.com/jobs/view/b2b-paid-media-performance-associate-at-holman-4471805337",
+    "posted_at": "2026-12-28T09:47:58Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T09:55:58Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4504775977",
+    "title": "Senior Growth Manager",
+    "company": "TalentHop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-growth-manager-at-talenthop-4504775977",
+    "posted_at": "2026-12-28T09:37:00Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T09:56:00Z",
+    "apply_verified": true,
+    "employer_type": "agency"
+  },
+  {
     "id": "li-4504772952",
     "title": "Founders Associate Growth Marketing, Praktikum (m/w/d)",
     "company": "BidFix",
@@ -34,11 +82,14 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "media buyer"
+      "media buyer",
+      "paid search",
+      "search engine marketing",
+      "ppc"
     ],
     "region": [
       "europe"
@@ -62,7 +113,10 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid media"
+      "paid media",
+      "paid search",
+      "search engine marketing",
+      "ppc"
     ],
     "region": [
       "europe"
@@ -87,7 +141,9 @@
     "source": "linkedin",
     "keywords": [
       "paid media",
-      "media buyer"
+      "media buyer",
+      "paid search",
+      "ppc"
     ],
     "region": [
       "europe"
@@ -113,7 +169,11 @@
     "keywords": [
       "performance marketing",
       "paid media",
-      "media buyer"
+      "media buyer",
+      "paid search",
+      "search engine marketing",
+      "sem",
+      "ppc"
     ],
     "region": [
       "europe"
@@ -139,7 +199,10 @@
     "keywords": [
       "performance marketing",
       "paid media",
-      "media buyer"
+      "media buyer",
+      "paid search",
+      "search engine marketing",
+      "ppc"
     ],
     "region": [
       "europe"
@@ -232,7 +295,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -256,7 +319,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -280,7 +343,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -315,7 +378,8 @@
       "ai marketing",
       "hubspot marketing",
       "performance marketing",
-      "media buyer"
+      "media buyer",
+      "paid search"
     ],
     "found_at": "2026-12-28T07:21:49Z",
     "apply_verified": true,
@@ -341,7 +405,10 @@
     "keywords": [
       "performance marketing",
       "paid media",
-      "media buyer"
+      "media buyer",
+      "paid search",
+      "search engine marketing",
+      "ppc"
     ],
     "region": [
       "europe"
@@ -462,7 +529,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -514,7 +581,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "performance marketing",
+      "search engine marketing"
     ],
     "found_at": "2026-12-28T06:01:11Z",
     "apply_verified": true,
@@ -724,7 +792,8 @@
       "microsoft ads",
       "meta ads",
       "facebook ads",
-      "media buyer"
+      "media buyer",
+      "paid search"
     ],
     "found_at": "2026-12-28T06:01:11Z",
     "apply_verified": true,
@@ -895,7 +964,8 @@
     "keywords": [
       "fractional marketing",
       "microsoft ads",
-      "youtube ads"
+      "youtube ads",
+      "paid search"
     ],
     "found_at": "2026-12-28T06:01:10Z",
     "apply_verified": true,
@@ -943,7 +1013,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1071,7 +1141,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1278,7 +1348,9 @@
     "keywords": [
       "performance marketing",
       "paid media",
-      "media buyer"
+      "media buyer",
+      "search engine marketing",
+      "ppc"
     ],
     "region": [
       "europe"
@@ -2582,7 +2654,8 @@
     "source": "linkedin",
     "keywords": [
       "pinterest ads",
-      "paid media"
+      "paid media",
+      "paid search"
     ],
     "found_at": "2026-12-27T18:01:22Z",
     "apply_verified": true,
@@ -2599,7 +2672,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-manager-b2b-at-24-seven-talent-4504463695",
     "posted_at": "2026-12-27T16:00:07Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 6,
@@ -2729,7 +2802,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "performance marketing",
+      "search engine marketing"
     ],
     "region": [
       "europe"
@@ -2862,7 +2936,8 @@
       "lifecycle marketing",
       "retention marketing",
       "marketing operations",
-      "ai marketing"
+      "ai marketing",
+      "search engine marketing"
     ],
     "found_at": "2026-12-28T01:05:36Z",
     "apply_verified": true,
@@ -2959,7 +3034,7 @@
     "url": "https://www.linkedin.com/jobs/view/sem-specialist-analytics-modeling-homes-com-at-homes-com-4491016417",
     "posted_at": "2026-12-27T15:04:32Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3510,7 +3585,7 @@
     "url": "https://www.linkedin.com/jobs/view/vice-president-marketing-at-m3-4490741077",
     "posted_at": "2026-12-27T13:39:17Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3580,7 +3655,10 @@
     "keywords": [
       "performance marketing",
       "paid media",
-      "media buyer"
+      "media buyer",
+      "paid search",
+      "search engine marketing",
+      "ppc"
     ],
     "region": [
       "europe"
@@ -3726,7 +3804,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-marketing-at-frontline-source-group-nationwide-staffing-executive-search-4482702491",
     "posted_at": "2026-12-27T13:09:20Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -4241,7 +4319,8 @@
       "meta ads",
       "paid search",
       "google ads",
-      "google shopping"
+      "google shopping",
+      "search engine marketing"
     ],
     "found_at": "2026-12-27T15:09:33Z",
     "apply_verified": true,
@@ -4572,7 +4651,9 @@
     "source": "linkedin",
     "keywords": [
       "performance marketing",
-      "media buyer"
+      "media buyer",
+      "search engine marketing",
+      "ppc"
     ],
     "region": [
       "europe"
@@ -4862,238 +4943,6 @@
       "search engine marketing"
     ],
     "found_at": "2026-12-27T16:02:08Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4506634492",
-    "title": "Marketing Lead",
-    "company": "Base44",
-    "location": "New York, United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-lead-at-base44-4506634492",
-    "posted_at": "2026-12-27T09:48:12Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "ai marketing"
-    ],
-    "found_at": "2026-12-27T12:48:12Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4464812646",
-    "title": "Assistant Manager, Retention Marketing Beyond Yoga",
-    "company": "Beyond Yoga",
-    "location": "Culver City, CA",
-    "url": "https://www.linkedin.com/jobs/view/assistant-manager-retention-marketing-beyond-yoga-at-beyond-yoga-4464812646",
-    "posted_at": "2026-12-27T09:47:20Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "retention marketing",
-      "lifecycle marketing"
-    ],
-    "found_at": "2026-12-27T13:47:20Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4488956793",
-    "title": "International Growth Manager, Subscriptions",
-    "company": "Cricut",
-    "location": "South Jordan, UT",
-    "url": "https://www.linkedin.com/jobs/view/international-growth-manager-subscriptions-at-cricut-4488956793",
-    "posted_at": "2026-12-27T09:46:09Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "martech"
-    ],
-    "found_at": "2026-12-27T12:46:09Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4429115411",
-    "title": "Digital Marketing Specialist- Flow Control",
-    "company": "Hayward Holdings, Inc.",
-    "location": "Clemmons, NC",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-flow-control-at-hayward-holdings-inc-4429115411",
-    "posted_at": "2026-12-27T09:40:45Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing",
-      "ecommerce marketing",
-      "email marketing"
-    ],
-    "found_at": "2026-12-27T11:40:45Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4474588626",
-    "title": "Digital Marketing Manager, Brand",
-    "company": "Trinchero Family Wine and Spirits",
-    "location": "Napa, CA",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-brand-at-trinchero-family-wine-and-spirits-4474588626",
-    "posted_at": "2026-12-27T09:40:45Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing",
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-27T11:40:45Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4482789254",
-    "title": "Senior Digital Marketing Insights Analyst",
-    "company": "Milwaukee Tool",
-    "location": "Milwaukee, WI",
-    "url": "https://www.linkedin.com/jobs/view/senior-digital-marketing-insights-analyst-at-milwaukee-tool-4482789254",
-    "posted_at": "2026-12-27T09:38:44Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital performance"
-    ],
-    "found_at": "2026-12-27T11:38:44Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4481381574",
-    "title": "Paid Search Manager",
-    "company": "Omnicom Media",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/paid-search-manager-at-omnicom-media-4481381574",
-    "posted_at": "2026-12-27T09:36:43Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid acquisition",
-      "paid media",
-      "media buyer",
-      "paid search",
-      "search engine marketing",
-      "ppc",
-      "google ads"
-    ],
-    "found_at": "2026-12-27T11:36:43Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4463931603",
-    "title": "Senior Manager, Digital Commerce and Growth",
-    "company": "KFC",
-    "location": "Plano, TX",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-digital-commerce-and-growth-at-kfc-4463931603",
-    "posted_at": "2026-12-27T09:34:41Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-27T19:34:41Z",
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4489832194",
-    "title": "Sr Manager, Performance Marketing",
-    "company": "MoneyGram",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/sr-manager-performance-marketing-at-moneygram-4489832194",
-    "posted_at": "2026-12-27T09:34:39Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "user acquisition",
-      "google shopping",
-      "meta ads"
-    ],
-    "found_at": "2026-12-27T19:34:39Z",
     "apply_verified": true,
     "employer_type": "direct",
     "region": [
