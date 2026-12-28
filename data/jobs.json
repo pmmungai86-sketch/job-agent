@@ -1,5 +1,129 @@
 [
   {
+    "id": "li-4506805527",
+    "title": "Content Marketing Specialist",
+    "company": "vêrtice group",
+    "location": "Málaga, Andalusia, Spain",
+    "url": "https://es.linkedin.com/jobs/view/content-marketing-specialist-at-v%C3%AArtice-group-4506805527",
+    "posted_at": "2026-12-28T12:51:28Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T13:01:28Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505585242",
+    "title": "Digital Marketing Specialist",
+    "company": "Robert Half",
+    "location": "Atlanta Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-robert-half-4505585242",
+    "posted_at": "2026-12-28T12:51:21Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping",
+      "microsoft ads",
+      "youtube ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T12:55:21Z",
+    "apply_verified": true,
+    "employer_type": "agency"
+  },
+  {
+    "id": "li-4505004457",
+    "title": "User Acquisition Specialist (Mobile Gaming) - MADRID",
+    "company": "Eurofirms Group | People first",
+    "location": "Madrid, Community of Madrid, Spain",
+    "url": "https://es.linkedin.com/jobs/view/user-acquisition-specialist-mobile-gaming-madrid-at-eurofirms-group-people-first-4505004457",
+    "posted_at": "2026-12-28T12:36:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping",
+      "microsoft ads",
+      "youtube ads"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T12:57:25Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4504793968",
+    "title": "Growth Marketing Manager",
+    "company": "Glimmer",
+    "location": "Berlin, Berlin, Germany",
+    "url": "https://de.linkedin.com/jobs/view/growth-marketing-manager-at-glimmer-4504793968",
+    "posted_at": "2026-12-28T12:35:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T12:57:25Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4504793669",
+    "title": "Marketing Manager, Digital & Growth",
+    "company": "Ladders",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-digital-growth-at-ladders-4504793669",
+    "posted_at": "2026-12-28T11:55:21Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T12:55:21Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4504791759",
     "title": "Senior Paid Search Manager, Make & Manage Money",
     "company": "Ladders",
@@ -14,13 +138,15 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2026-12-28T11:47:17Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4504794682",
@@ -38,13 +164,15 @@
     "source": "linkedin",
     "keywords": [
       "search engine marketing",
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2026-12-28T11:45:15Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4504789822",
@@ -84,7 +212,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "search engine marketing"
+      "search engine marketing",
+      "google shopping",
+      "youtube ads"
     ],
     "region": [
       "europe"
@@ -110,7 +240,9 @@
     "keywords": [
       "media buyer",
       "paid search",
-      "ppc"
+      "ppc",
+      "google shopping",
+      "youtube ads"
     ],
     "region": [
       "usa"
@@ -138,7 +270,9 @@
       "media buyer",
       "paid search",
       "ppc",
-      "google ads"
+      "google ads",
+      "google shopping",
+      "microsoft ads"
     ],
     "region": [
       "usa"
@@ -155,7 +289,7 @@
     "url": "https://it.linkedin.com/jobs/view/media-buyer-at-sales-process-4497735378",
     "posted_at": "2026-12-28T10:26:19Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -208,7 +342,7 @@
     "url": "https://nl.linkedin.com/jobs/view/growth-marketing-manager-at-built-different-4506689663",
     "posted_at": "2026-12-28T10:15:01Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -476,7 +610,7 @@
     "url": "https://lv.linkedin.com/jobs/view/chief-marketing-officer-at-multipass-4505561503",
     "posted_at": "2026-12-28T09:18:01Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -489,7 +623,8 @@
       "europe"
     ],
     "found_at": "2026-12-28T10:18:01Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4504772952",
@@ -856,7 +991,7 @@
     "url": "https://www.linkedin.com/jobs/view/manager-of-demand-generation-at-charityengine-4506694189",
     "posted_at": "2026-12-28T06:59:49Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -1479,7 +1614,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-search-ppc-campaign-specialist-sk-32739-at-skill-4504734488",
     "posted_at": "2026-12-28T00:00:00Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3547,7 +3682,7 @@
     "url": "https://www.linkedin.com/jobs/view/sem-specialist-analytics-modeling-homes-com-at-homes-com-4491016417",
     "posted_at": "2026-12-27T15:04:32Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3721,7 +3856,8 @@
       "user acquisition",
       "ecommerce marketing",
       "paid search",
-      "performance marketing"
+      "performance marketing",
+      "youtube ads"
     ],
     "found_at": "2026-12-27T15:09:33Z",
     "apply_verified": true,
@@ -4098,7 +4234,7 @@
     "url": "https://www.linkedin.com/jobs/view/vice-president-marketing-at-m3-4490741077",
     "posted_at": "2026-12-27T13:39:17Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -4374,7 +4510,7 @@
     "url": "https://www.linkedin.com/jobs/view/sales-marketing-specialist-paid-training-at-new-age-marketing-inc-4504740356",
     "posted_at": "2026-12-27T13:04:40Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -4384,514 +4520,6 @@
       "performance max"
     ],
     "found_at": "2026-12-27T17:04:40Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4466069814",
-    "title": "Solution Marketing Manager – Materials Science Informatics",
-    "company": "Revvity",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/solution-marketing-manager-%E2%80%93-materials-science-informatics-at-revvity-4466069814",
-    "posted_at": "2026-12-27T12:46:12Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "b2b marketing",
-      "marketing manager",
-      "ai marketing"
-    ],
-    "found_at": "2026-12-27T12:48:12Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4479465262",
-    "title": "Marketing Manager",
-    "company": "Ennismore",
-    "location": "Key Biscayne, FL",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-ennismore-4479465262",
-    "posted_at": "2026-12-27T12:45:52Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-27T18:45:52Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4490786697",
-    "title": "Senior Manager, Field Marketing",
-    "company": "OneStream Software",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-field-marketing-at-onestream-software-4490786697",
-    "posted_at": "2026-12-27T12:45:52Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "found_at": "2026-12-27T18:45:52Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4480089781",
-    "title": "Lifecycle Marketing Manager- Video Games",
-    "company": "Creative Circle",
-    "location": "Santa Monica, CA",
-    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-video-games-at-creative-circle-4480089781",
-    "posted_at": "2026-12-27T12:45:19Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "crm marketing",
-      "retention marketing",
-      "marketing automation",
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-27T13:45:19Z",
-    "apply_verified": true,
-    "employer_type": "agency",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4479235432",
-    "title": "Manager, MarTech Strategy,  Capabilities & Innovation (RMN, Media Sales & AdTech) (Remote)",
-    "company": "Kohl's",
-    "location": "Menomonee Falls, WI",
-    "url": "https://www.linkedin.com/jobs/view/manager-martech-strategy-capabilities-innovation-rmn-media-sales-adtech-remote-at-kohl-s-4479235432",
-    "posted_at": "2026-12-27T12:43:18Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retail media"
-    ],
-    "found_at": "2026-12-27T13:43:18Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4463091309",
-    "title": "(USA) Principal, Technology Operations - Marketing Strategies",
-    "company": "Walmart",
-    "location": "Bentonville, AR",
-    "url": "https://www.linkedin.com/jobs/view/usa-principal-technology-operations-marketing-strategies-at-walmart-4463091309",
-    "posted_at": "2026-12-27T12:43:17Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-27T13:43:17Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4489843321",
-    "title": "Senior Field Marketing Manager, Majors West",
-    "company": "Serval",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-field-marketing-manager-majors-west-at-serval-4489843321",
-    "posted_at": "2026-12-27T12:43:16Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing",
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-27T13:43:16Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4481019141",
-    "title": "Field Marketing Lead",
-    "company": "depthfirst",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/field-marketing-lead-at-depthfirst-4481019141",
-    "posted_at": "2026-12-27T12:43:16Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing",
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-27T13:43:16Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4488976094",
-    "title": "Marketing & Communications Coordinator (Junior-Level)",
-    "company": "Creative Circle",
-    "location": "Cincinnati, OH",
-    "url": "https://www.linkedin.com/jobs/view/marketing-communications-coordinator-junior-level-at-creative-circle-4488976094",
-    "posted_at": "2026-12-27T12:41:39Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-28T04:41:39Z",
-    "apply_verified": true,
-    "employer_type": "agency",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4480694823",
-    "title": "Senior Marketing Operations Specialist",
-    "company": "Motive",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-marketing-operations-specialist-at-motive-4480694823",
-    "posted_at": "2026-12-27T12:34:14Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-27T20:34:14Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4504043840",
-    "title": "Marketing Operations Analyst",
-    "company": "KeyBank",
-    "location": "Brooklyn, OH",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-analyst-at-keybank-4504043840",
-    "posted_at": "2026-12-27T12:34:14Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-27T20:34:14Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4504725849",
-    "title": "Especialista en Marketing en Redes Sociales y Google Ads",
-    "company": "Instituto Europeo de Formación y Cualificación",
-    "location": "Peligros, Andalusia, Spain",
-    "url": "https://es.linkedin.com/jobs/view/especialista-en-marketing-en-redes-sociales-y-google-ads-at-instituto-europeo-de-formaci%C3%B3n-y-cualificaci%C3%B3n-4504725849",
-    "posted_at": "2026-12-27T12:30:56Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "meta ads",
-      "facebook ads"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-28T09:30:56Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506652046",
-    "title": "Creative Strategist Performance Marketing (m/w/d) | Meta Ads, Direct Response & KI",
-    "company": "True Nature",
-    "location": "Cologne, North Rhine-Westphalia, Germany",
-    "url": "https://de.linkedin.com/jobs/view/creative-strategist-performance-marketing-m-w-d-meta-ads-direct-response-ki-at-true-nature-4506652046",
-    "posted_at": "2026-12-27T12:30:54Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "paid media",
-      "youtube ads",
-      "meta ads",
-      "tiktok ads"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-28T09:30:54Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4488941860",
-    "title": "Marketing and IT Support Systems Administrator",
-    "company": "elliquence",
-    "location": "Woodbury, NY",
-    "url": "https://www.linkedin.com/jobs/view/marketing-and-it-support-systems-administrator-at-elliquence-4488941860",
-    "posted_at": "2026-12-27T12:30:09Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "martech"
-    ],
-    "found_at": "2026-12-27T20:30:09Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4456411141",
-    "title": "Senior Lifecycle Marketing Manager",
-    "company": "Fireworks AI",
-    "location": "San Mateo, CA",
-    "url": "https://www.linkedin.com/jobs/view/senior-lifecycle-marketing-manager-at-fireworks-ai-4456411141",
-    "posted_at": "2026-12-27T12:29:55Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retention marketing",
-      "ai marketing",
-      "lifecycle marketing"
-    ],
-    "found_at": "2026-12-27T14:29:55Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4506633744",
-    "title": "🔋 We're Hiring | Marketing Specialist – EV & Battery Industry (USA) Company: IMECAR",
-    "company": "IMECAR",
-    "location": "Miami, FL",
-    "url": "https://www.linkedin.com/jobs/view/%F0%9F%94%8B-we-re-hiring-marketing-specialist-%E2%80%93-ev-battery-industry-usa-company-imecar-at-imecar-4506633744",
-    "posted_at": "2026-12-27T12:27:12Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "b2b marketing",
-      "linkedin ads",
-      "demand generation"
-    ],
-    "found_at": "2026-12-27T12:48:12Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4491016035",
-    "title": "ABM Manager",
-    "company": "Staffbase",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/abm-manager-at-staffbase-4491016035",
-    "posted_at": "2026-12-27T12:23:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "found_at": "2026-12-27T12:48:11Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4498211522",
-    "title": "Marketing Performance Associate",
-    "company": "Hospital for Special Surgery",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/marketing-performance-associate-at-hospital-for-special-surgery-4498211522",
-    "posted_at": "2026-12-27T12:15:58Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google shopping"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T10:15:58Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4409636021",
-    "title": "Global Paid Media Specialist",
-    "company": "Gaia, Inc.",
-    "location": "Louisville, CO",
-    "url": "https://www.linkedin.com/jobs/view/global-paid-media-specialist-at-gaia-inc-4409636021",
-    "posted_at": "2026-12-27T12:09:33Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "ppc",
-      "youtube ads",
-      "meta ads",
-      "paid search",
-      "google ads",
-      "google shopping",
-      "search engine marketing"
-    ],
-    "found_at": "2026-12-27T15:09:33Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4504730637",
-    "title": "Entry Level Marketing Campaign Specialist",
-    "company": "Social Standard Inc.",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/entry-level-marketing-campaign-specialist-at-social-standard-inc-4504730637",
-    "posted_at": "2026-12-27T12:04:48Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "sem"
-    ],
-    "found_at": "2026-12-27T22:04:48Z",
     "apply_verified": true,
     "employer_type": "direct",
     "region": [
