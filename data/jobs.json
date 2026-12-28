@@ -1,5 +1,110 @@
 [
   {
+    "id": "li-4505542427",
+    "title": "Director of Marketing",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-at-haystack-4505542427",
+    "posted_at": "2026-12-28T02:56:38Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-28T03:20:38Z",
+    "apply_verified": true,
+    "employer_type": "agency"
+  },
+  {
+    "id": "li-4504406078",
+    "title": "Marketing Specialist",
+    "company": "Trade Knives",
+    "location": "Bozeman, MT",
+    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-trade-knives-4504406078",
+    "posted_at": "2026-12-28T02:42:39Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing",
+      "retail media"
+    ],
+    "found_at": "2026-12-28T03:20:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505538493",
+    "title": "Amazon Marketing Specialist - Americas",
+    "company": "Remote Hunter",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/amazon-marketing-specialist-americas-at-remote-hunter-4505538493",
+    "posted_at": "2026-12-28T02:22:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "found_at": "2026-12-28T03:20:39Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505533662",
+    "title": "Marketing Specialist",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-haystack-4505533662",
+    "posted_at": "2026-12-28T02:20:41Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-28T03:20:41Z",
+    "apply_verified": true,
+    "employer_type": "agency"
+  },
+  {
+    "id": "li-4505548032",
+    "title": "Junior Marketing Associate",
+    "company": "Virtus Collective",
+    "location": "Fayetteville, North Carolina Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/junior-marketing-associate-at-virtus-collective-4505548032",
+    "posted_at": "2026-12-28T01:20:42Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing"
+    ],
+    "found_at": "2026-12-28T03:20:42Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4504739929",
     "title": "Global Product Marketing Manager",
     "company": "Cooler Master",
@@ -17,6 +122,49 @@
       "marketing manager"
     ],
     "found_at": "2026-12-28T01:09:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505523957",
+    "title": "Manager, Marketing & Personalization Technology",
+    "company": "Ledgent Technology",
+    "location": "Katy, TX",
+    "url": "https://www.linkedin.com/jobs/view/manager-marketing-personalization-technology-at-ledgent-technology-4505523957",
+    "posted_at": "2026-12-27T23:20:42Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "crm marketing",
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-28T03:20:42Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506672155",
+    "title": "Head of Product Marketing",
+    "company": "AegisAI Security",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/head-of-product-marketing-at-aegisai-security-4506672155",
+    "posted_at": "2026-12-27T23:20:39Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "found_at": "2026-12-28T03:20:39Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -96,7 +244,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -106,6 +254,50 @@
       "user acquisition"
     ],
     "found_at": "2026-12-27T23:59:48Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505542107",
+    "title": "Email Marketing Manager",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/email-marketing-manager-at-haystack-4505542107",
+    "posted_at": "2026-12-27T22:20:41Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "found_at": "2026-12-28T03:20:41Z",
+    "apply_verified": true,
+    "employer_type": "agency"
+  },
+  {
+    "id": "li-4499434955",
+    "title": "CRM Campaign Manager - Samsung",
+    "company": "Cheil USA",
+    "location": "Plano, TX",
+    "url": "https://www.linkedin.com/jobs/view/crm-campaign-manager-samsung-at-cheil-usa-4499434955",
+    "posted_at": "2026-12-27T22:20:41Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing"
+    ],
+    "found_at": "2026-12-28T03:20:41Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -120,11 +312,14 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "email marketing",
+      "crm marketing",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-28T01:07:38Z",
     "apply_verified": true,
@@ -162,7 +357,9 @@
       "digital performance",
       "digital marketing",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "ecommerce marketing",
+      "retail media"
     ],
     "found_at": "2026-12-27T22:04:44Z",
     "apply_verified": true,
@@ -289,7 +486,10 @@
       "digital performance",
       "digital marketing",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "ecommerce marketing",
+      "email marketing",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-27T20:30:11Z",
     "apply_verified": true,
@@ -1103,7 +1303,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-ff-inc-4505516926",
     "posted_at": "2026-12-27T16:04:43Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -1237,7 +1437,8 @@
       "marketing automation",
       "hubspot marketing",
       "performance marketing",
-      "paid media"
+      "paid media",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-27T18:01:24Z",
     "apply_verified": true,
@@ -1460,7 +1661,9 @@
       "digital advertising",
       "digital performance",
       "digital marketing",
-      "growth marketing"
+      "growth marketing",
+      "crm marketing",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-28T01:05:36Z",
     "apply_verified": true,
@@ -1575,7 +1778,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2028,7 +2231,8 @@
       "microsoft ads",
       "demand generation",
       "marketing automation",
-      "ai marketing"
+      "ai marketing",
+      "lifecycle marketing"
     ],
     "found_at": "2026-12-27T13:43:17Z",
     "apply_verified": true,
@@ -3153,7 +3357,7 @@
     "url": "https://www.linkedin.com/jobs/view/international-growth-manager-subscriptions-at-cricut-4488956793",
     "posted_at": "2026-12-27T09:46:09Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3441,7 +3645,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-manager-iii-aq-32553-at-aquent-4504701361",
     "posted_at": "2026-12-27T06:52:03Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3553,7 +3757,8 @@
       "digital advertising",
       "demand generation",
       "b2b marketing",
-      "retention marketing"
+      "retention marketing",
+      "email marketing"
     ],
     "found_at": "2026-12-27T07:50:00Z",
     "apply_verified": true,
@@ -3622,69 +3827,5 @@
     "found_at": "2026-12-27T11:40:45Z",
     "apply_verified": true,
     "employer_type": "direct"
-  },
-  {
-    "id": "li-4505500695",
-    "title": "Synergy Marketing Specialist",
-    "company": "TCWGlobal",
-    "location": "Culver City, CA",
-    "url": "https://www.linkedin.com/jobs/view/synergy-marketing-specialist-at-tcwglobal-4505500695",
-    "posted_at": "2026-12-27T02:52:03Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing",
-      "marketing operations"
-    ],
-    "found_at": "2026-12-27T07:52:03Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4502159747",
-    "title": "Director of Marketing & Communications",
-    "company": "ISACS (Independent Schools Association of the Central States)",
-    "location": "Illinois, United States",
-    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-communications-at-isacs-independent-schools-association-of-the-central-states-4502159747",
-    "posted_at": "2026-12-27T02:50:00Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-27T07:50:00Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505501700",
-    "title": "Marketing Operations Manager",
-    "company": "Haystack",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-at-haystack-4505501700",
-    "posted_at": "2026-12-27T02:34:14Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 2,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-27T20:34:14Z",
-    "apply_verified": true,
-    "employer_type": "agency"
   }
 ]
