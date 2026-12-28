@@ -1,40 +1,5 @@
 [
   {
-    "run_at": "2026-12-26T15:07:50Z",
-    "keywords": [
-      "digital performance",
-      "digital marketing",
-      "marketing manager",
-      "demand generation",
-      "lead generation",
-      "growth marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "digital performance": 10,
-      "digital marketing": 10,
-      "marketing manager": 10,
-      "demand generation": 10,
-      "lead generation": 10,
-      "growth marketing": 10
-    },
-    "new_jobs": 35,
-    "verified_this_run": 3,
-    "remote_ok": 41,
-    "remote_rejected": 109,
-    "pruned_stale": 14,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 5,
-    "remote_classified_by_location": 16,
-    "agency_jobs": 6,
-    "easy_apply_total": 42,
-    "total_jobs_tracked": 170,
-    "errors": [
-      "[lead generation f_AL] HTTP 429"
-    ]
-  },
-  {
     "run_at": "2026-12-26T16:13:52Z",
     "keywords": [
       "customer acquisition",
@@ -1844,6 +1809,52 @@
     "total_jobs_tracked": 189,
     "errors": [
       "[usa/performance marketing f_AL] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-28T11:52:58Z",
+    "keywords": [
+      "search engine marketing",
+      "sem",
+      "ppc",
+      "google ads"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "search engine marketing@usa": 10,
+      "sem@usa": 10,
+      "ppc@usa": 0,
+      "google ads@usa": 10,
+      "search engine marketing@europe": 10,
+      "sem@europe": 10,
+      "ppc@europe": 10,
+      "google ads@europe": 0
+    },
+    "new_jobs": 8,
+    "verified_this_run": 2,
+    "remote_ok": 41,
+    "remote_rejected": 117,
+    "pruned_stale": 12,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 0,
+    "remote_classified_by_location": 1,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 156,
+      "europe": 32
+    },
+    "agency_jobs": 21,
+    "easy_apply_total": 61,
+    "total_jobs_tracked": 185,
+    "errors": [
+      "[usa/search engine marketing f_AL] HTTP 429",
+      "[usa/ppc p0] HTTP 429",
+      "[usa/google ads f_AL] HTTP 429",
+      "[europe/google ads p0] HTTP 429"
     ]
   }
 ]
