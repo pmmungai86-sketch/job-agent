@@ -45,8 +45,9 @@ CATEGORIES = [
 # own confirmations/teasers the user explicitly filtered out.
 NOISE = re.compile(
     r"automatic reply|auto-reply|autoreply|out of office|"
-    r"you applied to|application (?:was )?sent to|your application (?:was )?sent|"
-    r"application (?:was )?viewed|viewed your application",
+    r"you applied to|sent (?:your )?application|"
+    r"application[^.\n]{0,60}?(?:was )?(?:sent|viewed)|"
+    r"viewed your application",
     re.I,
 )
 
