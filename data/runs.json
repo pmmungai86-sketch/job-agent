@@ -1,41 +1,5 @@
 [
   {
-    "run_at": "2026-12-26T19:44:44Z",
-    "keywords": [
-      "ppc",
-      "google ads",
-      "google shopping",
-      "performance max",
-      "microsoft ads",
-      "youtube ads"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "ppc": 10,
-      "google ads": 0,
-      "google shopping": 10,
-      "performance max": 10,
-      "microsoft ads": 10,
-      "youtube ads": 10
-    },
-    "new_jobs": 14,
-    "verified_this_run": 0,
-    "remote_ok": 30,
-    "remote_rejected": 130,
-    "pruned_stale": 38,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 1,
-    "remote_classified_by_location": 8,
-    "agency_jobs": 13,
-    "easy_apply_total": 48,
-    "total_jobs_tracked": 180,
-    "errors": [
-      "[google ads p0] HTTP 429",
-      "[google shopping f_AL] HTTP 429"
-    ]
-  },
-  {
     "run_at": "2026-12-26T20:40:57Z",
     "keywords": [
       "meta ads",
@@ -1889,6 +1853,50 @@
     "errors": [
       "[usa/digital performance p0] HTTP 429",
       "[usa/marketing manager f_AL] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-28T16:55:31Z",
+    "keywords": [
+      "demand generation",
+      "lead generation",
+      "growth marketing",
+      "customer acquisition"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "demand generation@usa": 10,
+      "lead generation@usa": 10,
+      "growth marketing@usa": 10,
+      "customer acquisition@usa": 10,
+      "demand generation@europe": 10,
+      "lead generation@europe": 10,
+      "growth marketing@europe": 10,
+      "customer acquisition@europe": 10
+    },
+    "new_jobs": 30,
+    "verified_this_run": 0,
+    "remote_ok": 32,
+    "remote_rejected": 120,
+    "pruned_stale": 28,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 2,
+    "remote_classified_by_location": 15,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 125,
+      "europe": 70
+    },
+    "agency_jobs": 17,
+    "easy_apply_total": 86,
+    "total_jobs_tracked": 192,
+    "errors": [
+      "[europe/growth marketing f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
 ]

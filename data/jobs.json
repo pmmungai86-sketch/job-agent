@@ -1,5 +1,251 @@
 [
   {
+    "id": "li-4506828254",
+    "title": "Account-Based Marketing Manager",
+    "company": "SolarWinds",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/account-based-marketing-manager-at-solarwinds-4506828254",
+    "posted_at": "2026-12-28T16:37:40Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation",
+      "lead generation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T16:48:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506819662",
+    "title": "Senior Field Marketing Manager, Federal",
+    "company": "Nexthink",
+    "location": "Fairfax, VA",
+    "url": "https://www.linkedin.com/jobs/view/senior-field-marketing-manager-federal-at-nexthink-4506819662",
+    "posted_at": "2026-12-28T16:32:40Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T16:48:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505585824",
+    "title": "Director of Marketing & Market Development",
+    "company": "Mustang Containment Solutions",
+    "location": "Dallas-Fort Worth Metroplex",
+    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-market-development-at-mustang-containment-solutions-4505585824",
+    "posted_at": "2026-12-28T16:24:40Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T16:48:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505022188",
+    "title": "Senior Performance Marketing Specialist (E-Commerce)",
+    "company": "Polihome",
+    "location": "Thessaloniki Metropolitan Area",
+    "url": "https://gr.linkedin.com/jobs/view/senior-performance-marketing-specialist-e-commerce-at-polihome-4505022188",
+    "posted_at": "2026-12-28T15:52:43Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T16:48:43Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505019263",
+    "title": "Growth Specialist B2B",
+    "company": "Nuclio Talent",
+    "location": "Barcelona, Catalonia, Spain",
+    "url": "https://es.linkedin.com/jobs/view/growth-specialist-b2b-at-nuclio-talent-4505019263",
+    "posted_at": "2026-12-28T15:48:43Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation",
+      "lead generation",
+      "customer acquisition"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T16:48:43Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505012705",
+    "title": "Outbound Growth Speclialist",
+    "company": "MacroHealth",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/outbound-growth-speclialist-at-macrohealth-4505012705",
+    "posted_at": "2026-12-28T15:48:42Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "customer acquisition"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T16:48:42Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506811776",
+    "title": "Founding Growth",
+    "company": "talentpluto",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/founding-growth-at-talentpluto-4506811776",
+    "posted_at": "2026-12-28T15:48:42Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "customer acquisition"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T16:48:42Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506813759",
+    "title": "Growth Hacker",
+    "company": "talentpluto",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/growth-hacker-at-talentpluto-4506813759",
+    "posted_at": "2026-12-28T15:48:40Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation",
+      "growth marketing",
+      "customer acquisition"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T16:48:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4490662107",
+    "title": "Sr. Director, Demand Gen & Field Marketing",
+    "company": "LinkSquares",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/sr-director-demand-gen-field-marketing-at-linksquares-4490662107",
+    "posted_at": "2026-12-28T15:48:39Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation",
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T16:48:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4499203955",
+    "title": "Regional Marketing Manager, US National Security",
+    "company": "Elastic",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/regional-marketing-manager-us-national-security-at-elastic-4499203955",
+    "posted_at": "2026-12-28T15:48:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T16:48:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505005880",
     "title": "Product Marketing Manager",
     "company": "Stormshield",
@@ -160,7 +406,8 @@
     "keywords": [
       "digital advertising",
       "digital performance",
-      "digital marketing"
+      "digital marketing",
+      "demand generation"
     ],
     "region": [
       "europe"
@@ -322,6 +569,78 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4489759041",
+    "title": "Director, EMEA Field Marketing",
+    "company": "Procore Technologies",
+    "location": "Dublin, County Dublin, Ireland",
+    "url": "https://ie.linkedin.com/jobs/view/director-emea-field-marketing-at-procore-technologies-4489759041",
+    "posted_at": "2026-12-28T14:48:43Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T16:48:43Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4501350569",
+    "title": "Field & Partner Marketing Manager | AI Customer Service Scale-up | €70–90k + 10% bonus",
+    "company": "Bluebird",
+    "location": "Berlin, Germany",
+    "url": "https://de.linkedin.com/jobs/view/field-partner-marketing-manager-ai-customer-service-scale-up-%E2%82%AC70%E2%80%9390k-%2B-10%25-bonus-at-bluebird-4501350569",
+    "posted_at": "2026-12-28T14:48:43Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T16:48:43Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4455011657",
+    "title": "Sr Demand Generation Marketing Manager - Mid Market",
+    "company": "Motive",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/sr-demand-generation-marketing-manager-mid-market-at-motive-4455011657",
+    "posted_at": "2026-12-28T14:48:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T16:48:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4504798914",
     "title": "Performance Marketing Manager (m/w/d)",
     "company": "Marks Uhren",
@@ -362,7 +681,8 @@
     "source": "linkedin",
     "keywords": [
       "paid acquisition",
-      "digital performance"
+      "digital performance",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -435,7 +755,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "growth marketing"
     ],
     "region": [
       "usa"
@@ -802,12 +1123,38 @@
     "keywords": [
       "tiktok ads",
       "digital performance",
-      "digital marketing"
+      "digital marketing",
+      "growth marketing"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2026-12-28T13:59:57Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4483163391",
+    "title": "EMEA Growth Lead",
+    "company": "Rippling",
+    "location": "Dublin, County Dublin, Ireland",
+    "url": "https://ie.linkedin.com/jobs/view/emea-growth-lead-at-rippling-4483163391",
+    "posted_at": "2026-12-28T13:48:43Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation",
+      "growth marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T16:48:43Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -826,7 +1173,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital performance"
+      "digital performance",
+      "growth marketing"
     ],
     "region": [
       "usa"
@@ -952,7 +1300,8 @@
       "paid social",
       "digital advertising",
       "paid acquisition",
-      "digital performance"
+      "digital performance",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -978,7 +1327,8 @@
     "keywords": [
       "meta ads",
       "pinterest ads",
-      "digital performance"
+      "digital performance",
+      "growth marketing"
     ],
     "region": [
       "usa",
@@ -1120,6 +1470,55 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4488039399",
+    "title": "Director of Performance Marketing",
+    "company": "Flex",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/director-of-performance-marketing-at-flex-4488039399",
+    "posted_at": "2026-12-28T12:48:41Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T16:48:41Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4481974169",
+    "title": "Director of Growth Marketing",
+    "company": "Pivotal Health",
+    "location": "Santa Monica, CA",
+    "url": "https://www.linkedin.com/jobs/view/director-of-growth-marketing-at-pivotal-health-4481974169",
+    "posted_at": "2026-12-28T12:48:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation",
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T16:48:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4489977406",
     "title": "Growth Lead",
     "company": "Sova",
@@ -1237,7 +1636,9 @@
     "source": "linkedin",
     "keywords": [
       "google shopping",
-      "digital marketing"
+      "digital marketing",
+      "demand generation",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -1311,7 +1712,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "linkedin ads"
+      "linkedin ads",
+      "growth marketing"
     ],
     "region": [
       "usa"
@@ -1359,7 +1761,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "linkedin ads"
+      "linkedin ads",
+      "demand generation"
     ],
     "region": [
       "usa"
@@ -1407,7 +1810,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "linkedin ads"
+      "linkedin ads",
+      "growth marketing"
     ],
     "region": [
       "usa"
@@ -1509,6 +1913,103 @@
       "europe"
     ],
     "found_at": "2026-12-28T15:50:30Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4500432878",
+    "title": "Field Marketing Manager",
+    "company": "Cyara",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-at-cyara-4500432878",
+    "posted_at": "2026-12-28T11:48:40Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T16:48:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4483629293",
+    "title": "Sr. Demand Generation Manager",
+    "company": "OTAVA®",
+    "location": "Ann Arbor, MI",
+    "url": "https://www.linkedin.com/jobs/view/sr-demand-generation-manager-at-otava%C2%AE-4483629293",
+    "posted_at": "2026-12-28T11:48:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation",
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T16:48:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505006075",
+    "title": "Revenue Marketing Manager - US",
+    "company": "Ladders",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/revenue-marketing-manager-us-at-ladders-4505006075",
+    "posted_at": "2026-12-28T11:48:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T16:48:39Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4472819776",
+    "title": "Employer Demand Generation Lead",
+    "company": "Garner Health",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/employer-demand-generation-lead-at-garner-health-4472819776",
+    "posted_at": "2026-12-28T11:48:39Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T16:48:39Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1698,12 +2199,38 @@
     "source": "linkedin",
     "keywords": [
       "linkedin ads",
-      "digital marketing"
+      "digital marketing",
+      "demand generation"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2026-12-28T13:59:58Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4478110102",
+    "title": "Senior Growth Marketing Manager (d/f/m)",
+    "company": "Taxfix",
+    "location": "Berlin, Berlin, Germany",
+    "url": "https://de.linkedin.com/jobs/view/senior-growth-marketing-manager-d-f-m-at-taxfix-4478110102",
+    "posted_at": "2026-12-28T10:48:43Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation",
+      "growth marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T16:48:43Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1803,7 +2330,9 @@
       "google shopping",
       "digital performance",
       "digital marketing",
-      "marketing manager"
+      "marketing manager",
+      "demand generation",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -1891,7 +2420,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital advertising"
+      "digital advertising",
+      "demand generation"
     ],
     "region": [
       "europe"
@@ -2214,6 +2744,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4494101868",
+    "title": "B2B Growth Marketeer Facilicom",
+    "company": "Doxa",
+    "location": "Schiedam, South Holland, Netherlands",
+    "url": "https://nl.linkedin.com/jobs/view/b2b-growth-marketeer-facilicom-at-doxa-4494101868",
+    "posted_at": "2026-12-28T08:48:43Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T16:48:43Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506691412",
     "title": "PPC Specialist",
     "company": "marketinhouse",
@@ -2339,7 +2893,8 @@
       "facebook ads",
       "linkedin ads",
       "paid acquisition",
-      "digital performance"
+      "digital performance",
+      "demand generation"
     ],
     "region": [
       "europe"
@@ -2402,7 +2957,10 @@
     "keywords": [
       "performance marketing",
       "digital advertising",
-      "digital marketing"
+      "digital marketing",
+      "demand generation",
+      "lead generation",
+      "growth marketing"
     ],
     "region": [
       "usa"
@@ -2812,6 +3370,30 @@
     "employer_type": "agency"
   },
   {
+    "id": "li-4505549280",
+    "title": "Growth Marketing Manager",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-haystack-4505549280",
+    "posted_at": "2026-12-28T04:48:41Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-28T16:48:41Z",
+    "apply_verified": true,
+    "employer_type": "agency"
+  },
+  {
     "id": "li-4505556016",
     "title": "Customer Marketing Manager",
     "company": "Remote Hunter",
@@ -2852,7 +3434,8 @@
     "keywords": [
       "performance marketing",
       "search engine marketing",
-      "linkedin ads"
+      "linkedin ads",
+      "growth marketing"
     ],
     "found_at": "2026-12-28T06:01:11Z",
     "apply_verified": true,
@@ -3096,7 +3679,8 @@
       "paid search",
       "linkedin ads",
       "paid acquisition",
-      "digital performance"
+      "digital performance",
+      "demand generation"
     ],
     "found_at": "2026-12-28T06:01:11Z",
     "apply_verified": true,
@@ -3126,6 +3710,30 @@
       "europe"
     ],
     "found_at": "2026-12-28T15:50:31Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4504751347",
+    "title": "Demand Generation & Field Marketing Manager",
+    "company": "Korea Trade- Investment Promotion Agency",
+    "location": "Mörfelden-Walldorf, Hesse, Germany",
+    "url": "https://de.linkedin.com/jobs/view/demand-generation-field-marketing-manager-at-korea-trade-investment-promotion-agency-4504751347",
+    "posted_at": "2026-12-28T01:48:43Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-28T16:48:43Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -3438,7 +4046,7 @@
     "url": "https://www.linkedin.com/jobs/view/head-of-growth-at-raizz-4505541144",
     "posted_at": "2026-12-27T22:59:48Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 6,
@@ -3798,7 +4406,7 @@
     "url": "https://www.linkedin.com/jobs/view/head-of-marketing-growth-at-ecommerce-placement-4505963194",
     "posted_at": "2026-12-27T19:54:11Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 6,
@@ -4406,636 +5014,5 @@
     "found_at": "2026-12-28T15:50:31Z",
     "apply_verified": true,
     "employer_type": "direct"
-  },
-  {
-    "id": "li-4506650498",
-    "title": "Retail Marketing Manager",
-    "company": "CEO Inc.",
-    "location": "Selma, NC",
-    "url": "https://www.linkedin.com/jobs/view/retail-marketing-manager-at-ceo-inc-4506650498",
-    "posted_at": "2026-12-27T16:45:52Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-27T18:45:52Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4505518824",
-    "title": "Marketing Manager",
-    "company": "FF Inc",
-    "location": "Kenosha, WI",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-ff-inc-4505518824",
-    "posted_at": "2026-12-27T16:45:52Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "found_at": "2026-12-27T18:45:52Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4483164415",
-    "title": "Digital Marketing Strategist",
-    "company": "AAON",
-    "location": "Tulsa, OK",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-strategist-at-aaon-4483164415",
-    "posted_at": "2026-12-27T16:43:51Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "found_at": "2026-12-27T18:43:51Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4504312338",
-    "title": "Director, Catalog Marketing",
-    "company": "Universal Music Group",
-    "location": "New York, United States",
-    "url": "https://www.linkedin.com/jobs/view/director-catalog-marketing-at-universal-music-group-4504312338",
-    "posted_at": "2026-12-27T16:34:41Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "found_at": "2026-12-27T19:34:41Z",
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4480044741",
-    "title": "Staff Product Marketing Manager - Confluent",
-    "company": "IBM",
-    "location": "Austin, TX",
-    "url": "https://www.linkedin.com/jobs/view/staff-product-marketing-manager-confluent-at-ibm-4480044741",
-    "posted_at": "2026-12-27T16:34:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "found_at": "2026-12-27T19:34:40Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4453805032",
-    "title": "Director Business Operations - Digital Marketing",
-    "company": "Palo Alto Networks",
-    "location": "Santa Clara, CA",
-    "url": "https://www.linkedin.com/jobs/view/director-business-operations-digital-marketing-at-palo-alto-networks-4453805032",
-    "posted_at": "2026-12-27T16:34:14Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-27T20:34:14Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4465110880",
-    "title": "AVP Marketing Strategy & Analytics",
-    "company": "Horace Mann",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/avp-marketing-strategy-analytics-at-horace-mann-4465110880",
-    "posted_at": "2026-12-27T16:34:14Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "found_at": "2026-12-27T20:34:14Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4506645802",
-    "title": "Marketing Manager Social Media & Content (m/w/d)",
-    "company": "browse, find, sell",
-    "location": "Bremen, Germany",
-    "url": "https://de.linkedin.com/jobs/view/marketing-manager-social-media-content-m-w-d-at-browse-find-sell-4506645802",
-    "posted_at": "2026-12-27T16:30:53Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-28T09:30:53Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506654138",
-    "title": "Vollgas in die Zukunft – Mitgesellschafter mit Schwerpunkt Marketing/Vertrieb (m/w/d)",
-    "company": "World of Driving GmbH",
-    "location": "Puchheim, Bavaria, Germany",
-    "url": "https://de.linkedin.com/jobs/view/vollgas-in-die-zukunft-%E2%80%93-mitgesellschafter-mit-schwerpunkt-marketing-vertrieb-m-w-d-at-world-of-driving-gmbh-4506654138",
-    "posted_at": "2026-12-27T16:30:53Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-28T09:30:53Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4483137257",
-    "title": "Growth Marketing Manager",
-    "company": "Owner",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-owner-4483137257",
-    "posted_at": "2026-12-27T16:30:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "paid social",
-      "growth marketing",
-      "user acquisition",
-      "ecommerce marketing",
-      "paid media",
-      "ppc",
-      "facebook ads",
-      "tiktok ads",
-      "performance marketing",
-      "paid acquisition"
-    ],
-    "found_at": "2026-12-27T17:04:42Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4505524556",
-    "title": "Senior Marketing Operations Specialist",
-    "company": "Comcast",
-    "location": "Centennial, CO",
-    "url": "https://www.linkedin.com/jobs/view/senior-marketing-operations-specialist-at-comcast-4505524556",
-    "posted_at": "2026-12-27T16:30:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "crm marketing",
-      "marketing automation",
-      "marketing operations",
-      "martech"
-    ],
-    "found_at": "2026-12-27T20:30:10Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4483143733",
-    "title": "Senior Manager, Lifecycle Marketing",
-    "company": "Bilt",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-lifecycle-marketing-at-bilt-4483143733",
-    "posted_at": "2026-12-27T16:30:09Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "marketing automation"
-    ],
-    "found_at": "2026-12-27T20:30:09Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4506644799",
-    "title": "Marketing Specialist",
-    "company": "TaskVerse",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-taskverse-4506644799",
-    "posted_at": "2026-12-27T16:30:09Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "marketing automation",
-      "hubspot marketing"
-    ],
-    "found_at": "2026-12-27T20:30:09Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4505537011",
-    "title": "Marketing Coordinator | Growth & Performance",
-    "company": "Elysian Head Spa",
-    "location": "Austin, TX",
-    "url": "https://www.linkedin.com/jobs/view/marketing-coordinator-growth-performance-at-elysian-head-spa-4505537011",
-    "posted_at": "2026-12-27T16:24:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads",
-      "meta ads",
-      "digital advertising",
-      "paid acquisition",
-      "hubspot marketing",
-      "microsoft ads",
-      "digital performance",
-      "digital marketing"
-    ],
-    "found_at": "2026-12-27T17:04:42Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4457371804",
-    "title": "Paid Media Strategist (Remote US) - Future Opening",
-    "company": "Directive",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-strategist-remote-us-future-opening-at-directive-4457371804",
-    "posted_at": "2026-12-27T16:04:45Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "microsoft ads",
-      "paid social"
-    ],
-    "found_at": "2026-12-27T22:04:45Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4505516926",
-    "title": "Marketing Specialist",
-    "company": "FF Inc",
-    "location": "Racine, WI",
-    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-ff-inc-4505516926",
-    "posted_at": "2026-12-27T16:04:43Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads",
-      "retail media"
-    ],
-    "found_at": "2026-12-27T17:04:43Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4505515927",
-    "title": "Marketing Coordinator",
-    "company": "FF Inc",
-    "location": "Queens, NY",
-    "url": "https://www.linkedin.com/jobs/view/marketing-coordinator-at-ff-inc-4505515927",
-    "posted_at": "2026-12-27T16:04:43Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads"
-    ],
-    "found_at": "2026-12-27T17:04:43Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4505532195",
-    "title": "Marketing Assistant",
-    "company": "FF Inc",
-    "location": "Scottsdale, AZ",
-    "url": "https://www.linkedin.com/jobs/view/marketing-assistant-at-ff-inc-4505532195",
-    "posted_at": "2026-12-27T16:04:43Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads"
-    ],
-    "found_at": "2026-12-27T17:04:43Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4484255042",
-    "title": "Coordinator, Paid Media",
-    "company": "Universal Music Group",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/coordinator-paid-media-at-universal-music-group-4484255042",
-    "posted_at": "2026-12-27T16:04:41Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads"
-    ],
-    "found_at": "2026-12-27T17:04:41Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4457372799",
-    "title": "Performance Marketing Strategist (Remote US) - Future Opening",
-    "company": "Directive",
-    "location": "Nashville, TN",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-strategist-remote-us-future-opening-at-directive-4457372799",
-    "posted_at": "2026-12-27T16:01:25Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital advertising",
-      "paid acquisition",
-      "digital performance",
-      "digital marketing",
-      "performance marketing",
-      "microsoft ads"
-    ],
-    "found_at": "2026-12-27T18:01:25Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4430147909",
-    "title": "Growth Marketing Manager - SFOs",
-    "company": "Addepar",
-    "location": "Mountain View, CA",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-sfos-at-addepar-4430147909",
-    "posted_at": "2026-12-27T16:01:24Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid social",
-      "digital advertising",
-      "paid acquisition",
-      "digital performance",
-      "digital marketing",
-      "marketing manager",
-      "demand generation",
-      "lead generation",
-      "growth marketing",
-      "user acquisition",
-      "account-based marketing",
-      "b2b marketing",
-      "email marketing",
-      "crm marketing",
-      "retention marketing",
-      "marketing automation",
-      "hubspot marketing",
-      "performance marketing",
-      "paid media",
-      "lifecycle marketing"
-    ],
-    "found_at": "2026-12-27T18:01:24Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4456041925",
-    "title": "Director of Growth Creative",
-    "company": "Dr. Squatch",
-    "location": "Marina del Rey, CA",
-    "url": "https://www.linkedin.com/jobs/view/director-of-growth-creative-at-dr-squatch-4456041925",
-    "posted_at": "2026-12-27T16:01:24Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "social media advertising",
-      "tiktok ads"
-    ],
-    "found_at": "2026-12-27T18:01:24Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4457357830",
-    "title": "Paid Media Manager (Remote US) - Future Opening",
-    "company": "Directive",
-    "location": "Houston, TX",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-remote-us-future-opening-at-directive-4457357830",
-    "posted_at": "2026-12-27T16:01:22Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "pinterest ads",
-      "paid media",
-      "paid search"
-    ],
-    "found_at": "2026-12-27T18:01:22Z",
-    "apply_verified": true,
-    "employer_type": "direct",
-    "region": [
-      "usa"
-    ]
-  },
-  {
-    "id": "li-4504463695",
-    "title": "Marketing Manager B2B",
-    "company": "24 Seven Talent",
-    "location": "Greater Minneapolis-St. Paul Area",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-b2b-at-24-seven-talent-4504463695",
-    "posted_at": "2026-12-27T16:00:07Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search",
-      "fractional marketing"
-    ],
-    "found_at": "2026-12-27T16:02:07Z",
-    "apply_verified": true,
-    "employer_type": "agency",
-    "region": [
-      "usa"
-    ]
   }
 ]
