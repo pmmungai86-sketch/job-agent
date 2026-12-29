@@ -1,5 +1,53 @@
 [
   {
+    "id": "li-4506268229",
+    "title": "Demand Generation Manager",
+    "company": "SG Talent",
+    "location": "Austin, Texas Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/demand-generation-manager-at-sg-talent-4506268229",
+    "posted_at": "2026-12-29T23:12:34Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T23:37:34Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506257515",
+    "title": "Paid Media (PPC) Manager – Amazon & TikTok Shop (eCommerce)",
+    "company": "Prime Team Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-ppc-manager-%E2%80%93-amazon-tiktok-shop-ecommerce-at-prime-team-agency-4506257515",
+    "posted_at": "2026-12-29T22:35:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T23:35:33Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505317267",
     "title": "Paid Media Specialist",
     "company": "Swerve Agency",
@@ -15,7 +63,9 @@
     "source": "linkedin",
     "keywords": [
       "media buyer",
-      "paid search"
+      "paid search",
+      "search engine marketing",
+      "ppc"
     ],
     "region": [
       "europe"
@@ -35,7 +85,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -120,6 +170,30 @@
       "usa"
     ],
     "found_at": "2026-12-29T20:40:50Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506244486",
+    "title": "Vice President Marketing",
+    "company": "Calculated Hire",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/vice-president-marketing-at-calculated-hire-4506244486",
+    "posted_at": "2026-12-29T19:37:34Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T23:37:34Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -330,7 +404,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -405,7 +479,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid search"
+      "paid search",
+      "search engine marketing",
+      "google ads"
     ],
     "region": [
       "europe"
@@ -429,7 +505,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "media buyer"
+      "media buyer",
+      "search engine marketing"
     ],
     "region": [
       "europe"
@@ -466,6 +543,54 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4507077566",
+    "title": "Search Engine Marketing Manager (Remote, Santa Cruz de la Sierra)",
+    "company": "Blacksmith Agency",
+    "location": "Bo, Principality of Asturias, Spain",
+    "url": "https://es.linkedin.com/jobs/view/search-engine-marketing-manager-remote-santa-cruz-de-la-sierra-at-blacksmith-agency-4507077566",
+    "posted_at": "2026-12-29T18:39:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T23:39:35Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507076618",
+    "title": "PPC Manager, HVAC (Remote, Nashville)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-hvac-remote-nashville-at-blacksmith-agency-4507076618",
+    "posted_at": "2026-12-29T18:35:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T23:35:33Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4507089100",
     "title": "PPC Manager, Veterinary (Remote, Dallas)",
     "company": "Blacksmith Agency",
@@ -480,13 +605,37 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid search"
+      "paid search",
+      "ppc"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2026-12-29T22:35:21Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4399564273",
+    "title": "SEM Senior Associate",
+    "company": "PMG",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/sem-senior-associate-at-pmg-4399564273",
+    "posted_at": "2026-12-29T18:33:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T23:33:32Z",
     "employer_type": "direct"
   },
   {
@@ -528,7 +677,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid media"
+      "paid media",
+      "ppc"
     ],
     "region": [
       "usa"
@@ -886,7 +1036,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid search"
+      "paid search",
+      "search engine marketing"
     ],
     "region": [
       "europe"
@@ -1058,7 +1209,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid search"
+      "paid search",
+      "ppc"
     ],
     "region": [
       "usa"
@@ -1082,7 +1234,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid search"
+      "paid search",
+      "search engine marketing"
     ],
     "region": [
       "usa"
@@ -1160,7 +1313,9 @@
       "paid acquisition",
       "user acquisition",
       "media buyer",
-      "paid search"
+      "paid search",
+      "search engine marketing",
+      "ppc"
     ],
     "region": [
       "europe"
@@ -1210,7 +1365,8 @@
     "source": "linkedin",
     "keywords": [
       "paid acquisition",
-      "paid search"
+      "paid search",
+      "search engine marketing"
     ],
     "region": [
       "usa"
@@ -1237,7 +1393,8 @@
       "paid acquisition",
       "performance marketing",
       "paid media",
-      "paid search"
+      "paid search",
+      "ppc"
     ],
     "region": [
       "usa"
@@ -1310,7 +1467,8 @@
     "source": "linkedin",
     "keywords": [
       "ecommerce marketing",
-      "paid search"
+      "paid search",
+      "search engine marketing"
     ],
     "region": [
       "usa"
@@ -1467,6 +1625,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505091856",
+    "title": "Paid Search Specialist",
+    "company": "Hornblower Group",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-search-specialist-at-hornblower-group-4505091856",
+    "posted_at": "2026-12-29T16:37:34Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T23:37:34Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505304260",
     "title": "Performance Marketing Manager (m/w/d)",
     "company": "BodyFokus",
@@ -1481,7 +1663,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "performance marketing",
+      "google ads"
     ],
     "region": [
       "europe"
@@ -1554,7 +1737,8 @@
     "source": "linkedin",
     "keywords": [
       "ecommerce marketing",
-      "paid search"
+      "paid search",
+      "google ads"
     ],
     "region": [
       "usa"
@@ -1629,7 +1813,9 @@
       "digital advertising",
       "performance marketing",
       "paid media",
-      "paid search"
+      "paid search",
+      "ppc",
+      "google ads"
     ],
     "region": [
       "usa"
@@ -1711,6 +1897,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4481456864",
+    "title": "Senior Google Shopping & Product Feed Manager (m/f/d)",
+    "company": "Redcare Pharmacy",
+    "location": "Berlin, Berlin, Germany",
+    "url": "https://de.linkedin.com/jobs/view/senior-google-shopping-product-feed-manager-m-f-d-at-redcare-pharmacy-4481456864",
+    "posted_at": "2026-12-29T15:39:35Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T23:39:35Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505307085",
     "title": "Marketing Manager",
     "company": "Windsor America",
@@ -1774,7 +1984,9 @@
     "source": "linkedin",
     "keywords": [
       "performance marketing",
-      "paid search"
+      "paid search",
+      "search engine marketing",
+      "google ads"
     ],
     "region": [
       "usa"
@@ -1827,7 +2039,9 @@
       "linkedin ads",
       "paid acquisition",
       "paid search",
-      "performance marketing"
+      "performance marketing",
+      "ppc",
+      "search engine marketing"
     ],
     "region": [
       "usa"
@@ -1877,7 +2091,8 @@
     "keywords": [
       "facebook ads",
       "tiktok ads",
-      "paid media"
+      "paid media",
+      "ppc"
     ],
     "region": [
       "usa"
@@ -2718,7 +2933,8 @@
       "paid acquisition",
       "user acquisition",
       "media buyer",
-      "paid search"
+      "paid search",
+      "ppc"
     ],
     "region": [
       "europe"
@@ -2866,7 +3082,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "linkedin ads"
+      "linkedin ads",
+      "search engine marketing"
     ],
     "region": [
       "usa"
@@ -2975,6 +3192,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4507047262",
+    "title": "Senior Digital Marketing Optimization Specialist – German Speaker - Lisbon - €23.000 A Year",
+    "company": "Avec",
+    "location": "Lisbon, Lisbon, Portugal",
+    "url": "https://pt.linkedin.com/jobs/view/senior-digital-marketing-optimization-specialist-%E2%80%93-german-speaker-lisbon-%E2%82%AC23-000-a-year-at-avec-4507047262",
+    "posted_at": "2026-12-29T13:41:36Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T23:41:36Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505088613",
     "title": "Email Marketing Manager",
     "company": "TalentHop",
@@ -3020,6 +3260,30 @@
       "usa"
     ],
     "found_at": "2026-12-29T20:40:50Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4473382576",
+    "title": "(Senior) Performance Marketing Consultant (all genders)",
+    "company": "Mediaplus Group",
+    "location": "Munich, Bavaria, Germany",
+    "url": "https://de.linkedin.com/jobs/view/senior-performance-marketing-consultant-all-genders-at-mediaplus-group-4473382576",
+    "posted_at": "2026-12-29T13:39:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T23:39:35Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -3587,7 +3851,9 @@
       "google shopping",
       "linkedin ads",
       "pinterest ads",
-      "paid search"
+      "paid search",
+      "ppc",
+      "google ads"
     ],
     "region": [
       "usa"
@@ -3930,7 +4196,8 @@
       "facebook ads",
       "tiktok ads",
       "digital advertising",
-      "digital marketing"
+      "digital marketing",
+      "ppc"
     ],
     "region": [
       "usa"
@@ -4043,7 +4310,8 @@
       "linkedin ads",
       "paid social",
       "digital advertising",
-      "paid acquisition"
+      "paid acquisition",
+      "search engine marketing"
     ],
     "region": [
       "europe"
@@ -4490,7 +4758,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "media buyer"
+      "media buyer",
+      "ppc"
     ],
     "region": [
       "usa"
@@ -4848,7 +5117,8 @@
       "paid search",
       "search engine marketing",
       "youtube ads",
-      "digital advertising"
+      "digital advertising",
+      "ppc"
     ],
     "region": [
       "usa"
@@ -5837,7 +6107,8 @@
       "digital advertising",
       "facebook ads",
       "linkedin ads",
-      "pinterest ads"
+      "pinterest ads",
+      "ppc"
     ],
     "region": [
       "usa"
@@ -6003,7 +6274,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-digital-marketing-at-parkingpass-4506870814",
     "posted_at": "2026-12-29T00:12:46Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": true,
     "verified": true,
     "verify_attempts": 1,
@@ -6014,7 +6285,8 @@
       "growth marketing",
       "user acquisition",
       "search engine marketing",
-      "google shopping"
+      "google shopping",
+      "ppc"
     ],
     "region": [
       "usa"
@@ -6039,7 +6311,9 @@
     "source": "linkedin",
     "keywords": [
       "performance marketing",
-      "paid search"
+      "paid search",
+      "ppc",
+      "google ads"
     ],
     "region": [
       "usa"
@@ -6099,303 +6373,6 @@
     ],
     "found_at": "2026-12-29T20:42:55Z",
     "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505037590",
-    "title": "Technical Product Marketing Manager",
-    "company": "Nebius",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/technical-product-marketing-manager-at-nebius-4505037590",
-    "posted_at": "2026-12-28T23:39:29Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T21:39:29Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505824341",
-    "title": "Retail Media Manager",
-    "company": "AccruePartners",
-    "location": "Charlotte, NC",
-    "url": "https://www.linkedin.com/jobs/view/retail-media-manager-at-accruepartners-4505824341",
-    "posted_at": "2026-12-28T23:30:24Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing",
-      "pinterest ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T09:30:24Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505037585",
-    "title": "Freelance Demandbase Marketing Coordinator (ABM)",
-    "company": "Creative Circle",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/freelance-demandbase-marketing-coordinator-abm-at-creative-circle-4505037585",
-    "posted_at": "2026-12-28T23:25:25Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T11:25:25Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4506859985",
-    "title": "Senior Email Marketing Specialist",
-    "company": "Titan Brands",
-    "location": "Nashville Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/senior-email-marketing-specialist-at-titan-brands-4506859985",
-    "posted_at": "2026-12-28T23:25:18Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 5,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "lifecycle marketing",
-      "marketing automation"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T10:25:18Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505044249",
-    "title": "Campaign Analyst Senior (Salesforce Marketing Cloud Specialist)",
-    "company": "USAA",
-    "location": "Phoenix, AZ",
-    "url": "https://www.linkedin.com/jobs/view/campaign-analyst-senior-salesforce-marketing-cloud-specialist-at-usaa-4505044249",
-    "posted_at": "2026-12-28T23:25:18Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "lifecycle marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T10:25:18Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505034784",
-    "title": "Campaign Analyst Senior - Salesforce Marketing Cloud",
-    "company": "USAA",
-    "location": "Phoenix, AZ",
-    "url": "https://www.linkedin.com/jobs/view/campaign-analyst-senior-salesforce-marketing-cloud-at-usaa-4505034784",
-    "posted_at": "2026-12-28T23:25:18Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "marketing automation",
-      "lifecycle marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T10:25:18Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505834298",
-    "title": "Marketing Operations Manager - Remote - Law Firm",
-    "company": "Martine Law, PLLC - Criminal Defense and Family Attorneys",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-remote-law-firm-at-martine-law-pllc-criminal-defense-and-family-attorneys-4505834298",
-    "posted_at": "2026-12-28T23:21:24Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T11:21:24Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4444035079",
-    "title": "Senior ABM & Digital Marketing Manager",
-    "company": "ReturnPro",
-    "location": "Miami, FL",
-    "url": "https://www.linkedin.com/jobs/view/senior-abm-digital-marketing-manager-at-returnpro-4444035079",
-    "posted_at": "2026-12-28T23:12:47Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing",
-      "demand generation",
-      "growth marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T07:12:47Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4502309002",
-    "title": "Marketing Manager",
-    "company": "Hunt Companies, Inc",
-    "location": "El Paso, TX",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-hunt-companies-inc-4502309002",
-    "posted_at": "2026-12-28T23:12:47Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T07:12:47Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4490996750",
-    "title": "Digital Paid Media Director",
-    "company": "The Academies of Math and Science",
-    "location": "Tempe, AZ",
-    "url": "https://www.linkedin.com/jobs/view/digital-paid-media-director-at-the-academies-of-math-and-science-4490996750",
-    "posted_at": "2026-12-28T22:57:13Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads",
-      "digital advertising",
-      "paid acquisition",
-      "digital performance",
-      "paid media"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T23:39:13Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505026929",
-    "title": "Marketing Manager",
-    "company": "SoTalent",
-    "location": "Molsheim, Grand Est, France",
-    "url": "https://fr.linkedin.com/jobs/view/marketing-manager-at-sotalent-4505026929",
-    "posted_at": "2026-12-28T22:51:45Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T17:51:45Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505829147",
-    "title": "AI & Growth Specialist [España]",
-    "company": "Product Hackers",
-    "location": "Spain",
-    "url": "https://es.linkedin.com/jobs/view/ai-growth-specialist-espa%C3%B1a-at-product-hackers-4505829147",
-    "posted_at": "2026-12-28T22:45:32Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T21:45:32Z",
     "employer_type": "direct"
   }
 ]
