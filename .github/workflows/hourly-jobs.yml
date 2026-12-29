@@ -47,7 +47,7 @@ jobs:
         run: |
           git config user.name "job-agent-bot"
           git config user.email "actions@github.com"
-          git add data/
+          git add data/ agent/company_boards.json
           git diff --cached --quiet || git commit -m "job check $(date -u +'%Y-%m-%d %H:%M UTC')"
           git pull --rebase origin main
           git push
