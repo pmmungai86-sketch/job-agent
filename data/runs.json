@@ -1,42 +1,5 @@
 [
   {
-    "run_at": "2026-12-27T03:56:12Z",
-    "keywords": [
-      "linkedin ads",
-      "pinterest ads",
-      "paid social",
-      "social media advertising",
-      "digital advertising",
-      "paid acquisition"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "linkedin ads": 10,
-      "pinterest ads": 10,
-      "paid social": 10,
-      "social media advertising": 10,
-      "digital advertising": 10,
-      "paid acquisition": 0
-    },
-    "new_jobs": 8,
-    "verified_this_run": 0,
-    "remote_ok": 45,
-    "remote_rejected": 148,
-    "pruned_stale": 6,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 3,
-    "remote_classified_by_location": 0,
-    "agency_jobs": 13,
-    "easy_apply_total": 52,
-    "total_jobs_tracked": 214,
-    "errors": [
-      "[paid social f_AL] HTTP 429",
-      "[paid acquisition p0] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-27T04:50:34Z",
     "keywords": [
       "digital performance",
@@ -1965,6 +1928,49 @@
       "[usa/social media advertising f_AL] HTTP 429",
       "[europe/pinterest ads p0] HTTP 429",
       "[europe/pinterest ads f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-29T07:19:26Z",
+    "keywords": [
+      "paid acquisition",
+      "digital performance",
+      "digital marketing",
+      "marketing manager"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "paid acquisition@usa": 10,
+      "digital performance@usa": 10,
+      "digital marketing@usa": 10,
+      "marketing manager@usa": 10,
+      "paid acquisition@europe": 10,
+      "digital performance@europe": 10,
+      "digital marketing@europe": 10,
+      "marketing manager@europe": 10
+    },
+    "new_jobs": 33,
+    "verified_this_run": 1,
+    "remote_ok": 45,
+    "remote_rejected": 190,
+    "pruned_stale": 4,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 6,
+    "remote_classified_by_location": 17,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 185,
+      "europe": 111
+    },
+    "agency_jobs": 13,
+    "easy_apply_total": 121,
+    "total_jobs_tracked": 295,
+    "errors": [
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }

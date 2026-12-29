@@ -1,5 +1,54 @@
 [
   {
+    "id": "li-4505050792",
+    "title": "Performance Marketing Specialist (Google Ads & AI)",
+    "company": "Digital Publications Group",
+    "location": "Thessaloniki, Central Macedonia, Greece",
+    "url": "https://gr.linkedin.com/jobs/view/performance-marketing-specialist-google-ads-ai-at-digital-publications-group-4505050792",
+    "posted_at": "2026-12-29T06:12:48Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid acquisition",
+      "digital performance"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T07:12:48Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4462357455",
+    "title": "Orascoptic Sr. Manager, Digital Paid Marketing-Growth & Performance (Madison, WI)",
+    "company": "Orascoptic",
+    "location": "Madison, WI",
+    "url": "https://www.linkedin.com/jobs/view/orascoptic-sr-manager-digital-paid-marketing-growth-performance-madison-wi-at-orascoptic-4462357455",
+    "posted_at": "2026-12-29T06:12:46Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital performance"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T07:12:46Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505834355",
     "title": "Growth Marketer",
     "company": "Freebuff",
@@ -15,12 +64,37 @@
     "source": "linkedin",
     "keywords": [
       "paid social",
-      "digital advertising"
+      "digital advertising",
+      "paid acquisition"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2026-12-29T06:57:05Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505433937",
+    "title": "Global Marketing Manager - Gävle",
+    "company": "Syntronic - A Global Design House",
+    "location": "Gävle, Gävleborg County, Sweden",
+    "url": "https://se.linkedin.com/jobs/view/global-marketing-manager-g%C3%A4vle-at-syntronic-a-global-design-house-4505433937",
+    "posted_at": "2026-12-29T01:12:50Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T07:12:50Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -50,6 +124,54 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505826419",
+    "title": "Public Sector Marketing Manager",
+    "company": "Sonatype",
+    "location": "Washington, DC",
+    "url": "https://www.linkedin.com/jobs/view/public-sector-marketing-manager-at-sonatype-4505826419",
+    "posted_at": "2026-12-29T00:12:47Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T07:12:47Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506870814",
+    "title": "Director of Digital Marketing",
+    "company": "ParkingPass",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/director-of-digital-marketing-at-parkingpass-4506870814",
+    "posted_at": "2026-12-29T00:12:46Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital performance"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T07:12:46Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505830259",
     "title": "Digital Marketing & Content Specialist",
     "company": "Myers Marketing Management",
@@ -60,17 +182,66 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "paid social",
-      "digital advertising"
+      "digital advertising",
+      "digital marketing"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2026-12-29T06:57:05Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4444035079",
+    "title": "Senior ABM & Digital Marketing Manager",
+    "company": "ReturnPro",
+    "location": "Miami, FL",
+    "url": "https://www.linkedin.com/jobs/view/senior-abm-digital-marketing-manager-at-returnpro-4444035079",
+    "posted_at": "2026-12-28T23:12:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T07:12:47Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4502309002",
+    "title": "Marketing Manager",
+    "company": "Hunt Companies, Inc",
+    "location": "El Paso, TX",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-hunt-companies-inc-4502309002",
+    "posted_at": "2026-12-28T23:12:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T07:12:47Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -90,7 +261,9 @@
     "source": "linkedin",
     "keywords": [
       "facebook ads",
-      "digital advertising"
+      "digital advertising",
+      "paid acquisition",
+      "digital performance"
     ],
     "region": [
       "usa"
@@ -110,16 +283,41 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google shopping"
+      "google shopping",
+      "paid acquisition"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2026-12-28T22:40:37Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505809627",
+    "title": "Marketing Manager, Portfolio Brands & Growth",
+    "company": "Syufy Enterprises LP",
+    "location": "San Rafael, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-portfolio-brands-growth-at-syufy-enterprises-lp-4505809627",
+    "posted_at": "2026-12-28T22:12:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T07:12:47Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -191,7 +389,10 @@
       "linkedin ads",
       "paid social",
       "social media advertising",
-      "digital advertising"
+      "digital advertising",
+      "paid acquisition",
+      "digital performance",
+      "digital marketing"
     ],
     "region": [
       "europe"
@@ -218,7 +419,8 @@
       "facebook ads",
       "linkedin ads",
       "paid social",
-      "digital advertising"
+      "digital advertising",
+      "digital marketing"
     ],
     "region": [
       "usa"
@@ -251,6 +453,102 @@
       "usa"
     ],
     "found_at": "2026-12-28T21:38:27Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506856303",
+    "title": "Digital Marketing Manager",
+    "company": "CBX Solutions, LLC",
+    "location": "Winston-Salem, NC",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-cbx-solutions-llc-4506856303",
+    "posted_at": "2026-12-28T21:12:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T07:12:47Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505801993",
+    "title": "Marketing Manager",
+    "company": "RPM Living",
+    "location": "Raleigh-Durham-Chapel Hill Area",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-rpm-living-4505801993",
+    "posted_at": "2026-12-28T21:12:47Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T07:12:47Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505814259",
+    "title": "HVAC Channel Marketing Manager",
+    "company": "ComfortSide West LLC (Cooper&Hunter)",
+    "location": "Dallas-Fort Worth Metroplex",
+    "url": "https://www.linkedin.com/jobs/view/hvac-channel-marketing-manager-at-comfortside-west-llc-cooper-hunter-4505814259",
+    "posted_at": "2026-12-28T21:12:47Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T07:12:47Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506844950",
+    "title": "Demand Generation Lead",
+    "company": "FairCom Corporation",
+    "location": "Sandy, UT",
+    "url": "https://www.linkedin.com/jobs/view/demand-generation-lead-at-faircom-corporation-4506844950",
+    "posted_at": "2026-12-28T21:12:46Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital performance"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T07:12:46Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -305,7 +603,10 @@
       "facebook ads",
       "linkedin ads",
       "paid social",
-      "digital advertising"
+      "digital advertising",
+      "paid acquisition",
+      "digital performance",
+      "digital marketing"
     ],
     "region": [
       "usa"
@@ -359,12 +660,61 @@
       "media buyer",
       "paid search",
       "search engine marketing",
-      "ppc"
+      "ppc",
+      "paid acquisition"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2026-12-28T20:38:44Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4497198247",
+    "title": "Digital Marketing Manager",
+    "company": "HB Wealth",
+    "location": "Atlanta Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-hb-wealth-4497198247",
+    "posted_at": "2026-12-28T20:12:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T07:12:47Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4503833829",
+    "title": "Marketing and Growth Specialist",
+    "company": "Closr",
+    "location": "San Francisco Bay Area",
+    "url": "https://www.linkedin.com/jobs/view/marketing-and-growth-specialist-at-closr-4503833829",
+    "posted_at": "2026-12-28T20:12:47Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T07:12:47Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -386,7 +736,8 @@
       "paid search",
       "search engine marketing",
       "google ads",
-      "google shopping"
+      "google shopping",
+      "paid acquisition"
     ],
     "region": [
       "europe"
@@ -490,6 +841,30 @@
     "found_at": "2026-12-28T19:45:39Z",
     "apply_verified": true,
     "employer_type": "agency"
+  },
+  {
+    "id": "li-4506855146",
+    "title": "Digital Marketing & Website Lead",
+    "company": "Elgin Sweeper",
+    "location": "Elgin, IL",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-website-lead-at-elgin-sweeper-4506855146",
+    "posted_at": "2026-12-28T19:12:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T07:12:47Z",
+    "apply_verified": true,
+    "employer_type": "direct"
   },
   {
     "id": "li-4506842611",
@@ -658,7 +1033,8 @@
       "microsoft ads",
       "linkedin ads",
       "paid social",
-      "digital advertising"
+      "digital advertising",
+      "paid acquisition"
     ],
     "region": [
       "europe"
@@ -1000,7 +1376,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ppc"
+      "ppc",
+      "paid acquisition"
     ],
     "region": [
       "usa"
@@ -1100,7 +1477,8 @@
       "paid search",
       "search engine marketing",
       "ppc",
-      "google shopping"
+      "google shopping",
+      "paid acquisition"
     ],
     "region": [
       "usa"
@@ -1127,7 +1505,8 @@
       "paid search",
       "ppc",
       "google ads",
-      "microsoft ads"
+      "microsoft ads",
+      "paid acquisition"
     ],
     "region": [
       "usa"
@@ -1179,7 +1558,8 @@
     "keywords": [
       "paid search",
       "search engine marketing",
-      "ppc"
+      "ppc",
+      "paid acquisition"
     ],
     "region": [
       "usa"
@@ -1359,6 +1739,54 @@
       "usa"
     ],
     "found_at": "2026-12-28T18:47:17Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4469357306",
+    "title": "Product Brand Marketing Manager (Hand Tools) - Remote",
+    "company": "Harbor Freight Tools",
+    "location": "Calabasas, CA",
+    "url": "https://www.linkedin.com/jobs/view/product-brand-marketing-manager-hand-tools-remote-at-harbor-freight-tools-4469357306",
+    "posted_at": "2026-12-28T18:12:47Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T07:12:47Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4497718454",
+    "title": "Marketing Manager",
+    "company": "The Ray Hotel Delray Beach Curio Collection by Hilton",
+    "location": "Delray Beach, FL",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-the-ray-hotel-delray-beach-curio-collection-by-hilton-4497718454",
+    "posted_at": "2026-12-28T18:12:47Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T07:12:47Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1773,7 +2201,8 @@
     "source": "linkedin",
     "keywords": [
       "google ads",
-      "google shopping"
+      "google shopping",
+      "paid acquisition"
     ],
     "region": [
       "usa"
@@ -1823,7 +2252,8 @@
     "source": "linkedin",
     "keywords": [
       "user acquisition",
-      "google shopping"
+      "google shopping",
+      "digital performance"
     ],
     "region": [
       "europe"
@@ -1847,12 +2277,109 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "digital performance"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2026-12-28T17:43:37Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506823696",
+    "title": "Marketing Manager - Hotel El Fuerte Marbella",
+    "company": "El Fuerte Marbella 5*",
+    "location": "Marbella, Andalusia, Spain",
+    "url": "https://es.linkedin.com/jobs/view/marketing-manager-hotel-el-fuerte-marbella-at-el-fuerte-marbella-5-4506823696",
+    "posted_at": "2026-12-28T17:12:50Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T07:12:50Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506821508",
+    "title": "Marketing Manager - Concrete & Cement Admixtures",
+    "company": "GCP",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-concrete-cement-admixtures-at-gcp-4506821508",
+    "posted_at": "2026-12-28T17:12:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T07:12:47Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505585849",
+    "title": "Manager, Brand & Proposition Marketing",
+    "company": "RS",
+    "location": "Fort Worth, TX",
+    "url": "https://www.linkedin.com/jobs/view/manager-brand-proposition-marketing-at-rs-4505585849",
+    "posted_at": "2026-12-28T17:12:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T07:12:47Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505590582",
+    "title": "Manager, Brand & Proposition Marketing",
+    "company": "RS Americas",
+    "location": "Fort Worth, TX",
+    "url": "https://www.linkedin.com/jobs/view/manager-brand-proposition-marketing-at-rs-americas-4505590582",
+    "posted_at": "2026-12-28T17:12:47Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T07:12:47Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1872,7 +2399,8 @@
     "source": "linkedin",
     "keywords": [
       "account-based marketing",
-      "b2b marketing"
+      "b2b marketing",
+      "marketing manager"
     ],
     "region": [
       "europe"
@@ -1927,7 +2455,9 @@
       "ppc",
       "youtube ads",
       "linkedin ads",
-      "digital advertising"
+      "digital advertising",
+      "paid acquisition",
+      "digital performance"
     ],
     "region": [
       "usa"
@@ -1956,7 +2486,8 @@
       "media buyer",
       "search engine marketing",
       "youtube ads",
-      "linkedin ads"
+      "linkedin ads",
+      "paid acquisition"
     ],
     "region": [
       "usa"
@@ -2234,7 +2765,8 @@
       "media buyer",
       "youtube ads",
       "paid social",
-      "digital advertising"
+      "digital advertising",
+      "digital marketing"
     ],
     "region": [
       "usa"
@@ -2344,7 +2876,9 @@
       "performance marketing",
       "media buyer",
       "ppc",
-      "digital advertising"
+      "digital advertising",
+      "paid acquisition",
+      "digital performance"
     ],
     "region": [
       "europe"
@@ -2817,7 +3351,7 @@
     "url": "https://www.linkedin.com/jobs/view/retail-marketing-manager-at-princeperelson-and-associates-4505592251",
     "posted_at": "2026-12-28T15:20:26Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -2832,6 +3366,54 @@
       "usa"
     ],
     "found_at": "2026-12-28T15:48:26Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505048926",
+    "title": "Growth Manager agmeo (w/m/d)",
+    "company": "AGVOLUTION",
+    "location": "Hamburg, Hamburg, Germany",
+    "url": "https://de.linkedin.com/jobs/view/growth-manager-agmeo-w-m-d-at-agvolution-4505048926",
+    "posted_at": "2026-12-28T15:12:50Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T07:12:50Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505594069",
+    "title": "Marketing Manager",
+    "company": "Fitch Irick Corporation",
+    "location": "Charlotte Metro",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-fitch-irick-corporation-4505594069",
+    "posted_at": "2026-12-28T15:12:47Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing manager"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T07:12:47Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -2874,7 +3456,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-associate-at-optomi-4504065551",
     "posted_at": "2026-12-28T15:06:25Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": true,
     "verified": true,
     "verify_attempts": 1,
@@ -2905,7 +3487,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital advertising"
+      "digital advertising",
+      "digital performance",
+      "digital marketing"
     ],
     "region": [
       "usa"
@@ -3423,7 +4007,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-marketing-specialist-at-appcard-inc-4504225510",
     "posted_at": "2026-12-28T14:48:27Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3451,7 +4035,7 @@
     "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-at-avi-foodsystems-4429478218",
     "posted_at": "2026-12-28T14:48:27Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3464,7 +4048,8 @@
       "usa"
     ],
     "found_at": "2026-12-28T15:48:27Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4483140238",
@@ -3487,7 +4072,8 @@
       "usa"
     ],
     "found_at": "2026-12-28T15:48:27Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4489368606",
@@ -3510,7 +4096,8 @@
       "usa"
     ],
     "found_at": "2026-12-28T15:48:27Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4472959141",
@@ -4054,7 +4641,7 @@
     "url": "https://www.linkedin.com/jobs/view/ecommerce-growth-manager-at-bhu-4505584401",
     "posted_at": "2026-12-28T13:49:57Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 3,
@@ -4800,7 +5387,8 @@
       "usa"
     ],
     "found_at": "2026-12-28T15:48:27Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4505571776",
@@ -4964,7 +5552,7 @@
     "url": "https://de.linkedin.com/jobs/view/growth-marketing-manager-at-glimmer-4504793968",
     "posted_at": "2026-12-28T12:35:25Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -5053,7 +5641,8 @@
     "keywords": [
       "linkedin ads",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "digital performance"
     ],
     "region": [
       "usa"
@@ -5832,7 +6421,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-marketing-associate-at-moritz-4505560888",
     "posted_at": "2026-12-28T10:59:58Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -5884,7 +6473,7 @@
     "url": "https://www.linkedin.com/jobs/view/brand-marketing-manager-at-ito-luggage-limited-4505002017",
     "posted_at": "2026-12-28T10:48:27Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -5897,7 +6486,8 @@
       "usa"
     ],
     "found_at": "2026-12-28T15:48:27Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4445556766",
@@ -6059,7 +6649,7 @@
     "url": "https://nl.linkedin.com/jobs/view/growth-marketing-manager-at-built-different-4506689663",
     "posted_at": "2026-12-28T10:15:01Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -6246,7 +6836,8 @@
       "facebook ads",
       "tiktok ads",
       "linkedin ads",
-      "paid social"
+      "paid social",
+      "paid acquisition"
     ],
     "region": [
       "europe"
@@ -6377,7 +6968,8 @@
       "media buyer",
       "linkedin ads",
       "digital advertising",
-      "paid acquisition"
+      "paid acquisition",
+      "digital performance"
     ],
     "region": [
       "usa"
@@ -6884,7 +7476,8 @@
     "keywords": [
       "tiktok ads",
       "performance marketing",
-      "digital advertising"
+      "digital advertising",
+      "digital performance"
     ],
     "found_at": "2026-12-28T08:49:42Z",
     "apply_verified": true,
