@@ -1,41 +1,5 @@
 [
   {
-    "run_at": "2026-12-27T04:50:34Z",
-    "keywords": [
-      "digital performance",
-      "digital marketing",
-      "marketing manager",
-      "demand generation",
-      "lead generation",
-      "growth marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "digital performance": 0,
-      "digital marketing": 10,
-      "marketing manager": 10,
-      "demand generation": 10,
-      "lead generation": 10,
-      "growth marketing": 10
-    },
-    "new_jobs": 10,
-    "verified_this_run": 1,
-    "remote_ok": 46,
-    "remote_rejected": 149,
-    "pruned_stale": 6,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 3,
-    "remote_classified_by_location": 2,
-    "agency_jobs": 13,
-    "easy_apply_total": 57,
-    "total_jobs_tracked": 215,
-    "errors": [
-      "[digital performance p0] HTTP 429",
-      "[growth marketing f_AL] HTTP 429"
-    ]
-  },
-  {
     "run_at": "2026-12-27T05:44:06Z",
     "keywords": [
       "customer acquisition",
@@ -1972,6 +1936,49 @@
     "total_jobs_tracked": 295,
     "errors": [
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-29T08:36:26Z",
+    "keywords": [
+      "demand generation",
+      "lead generation",
+      "growth marketing",
+      "customer acquisition"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "demand generation@usa": 10,
+      "lead generation@usa": 10,
+      "growth marketing@usa": 10,
+      "customer acquisition@usa": 0,
+      "demand generation@europe": 10,
+      "lead generation@europe": 10,
+      "growth marketing@europe": 10,
+      "customer acquisition@europe": 10
+    },
+    "new_jobs": 20,
+    "verified_this_run": 1,
+    "remote_ok": 47,
+    "remote_rejected": 193,
+    "pruned_stale": 18,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 2,
+    "remote_classified_by_location": 13,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 186,
+      "europe": 110
+    },
+    "agency_jobs": 13,
+    "easy_apply_total": 123,
+    "total_jobs_tracked": 295,
+    "errors": [
+      "[usa/customer acquisition p0] HTTP 429"
     ]
   }
 ]
