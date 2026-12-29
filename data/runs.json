@@ -1,42 +1,5 @@
 [
   {
-    "run_at": "2026-12-27T12:51:57Z",
-    "keywords": [
-      "demand generation",
-      "lead generation",
-      "growth marketing",
-      "customer acquisition",
-      "user acquisition",
-      "account-based marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "demand generation": 0,
-      "lead generation": 10,
-      "growth marketing": 10,
-      "customer acquisition": 10,
-      "user acquisition": 0,
-      "account-based marketing": 10
-    },
-    "new_jobs": 15,
-    "verified_this_run": 0,
-    "remote_ok": 43,
-    "remote_rejected": 111,
-    "pruned_stale": 28,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 2,
-    "remote_classified_by_location": 7,
-    "agency_jobs": 16,
-    "easy_apply_total": 45,
-    "total_jobs_tracked": 173,
-    "errors": [
-      "[demand generation p0] HTTP 429",
-      "[demand generation f_AL] HTTP 429",
-      "[user acquisition p0] HTTP 429"
-    ]
-  },
-  {
     "run_at": "2026-12-27T13:55:56Z",
     "keywords": [
       "b2b marketing",
@@ -2037,6 +2000,59 @@
     "total_jobs_tracked": 245,
     "errors": [
       "[usa/meta ads f_AL] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-29T17:01:28Z",
+    "keywords": [
+      "pinterest ads",
+      "paid social",
+      "social media advertising",
+      "digital advertising"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "pinterest ads@usa": 10,
+      "paid social@usa": 0,
+      "social media advertising@usa": 10,
+      "digital advertising@usa": 0,
+      "pinterest ads@europe": 0,
+      "paid social@europe": 9,
+      "social media advertising@europe": 0,
+      "digital advertising@europe": 10
+    },
+    "new_jobs": 11,
+    "verified_this_run": 0,
+    "remote_ok": 55,
+    "remote_rejected": 138,
+    "pruned_stale": 33,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 4,
+    "remote_classified_by_location": 3,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 154,
+      "europe": 65
+    },
+    "agency_jobs": 11,
+    "easy_apply_total": 83,
+    "total_jobs_tracked": 219,
+    "errors": [
+      "[usa/paid social p0] HTTP 429",
+      "[usa/paid social f_AL] HTTP 429",
+      "[usa/social media advertising f_AL] HTTP 429",
+      "[usa/digital advertising p0] HTTP 429",
+      "[europe/pinterest ads p0] HTTP 429",
+      "[europe/pinterest ads f_AL] HTTP 429",
+      "[europe/paid social f_AL] HTTP 429",
+      "[europe/social media advertising p0] HTTP 429",
+      "[europe/social media advertising f_AL] HTTP 429",
+      "[europe/digital advertising f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
 ]
