@@ -1,5 +1,53 @@
 [
   {
+    "id": "li-4505309646",
+    "title": "Marketing & Growth Co-Founder",
+    "company": "Numa Ecosystem",
+    "location": "Italy",
+    "url": "https://it.linkedin.com/jobs/view/marketing-growth-co-founder-at-numa-ecosystem-4505309646",
+    "posted_at": "2026-12-29T19:49:33Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T21:49:33Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505320216",
+    "title": "Marketing Manager temporal -Retail-",
+    "company": "CBRE España",
+    "location": "Community of Madrid, Spain",
+    "url": "https://es.linkedin.com/jobs/view/marketing-manager-temporal-retail-at-cbre-espa%C3%B1a-4505320216",
+    "posted_at": "2026-12-29T19:49:33Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T21:49:33Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4507081608",
     "title": "Email Marketing Manager, Nurture, AWS Integrated Demand Center",
     "company": "Amazon Web Services (AWS)",
@@ -163,7 +211,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "account-based marketing"
+      "account-based marketing",
+      "ai marketing"
     ],
     "region": [
       "usa"
@@ -217,6 +266,30 @@
       "usa"
     ],
     "found_at": "2026-12-29T19:51:03Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507078742",
+    "title": "Marketing Operations (Contract)",
+    "company": "Coalition, Inc.",
+    "location": "France",
+    "url": "https://fr.linkedin.com/jobs/view/marketing-operations-contract-at-coalition-inc-4507078742",
+    "posted_at": "2026-12-29T18:49:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T21:49:33Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -305,7 +378,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -375,7 +448,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -482,6 +555,77 @@
     ],
     "found_at": "2026-12-29T19:51:03Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4490237685",
+    "title": "Performance Marketing Manager in Parttime (All genders welcome!)",
+    "company": "Condé Nast",
+    "location": "Munich, Bavaria, Germany",
+    "url": "https://de.linkedin.com/jobs/view/performance-marketing-manager-in-parttime-all-genders-welcome%21-at-cond%C3%A9-nast-4490237685",
+    "posted_at": "2026-12-29T17:49:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T21:49:33Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4503973792",
+    "title": "Coordenador de Marketing Digital & Trade (Part-Time / Bolsa de Horas)",
+    "company": "Cerveja Pobeira",
+    "location": "Póvoa de Varzim, Porto, Portugal",
+    "url": "https://pt.linkedin.com/jobs/view/coordenador-de-marketing-digital-trade-part-time-bolsa-de-horas-at-cerveja-pobeira-4503973792",
+    "posted_at": "2026-12-29T17:49:33Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T21:49:33Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506241309",
+    "title": "Marketing Trainee - E-Commerce & AI (all genders)",
+    "company": "ABOUT YOU",
+    "location": "Hamburg, Hamburg, Germany",
+    "url": "https://de.linkedin.com/jobs/view/marketing-trainee-e-commerce-ai-all-genders-at-about-you-4506241309",
+    "posted_at": "2026-12-29T17:45:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T21:45:32Z",
     "employer_type": "direct"
   },
   {
@@ -1007,7 +1151,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "ai marketing"
     ],
     "region": [
       "europe"
@@ -1133,6 +1278,30 @@
       "usa"
     ],
     "found_at": "2026-12-29T17:43:41Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4499409842",
+    "title": "Senior Growth Ops",
+    "company": "Pennylane",
+    "location": "Paris, Île-de-France, France",
+    "url": "https://fr.linkedin.com/jobs/view/senior-growth-ops-at-pennylane-4499409842",
+    "posted_at": "2026-12-29T15:43:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T21:43:31Z",
+    "apply_verified": true,
     "employer_type": "direct"
   },
   {
@@ -1349,7 +1518,8 @@
     "keywords": [
       "digital marketing",
       "b2b marketing",
-      "email marketing"
+      "email marketing",
+      "marketing operations"
     ],
     "region": [
       "europe"
@@ -1431,6 +1601,54 @@
       "usa"
     ],
     "found_at": "2026-12-29T19:51:03Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4496535969",
+    "title": "CHANNEL MARKETING LEAD TILL SAMSUNG!",
+    "company": "WorkShop - Every Impression Counts",
+    "location": "Stockholm, Stockholm County, Sweden",
+    "url": "https://se.linkedin.com/jobs/view/channel-marketing-lead-till-samsung%21-at-workshop-every-impression-counts-4496535969",
+    "posted_at": "2026-12-29T14:49:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T21:49:33Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4499277783",
+    "title": "Senior Marketing Manager (f/m)",
+    "company": "NATEK",
+    "location": "Warsaw, Mazowieckie, Poland",
+    "url": "https://pl.linkedin.com/jobs/view/senior-marketing-manager-f-m-at-natek-4499277783",
+    "posted_at": "2026-12-29T14:49:33Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T21:49:33Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1580,6 +1798,30 @@
     "employer_type": "agency"
   },
   {
+    "id": "li-4507052324",
+    "title": "Senior Specialist Digital Marketing Management",
+    "company": "BILLA AG",
+    "location": "Wiener Neudorf, Lower Austria, Austria",
+    "url": "https://at.linkedin.com/jobs/view/senior-specialist-digital-marketing-management-at-billa-ag-4507052324",
+    "posted_at": "2026-12-29T14:43:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T21:43:31Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506228096",
     "title": "Senior Lifecycle Marketing Manager, Onboarding & Activation",
     "company": "Network Solutions",
@@ -1677,6 +1919,52 @@
     ],
     "found_at": "2026-12-29T20:40:50Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4456262420",
+    "title": "Product Marketing Manager, Life Sciences",
+    "company": "Tempus AI",
+    "location": "New York, United States",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-life-sciences-at-tempus-ai-4456262420",
+    "posted_at": "2026-12-29T14:39:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T21:39:29Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4499804144",
+    "title": "Product Marketing Manager",
+    "company": "AI Fund",
+    "location": "Mountain View, CA",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-at-ai-fund-4499804144",
+    "posted_at": "2026-12-29T14:39:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T21:39:29Z",
     "employer_type": "direct"
   },
   {
@@ -1897,6 +2185,30 @@
       "usa"
     ],
     "found_at": "2026-12-29T18:50:22Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505092484",
+    "title": "Performance & Digital Marketing Specialist",
+    "company": "Manuarte",
+    "location": "Łódź, Łódzkie, Poland",
+    "url": "https://pl.linkedin.com/jobs/view/performance-digital-marketing-specialist-at-manuarte-4505092484",
+    "posted_at": "2026-12-29T13:49:33Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T21:49:33Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -2130,6 +2442,54 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4498638938",
+    "title": "Marketing Operations Manager (HubSpot)",
+    "company": "Prove",
+    "location": "Dublin, County Dublin, Ireland",
+    "url": "https://ie.linkedin.com/jobs/view/marketing-operations-manager-hubspot-at-prove-4498638938",
+    "posted_at": "2026-12-29T13:43:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T21:43:31Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4489799066",
+    "title": "DIGITAL & OMNICHANNEL MARKETING TECHNICIAN",
+    "company": "MENARINI Group",
+    "location": "Badalona, Catalonia, Spain",
+    "url": "https://es.linkedin.com/jobs/view/digital-omnichannel-marketing-technician-at-menarini-group-4489799066",
+    "posted_at": "2026-12-29T13:43:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T21:43:31Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505088613",
     "title": "Email Marketing Manager",
     "company": "TalentHop",
@@ -2176,6 +2536,29 @@
     ],
     "found_at": "2026-12-29T20:40:50Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4499446204",
+    "title": "Senior Product Marketing Manager - AI Security",
+    "company": "Abnormal AI",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-ai-security-at-abnormal-ai-4499446204",
+    "posted_at": "2026-12-29T13:39:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T21:39:29Z",
     "employer_type": "direct"
   },
   {
@@ -2477,6 +2860,31 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4498652927",
+    "title": "Marketing Technology & Operations Lead, EMEA",
+    "company": "OpenAI",
+    "location": "Dublin, County Dublin, Ireland",
+    "url": "https://ie.linkedin.com/jobs/view/marketing-technology-operations-lead-emea-at-openai-4498652927",
+    "posted_at": "2026-12-29T12:43:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations",
+      "ai marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T21:43:31Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4499276497",
     "title": "MarTech & CRO Manager",
     "company": "McMakler",
@@ -2491,7 +2899,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing automation"
+      "marketing automation",
+      "marketing operations"
     ],
     "region": [
       "europe"
@@ -2602,6 +3011,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4496833025",
+    "title": "Technical Product Marketing Manager - Infrastructure",
+    "company": "Lambda",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/technical-product-marketing-manager-infrastructure-at-lambda-4496833025",
+    "posted_at": "2026-12-29T12:39:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T21:39:29Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4507028980",
     "title": "Senior Analyst, Paid Search",
     "company": "Kaplan",
@@ -2647,7 +3079,8 @@
       "linkedin ads",
       "growth marketing",
       "account-based marketing",
-      "b2b marketing"
+      "b2b marketing",
+      "ai marketing"
     ],
     "region": [
       "usa"
@@ -2778,7 +3211,8 @@
       "ecommerce marketing",
       "email marketing",
       "lifecycle marketing",
-      "marketing automation"
+      "marketing automation",
+      "marketing operations"
     ],
     "region": [
       "europe"
@@ -3172,7 +3606,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "ai marketing"
     ],
     "region": [
       "usa"
@@ -3672,7 +4107,8 @@
       "email marketing",
       "lifecycle marketing",
       "retention marketing",
-      "marketing automation"
+      "marketing automation",
+      "marketing operations"
     ],
     "region": [
       "europe"
@@ -3932,6 +4368,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505075244",
+    "title": "Técnico/a de Marketing – CRM y Fidelización",
+    "company": "CONSTRUCCIONES HISPANO GERMANAS SA",
+    "location": "Oliva, Valencian Community, Spain",
+    "url": "https://es.linkedin.com/jobs/view/t%C3%A9cnico-a-de-marketing-%E2%80%93-crm-y-fidelizaci%C3%B3n-at-construcciones-hispano-germanas-sa-4505075244",
+    "posted_at": "2026-12-29T08:43:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T21:43:31Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505066516",
     "title": "Field Marketing Manager",
     "company": "Roima Intelligence",
@@ -4035,7 +4495,8 @@
       "email marketing",
       "lifecycle marketing",
       "retention marketing",
-      "marketing automation"
+      "marketing automation",
+      "marketing operations"
     ],
     "region": [
       "europe"
@@ -4135,7 +4596,8 @@
     "keywords": [
       "demand generation",
       "growth marketing",
-      "digital marketing"
+      "digital marketing",
+      "ai marketing"
     ],
     "region": [
       "europe"
@@ -4623,6 +5085,30 @@
     "employer_type": "agency"
   },
   {
+    "id": "li-4506876835",
+    "title": "Marketing Excellence Lead - Openbank",
+    "company": "Santander",
+    "location": "Boadilla del Monte, Community of Madrid, Spain",
+    "url": "https://es.linkedin.com/jobs/view/marketing-excellence-lead-openbank-at-santander-4506876835",
+    "posted_at": "2026-12-29T01:43:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing operations"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T21:43:31Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4502408784",
     "title": "International Digital Marketing Manager (Amsterdam)",
     "company": "Domino's",
@@ -5016,13 +5502,37 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing automation"
+      "marketing automation",
+      "marketing operations"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2026-12-29T20:42:55Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505037590",
+    "title": "Technical Product Marketing Manager",
+    "company": "Nebius",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/technical-product-marketing-manager-at-nebius-4505037590",
+    "posted_at": "2026-12-28T23:39:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T21:39:29Z",
     "employer_type": "direct"
   },
   {
@@ -5277,6 +5787,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505829147",
+    "title": "AI & Growth Specialist [España]",
+    "company": "Product Hackers",
+    "location": "Spain",
+    "url": "https://es.linkedin.com/jobs/view/ai-growth-specialist-espa%C3%B1a-at-product-hackers-4505829147",
+    "posted_at": "2026-12-28T22:45:32Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T21:45:32Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506867092",
     "title": "VP of Creator Partnerships & Strategic Growth",
     "company": "Later",
@@ -5386,7 +5919,7 @@
     "url": "https://de.linkedin.com/jobs/view/b2b-marketing-manager-m-w-d-%E2%80%93-leadgenerierung-f%C3%BCr-shopify-e-commerce-at-abxpert-gmbh-4505023973",
     "posted_at": "2026-12-28T22:29:29Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": true,
     "verified": true,
     "verify_attempts": 1,
@@ -5419,7 +5952,8 @@
     "keywords": [
       "email marketing",
       "retention marketing",
-      "marketing automation"
+      "marketing automation",
+      "marketing operations"
     ],
     "region": [
       "europe"
@@ -5526,269 +6060,5 @@
     "found_at": "2026-12-28T22:40:34Z",
     "apply_verified": true,
     "employer_type": "agency"
-  },
-  {
-    "id": "li-4506852307",
-    "title": "Digital Marketing Specialist · Social Ads",
-    "company": "Agencia Sheridan",
-    "location": "Madrid, Community of Madrid, Spain",
-    "url": "https://es.linkedin.com/jobs/view/digital-marketing-specialist-%C2%B7-social-ads-at-agencia-sheridan-4506852307",
-    "posted_at": "2026-12-28T21:41:15Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "linkedin ads",
-      "paid social",
-      "social media advertising",
-      "digital advertising",
-      "paid acquisition",
-      "digital performance",
-      "digital marketing",
-      "performance marketing",
-      "paid media",
-      "media buyer",
-      "user acquisition"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-28T23:41:15Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505820092",
-    "title": "Paid Social Marketing Manager",
-    "company": "Add3",
-    "location": "Seattle, WA",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-marketing-manager-at-add3-4505820092",
-    "posted_at": "2026-12-28T21:39:13Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads",
-      "linkedin ads",
-      "paid social",
-      "digital advertising",
-      "digital marketing",
-      "paid media",
-      "social media advertising"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T23:39:13Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4492122688",
-    "title": "Director of Marketing",
-    "company": "Marco Technologies",
-    "location": "Minnesota, United States",
-    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-at-marco-technologies-4492122688",
-    "posted_at": "2026-12-28T21:30:23Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T09:30:23Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506853534",
-    "title": "Marketing Manager",
-    "company": "Otterly Baths",
-    "location": "Dayton, OH",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-otterly-baths-4506853534",
-    "posted_at": "2026-12-28T21:29:43Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T08:29:43Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506304799",
-    "title": "Marketing Director",
-    "company": "Hawkins Service Company",
-    "location": "Temple Terrace, FL",
-    "url": "https://www.linkedin.com/jobs/view/marketing-director-at-hawkins-service-company-4506304799",
-    "posted_at": "2026-12-28T21:18:27Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing",
-      "google ads",
-      "google shopping",
-      "microsoft ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T21:38:27Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506856303",
-    "title": "Digital Marketing Manager",
-    "company": "CBX Solutions, LLC",
-    "location": "Winston-Salem, NC",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-cbx-solutions-llc-4506856303",
-    "posted_at": "2026-12-28T21:12:47Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T07:12:47Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505801993",
-    "title": "Marketing Manager",
-    "company": "RPM Living",
-    "location": "Raleigh-Durham-Chapel Hill Area",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-rpm-living-4505801993",
-    "posted_at": "2026-12-28T21:12:47Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T07:12:47Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505814259",
-    "title": "HVAC Channel Marketing Manager",
-    "company": "ComfortSide West LLC (Cooper&Hunter)",
-    "location": "Dallas-Fort Worth Metroplex",
-    "url": "https://www.linkedin.com/jobs/view/hvac-channel-marketing-manager-at-comfortside-west-llc-cooper-hunter-4505814259",
-    "posted_at": "2026-12-28T21:12:47Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager",
-      "account-based marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T07:12:47Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506844950",
-    "title": "Demand Generation Lead",
-    "company": "FairCom Corporation",
-    "location": "Sandy, UT",
-    "url": "https://www.linkedin.com/jobs/view/demand-generation-lead-at-faircom-corporation-4506844950",
-    "posted_at": "2026-12-28T21:12:46Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital performance"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T07:12:46Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505800955",
-    "title": "Senior Paid Media Manager – Google Ads  (Automotive)",
-    "company": "DealerCMO",
-    "location": "California, United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-paid-media-manager-%E2%80%93-google-ads-automotive-at-dealercmo-4505800955",
-    "posted_at": "2026-12-28T21:01:27Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing",
-      "ppc",
-      "google ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T21:38:27Z",
-    "apply_verified": true,
-    "employer_type": "direct"
   }
 ]
