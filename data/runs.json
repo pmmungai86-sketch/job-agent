@@ -1,44 +1,5 @@
 [
   {
-    "run_at": "2026-12-27T09:47:22Z",
-    "keywords": [
-      "ppc",
-      "google ads",
-      "google shopping",
-      "performance max",
-      "microsoft ads",
-      "youtube ads"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "ppc": 10,
-      "google ads": 0,
-      "google shopping": 10,
-      "performance max": 10,
-      "microsoft ads": 0,
-      "youtube ads": 10
-    },
-    "new_jobs": 7,
-    "verified_this_run": 0,
-    "remote_ok": 44,
-    "remote_rejected": 149,
-    "pruned_stale": 11,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 1,
-    "remote_classified_by_location": 1,
-    "agency_jobs": 15,
-    "easy_apply_total": 52,
-    "total_jobs_tracked": 215,
-    "errors": [
-      "[google ads p0] HTTP 429",
-      "[google shopping f_AL] HTTP 429",
-      "[microsoft ads p0] HTTP 429",
-      "[youtube ads f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-27T10:45:52Z",
     "keywords": [
       "meta ads",
@@ -2017,5 +1978,50 @@
     "easy_apply_total": 122,
     "total_jobs_tracked": 296,
     "errors": []
+  },
+  {
+    "run_at": "2026-12-29T13:47:19Z",
+    "keywords": [
+      "search engine marketing",
+      "sem",
+      "ppc",
+      "google ads"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "search engine marketing@usa": 10,
+      "sem@usa": 10,
+      "ppc@usa": 0,
+      "google ads@usa": 10,
+      "search engine marketing@europe": 10,
+      "sem@europe": 10,
+      "ppc@europe": 10,
+      "google ads@europe": 10
+    },
+    "new_jobs": 18,
+    "verified_this_run": 0,
+    "remote_ok": 50,
+    "remote_rejected": 196,
+    "pruned_stale": 29,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 7,
+    "remote_classified_by_location": 6,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 185,
+      "europe": 93
+    },
+    "agency_jobs": 10,
+    "easy_apply_total": 114,
+    "total_jobs_tracked": 278,
+    "errors": [
+      "[usa/ppc p0] HTTP 429",
+      "[usa/ppc f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
   }
 ]
