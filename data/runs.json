@@ -1,40 +1,5 @@
 [
   {
-    "run_at": "2026-12-27T06:59:11Z",
-    "keywords": [
-      "email marketing",
-      "crm marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "marketing automation",
-      "marketing operations"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "email marketing": 10,
-      "crm marketing": 10,
-      "lifecycle marketing": 10,
-      "retention marketing": 10,
-      "marketing automation": 10,
-      "marketing operations": 10
-    },
-    "new_jobs": 10,
-    "verified_this_run": 0,
-    "remote_ok": 46,
-    "remote_rejected": 148,
-    "pruned_stale": 7,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 2,
-    "remote_classified_by_location": 2,
-    "agency_jobs": 13,
-    "easy_apply_total": 50,
-    "total_jobs_tracked": 216,
-    "errors": [
-      "[email marketing f_AL] HTTP 429"
-    ]
-  },
-  {
     "run_at": "2026-12-27T07:58:13Z",
     "keywords": [
       "martech",
@@ -1990,6 +1955,52 @@
     "errors": [
       "[europe/b2b marketing p0] HTTP 429",
       "[europe/b2b marketing f_AL] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-29T10:32:54Z",
+    "keywords": [
+      "email marketing",
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing automation"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "email marketing@usa": 10,
+      "lifecycle marketing@usa": 10,
+      "retention marketing@usa": 10,
+      "marketing automation@usa": 10,
+      "email marketing@europe": 10,
+      "lifecycle marketing@europe": 0,
+      "retention marketing@europe": 10,
+      "marketing automation@europe": 0
+    },
+    "new_jobs": 27,
+    "verified_this_run": 2,
+    "remote_ok": 49,
+    "remote_rejected": 200,
+    "pruned_stale": 21,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 5,
+    "remote_classified_by_location": 14,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 204,
+      "europe": 101
+    },
+    "agency_jobs": 12,
+    "easy_apply_total": 122,
+    "total_jobs_tracked": 304,
+    "errors": [
+      "[usa/email marketing f_AL] HTTP 429",
+      "[europe/lifecycle marketing p0] HTTP 429",
+      "[europe/retention marketing f_AL] HTTP 429",
+      "[europe/marketing automation p0] HTTP 429"
     ]
   }
 ]

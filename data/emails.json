@@ -1,5 +1,27 @@
 [
   {
+    "message_id": "<010001a2c13ef38a-a633b59f-a730-448c-ab8c-5bdb43072caa-000000@email.amazonses.com>",
+    "uid": 50015,
+    "category": "response",
+    "from_name": "Real Estate Bees Hiring Team",
+    "subject": "Real Estate Bees Application Update",
+    "snippet": "Hi Patrick, Thank you for applying for the Google Ads/PPC Manager role at Real Estate Bees. After reviewing your application we've determined that there isn't an ideal fit at this time, and we decided not to move forward…",
+    "date": "2026-12-29T10:00:57Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3C010001a2c13ef38a-a633b59f-a730-448c-ab8c-5bdb43072caa-000000%40email.amazonses.com%3E",
+    "found_at": "2026-12-29T10:32:56Z"
+  },
+  {
+    "message_id": "<76652238.64950095.1798537964615@lor1-app73511.prod.linkedin.com>",
+    "uid": 50014,
+    "category": "suggestion",
+    "from_name": "LinkedIn Job Alerts",
+    "subject": "Performance Marketing Specialist (Remote, San Francisco) job at\r\n Blacksmith Agency",
+    "snippet": "Hi Patrick, Blacksmith Agency is hiring for a Performance Marketing Specialist (Remote, San Francisco) role. This is based on your alert for “digital specialist”. Performance Marketing Specialist (Remote, San Francisco) …",
+    "date": "2026-12-29T09:52:44Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3C76652238.64950095.1798537964615%40lor1-app73511.prod.linkedin.com%3E",
+    "found_at": "2026-12-29T10:32:56Z"
+  },
+  {
     "message_id": "<1014420173.64600534.1798530764709@lor1-app139377.prod.linkedin.com>",
     "uid": 50012,
     "category": "suggestion",
