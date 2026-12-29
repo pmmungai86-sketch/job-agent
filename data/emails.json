@@ -1,5 +1,16 @@
 [
   {
+    "message_id": "<915920499.55064722.1798567704365@ltx1-app2924.prod.linkedin.com>",
+    "uid": 50042,
+    "category": "suggestion",
+    "from_name": "LinkedIn",
+    "subject": "Patrick, apply now to ‘Performance Marketer (Google & Meta Ads Specialist) at Nas Company’",
+    "snippet": "Your saved job at Nas Company is still available. Performance Marketer (Google & Meta Ads Specialist) Nas Company Miami, Florida, United States View job: https://www.linkedin.com/comm/jobs/view/4497432049?trackingId=&ref…",
+    "date": "2026-12-29T18:08:24Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3C915920499.55064722.1798567704365%40ltx1-app2924.prod.linkedin.com%3E",
+    "found_at": "2026-12-29T19:05:36Z"
+  },
+  {
     "message_id": "<6b33e857.b4c1ac70.80ed5.ef5dSMTPIN_ADDED_BROKEN@mx.google.com>",
     "uid": 50037,
     "category": "response",
@@ -53,6 +64,17 @@
     "date": "2026-12-29T14:14:33Z",
     "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3C010001a2c2271f2d-805d006f-f94f-47c4-996d-de05d9727c14-000000%40email.amazonses.com%3E",
     "found_at": "2026-12-29T14:53:25Z"
+  },
+  {
+    "message_id": "<CAJjxfnfqGTE0wJDrjTHaBQJruEtVLH29HmeB_m0OwMWBQxu9HQ@mail.gmail.com>",
+    "uid": 50041,
+    "category": "interview",
+    "from_name": "Kyra Clark",
+    "subject": "Re: Paid Ads Specialist | Luxury Interior Design Marketing",
+    "snippet": "Hi Patrick, Thank you for reaching out about the Paid Ads Specialist role and for sending your resume. I'm sorry for the slow reply. I'm traveling this week and will be going through applications in January. If it looks …",
+    "date": "2026-12-29T12:59:41Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3CCAJjxfnfqGTE0wJDrjTHaBQJruEtVLH29HmeB_m0OwMWBQxu9HQ%40mail.gmail.com%3E",
+    "found_at": "2026-12-29T19:05:36Z"
   },
   {
     "message_id": "<VSWZBmXNQqyUkkekJBp6vw@geopod-ismtpd-18>",

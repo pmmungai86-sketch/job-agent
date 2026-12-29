@@ -1,5 +1,75 @@
 [
   {
+    "id": "li-4507085600",
+    "title": "Regional Growth Executive - West & East Regions",
+    "company": "XFERALL",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/regional-growth-executive-west-east-regions-at-xferall-4507085600",
+    "posted_at": "2026-12-29T18:31:23Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "customer acquisition"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T18:52:23Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507071636",
+    "title": "Lifecycle Marketing Manager",
+    "company": "Pleo",
+    "location": "Berlin, Berlin, Germany",
+    "url": "https://de.linkedin.com/jobs/view/lifecycle-marketing-manager-at-pleo-4507071636",
+    "posted_at": "2026-12-29T18:25:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T18:56:24Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506237430",
+    "title": "Growth Marketing Manager",
+    "company": "Tech",
+    "location": "Málaga, Andalusia, Spain",
+    "url": "https://es.linkedin.com/jobs/view/growth-marketing-manager-at-tech-4506237430",
+    "posted_at": "2026-12-29T17:56:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T18:56:24Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4507077279",
     "title": "Digital Marketing Specialist",
     "company": "Gauld Health",
@@ -61,7 +131,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "growth marketing"
     ],
     "region": [
       "usa"
@@ -164,6 +235,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4499846851",
+    "title": "Senior Growth Marketer - Belgium 🇧🇪",
+    "company": "Alan",
+    "location": "Belgium",
+    "url": "https://be.linkedin.com/jobs/view/senior-growth-marketer-belgium-%F0%9F%87%A7%F0%9F%87%AA-at-alan-4499846851",
+    "posted_at": "2026-12-29T16:56:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T18:56:24Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4499233472",
     "title": "Responsable marketing acquisition & conversion",
     "company": "Assurances Mutuelles de Picardie - AMP",
@@ -178,7 +272,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing manager"
+      "marketing manager",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -208,6 +303,53 @@
       "usa"
     ],
     "found_at": "2026-12-29T17:45:42Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4487913579",
+    "title": "Growth Marketing Manager",
+    "company": "Smartness",
+    "location": "Italy",
+    "url": "https://it.linkedin.com/jobs/view/growth-marketing-manager-at-smartness-4487913579",
+    "posted_at": "2026-12-29T15:56:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T18:56:24Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4495427484",
+    "title": "Director of Growth Marketing",
+    "company": "The Phoenix Group",
+    "location": "New York City Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/director-of-growth-marketing-at-the-phoenix-group-4495427484",
+    "posted_at": "2026-12-29T15:50:22Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T18:50:22Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -421,7 +563,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -561,7 +704,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -694,6 +837,30 @@
       "europe"
     ],
     "found_at": "2026-12-29T17:51:44Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4499472779",
+    "title": "Partner 20, Speedrun Growth",
+    "company": "Andreessen Horowitz",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/partner-20-speedrun-growth-at-andreessen-horowitz-4499472779",
+    "posted_at": "2026-12-29T13:50:22Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T18:50:22Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1004,6 +1171,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505088346",
+    "title": "Senior Growth Manager (Health/Supplements) (m/w/d)",
+    "company": "embelly",
+    "location": "Berlin, Berlin, Germany",
+    "url": "https://de.linkedin.com/jobs/view/senior-growth-manager-health-supplements-m-w-d-at-embelly-4505088346",
+    "posted_at": "2026-12-29T12:56:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T18:56:24Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4507043133",
     "title": "Embedded Services Marketing Manager",
     "company": "Sage",
@@ -1214,7 +1404,8 @@
     "source": "linkedin",
     "keywords": [
       "search engine marketing",
-      "linkedin ads"
+      "linkedin ads",
+      "growth marketing"
     ],
     "region": [
       "usa"
@@ -1589,7 +1780,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google shopping"
+      "google shopping",
+      "growth marketing"
     ],
     "region": [
       "usa"
@@ -1733,7 +1925,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "growth marketing"
     ],
     "region": [
       "usa"
@@ -1857,7 +2050,8 @@
       "performance marketing",
       "search engine marketing",
       "google ads",
-      "google shopping"
+      "google shopping",
+      "growth marketing"
     ],
     "region": [
       "usa"
@@ -2856,7 +3050,7 @@
     "url": "https://www.linkedin.com/jobs/view/growth-marketer-at-freebuff-4505834355",
     "posted_at": "2026-12-29T02:57:05Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3230,7 +3424,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-digital-marketing-at-parkingpass-4506870814",
     "posted_at": "2026-12-29T00:12:46Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": true,
     "verified": true,
     "verify_attempts": 1,
@@ -4049,7 +4243,7 @@
     "url": "https://www.linkedin.com/jobs/view/performance-marketing-lead-at-claimshero-4506847760",
     "posted_at": "2026-12-28T20:30:44Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -4436,1210 +4630,6 @@
       "usa"
     ],
     "found_at": "2026-12-29T07:12:47Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506842611",
-    "title": "Paid Social Media Manager (Remote, Houston)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-media-manager-remote-houston-at-blacksmith-agency-4506842611",
-    "posted_at": "2026-12-28T18:57:05Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid social",
-      "meta ads",
-      "facebook ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T06:57:05Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506841553",
-    "title": "Search Engine Marketing Manager (Remote, Columbus)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-columbus-at-blacksmith-agency-4506841553",
-    "posted_at": "2026-12-28T18:45:50Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google shopping"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T14:45:50Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505026635",
-    "title": "CRM & Automation Specialist",
-    "company": "ONE",
-    "location": "Lisbon, Lisbon, Portugal",
-    "url": "https://pt.linkedin.com/jobs/view/crm-automation-specialist-at-one-4505026635",
-    "posted_at": "2026-12-28T18:45:43Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-28T19:45:43Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505816101",
-    "title": "Partner Marketing Manager",
-    "company": "The Sage Group",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/partner-marketing-manager-at-the-sage-group-4505816101",
-    "posted_at": "2026-12-28T18:45:41Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "gohighlevel"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T19:45:41Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505802663",
-    "title": "Product Marketing & Operations Lead, Generative AI",
-    "company": "TikTok",
-    "location": "San Jose, CA",
-    "url": "https://www.linkedin.com/jobs/view/product-marketing-operations-lead-generative-ai-at-tiktok-4505802663",
-    "posted_at": "2026-12-28T18:45:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T19:45:40Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506826758",
-    "title": "Marketing Operations Specialist",
-    "company": "IDR, Inc.",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-specialist-at-idr-inc-4506826758",
-    "posted_at": "2026-12-28T18:45:39Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T19:45:39Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505802668",
-    "title": "Director of Influencer Marketing",
-    "company": "Inno Supps",
-    "location": "Las Vegas, NV",
-    "url": "https://www.linkedin.com/jobs/view/director-of-influencer-marketing-at-inno-supps-4505802668",
-    "posted_at": "2026-12-28T18:45:36Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T15:45:36Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506843405",
-    "title": "Paid Social Media Manager (Remote, Raleigh)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-media-manager-remote-raleigh-at-blacksmith-agency-4506843405",
-    "posted_at": "2026-12-28T18:45:35Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T15:45:35Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506836818",
-    "title": "Paid Social Media Manager (Remote, Philadelphia)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-media-manager-remote-philadelphia-at-blacksmith-agency-4506836818",
-    "posted_at": "2026-12-28T18:45:35Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T15:45:35Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506830828",
-    "title": "Paid Social Media Manager (Remote, New York)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-media-manager-remote-new-york-at-blacksmith-agency-4506830828",
-    "posted_at": "2026-12-28T18:45:35Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T15:45:35Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506839749",
-    "title": "Paid Social Media Manager (Remote, Denver)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-media-manager-remote-denver-at-blacksmith-agency-4506839749",
-    "posted_at": "2026-12-28T18:45:35Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T15:45:35Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505027624",
-    "title": "Paid Media Specialist",
-    "company": "ONE",
-    "location": "Lisbon, Lisbon, Portugal",
-    "url": "https://pt.linkedin.com/jobs/view/paid-media-specialist-at-one-4505027624",
-    "posted_at": "2026-12-28T18:40:49Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "meta ads",
-      "tiktok ads"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-28T20:40:49Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505036225",
-    "title": "Paid Media Manager",
-    "company": "InDigital",
-    "location": "Dublin, County Dublin, Ireland",
-    "url": "https://ie.linkedin.com/jobs/view/paid-media-manager-at-indigital-4505036225",
-    "posted_at": "2026-12-28T18:40:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media",
-      "media buyer",
-      "ppc",
-      "microsoft ads",
-      "linkedin ads",
-      "paid social",
-      "digital advertising",
-      "paid acquisition",
-      "paid search",
-      "meta ads",
-      "facebook ads",
-      "tiktok ads"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-28T20:40:48Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506842392",
-    "title": "Media, Performance and Growth Lead, Yle markkinointi",
-    "company": "Yle",
-    "location": "Helsinki, Uusimaa, Finland",
-    "url": "https://fi.linkedin.com/jobs/view/media-performance-and-growth-lead-yle-markkinointi-at-yle-4506842392",
-    "posted_at": "2026-12-28T18:40:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media",
-      "youtube ads",
-      "digital advertising"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-28T20:40:48Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505037138",
-    "title": "Vice President, Consumer Performance Marketing",
-    "company": "CarGurus",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/vice-president-consumer-performance-marketing-at-cargurus-4505037138",
-    "posted_at": "2026-12-28T18:40:36Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T22:40:36Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506848240",
-    "title": "PPC Manager, HVAC (Remote, Washington)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/ppc-manager-hvac-remote-washington-at-blacksmith-agency-4506848240",
-    "posted_at": "2026-12-28T18:40:35Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "microsoft ads",
-      "google shopping"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T22:40:35Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506828937",
-    "title": "Search Marketing Manager (Remote, Orlando)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-orlando-at-blacksmith-agency-4506828937",
-    "posted_at": "2026-12-28T18:40:33Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google shopping"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T22:40:33Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506842451",
-    "title": "Search Marketing Manager (Remote, Philadelphia)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-philadelphia-at-blacksmith-agency-4506842451",
-    "posted_at": "2026-12-28T18:40:33Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google shopping"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T22:40:33Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506839521",
-    "title": "Search Marketing Manager (Remote, Portland)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-portland-at-blacksmith-agency-4506839521",
-    "posted_at": "2026-12-28T18:40:33Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google shopping"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T22:40:33Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506825903",
-    "title": "Search Marketing Manager (Remote, Denver)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-denver-at-blacksmith-agency-4506825903",
-    "posted_at": "2026-12-28T18:40:33Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google shopping"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T22:40:33Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506849058",
-    "title": "Search Marketing Manager (Remote, Salt Lake City)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-salt-lake-city-at-blacksmith-agency-4506849058",
-    "posted_at": "2026-12-28T18:40:30Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google ads",
-      "google shopping"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T21:40:30Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506835723",
-    "title": "Search Engine Marketing Manager (Remote, New York)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-new-york-at-blacksmith-agency-4506835723",
-    "posted_at": "2026-12-28T18:40:30Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google ads",
-      "google shopping"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T21:40:30Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506839734",
-    "title": "Search Engine Marketing Manager (Remote, San Antonio)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-san-antonio-at-blacksmith-agency-4506839734",
-    "posted_at": "2026-12-28T18:40:30Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T21:40:30Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506837688",
-    "title": "Search Marketing Manager (Remote, Minneapolis)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/search-marketing-manager-remote-minneapolis-at-blacksmith-agency-4506837688",
-    "posted_at": "2026-12-28T18:40:30Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google ads",
-      "google shopping"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T21:40:30Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506839574",
-    "title": "Search Engine Marketing Manager (Remote, Los Angeles)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-los-angeles-at-blacksmith-agency-4506839574",
-    "posted_at": "2026-12-28T18:40:30Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google ads",
-      "google shopping"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T21:40:30Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506831778",
-    "title": "Search Engine Marketing Manager (Remote, Denver)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-denver-at-blacksmith-agency-4506831778",
-    "posted_at": "2026-12-28T18:40:30Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T21:40:30Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506831730",
-    "title": "PPC Manager, Urgent Care (Remote, Phoenix)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/ppc-manager-urgent-care-remote-phoenix-at-blacksmith-agency-4506831730",
-    "posted_at": "2026-12-28T18:40:29Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ppc",
-      "paid acquisition"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T21:40:29Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506848160",
-    "title": "Paid Social Media Manager (Remote, Miami)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-media-manager-remote-miami-at-blacksmith-agency-4506848160",
-    "posted_at": "2026-12-28T18:39:13Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads",
-      "paid social",
-      "meta ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T23:39:13Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4506838602",
-    "title": "Paid Social Media Manager (Remote, Minneapolis)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-media-manager-remote-minneapolis-at-blacksmith-agency-4506838602",
-    "posted_at": "2026-12-28T18:39:13Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T23:39:13Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4506826937",
-    "title": "Paid Media Manager, Veterinary (Remote, Minneapolis)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-veterinary-remote-minneapolis-at-blacksmith-agency-4506826937",
-    "posted_at": "2026-12-28T18:38:46Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T20:38:46Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505807442",
-    "title": "Paid Search Manager",
-    "company": "Wag! Group Co.",
-    "location": "Miami, FL",
-    "url": "https://www.linkedin.com/jobs/view/paid-search-manager-at-wag%21-group-co-4505807442",
-    "posted_at": "2026-12-28T18:38:46Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "paid search",
-      "search engine marketing",
-      "ppc",
-      "google shopping",
-      "paid acquisition",
-      "user acquisition"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T20:38:46Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506840690",
-    "title": "PPC Manager, Urgent Care (Remote, Orlando)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/ppc-manager-urgent-care-remote-orlando-at-blacksmith-agency-4506840690",
-    "posted_at": "2026-12-28T18:38:46Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search",
-      "ppc",
-      "google ads",
-      "microsoft ads",
-      "paid acquisition"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T20:38:46Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4506828862",
-    "title": "PPC Manager, Urgent Care (Remote, Detroit)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/ppc-manager-urgent-care-remote-detroit-at-blacksmith-agency-4506828862",
-    "posted_at": "2026-12-28T18:38:46Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search",
-      "google ads",
-      "microsoft ads",
-      "google shopping"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T20:38:46Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4399566236",
-    "title": "SEM Senior Associate",
-    "company": "PMG",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/sem-senior-associate-at-pmg-4399566236",
-    "posted_at": "2026-12-28T18:38:46Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search",
-      "search engine marketing",
-      "ppc",
-      "paid acquisition"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T20:38:46Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4506848169",
-    "title": "Paid Media Strategist (Remote, Cordoba)",
-    "company": "Blacksmith Agency",
-    "location": "Arkansas, United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-strategist-remote-cordoba-at-blacksmith-agency-4506848169",
-    "posted_at": "2026-12-28T18:38:45Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media",
-      "media buyer",
-      "digital advertising"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T20:38:45Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506848196",
-    "title": "Performance Marketing Manager (Remote, Cordoba)",
-    "company": "Blacksmith Agency",
-    "location": "Arkansas, United States",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-remote-cordoba-at-blacksmith-agency-4506848196",
-    "posted_at": "2026-12-28T18:38:44Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "paid media"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T20:38:44Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506829765",
-    "title": "Performance Marketing Manager (Remote, Dallas)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-remote-dallas-at-blacksmith-agency-4506829765",
-    "posted_at": "2026-12-28T18:38:44Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T20:38:44Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506840574",
-    "title": "Search Engine Marketing Manager (Remote, Nashville)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-nashville-at-blacksmith-agency-4506840574",
-    "posted_at": "2026-12-28T18:38:27Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing",
-      "google ads",
-      "google shopping"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T21:38:27Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506835855",
-    "title": "Search Engine Marketing Manager (Remote, Philadelphia)",
-    "company": "Blacksmith Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-philadelphia-at-blacksmith-agency-4506835855",
-    "posted_at": "2026-12-28T18:38:27Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing",
-      "google ads",
-      "google shopping"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T21:38:27Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4490671051",
-    "title": "Revenue Marketing Manager",
-    "company": "MongoDB",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/revenue-marketing-manager-at-mongodb-4490671051",
-    "posted_at": "2026-12-28T18:30:22Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T09:30:22Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4501819185",
-    "title": "Sr Marketing Automation Specialist",
-    "company": "Stuller, Inc.",
-    "location": "Lafayette, Louisiana Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/sr-marketing-automation-specialist-at-stuller-inc-4501819185",
-    "posted_at": "2026-12-28T18:27:21Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing automation"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T10:27:21Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506841396",
-    "title": "Chef de Projet Marketing Cycle de vie & Fidélisation F/H - CDI",
-    "company": "Abeille Assurances",
-    "location": "Bois-Colombes, Île-de-France, France",
-    "url": "https://fr.linkedin.com/jobs/view/chef-de-projet-marketing-cycle-de-vie-fid%C3%A9lisation-f-h-cdi-at-abeille-assurances-4506841396",
-    "posted_at": "2026-12-28T18:17:19Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-28T18:49:19Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4496479564",
-    "title": "Engagement Marketing Lead, Square Banking",
-    "company": "Block",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/engagement-marketing-lead-square-banking-at-block-4496479564",
-    "posted_at": "2026-12-28T18:15:17Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retention marketing",
-      "growth marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T18:47:17Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4469357306",
-    "title": "Product Brand Marketing Manager (Hand Tools) - Remote",
-    "company": "Harbor Freight Tools",
-    "location": "Calabasas, CA",
-    "url": "https://www.linkedin.com/jobs/view/product-brand-marketing-manager-hand-tools-remote-at-harbor-freight-tools-4469357306",
-    "posted_at": "2026-12-28T18:12:47Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T07:12:47Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4497718454",
-    "title": "Marketing Manager",
-    "company": "The Ray Hotel Delray Beach Curio Collection by Hilton",
-    "location": "Delray Beach, FL",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-the-ray-hotel-delray-beach-curio-collection-by-hilton-4497718454",
-    "posted_at": "2026-12-28T18:12:47Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T07:12:47Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506828680",
-    "title": "Director, Retention Marketing",
-    "company": "FIGS",
-    "location": "Santa Monica, CA",
-    "url": "https://www.linkedin.com/jobs/view/director-retention-marketing-at-figs-4506828680",
-    "posted_at": "2026-12-28T18:10:17Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retention marketing",
-      "lifecycle marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T18:47:17Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505809209",
-    "title": "Salesforce Marketing Cloud",
-    "company": "NLB Services",
-    "location": "New York, United States",
-    "url": "https://www.linkedin.com/jobs/view/salesforce-marketing-cloud-at-nlb-services-4505809209",
-    "posted_at": "2026-12-28T18:05:18Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing automation"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-28T18:49:18Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505028334",
-    "title": "Paid Social Account Manager - Vollzeit (m/w/d)",
-    "company": "STRIIVE",
-    "location": "Berlin, Berlin, Germany",
-    "url": "https://de.linkedin.com/jobs/view/paid-social-account-manager-vollzeit-m-w-d-at-striive-4505028334",
-    "posted_at": "2026-12-28T18:03:07Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid social",
-      "social media advertising",
-      "paid media"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T07:03:07Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
