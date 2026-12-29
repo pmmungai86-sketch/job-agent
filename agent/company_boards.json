@@ -188,5 +188,57 @@
     "token": "rfsmart",
     "name": "RF-SMART",
     "curated": false
+  },
+  {
+    "token": "cargurus",
+    "name": "CarGurus"
+  },
+  {
+    "token": "pmg",
+    "name": "PMG"
+  },
+  {
+    "token": "logicgate",
+    "name": "LogicGate"
+  },
+  {
+    "token": "unframe",
+    "name": "Unframe"
+  },
+  {
+    "token": "solarwinds",
+    "name": "SolarWinds"
+  },
+  {
+    "token": "elastic",
+    "name": "Elastic"
+  },
+  {
+    "token": "kikoff",
+    "name": "Kikoff"
+  },
+  {
+    "token": "autoscout24",
+    "name": "AutoScout24"
+  },
+  {
+    "token": "rewardsnetwork",
+    "name": "Rewards Network"
+  },
+  {
+    "token": "carta",
+    "name": "Carta"
+  },
+  {
+    "token": "flex",
+    "name": "Flex"
+  },
+  {
+    "token": "gitlab",
+    "name": "GitLab"
+  },
+  {
+    "token": "ionos",
+    "name": "IONOS"
   }
 ]

@@ -1,5 +1,71 @@
 [
   {
+    "message_id": "<1439353851.64304582.1798527899167@lor1-app160431.prod.linkedin.com>",
+    "uid": 50011,
+    "category": "suggestion",
+    "from_name": "LinkedIn",
+    "subject": "Strickland Brothers 10 Minute Oil Change is hiring for Senior\r\n Digital Marketing Manager",
+    "snippet": "---------------------------------------- This email was intended for Patrick M. (Performance & Growth Marketing Lead | Digital Marketing Strategy | Paid Media | SEO & CRO | Email & CRM | AI & Marketing Automation | 15+ Y…",
+    "date": "2026-12-29T07:04:59Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3C1439353851.64304582.1798527899167%40lor1-app160431.prod.linkedin.com%3E",
+    "found_at": "2026-12-29T07:09:25Z"
+  },
+  {
+    "message_id": "<sRoJOuIaTfmCeZn3aunReg@geopod-ismtpd-84>",
+    "uid": 50007,
+    "category": "response",
+    "from_name": "Crewlia",
+    "subject": "Reminder: Complete your Job application for Growth Marketing Manager\r\n (Remote)",
+    "snippet": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\"> <meta name=\"x-apple-disable-message-reformatting\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> <title>Your Email Title</title> <st…",
+    "date": "2026-12-29T06:18:50Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3CsRoJOuIaTfmCeZn3aunReg%40geopod-ismtpd-84%3E",
+    "found_at": "2026-12-29T07:09:26Z"
+  },
+  {
+    "message_id": "<1666954082.60494396.1798523566250@lor1-app161585.prod.linkedin.com>",
+    "uid": 50004,
+    "category": "suggestion",
+    "from_name": "LinkedIn Job Alerts",
+    "subject": "Associate - Digital Marketing job at EdTechDigit Innovations",
+    "snippet": "Hi Patrick, EdTechDigit Innovations is hiring for a Associate - Digital Marketing role. This is based on your alert for “digital marketing”. Associate - Digital Marketing EdTechDigit Innovations United States Apply with …",
+    "date": "2026-12-29T05:52:46Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3C1666954082.60494396.1798523566250%40lor1-app161585.prod.linkedin.com%3E",
+    "found_at": "2026-12-29T07:09:27Z"
+  },
+  {
+    "message_id": "<xhkEkER9SZSHFZ6J7CJAZQ@geopod-ismtpd-70>",
+    "uid": 50003,
+    "category": "response",
+    "from_name": "Crewlia",
+    "subject": "Reminder: Complete your Job application for Marketing Operations Lead\r\n (Remote)",
+    "snippet": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\"> <meta name=\"x-apple-disable-message-reformatting\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> <title>Your Email Title</title> <st…",
+    "date": "2026-12-29T05:36:20Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3CxhkEkER9SZSHFZ6J7CJAZQ%40geopod-ismtpd-70%3E",
+    "found_at": "2026-12-29T07:09:27Z"
+  },
+  {
+    "message_id": "<010001a2c01ab3bb-4e9bc466-0689-49ef-9c0f-262e9b4eff4a-000000@email.amazonses.com>",
+    "uid": 50002,
+    "category": "response",
+    "from_name": "Amy at Adzuna",
+    "subject": "100+ New Jobs that match your resume",
+    "snippet": "",
+    "date": "2026-12-29T04:41:45Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3C010001a2c01ab3bb-4e9bc466-0689-49ef-9c0f-262e9b4eff4a-000000%40email.amazonses.com%3E",
+    "found_at": "2026-12-29T07:09:27Z"
+  },
+  {
+    "message_id": "<1kavuq7mkiluu803@indeed.com>",
+    "uid": 50000,
+    "category": "suggestion",
+    "from_name": "\"Indeed\"",
+    "subject": "Content Marketing Specialist at Outset Medical and 12 more new jobs",
+    "snippet": "Indeed Job Alert 13 new Digital Marketer jobs (Remote) Jobs 1-13 of 13 new jobs See matching results on Indeed: https://www.indeed.com/jobs?q=Digital+Marketer&hl=en&from=ja&l=Remote&radius=25&alid=5fa58ac1bcb0131905c5e66…",
+    "date": "2026-12-29T03:51:58Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3C1kavuq7mkiluu803%40indeed.com%3E",
+    "found_at": "2026-12-29T07:09:27Z"
+  },
+  {
     "message_id": "<6b32f214.9e7b6138.35df54.4a0cSMTPIN_ADDED_BROKEN@mx.google.com>",
     "uid": 49997,
     "category": "suggestion",
@@ -9,6 +75,17 @@
     "date": "2026-12-28T23:34:44Z",
     "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3C6b32f214.9e7b6138.35df54.4a0cSMTPIN_ADDED_BROKEN%40mx.google.com%3E",
     "found_at": "2026-12-28T23:51:47Z"
+  },
+  {
+    "message_id": "<pmmungai86-sketch/job-agent/check-suites/CS_kwDOWSomCc8AAAAhCLpNSQ/1798527196@github.com>",
+    "uid": 50010,
+    "category": "response",
+    "from_name": "\"pmmungai86-sketch\"",
+    "subject": "[pmmungai86-sketch/job-agent] Run failed: Scheduled job check -\r\n main (ce4acb9)",
+    "snippet": "[pmmungai86-sketch/job-agent] Scheduled job check workflow run Repository: pmmungai86-sketch/job-agent Workflow: Scheduled job check Duration: 6 minutes and 50.0 seconds Finished: 2026-12-29 06:53:16 UTC View results: ht…",
+    "date": "2026-12-28T22:53:36Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3Cpmmungai86-sketch%2Fjob-agent%2Fcheck-suites%2FCS_kwDOWSomCc8AAAAhCLpNSQ%2F1798527196%40github.com%3E",
+    "found_at": "2026-12-29T07:09:26Z"
   },
   {
     "message_id": "<010001a2bed419dd-151b5f98-638a-4d35-964a-a3e694c20947-000000@email.amazonses.com>",
@@ -22,6 +99,17 @@
     "found_at": "2026-12-28T22:48:19Z"
   },
   {
+    "message_id": "<pmmungai86-sketch/job-agent/check-suites/CS_kwDOWSomCc8AAAAhCAtGBA/1798525998@github.com>",
+    "uid": 50008,
+    "category": "response",
+    "from_name": "\"pmmungai86-sketch\"",
+    "subject": "[pmmungai86-sketch/job-agent] Run failed: Scheduled job check -\r\n main (ce4acb9)",
+    "snippet": "[pmmungai86-sketch/job-agent] Scheduled job check workflow run Repository: pmmungai86-sketch/job-agent Workflow: Scheduled job check Duration: 17 minutes and 7.0 seconds Finished: 2026-12-29 06:33:18 UTC View results: ht…",
+    "date": "2026-12-28T22:33:38Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3Cpmmungai86-sketch%2Fjob-agent%2Fcheck-suites%2FCS_kwDOWSomCc8AAAAhCAtGBA%2F1798525998%40github.com%3E",
+    "found_at": "2026-12-29T07:09:26Z"
+  },
+  {
     "message_id": "<ba77bb49-26a6-40b4-94fa-6541e471b2da@workablemail.com>",
     "uid": 49991,
     "category": "response",
@@ -31,6 +119,28 @@
     "date": "2026-12-28T22:12:43Z",
     "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3Cba77bb49-26a6-40b4-94fa-6541e471b2da%40workablemail.com%3E",
     "found_at": "2026-12-28T22:48:19Z"
+  },
+  {
+    "message_id": "<pmmungai86-sketch/job-agent/check-suites/CS_kwDOWSomCc8AAAAhB4F7Kg/1798523958@github.com>",
+    "uid": 50005,
+    "category": "response",
+    "from_name": "\"pmmungai86-sketch\"",
+    "subject": "[pmmungai86-sketch/job-agent] Run failed: Scheduled job check -\r\n main (ce4acb9)",
+    "snippet": "[pmmungai86-sketch/job-agent] Scheduled job check workflow run Repository: pmmungai86-sketch/job-agent Workflow: Scheduled job check Duration: 7 minutes and 29.0 seconds Finished: 2026-12-29 05:59:18 UTC View results: ht…",
+    "date": "2026-12-28T21:59:38Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3Cpmmungai86-sketch%2Fjob-agent%2Fcheck-suites%2FCS_kwDOWSomCc8AAAAhB4F7Kg%2F1798523958%40github.com%3E",
+    "found_at": "2026-12-29T07:09:26Z"
+  },
+  {
+    "message_id": "<pmmungai86-sketch/job-agent/check-suites/CS_kwDOWSomCc8AAAAhBRqlnA/1798517953@github.com>",
+    "uid": 50001,
+    "category": "response",
+    "from_name": "\"pmmungai86-sketch\"",
+    "subject": "[pmmungai86-sketch/job-agent] Run failed: Scheduled job check -\r\n main (ce4acb9)",
+    "snippet": "[pmmungai86-sketch/job-agent] Scheduled job check workflow run Repository: pmmungai86-sketch/job-agent Workflow: Scheduled job check Duration: 19 minutes and 8.0 seconds Finished: 2026-12-29 04:19:13 UTC View results: ht…",
+    "date": "2026-12-28T20:19:33Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3Cpmmungai86-sketch%2Fjob-agent%2Fcheck-suites%2FCS_kwDOWSomCc8AAAAhBRqlnA%2F1798517953%40github.com%3E",
+    "found_at": "2026-12-29T07:09:27Z"
   },
   {
     "message_id": "<010001a2bdfe5c9c-7be3dc22-e665-4398-bcd7-d8aab7ae7647-000000@email.amazonses.com>",
@@ -53,6 +163,17 @@
     "date": "2026-12-28T17:52:44Z",
     "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3C99805094.57417272.1798480364460%40lor1-app135943.prod.linkedin.com%3E",
     "found_at": "2026-12-28T18:56:20Z"
+  },
+  {
+    "message_id": "<pmmungai86-sketch/job-agent/check-suites/CS_kwDOWSomCc8AAAAhAgZ56w/1798508987@github.com>",
+    "uid": 49999,
+    "category": "response",
+    "from_name": "\"pmmungai86-sketch\"",
+    "subject": "[pmmungai86-sketch/job-agent] Run failed: Scheduled job check -\r\n main (ce4acb9)",
+    "snippet": "[pmmungai86-sketch/job-agent] Scheduled job check workflow run Repository: pmmungai86-sketch/job-agent Workflow: Scheduled job check Duration: 11 minutes and 43.0 seconds Finished: 2026-12-29 01:49:47 UTC View results: h…",
+    "date": "2026-12-28T17:50:07Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3Cpmmungai86-sketch%2Fjob-agent%2Fcheck-suites%2FCS_kwDOWSomCc8AAAAhAgZ56w%2F1798508987%40github.com%3E",
+    "found_at": "2026-12-29T07:09:27Z"
   },
   {
     "message_id": "<6b3296fe.9692d519.3d7e71.e5e5SMTPIN_ADDED_BROKEN@mx.google.com>",
