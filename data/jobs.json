@@ -1,5 +1,125 @@
 [
   {
+    "id": "li-4496825615",
+    "title": "Manager Enterprise Paid Media",
+    "company": "Covista",
+    "location": "Howard County, MD",
+    "url": "https://www.linkedin.com/jobs/view/manager-enterprise-paid-media-at-covista-4496825615",
+    "posted_at": "2026-12-29T09:20:21Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "user acquisition"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T09:30:21Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4496462252",
+    "title": "Senior Marketing Manager (German-speaking)",
+    "company": "Infor",
+    "location": "Barcelona, Catalonia, Spain",
+    "url": "https://es.linkedin.com/jobs/view/senior-marketing-manager-german-speaking-at-infor-4496462252",
+    "posted_at": "2026-12-29T09:15:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T09:30:26Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505066516",
+    "title": "Field Marketing Manager",
+    "company": "Roima Intelligence",
+    "location": "Stockholm, Stockholm County, Sweden",
+    "url": "https://se.linkedin.com/jobs/view/field-marketing-manager-at-roima-intelligence-4505066516",
+    "posted_at": "2026-12-29T08:30:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T09:30:26Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505857730",
+    "title": "PPC špecialista ČSOB (M/Ž)",
+    "company": "ČSOB Finančná skupina",
+    "location": "Bratislava, Slovakia",
+    "url": "https://sk.linkedin.com/jobs/view/ppc-%C5%A1pecialista-%C4%8Dsob-m-%C5%BE-at-%C4%8Dsob-finan%C4%8Dn%C3%A1-skupina-4505857730",
+    "posted_at": "2026-12-29T08:30:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "user acquisition"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T09:30:25Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4502589776",
+    "title": "Senior Paid Media Specialist, Google Ads",
+    "company": "Wing Assistant",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-media-specialist-google-ads-at-wing-assistant-4502589776",
+    "posted_at": "2026-12-29T08:30:21Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "user acquisition"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T09:30:21Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505864442",
     "title": "Senior Marketing Manager",
     "company": "Jobgether",
@@ -14,7 +134,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "demand generation"
+      "demand generation",
+      "b2b marketing"
     ],
     "region": [
       "usa"
@@ -87,7 +208,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "growth marketing"
+      "growth marketing",
+      "ecommerce marketing"
     ],
     "region": [
       "europe"
@@ -111,7 +233,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "demand generation"
+      "demand generation",
+      "account-based marketing"
     ],
     "region": [
       "europe"
@@ -119,6 +242,54 @@
     "found_at": "2026-12-29T08:31:46Z",
     "apply_verified": true,
     "employer_type": "direct"
+  },
+  {
+    "id": "li-4505853517",
+    "title": "Paid Media Lead (Netherlands-based)",
+    "company": "RZ HR Studio",
+    "location": "Amsterdam, North Holland, Netherlands",
+    "url": "https://nl.linkedin.com/jobs/view/paid-media-lead-netherlands-based-at-rz-hr-studio-4505853517",
+    "posted_at": "2026-12-29T07:30:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "user acquisition"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-29T09:30:25Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505058694",
+    "title": "Marketing Director",
+    "company": "TalentHop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-director-at-talenthop-4505058694",
+    "posted_at": "2026-12-29T07:30:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T09:30:24Z",
+    "apply_verified": true,
+    "employer_type": "agency"
   },
   {
     "id": "li-4505050792",
@@ -186,7 +357,8 @@
     "source": "linkedin",
     "keywords": [
       "demand generation",
-      "growth marketing"
+      "growth marketing",
+      "account-based marketing"
     ],
     "region": [
       "europe"
@@ -210,7 +382,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "demand generation"
+      "demand generation",
+      "account-based marketing"
     ],
     "region": [
       "europe"
@@ -237,12 +410,37 @@
       "paid social",
       "digital advertising",
       "paid acquisition",
-      "growth marketing"
+      "growth marketing",
+      "user acquisition"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2026-12-29T06:57:05Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4502408784",
+    "title": "International Digital Marketing Manager (Amsterdam)",
+    "company": "Domino's",
+    "location": "Ann Arbor, MI",
+    "url": "https://www.linkedin.com/jobs/view/international-digital-marketing-manager-amsterdam-at-domino-s-4502408784",
+    "posted_at": "2026-12-29T01:30:24Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T09:30:24Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -261,7 +459,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "demand generation"
+      "demand generation",
+      "account-based marketing"
     ],
     "region": [
       "usa"
@@ -316,6 +515,31 @@
       "usa"
     ],
     "found_at": "2026-12-29T06:57:05Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505810947",
+    "title": "B2B Marketing & Events Specialist",
+    "company": "e123",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/b2b-marketing-events-specialist-at-e123-4505810947",
+    "posted_at": "2026-12-29T00:30:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing",
+      "b2b marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T09:30:22Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -383,7 +607,9 @@
     "source": "linkedin",
     "keywords": [
       "marketing manager",
-      "demand generation"
+      "demand generation",
+      "account-based marketing",
+      "b2b marketing"
     ],
     "region": [
       "usa"
@@ -408,7 +634,8 @@
     "source": "linkedin",
     "keywords": [
       "digital performance",
-      "growth marketing"
+      "growth marketing",
+      "user acquisition"
     ],
     "region": [
       "usa"
@@ -428,7 +655,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -440,6 +667,30 @@
       "usa"
     ],
     "found_at": "2026-12-29T06:57:05Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505824341",
+    "title": "Retail Media Manager",
+    "company": "AccruePartners",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/retail-media-manager-at-accruepartners-4505824341",
+    "posted_at": "2026-12-28T23:30:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T09:30:24Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -555,7 +806,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -566,6 +817,54 @@
       "europe"
     ],
     "found_at": "2026-12-28T22:40:37Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506863394",
+    "title": "Marketing Events Manager",
+    "company": "Prometheus Group",
+    "location": "Raleigh-Durham-Chapel Hill Area",
+    "url": "https://www.linkedin.com/jobs/view/marketing-events-manager-at-prometheus-group-4506863394",
+    "posted_at": "2026-12-28T22:30:23Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T09:30:23Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506853632",
+    "title": "Demand Generation Lead",
+    "company": "Middesk",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/demand-generation-lead-at-middesk-4506853632",
+    "posted_at": "2026-12-28T22:30:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T09:30:22Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -604,7 +903,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -702,6 +1001,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4492122688",
+    "title": "Director of Marketing",
+    "company": "Marco Technologies",
+    "location": "Minnesota, United States",
+    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-at-marco-technologies-4492122688",
+    "posted_at": "2026-12-28T21:30:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T09:30:23Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506853534",
     "title": "Marketing Manager",
     "company": "Otterly Baths",
@@ -787,7 +1110,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -811,11 +1134,12 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing manager"
+      "marketing manager",
+      "account-based marketing"
     ],
     "region": [
       "usa"
@@ -903,12 +1227,37 @@
       "paid acquisition",
       "digital performance",
       "digital marketing",
-      "growth marketing"
+      "growth marketing",
+      "user acquisition"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2026-12-28T20:38:44Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505811422",
+    "title": "Marketing and eCommerce Coordinator",
+    "company": "DiaMedical USA",
+    "location": "Detroit Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/marketing-and-ecommerce-coordinator-at-diamedical-usa-4505811422",
+    "posted_at": "2026-12-28T20:30:24Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T09:30:24Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -958,7 +1307,8 @@
       "paid search",
       "search engine marketing",
       "ppc",
-      "paid acquisition"
+      "paid acquisition",
+      "ecommerce marketing"
     ],
     "region": [
       "usa"
@@ -1009,7 +1359,8 @@
     "keywords": [
       "digital marketing",
       "demand generation",
-      "growth marketing"
+      "growth marketing",
+      "account-based marketing"
     ],
     "region": [
       "usa"
@@ -1037,7 +1388,8 @@
       "search engine marketing",
       "google ads",
       "google shopping",
-      "paid acquisition"
+      "paid acquisition",
+      "ecommerce marketing"
     ],
     "region": [
       "europe"
@@ -1778,7 +2130,8 @@
       "search engine marketing",
       "ppc",
       "google shopping",
-      "paid acquisition"
+      "paid acquisition",
+      "user acquisition"
     ],
     "region": [
       "usa"
@@ -1991,6 +2344,30 @@
       "usa"
     ],
     "found_at": "2026-12-28T21:38:27Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4490671051",
+    "title": "Revenue Marketing Manager",
+    "company": "MongoDB",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/revenue-marketing-manager-at-mongodb-4490671051",
+    "posted_at": "2026-12-28T18:30:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-29T09:30:22Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -2503,7 +2880,8 @@
     "keywords": [
       "google ads",
       "google shopping",
-      "paid acquisition"
+      "paid acquisition",
+      "ecommerce marketing"
     ],
     "region": [
       "usa"
@@ -2621,7 +2999,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-specialist-affiliate-marketing-at-stagwell-media-4505807181",
     "posted_at": "2026-12-28T17:21:37Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -2857,7 +3235,7 @@
     "url": "https://www.linkedin.com/jobs/view/e-commerce-marketing-manager-%E2%80%93-modcloth-betabrand-at-betabrand-4505800325",
     "posted_at": "2026-12-28T16:50:37Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3190,7 +3568,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-marketing-market-development-at-mustang-containment-solutions-4505585824",
     "posted_at": "2026-12-28T16:24:40Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 3,
@@ -3459,7 +3837,7 @@
     "url": "https://fr.linkedin.com/jobs/view/product-marketing-manager-at-stormshield-4505005880",
     "posted_at": "2026-12-28T15:47:31Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -3741,7 +4119,8 @@
     "keywords": [
       "digital marketing",
       "demand generation",
-      "growth marketing"
+      "growth marketing",
+      "account-based marketing"
     ],
     "region": [
       "europe"
@@ -4026,7 +4405,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-manager-paid-social-at-wpromote-4419534939",
     "posted_at": "2026-12-28T14:50:08Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": true,
     "verified": true,
     "verify_attempts": 1,
@@ -4635,7 +5014,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-strategic-marketing-specialist-hybrid-at-rewards-network-4466376943",
     "posted_at": "2026-12-28T14:43:35Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -5176,7 +5555,7 @@
     "url": "https://es.linkedin.com/jobs/view/marketing-specialist-at-engel-v%C3%B6lkers-spain-4504797809",
     "posted_at": "2026-12-28T13:43:39Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -5225,7 +5604,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-lead-product-marketing-manager-at-carta-4454661466",
     "posted_at": "2026-12-28T13:43:36Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -5249,7 +5628,7 @@
     "url": "https://www.linkedin.com/jobs/view/junior-marketing-associate-at-afluence-inc-4504798853",
     "posted_at": "2026-12-28T13:43:35Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -6239,7 +6618,7 @@
     "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-at-cyara-4500432878",
     "posted_at": "2026-12-28T11:48:40Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -7196,7 +7575,8 @@
       "tiktok ads",
       "linkedin ads",
       "paid social",
-      "paid acquisition"
+      "paid acquisition",
+      "user acquisition"
     ],
     "region": [
       "europe"
@@ -7404,7 +7784,8 @@
       "meta ads",
       "tiktok ads",
       "performance marketing",
-      "paid social"
+      "paid social",
+      "user acquisition"
     ],
     "region": [
       "usa"
@@ -7412,185 +7793,5 @@
     "found_at": "2026-12-28T09:56:00Z",
     "apply_verified": true,
     "employer_type": "agency"
-  },
-  {
-    "id": "li-4504779652",
-    "title": "Head of Digital Marketing",
-    "company": "LEXIA",
-    "location": "Greater Milan Metropolitan Area",
-    "url": "https://it.linkedin.com/jobs/view/head-of-digital-marketing-at-lexia-4504779652",
-    "posted_at": "2026-12-28T09:18:02Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 4,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "microsoft ads",
-      "linkedin ads"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-28T10:18:02Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505561503",
-    "title": "Chief Marketing Officer",
-    "company": "MultiPass",
-    "location": "Riga, Latvia",
-    "url": "https://lv.linkedin.com/jobs/view/chief-marketing-officer-at-multipass-4505561503",
-    "posted_at": "2026-12-28T09:18:01Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance max"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-28T10:18:01Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4504772952",
-    "title": "Founders Associate Growth Marketing, Praktikum (m/w/d)",
-    "company": "BidFix",
-    "location": "Munich, Bavaria, Germany",
-    "url": "https://de.linkedin.com/jobs/view/founders-associate-growth-marketing-praktikum-m-w-d-at-bidfix-4504772952",
-    "posted_at": "2026-12-28T08:53:53Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-28T09:30:53Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505552825",
-    "title": "Product Growth & Lifecycle Marketing Specialist | SaaS",
-    "company": "Substrate AI",
-    "location": "Greater Valencia Metropolitan Area",
-    "url": "https://es.linkedin.com/jobs/view/product-growth-lifecycle-marketing-specialist-saas-at-substrate-ai-4505552825",
-    "posted_at": "2026-12-28T08:49:19Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing",
-      "retention marketing",
-      "ai marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-28T18:49:19Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4494101868",
-    "title": "B2B Growth Marketeer Facilicom",
-    "company": "Doxa",
-    "location": "Schiedam, South Holland, Netherlands",
-    "url": "https://nl.linkedin.com/jobs/view/b2b-growth-marketeer-facilicom-at-doxa-4494101868",
-    "posted_at": "2026-12-28T08:48:43Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation",
-      "account-based marketing",
-      "b2b marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-28T16:48:43Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506691412",
-    "title": "PPC Specialist",
-    "company": "marketinhouse",
-    "location": "Spain",
-    "url": "https://es.linkedin.com/jobs/view/ppc-specialist-at-marketinhouse-4506691412",
-    "posted_at": "2026-12-28T08:45:56Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "paid search",
-      "search engine marketing",
-      "ppc",
-      "google ads",
-      "google shopping",
-      "microsoft ads",
-      "meta ads"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-28T09:30:56Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504990622",
-    "title": "Marketing Operations Manager",
-    "company": "PureGym DK",
-    "location": "Copenhagen Municipality, Capital Region of Denmark, Denmark",
-    "url": "https://dk.linkedin.com/jobs/view/marketing-operations-manager-at-puregym-dk-4504990622",
-    "posted_at": "2026-12-28T08:45:43Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-28T19:45:43Z",
-    "apply_verified": true,
-    "employer_type": "direct"
   }
 ]
