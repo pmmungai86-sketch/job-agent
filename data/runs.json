@@ -1,42 +1,5 @@
 [
   {
-    "run_at": "2026-12-27T10:45:52Z",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "tiktok ads",
-      "linkedin ads",
-      "pinterest ads",
-      "paid social"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "meta ads": 10,
-      "facebook ads": 10,
-      "tiktok ads": 0,
-      "linkedin ads": 10,
-      "pinterest ads": 10,
-      "paid social": 10
-    },
-    "new_jobs": 11,
-    "verified_this_run": 0,
-    "remote_ok": 45,
-    "remote_rejected": 129,
-    "pruned_stale": 27,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 2,
-    "remote_classified_by_location": 1,
-    "agency_jobs": 17,
-    "easy_apply_total": 46,
-    "total_jobs_tracked": 197,
-    "errors": [
-      "[tiktok ads p0] HTTP 429",
-      "[tiktok ads f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-27T11:44:01Z",
     "keywords": [
       "social media advertising",
@@ -2021,6 +1984,50 @@
     "errors": [
       "[usa/ppc p0] HTTP 429",
       "[usa/ppc f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-29T14:53:21Z",
+    "keywords": [
+      "google shopping",
+      "performance max",
+      "microsoft ads",
+      "youtube ads"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "google shopping@usa": 10,
+      "performance max@usa": 10,
+      "microsoft ads@usa": 9,
+      "youtube ads@usa": 10,
+      "google shopping@europe": 10,
+      "performance max@europe": 9,
+      "microsoft ads@europe": 10,
+      "youtube ads@europe": 10
+    },
+    "new_jobs": 19,
+    "verified_this_run": 1,
+    "remote_ok": 53,
+    "remote_rejected": 177,
+    "pruned_stale": 35,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 3,
+    "remote_classified_by_location": 10,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 170,
+      "europe": 89
+    },
+    "agency_jobs": 8,
+    "easy_apply_total": 107,
+    "total_jobs_tracked": 259,
+    "errors": [
+      "[europe/google shopping f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
