@@ -1,41 +1,5 @@
 [
   {
-    "run_at": "2026-12-27T07:58:13Z",
-    "keywords": [
-      "martech",
-      "ai marketing",
-      "hubspot marketing",
-      "gohighlevel",
-      "manychat",
-      "fractional marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "martech": 10,
-      "ai marketing": 10,
-      "hubspot marketing": 10,
-      "gohighlevel": 10,
-      "manychat": 10,
-      "fractional marketing": 9
-    },
-    "new_jobs": 14,
-    "verified_this_run": 0,
-    "remote_ok": 44,
-    "remote_rejected": 154,
-    "pruned_stale": 8,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 2,
-    "remote_classified_by_location": 7,
-    "agency_jobs": 15,
-    "easy_apply_total": 51,
-    "total_jobs_tracked": 220,
-    "errors": [
-      "[ai marketing f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-27T08:49:48Z",
     "keywords": [
       "performance marketing",
@@ -2001,6 +1965,54 @@
       "[europe/lifecycle marketing p0] HTTP 429",
       "[europe/retention marketing f_AL] HTTP 429",
       "[europe/marketing automation p0] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-29T11:31:06Z",
+    "keywords": [
+      "marketing operations",
+      "ai marketing",
+      "gohighlevel",
+      "fractional marketing"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "marketing operations@usa": 10,
+      "ai marketing@usa": 0,
+      "gohighlevel@usa": 10,
+      "fractional marketing@usa": 9,
+      "marketing operations@europe": 0,
+      "ai marketing@europe": 10,
+      "gohighlevel@europe": 10,
+      "fractional marketing@europe": 9
+    },
+    "new_jobs": 24,
+    "verified_this_run": 3,
+    "remote_ok": 55,
+    "remote_rejected": 201,
+    "pruned_stale": 14,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 3,
+    "remote_classified_by_location": 13,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 211,
+      "europe": 101
+    },
+    "agency_jobs": 11,
+    "easy_apply_total": 123,
+    "total_jobs_tracked": 311,
+    "errors": [
+      "[usa/marketing operations f_AL] HTTP 429",
+      "[usa/ai marketing p0] HTTP 429",
+      "[usa/ai marketing f_AL] HTTP 429",
+      "[usa/gohighlevel f_AL] HTTP 429",
+      "[europe/marketing operations p0] HTTP 429",
+      "[europe/marketing operations f_AL] HTTP 429"
     ]
   }
 ]
