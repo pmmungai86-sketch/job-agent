@@ -1,43 +1,5 @@
 [
   {
-    "run_at": "2026-12-27T08:49:48Z",
-    "keywords": [
-      "performance marketing",
-      "paid media",
-      "media buyer",
-      "paid search",
-      "search engine marketing",
-      "sem"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "performance marketing": 10,
-      "paid media": 10,
-      "media buyer": 10,
-      "paid search": 10,
-      "search engine marketing": 10,
-      "sem": 0
-    },
-    "new_jobs": 5,
-    "verified_this_run": 0,
-    "remote_ok": 44,
-    "remote_rejected": 154,
-    "pruned_stale": 5,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 0,
-    "remote_classified_by_location": 0,
-    "agency_jobs": 15,
-    "easy_apply_total": 52,
-    "total_jobs_tracked": 220,
-    "errors": [
-      "[paid search f_AL] HTTP 429",
-      "[sem p0] HTTP 429",
-      "[sem f_AL] HTTP 429",
-      "[verify li-4506389590] HTTP 404"
-    ]
-  },
-  {
     "run_at": "2026-12-27T09:47:22Z",
     "keywords": [
       "ppc",
@@ -2014,5 +1976,46 @@
       "[europe/marketing operations p0] HTTP 429",
       "[europe/marketing operations f_AL] HTTP 429"
     ]
+  },
+  {
+    "run_at": "2026-12-29T12:18:16Z",
+    "keywords": [
+      "performance marketing",
+      "paid media",
+      "media buyer",
+      "paid search"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "performance marketing@usa": 10,
+      "paid media@usa": 10,
+      "media buyer@usa": 10,
+      "paid search@usa": 10,
+      "performance marketing@europe": 10,
+      "paid media@europe": 10,
+      "media buyer@europe": 10,
+      "paid search@europe": 10
+    },
+    "new_jobs": 29,
+    "verified_this_run": 1,
+    "remote_ok": 54,
+    "remote_rejected": 203,
+    "pruned_stale": 34,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 10,
+    "remote_classified_by_location": 14,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 195,
+      "europe": 102
+    },
+    "agency_jobs": 11,
+    "easy_apply_total": 122,
+    "total_jobs_tracked": 296,
+    "errors": []
   }
 ]
