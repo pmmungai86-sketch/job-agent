@@ -15,7 +15,8 @@
     "source": "linkedin",
     "keywords": [
       "meta ads",
-      "facebook ads"
+      "facebook ads",
+      "paid social"
     ],
     "region": [
       "usa"
@@ -88,12 +89,62 @@
     "source": "linkedin",
     "keywords": [
       "youtube ads",
-      "meta ads"
+      "meta ads",
+      "digital advertising"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2026-12-30T00:54:26Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507303686",
+    "title": "Paid Media and Measurement Strategist, Influencer Marketing",
+    "company": "Linqia",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-and-measurement-strategist-influencer-marketing-at-linqia-4507303686",
+    "posted_at": "2026-12-29T22:52:10Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T02:52:10Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506245914",
+    "title": "Digital Marketing Specialist",
+    "company": "Wildcat Media LLC",
+    "location": "Schaumburg, IL",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-wildcat-media-llc-4506245914",
+    "posted_at": "2026-12-29T22:52:10Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social",
+      "digital advertising"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T02:52:10Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -140,7 +191,11 @@
       "paid search",
       "search engine marketing",
       "ppc",
-      "tiktok ads"
+      "tiktok ads",
+      "pinterest ads",
+      "paid social",
+      "social media advertising",
+      "digital advertising"
     ],
     "region": [
       "europe"
@@ -165,7 +220,9 @@
     "source": "linkedin",
     "keywords": [
       "meta ads",
-      "facebook ads"
+      "facebook ads",
+      "paid social",
+      "digital advertising"
     ],
     "region": [
       "europe"
@@ -185,7 +242,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -338,7 +395,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "performance marketing",
+      "digital advertising"
     ],
     "region": [
       "usa"
@@ -387,13 +445,15 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "facebook ads"
+      "facebook ads",
+      "paid social"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2026-12-30T01:56:43Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4507069948",
@@ -416,6 +476,30 @@
       "usa"
     ],
     "found_at": "2026-12-30T01:56:43Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507075491",
+    "title": "Social Media Marketing Lead, VP I - State Street Investment Management",
+    "company": "State Street Investment Management",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/social-media-marketing-lead-vp-i-state-street-investment-management-at-state-street-investment-management-4507075491",
+    "posted_at": "2026-12-29T18:54:11Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "social media advertising"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T02:54:11Z",
+    "apply_verified": true,
     "employer_type": "direct"
   },
   {
@@ -540,6 +624,55 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4507080522",
+    "title": "Paid Social Media Manager (Remote, San Antonio)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-media-manager-remote-san-antonio-at-blacksmith-agency-4507080522",
+    "posted_at": "2026-12-29T18:52:10Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T02:52:10Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505319155",
+    "title": "Marketing Specialist",
+    "company": "NSC",
+    "location": "Cleveland, OH",
+    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-nsc-4505319155",
+    "posted_at": "2026-12-29T18:52:10Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social",
+      "social media advertising"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T02:52:10Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4499878157",
     "title": "Manager, Marketing",
     "company": "MongoDB",
@@ -623,7 +756,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -726,7 +859,9 @@
     "source": "linkedin",
     "keywords": [
       "media buyer",
-      "search engine marketing"
+      "search engine marketing",
+      "paid social",
+      "digital advertising"
     ],
     "region": [
       "europe"
@@ -975,7 +1110,8 @@
     "keywords": [
       "performance marketing",
       "paid search",
-      "linkedin ads"
+      "linkedin ads",
+      "digital advertising"
     ],
     "region": [
       "usa"
@@ -995,7 +1131,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1046,13 +1182,15 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "facebook ads"
+      "facebook ads",
+      "paid social"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2026-12-30T02:00:45Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4499459931",
@@ -1070,7 +1208,9 @@
     "source": "linkedin",
     "keywords": [
       "meta ads",
-      "facebook ads"
+      "facebook ads",
+      "paid social",
+      "social media advertising"
     ],
     "region": [
       "usa"
@@ -1557,7 +1697,9 @@
     "keywords": [
       "performance marketing",
       "paid media",
-      "meta ads"
+      "meta ads",
+      "paid social",
+      "digital advertising"
     ],
     "region": [
       "usa"
@@ -1616,7 +1758,10 @@
       "ppc",
       "google shopping",
       "meta ads",
-      "facebook ads"
+      "facebook ads",
+      "pinterest ads",
+      "paid social",
+      "social media advertising"
     ],
     "region": [
       "europe"
@@ -1695,7 +1840,8 @@
       "performance marketing",
       "paid media",
       "paid search",
-      "ppc"
+      "ppc",
+      "paid social"
     ],
     "region": [
       "usa"
@@ -1743,7 +1889,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "meta ads"
+      "meta ads",
+      "paid social"
     ],
     "region": [
       "usa"
@@ -2315,7 +2462,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid media"
+      "paid media",
+      "digital advertising"
     ],
     "region": [
       "usa"
@@ -2368,7 +2516,8 @@
     "keywords": [
       "meta ads",
       "facebook ads",
-      "media buyer"
+      "media buyer",
+      "paid social"
     ],
     "region": [
       "europe"
@@ -2422,7 +2571,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "pinterest ads"
     ],
     "region": [
       "europe"
@@ -2746,7 +2896,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "digital advertising"
     ],
     "region": [
       "usa"
@@ -3088,7 +3239,11 @@
       "youtube ads",
       "meta ads",
       "facebook ads",
-      "tiktok ads"
+      "tiktok ads",
+      "pinterest ads",
+      "paid social",
+      "social media advertising",
+      "digital advertising"
     ],
     "region": [
       "europe"
@@ -3387,7 +3542,8 @@
       "user acquisition",
       "media buyer",
       "paid search",
-      "ppc"
+      "ppc",
+      "pinterest ads"
     ],
     "region": [
       "europe"
@@ -3464,7 +3620,8 @@
     "keywords": [
       "microsoft ads",
       "pinterest ads",
-      "paid media"
+      "paid media",
+      "digital advertising"
     ],
     "region": [
       "usa"
@@ -3563,7 +3720,8 @@
     "keywords": [
       "facebook ads",
       "ecommerce marketing",
-      "meta ads"
+      "meta ads",
+      "paid social"
     ],
     "region": [
       "usa"
@@ -3805,7 +3963,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "performance marketing",
+      "digital advertising"
     ],
     "region": [
       "usa"
@@ -3836,7 +3995,8 @@
       "ecommerce marketing",
       "performance marketing",
       "media buyer",
-      "meta ads"
+      "meta ads",
+      "pinterest ads"
     ],
     "region": [
       "europe"
@@ -3865,7 +4025,8 @@
       "meta ads",
       "facebook ads",
       "google shopping",
-      "tiktok ads"
+      "tiktok ads",
+      "pinterest ads"
     ],
     "region": [
       "europe"
@@ -3924,6 +4085,30 @@
     "found_at": "2026-12-29T18:56:24Z",
     "employer_type": "direct",
     "apply_verified": true
+  },
+  {
+    "id": "li-4507040459",
+    "title": "Digital Performance Specialist | Milano (ibrido)",
+    "company": "Pinalli",
+    "location": "Milan, Lombardy, Italy",
+    "url": "https://it.linkedin.com/jobs/view/digital-performance-specialist-milano-ibrido-at-pinalli-4507040459",
+    "posted_at": "2026-12-29T12:56:13Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "pinterest ads"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-30T02:56:13Z",
+    "apply_verified": true,
+    "employer_type": "direct"
   },
   {
     "id": "li-4499276973",
@@ -4336,7 +4521,8 @@
       "pinterest ads",
       "paid search",
       "ppc",
-      "google ads"
+      "google ads",
+      "paid social"
     ],
     "region": [
       "usa"
@@ -4705,7 +4891,9 @@
       "tiktok ads",
       "digital advertising",
       "digital marketing",
-      "ppc"
+      "ppc",
+      "paid social",
+      "social media advertising"
     ],
     "region": [
       "usa"
@@ -5344,13 +5532,15 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "facebook ads"
+      "facebook ads",
+      "paid social"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2026-12-30T01:56:43Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4507028143",
@@ -6284,7 +6474,8 @@
       "facebook ads",
       "tiktok ads",
       "linkedin ads",
-      "user acquisition"
+      "user acquisition",
+      "pinterest ads"
     ],
     "region": [
       "europe"
@@ -6441,36 +6632,6 @@
       "europe"
     ],
     "found_at": "2026-12-29T08:31:46Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505834355",
-    "title": "Growth Marketer",
-    "company": "Freebuff",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketer-at-freebuff-4505834355",
-    "posted_at": "2026-12-29T02:57:05Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid social",
-      "digital advertising",
-      "paid acquisition",
-      "growth marketing",
-      "user acquisition",
-      "meta ads",
-      "facebook ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T06:57:05Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
