@@ -1,5 +1,77 @@
 [
   {
+    "id": "li-4505359427",
+    "title": "Account Manager Performance Marketing (m/w/d)",
+    "company": "SPCTR.",
+    "location": "Germany",
+    "url": "https://de.linkedin.com/jobs/view/account-manager-performance-marketing-m-w-d-at-spctr-4505359427",
+    "posted_at": "2026-12-30T09:00:44Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media",
+      "media buyer"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-30T09:23:44Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507345854",
+    "title": "Paid Media Specialist - Divisione SEA",
+    "company": "PDR Web Agency",
+    "location": "Milan, Lombardy, Italy",
+    "url": "https://it.linkedin.com/jobs/view/paid-media-specialist-divisione-sea-at-pdr-web-agency-4507345854",
+    "posted_at": "2026-12-30T08:28:45Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-30T09:25:45Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505354501",
+    "title": "PPC Specialist (Remote)",
+    "company": "Puffy",
+    "location": "Dublin, County Dublin, Ireland",
+    "url": "https://ie.linkedin.com/jobs/view/ppc-specialist-remote-at-puffy-4505354501",
+    "posted_at": "2026-12-30T08:25:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-30T09:25:45Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506296547",
     "title": "Senior Inference Technical Product Marketing Manager - Accelerated Computing",
     "company": "NVIDIA",
@@ -199,7 +271,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -210,6 +282,29 @@
     ],
     "found_at": "2026-12-30T05:51:50Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505346202",
+    "title": "Junior SEA/Google Ads-Account Manager | E-Commerce (m/w/d) | Frankfurt am Main",
+    "company": "Hitaj Digital",
+    "location": "Frankfurt, Hesse, Germany",
+    "url": "https://de.linkedin.com/jobs/view/junior-sea-google-ads-account-manager-e-commerce-m-w-d-frankfurt-am-main-at-hitaj-digital-4505346202",
+    "posted_at": "2026-12-30T04:25:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-30T09:25:45Z",
     "employer_type": "direct"
   },
   {
@@ -812,7 +907,8 @@
       "paid social",
       "digital advertising",
       "digital performance",
-      "digital marketing"
+      "digital marketing",
+      "paid search"
     ],
     "region": [
       "usa"
@@ -966,7 +1062,8 @@
       "social media advertising",
       "digital advertising",
       "paid acquisition",
-      "digital performance"
+      "digital performance",
+      "paid media"
     ],
     "region": [
       "europe"
@@ -1787,7 +1884,8 @@
       "paid social",
       "digital advertising",
       "digital performance",
-      "user acquisition"
+      "user acquisition",
+      "paid media"
     ],
     "region": [
       "europe"
@@ -2041,7 +2139,8 @@
       "paid search",
       "linkedin ads",
       "digital advertising",
-      "user acquisition"
+      "user acquisition",
+      "paid media"
     ],
     "region": [
       "usa"
@@ -2727,7 +2826,8 @@
     "keywords": [
       "paid acquisition",
       "media buyer",
-      "paid search"
+      "paid search",
+      "paid media"
     ],
     "region": [
       "europe"
@@ -2868,7 +2968,8 @@
       "facebook ads",
       "pinterest ads",
       "paid social",
-      "social media advertising"
+      "social media advertising",
+      "paid media"
     ],
     "region": [
       "europe"
@@ -3723,7 +3824,7 @@
     "url": "https://pl.linkedin.com/jobs/view/performance-marketing-specialist-facebook-ads-google-ads-at-alpha-zone-4505087979",
     "posted_at": "2026-12-29T15:12:38Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3829,7 +3930,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-media-buyer-meta-at-sight-talents-4505095449",
     "posted_at": "2026-12-29T14:55:36Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -4891,7 +4992,8 @@
       "media buyer",
       "paid search",
       "ppc",
-      "pinterest ads"
+      "pinterest ads",
+      "paid media"
     ],
     "region": [
       "europe"
@@ -5347,7 +5449,8 @@
       "media buyer",
       "meta ads",
       "pinterest ads",
-      "user acquisition"
+      "user acquisition",
+      "paid media"
     ],
     "region": [
       "europe"
@@ -6439,7 +6542,8 @@
       "google ads",
       "microsoft ads",
       "google shopping",
-      "paid acquisition"
+      "paid acquisition",
+      "paid media"
     ],
     "region": [
       "europe"
@@ -6915,6 +7019,30 @@
     "apply_verified": true
   },
   {
+    "id": "li-4496820787",
+    "title": "Manager Enterprise Paid Media",
+    "company": "Covista",
+    "location": "Greater Minneapolis-St. Paul Area",
+    "url": "https://www.linkedin.com/jobs/view/manager-enterprise-paid-media-at-covista-4496820787",
+    "posted_at": "2026-12-29T10:19:42Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T09:19:42Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4491297974",
     "title": "Sr. Growth Marketing Manager - New Products",
     "company": "Samsara",
@@ -7291,428 +7419,6 @@
       "europe"
     ],
     "found_at": "2026-12-29T11:29:29Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505869228",
-    "title": "Senior Manager, Lifecycle Marketing",
-    "company": "Jobgether",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/senior-manager-lifecycle-marketing-at-jobgether-4505869228",
-    "posted_at": "2026-12-29T09:25:19Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing",
-      "retention marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T10:25:19Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4505867436",
-    "title": "Lifecycle Marketing/CRM Specialist",
-    "company": "Remote Hunter",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-crm-specialist-at-remote-hunter-4505867436",
-    "posted_at": "2026-12-29T09:25:18Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "retention marketing",
-      "lifecycle marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T10:25:18Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505867526",
-    "title": "Marketing Operations Manager - Remote - Law Firm",
-    "company": "Remote Hunter",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-operations-manager-remote-law-firm-at-remote-hunter-4505867526",
-    "posted_at": "2026-12-29T09:21:24Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T11:21:24Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4481815199",
-    "title": "Growth Systems Manager",
-    "company": "Blue & Co., LLC",
-    "location": "Carmel, IN",
-    "url": "https://www.linkedin.com/jobs/view/growth-systems-manager-at-blue-co-llc-4481815199",
-    "posted_at": "2026-12-29T09:21:24Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations",
-      "marketing automation"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T11:21:24Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4496825615",
-    "title": "Manager Enterprise Paid Media",
-    "company": "Covista",
-    "location": "Howard County, MD",
-    "url": "https://www.linkedin.com/jobs/view/manager-enterprise-paid-media-at-covista-4496825615",
-    "posted_at": "2026-12-29T09:20:21Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "user acquisition",
-      "paid media",
-      "performance marketing",
-      "media buyer",
-      "paid search",
-      "search engine marketing",
-      "youtube ads",
-      "digital advertising",
-      "ppc",
-      "digital performance"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T09:30:21Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4496462252",
-    "title": "Senior Marketing Manager (German-speaking)",
-    "company": "Infor",
-    "location": "Barcelona, Catalonia, Spain",
-    "url": "https://es.linkedin.com/jobs/view/senior-marketing-manager-german-speaking-at-infor-4496462252",
-    "posted_at": "2026-12-29T09:15:26Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "b2b marketing",
-      "demand generation"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T09:30:26Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507020288",
-    "title": "Marketing Manager (m/w/d) Performance Marketing & B2B Lead Generation",
-    "company": "Erhardt Gruppe",
-    "location": "Karlsruhe, Baden-Württemberg, Germany",
-    "url": "https://de.linkedin.com/jobs/view/marketing-manager-m-w-d-performance-marketing-b2b-lead-generation-at-erhardt-gruppe-4507020288",
-    "posted_at": "2026-12-29T08:54:33Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-30T04:54:33Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505058925",
-    "title": "Marketing Manager",
-    "company": "Pure Fishing",
-    "location": "Poland",
-    "url": "https://pl.linkedin.com/jobs/view/marketing-manager-at-pure-fishing-4505058925",
-    "posted_at": "2026-12-29T08:51:45Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T17:51:45Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507008859",
-    "title": "Dutch speaking Google Ads Sales and Onboarding Specialist",
-    "company": "TP",
-    "location": "Barcelona, Catalonia, Spain",
-    "url": "https://es.linkedin.com/jobs/view/dutch-speaking-google-ads-sales-and-onboarding-specialist-at-tp-4507008859",
-    "posted_at": "2026-12-29T08:45:40Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T15:45:40Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505075244",
-    "title": "Técnico/a de Marketing – CRM y Fidelización",
-    "company": "CONSTRUCCIONES HISPANO GERMANAS SA",
-    "location": "Oliva, Valencian Community, Spain",
-    "url": "https://es.linkedin.com/jobs/view/t%C3%A9cnico-a-de-marketing-%E2%80%93-crm-y-fidelizaci%C3%B3n-at-construcciones-hispano-germanas-sa-4505075244",
-    "posted_at": "2026-12-29T08:43:31Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations",
-      "marketing automation"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T21:43:31Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505066516",
-    "title": "Field Marketing Manager",
-    "company": "Roima Intelligence",
-    "location": "Stockholm, Stockholm County, Sweden",
-    "url": "https://se.linkedin.com/jobs/view/field-marketing-manager-at-roima-intelligence-4505066516",
-    "posted_at": "2026-12-29T08:30:26Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "marketing manager",
-      "b2b marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T09:30:26Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505857730",
-    "title": "PPC špecialista ČSOB (M/Ž)",
-    "company": "ČSOB Finančná skupina",
-    "location": "Bratislava, Slovakia",
-    "url": "https://sk.linkedin.com/jobs/view/ppc-%C5%A1pecialista-%C4%8Dsob-m-%C5%BE-at-%C4%8Dsob-finan%C4%8Dn%C3%A1-skupina-4505857730",
-    "posted_at": "2026-12-29T08:30:25Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "user acquisition",
-      "paid media",
-      "media buyer",
-      "paid search",
-      "ppc",
-      "google ads",
-      "paid acquisition"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T09:30:25Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4502589776",
-    "title": "Senior Paid Media Specialist, Google Ads",
-    "company": "Wing Assistant",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-paid-media-specialist-google-ads-at-wing-assistant-4502589776",
-    "posted_at": "2026-12-29T08:30:21Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "user acquisition",
-      "media buyer",
-      "paid search",
-      "search engine marketing",
-      "google ads",
-      "google shopping",
-      "microsoft ads",
-      "youtube ads",
-      "digital performance"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T09:30:21Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505062622",
-    "title": "Senior CRM Manager*in (m/w/d) - E-Mail-Marketing & Automation",
-    "company": "eRecht24",
-    "location": "Berlin, Berlin, Germany",
-    "url": "https://de.linkedin.com/jobs/view/senior-crm-manager-in-m-w-d-e-mail-marketing-automation-at-erecht24-4505062622",
-    "posted_at": "2026-12-29T08:27:22Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "marketing automation",
-      "marketing operations"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T10:27:22Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505864442",
-    "title": "Senior Marketing Manager",
-    "company": "Jobgether",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-marketing-manager-at-jobgether-4505864442",
-    "posted_at": "2026-12-29T08:26:43Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation",
-      "b2b marketing",
-      "marketing operations"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T08:29:43Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4506879600",
-    "title": "Marketing Director",
-    "company": "The Collective Boutiques",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-director-at-the-collective-boutiques-4506879600",
-    "posted_at": "2026-12-29T08:25:25Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T11:25:25Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
