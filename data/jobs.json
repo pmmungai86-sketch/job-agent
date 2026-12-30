@@ -1,5 +1,29 @@
 [
   {
+    "id": "li-4500432878",
+    "title": "Field Marketing Manager",
+    "company": "Cyara",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-at-cyara-4500432878",
+    "posted_at": "2026-12-30T04:51:50Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T05:51:50Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506276745",
     "title": "Director of Growth & Performance Marketing",
     "company": "The Raley's Companies",
@@ -20,6 +44,53 @@
       "usa"
     ],
     "found_at": "2026-12-30T03:50:16Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506288150",
+    "title": "Marketing Manager",
+    "company": "Autonomize AI",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-autonomize-ai-4506288150",
+    "posted_at": "2026-12-30T01:49:49Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T05:49:49Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4502408784",
+    "title": "International Digital Marketing Manager (Amsterdam)",
+    "company": "Domino's",
+    "location": "Ann Arbor, MI",
+    "url": "https://www.linkedin.com/jobs/view/international-digital-marketing-manager-amsterdam-at-domino-s-4502408784",
+    "posted_at": "2026-12-30T00:53:51Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ecommerce marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T05:53:51Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -138,7 +209,8 @@
     "source": "linkedin",
     "keywords": [
       "google ads",
-      "growth marketing"
+      "growth marketing",
+      "user acquisition"
     ],
     "region": [
       "usa"
@@ -261,7 +333,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "ecommerce marketing"
     ],
     "region": [
       "usa"
@@ -285,7 +358,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "ecommerce marketing"
     ],
     "region": [
       "usa"
@@ -346,6 +420,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505321436",
+    "title": "Director, Academic Research Segment Marketing",
+    "company": "Integrated DNA Technologies",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/director-academic-research-segment-marketing-at-integrated-dna-technologies-4505321436",
+    "posted_at": "2026-12-29T22:51:50Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T05:51:50Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506257515",
     "title": "Paid Media (PPC) Manager – Amazon & TikTok Shop (eCommerce)",
     "company": "Prime Team Agency",
@@ -390,6 +488,30 @@
       "usa"
     ],
     "found_at": "2026-12-30T03:52:17Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507307158",
+    "title": "Product Marketing Manager",
+    "company": "Confidential",
+    "location": "Pittsburgh, PA",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-at-confidential-4507307158",
+    "posted_at": "2026-12-29T21:51:50Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T05:51:50Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -598,7 +720,8 @@
       "digital marketing",
       "marketing manager",
       "demand generation",
-      "growth marketing"
+      "growth marketing",
+      "account-based marketing"
     ],
     "region": [
       "europe"
@@ -624,7 +747,8 @@
     "keywords": [
       "performance marketing",
       "digital advertising",
-      "digital performance"
+      "digital performance",
+      "user acquisition"
     ],
     "region": [
       "usa"
@@ -1187,7 +1311,8 @@
       "search engine marketing",
       "paid social",
       "digital advertising",
-      "digital performance"
+      "digital performance",
+      "user acquisition"
     ],
     "region": [
       "europe"
@@ -1439,7 +1564,8 @@
       "performance marketing",
       "paid search",
       "linkedin ads",
-      "digital advertising"
+      "digital advertising",
+      "user acquisition"
     ],
     "region": [
       "usa"
@@ -1583,7 +1709,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 4,
+    "verify_attempts": 5,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1604,7 +1730,7 @@
     "url": "https://fr.linkedin.com/jobs/view/head-of-growth-marketing-performance-h-f-at-stbk-communication-4507070502",
     "posted_at": "2026-12-29T17:55:06Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -1631,7 +1757,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1766,6 +1892,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505311363",
+    "title": "Senior Performance Marketing Manager, Travel",
+    "company": "Ladders",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-performance-marketing-manager-travel-at-ladders-4505311363",
+    "posted_at": "2026-12-29T17:49:48Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "user acquisition"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T05:49:48Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4490237685",
     "title": "Performance Marketing Manager in Parttime (All genders welcome!)",
     "company": "Condé Nast",
@@ -1895,7 +2045,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2297,7 +2447,8 @@
       "growth marketing",
       "performance marketing",
       "demand generation",
-      "customer acquisition"
+      "customer acquisition",
+      "user acquisition"
     ],
     "region": [
       "europe"
@@ -2423,7 +2574,8 @@
       "marketing manager",
       "growth marketing",
       "user acquisition",
-      "demand generation"
+      "demand generation",
+      "account-based marketing"
     ],
     "region": [
       "europe"
@@ -2440,7 +2592,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-ck-construction-4506237216",
     "posted_at": "2026-12-29T16:51:03Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -2620,7 +2772,8 @@
     "keywords": [
       "growth marketing",
       "performance marketing",
-      "google shopping"
+      "google shopping",
+      "user acquisition"
     ],
     "region": [
       "europe"
@@ -2775,7 +2928,8 @@
     "source": "linkedin",
     "keywords": [
       "paid acquisition",
-      "meta ads"
+      "meta ads",
+      "user acquisition"
     ],
     "region": [
       "usa"
@@ -2898,7 +3052,8 @@
     "source": "linkedin",
     "keywords": [
       "paid media",
-      "digital advertising"
+      "digital advertising",
+      "user acquisition"
     ],
     "region": [
       "usa"
@@ -3109,7 +3264,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "growth marketing"
+      "growth marketing",
+      "user acquisition"
     ],
     "region": [
       "usa"
@@ -3186,7 +3342,8 @@
       "email marketing",
       "marketing operations",
       "demand generation",
-      "growth marketing"
+      "growth marketing",
+      "account-based marketing"
     ],
     "region": [
       "europe"
@@ -3710,7 +3867,8 @@
       "social media advertising",
       "digital advertising",
       "paid acquisition",
-      "digital performance"
+      "digital performance",
+      "ecommerce marketing"
     ],
     "region": [
       "europe"
@@ -3758,7 +3916,8 @@
     "source": "linkedin",
     "keywords": [
       "b2b marketing",
-      "demand generation"
+      "demand generation",
+      "account-based marketing"
     ],
     "region": [
       "europe"
@@ -3858,6 +4017,30 @@
       "usa"
     ],
     "found_at": "2026-12-30T00:52:24Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4454661465",
+    "title": "Senior / Lead Product Marketing Manager",
+    "company": "Carta",
+    "location": "Seattle, WA",
+    "url": "https://www.linkedin.com/jobs/view/senior-lead-product-marketing-manager-at-carta-4454661465",
+    "posted_at": "2026-12-29T13:51:50Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T05:51:50Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -4236,7 +4419,8 @@
       "facebook ads",
       "ecommerce marketing",
       "meta ads",
-      "paid social"
+      "paid social",
+      "user acquisition"
     ],
     "region": [
       "usa"
@@ -4262,7 +4446,8 @@
     "keywords": [
       "meta ads",
       "facebook ads",
-      "linkedin ads"
+      "linkedin ads",
+      "user acquisition"
     ],
     "region": [
       "usa"
@@ -4511,7 +4696,8 @@
       "performance marketing",
       "media buyer",
       "meta ads",
-      "pinterest ads"
+      "pinterest ads",
+      "user acquisition"
     ],
     "region": [
       "europe"
@@ -4642,7 +4828,8 @@
     "source": "linkedin",
     "keywords": [
       "b2b marketing",
-      "demand generation"
+      "demand generation",
+      "account-based marketing"
     ],
     "region": [
       "europe"
@@ -5065,7 +5252,8 @@
       "ppc",
       "google ads",
       "paid social",
-      "paid acquisition"
+      "paid acquisition",
+      "user acquisition"
     ],
     "region": [
       "usa"
@@ -5095,7 +5283,8 @@
       "account-based marketing",
       "b2b marketing",
       "ai marketing",
-      "demand generation"
+      "demand generation",
+      "user acquisition"
     ],
     "region": [
       "usa"
@@ -5151,7 +5340,8 @@
       "paid social",
       "digital advertising",
       "paid acquisition",
-      "paid search"
+      "paid search",
+      "user acquisition"
     ],
     "region": [
       "europe"
@@ -5223,7 +5413,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "account-based marketing"
     ],
     "region": [
       "europe"
@@ -5289,7 +5480,7 @@
     "url": "https://pt.linkedin.com/jobs/view/consultor-de-marketing-digital-automa%C3%A7%C3%A3o-m-f-at-sporting-clube-de-portugal-4505087302",
     "posted_at": "2026-12-29T11:51:44Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5450,7 +5641,8 @@
     "source": "linkedin",
     "keywords": [
       "paid media",
-      "media buyer"
+      "media buyer",
+      "user acquisition"
     ],
     "region": [
       "europe"
@@ -5488,7 +5680,8 @@
       "ppc",
       "paid social",
       "social media advertising",
-      "digital performance"
+      "digital performance",
+      "user acquisition"
     ],
     "region": [
       "usa"
@@ -5512,7 +5705,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "performance marketing",
+      "user acquisition"
     ],
     "region": [
       "usa"
@@ -5604,7 +5798,8 @@
       "paid social",
       "digital advertising",
       "paid acquisition",
-      "search engine marketing"
+      "search engine marketing",
+      "user acquisition"
     ],
     "region": [
       "europe"
@@ -5681,7 +5876,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "performance marketing",
+      "user acquisition"
     ],
     "region": [
       "usa"
@@ -5766,6 +5962,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505080213",
+    "title": "Director, NA Marketing",
+    "company": "Pinnacle",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/director-na-marketing-at-pinnacle-4505080213",
+    "posted_at": "2026-12-29T10:51:50Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T05:51:50Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4503227257",
     "title": "Marketing Manager F&B",
     "company": "Fuerte Group",
@@ -5835,7 +6055,8 @@
       "growth marketing",
       "account-based marketing",
       "b2b marketing",
-      "demand generation"
+      "demand generation",
+      "user acquisition"
     ],
     "region": [
       "usa"
@@ -5859,7 +6080,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "linkedin ads"
+      "linkedin ads",
+      "b2b marketing"
     ],
     "region": [
       "europe"
@@ -6156,7 +6378,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "account-based marketing"
     ],
     "region": [
       "europe"
@@ -6882,7 +7105,8 @@
       "meta ads",
       "tiktok ads",
       "digital marketing",
-      "digital performance"
+      "digital performance",
+      "user acquisition"
     ],
     "region": [
       "europe"
@@ -7082,7 +7306,7 @@
     "url": "https://gr.linkedin.com/jobs/view/performance-marketing-specialist-google-ads-ai-at-digital-publications-group-4505050792",
     "posted_at": "2026-12-29T06:12:48Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -7137,82 +7361,6 @@
       "usa"
     ],
     "found_at": "2026-12-29T07:12:46Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4495194469",
-    "title": "Marketeer & Growth Hacker",
-    "company": "Grantific",
-    "location": "Utrecht, Netherlands",
-    "url": "https://nl.linkedin.com/jobs/view/marketeer-growth-hacker-at-grantific-4495194469",
-    "posted_at": "2026-12-29T05:31:46Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation",
-      "growth marketing",
-      "account-based marketing",
-      "ai marketing",
-      "b2b marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T08:31:46Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505831757",
-    "title": "Customer Marketing Manager",
-    "company": "Experis",
-    "location": "Redmond, WA",
-    "url": "https://www.linkedin.com/jobs/view/customer-marketing-manager-at-experis-4505831757",
-    "posted_at": "2026-12-29T05:25:25Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T11:25:25Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507014242",
-    "title": "Marketing Manager, Part-Time (BIOTRONIK Neuro)",
-    "company": "BIOTRONIK",
-    "location": "Lake Oswego, OR",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-part-time-biotronik-neuro-at-biotronik-4507014242",
-    "posted_at": "2026-12-29T05:25:25Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T11:25:25Z",
     "apply_verified": true,
     "employer_type": "direct"
   }

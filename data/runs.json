@@ -1,38 +1,5 @@
 [
   {
-    "run_at": "2026-12-28T00:06:41Z",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "tiktok ads",
-      "linkedin ads",
-      "pinterest ads",
-      "paid social"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "meta ads": 10,
-      "facebook ads": 10,
-      "tiktok ads": 10,
-      "linkedin ads": 10,
-      "pinterest ads": 10,
-      "paid social": 10
-    },
-    "new_jobs": 15,
-    "verified_this_run": 0,
-    "remote_ok": 28,
-    "remote_rejected": 111,
-    "pruned_stale": 8,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 1,
-    "remote_classified_by_location": 5,
-    "agency_jobs": 12,
-    "easy_apply_total": 43,
-    "total_jobs_tracked": 155,
-    "errors": []
-  },
-  {
     "run_at": "2026-12-28T01:17:15Z",
     "keywords": [
       "social media advertising",
@@ -2209,6 +2176,50 @@
       "[usa/customer acquisition f_AL] HTTP 429",
       "[europe/growth marketing p0] HTTP 429",
       "[europe/customer acquisition f_AL] HTTP 429"
+    ]
+  },
+  {
+    "run_at": "2026-12-30T06:03:00Z",
+    "keywords": [
+      "user acquisition",
+      "account-based marketing",
+      "b2b marketing",
+      "ecommerce marketing"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "user acquisition@usa": 10,
+      "account-based marketing@usa": 10,
+      "b2b marketing@usa": 10,
+      "ecommerce marketing@usa": 9,
+      "user acquisition@europe": 10,
+      "account-based marketing@europe": 10,
+      "b2b marketing@europe": 10,
+      "ecommerce marketing@europe": 10
+    },
+    "new_jobs": 19,
+    "verified_this_run": 0,
+    "remote_ok": 41,
+    "remote_rejected": 210,
+    "pruned_stale": 7,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 7,
+    "remote_classified_by_location": 6,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 169,
+      "europe": 120
+    },
+    "agency_jobs": 10,
+    "easy_apply_total": 113,
+    "total_jobs_tracked": 289,
+    "errors": [
+      "[usa/account-based marketing f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
 ]
