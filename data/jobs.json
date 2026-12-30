@@ -137,12 +137,61 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google ads"
+      "google ads",
+      "growth marketing"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2026-12-29T23:37:34Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507092805",
+    "title": "Senior Growth Marketing Manager",
+    "company": "GroundTruth",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-growth-marketing-manager-at-groundtruth-4507092805",
+    "posted_at": "2026-12-29T22:54:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T04:54:31Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507307243",
+    "title": "Chief Marketing and Growth Officer",
+    "company": "Trova",
+    "location": "Winter Park, FL",
+    "url": "https://www.linkedin.com/jobs/view/chief-marketing-and-growth-officer-at-trova-4507307243",
+    "posted_at": "2026-12-29T22:54:31Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T04:54:31Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -547,7 +596,9 @@
       "user acquisition",
       "b2b marketing",
       "digital marketing",
-      "marketing manager"
+      "marketing manager",
+      "demand generation",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -938,7 +989,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "account-based marketing"
+      "account-based marketing",
+      "demand generation"
     ],
     "region": [
       "usa"
@@ -1029,7 +1081,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1407,7 +1459,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1441,7 +1493,8 @@
       "europe"
     ],
     "found_at": "2026-12-29T18:56:24Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4460746180",
@@ -1516,7 +1569,8 @@
       "europe"
     ],
     "found_at": "2026-12-29T18:56:24Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4483535167",
@@ -1529,7 +1583,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1563,6 +1617,30 @@
       "europe"
     ],
     "found_at": "2026-12-29T19:55:06Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505304566",
+    "title": "Growth Marketing Lead, Spend",
+    "company": "Ladders",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-lead-spend-at-ladders-4505304566",
+    "posted_at": "2026-12-29T17:54:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T04:54:31Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1817,7 +1895,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1942,7 +2020,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2187,7 +2265,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2212,18 +2290,21 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
       "growth marketing",
-      "performance marketing"
+      "performance marketing",
+      "demand generation",
+      "customer acquisition"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2026-12-29T18:56:24Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4499484085",
@@ -2290,7 +2371,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "demand generation"
     ],
     "region": [
       "usa"
@@ -2340,7 +2422,8 @@
     "keywords": [
       "marketing manager",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "demand generation"
     ],
     "region": [
       "europe"
@@ -2497,6 +2580,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4490691588",
+    "title": "Perfomance Marketing Specialist - Korean Speaker",
+    "company": "Fever",
+    "location": "Madrid, Community of Madrid, Spain",
+    "url": "https://es.linkedin.com/jobs/view/perfomance-marketing-specialist-korean-speaker-at-fever-4490691588",
+    "posted_at": "2026-12-29T15:58:35Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-30T04:58:35Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4487913579",
     "title": "Growth Marketing Manager",
     "company": "Smartness",
@@ -2538,7 +2645,8 @@
     "source": "linkedin",
     "keywords": [
       "b2b marketing",
-      "ai marketing"
+      "ai marketing",
+      "demand generation"
     ],
     "region": [
       "europe"
@@ -2612,7 +2720,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "growth marketing"
+      "growth marketing",
+      "demand generation"
     ],
     "region": [
       "usa"
@@ -2986,6 +3095,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4499806155",
+    "title": "Growth Marketing Manager - Figma Weave (New York, United States)",
+    "company": "Figma",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-figma-weave-new-york-united-states-at-figma-4499806155",
+    "posted_at": "2026-12-29T14:54:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T04:54:31Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505097424",
     "title": "Director of DTC and Lifecycle Marketing [85198]",
     "company": "Onward Search",
@@ -3051,7 +3184,9 @@
       "digital marketing",
       "b2b marketing",
       "email marketing",
-      "marketing operations"
+      "marketing operations",
+      "demand generation",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -3199,7 +3334,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "demand generation",
+      "growth marketing"
     ],
     "region": [
       "usa"
@@ -3224,7 +3361,8 @@
     "source": "linkedin",
     "keywords": [
       "digital marketing",
-      "digital advertising"
+      "digital advertising",
+      "demand generation"
     ],
     "region": [
       "usa"
@@ -3619,13 +3757,60 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "demand generation"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2026-12-29T19:55:07Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505096269",
+    "title": "Senior Manager Demand Generation",
+    "company": "TalentHop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-demand-generation-at-talenthop-4505096269",
+    "posted_at": "2026-12-29T13:52:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T04:52:30Z",
+    "employer_type": "agency"
+  },
+  {
+    "id": "li-4498623535",
+    "title": "B2B Growth Marketing Manager – Industrial/SaaS",
+    "company": "AssetWatch®",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/b2b-growth-marketing-manager-%E2%80%93-industrial-saas-at-assetwatch%C2%AE-4498623535",
+    "posted_at": "2026-12-29T13:52:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T04:52:30Z",
     "employer_type": "direct"
   },
   {
@@ -3765,7 +3950,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "account-based marketing"
+      "account-based marketing",
+      "demand generation"
     ],
     "region": [
       "usa"
@@ -4455,7 +4641,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "demand generation"
     ],
     "region": [
       "europe"
@@ -4463,6 +4650,30 @@
     "found_at": "2026-12-29T19:55:07Z",
     "apply_verified": true,
     "employer_type": "direct"
+  },
+  {
+    "id": "li-4505074929",
+    "title": "Growth Lead",
+    "company": "TalentHop",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/growth-lead-at-talenthop-4505074929",
+    "posted_at": "2026-12-29T12:54:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T04:54:31Z",
+    "apply_verified": true,
+    "employer_type": "agency"
   },
   {
     "id": "li-4507037578",
@@ -4551,7 +4762,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing manager"
+      "marketing manager",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -4882,7 +5094,8 @@
       "growth marketing",
       "account-based marketing",
       "b2b marketing",
-      "ai marketing"
+      "ai marketing",
+      "demand generation"
     ],
     "region": [
       "usa"
@@ -5020,6 +5233,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4499448002",
+    "title": "Head of Growth Marketing",
+    "company": "Blitzy",
+    "location": "Cambridge, MA",
+    "url": "https://www.linkedin.com/jobs/view/head-of-growth-marketing-at-blitzy-4499448002",
+    "posted_at": "2026-12-29T11:54:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T04:54:31Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4503833829",
     "title": "Marketing and Growth Specialist",
     "company": "Closr",
@@ -5034,7 +5271,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "growth marketing"
     ],
     "region": [
       "usa"
@@ -5468,7 +5706,8 @@
     "source": "linkedin",
     "keywords": [
       "account-based marketing",
-      "b2b marketing"
+      "b2b marketing",
+      "demand generation"
     ],
     "region": [
       "europe"
@@ -5567,7 +5806,8 @@
     "keywords": [
       "account-based marketing",
       "lifecycle marketing",
-      "retention marketing"
+      "retention marketing",
+      "growth marketing"
     ],
     "region": [
       "usa"
@@ -5594,7 +5834,8 @@
       "google shopping",
       "growth marketing",
       "account-based marketing",
-      "b2b marketing"
+      "b2b marketing",
+      "demand generation"
     ],
     "region": [
       "usa"
@@ -5731,7 +5972,7 @@
     "url": "https://www.linkedin.com/jobs/view/sr-growth-marketing-manager-new-products-at-samsara-4491297974",
     "posted_at": "2026-12-29T10:19:19Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -6248,12 +6489,37 @@
     "source": "linkedin",
     "keywords": [
       "account-based marketing",
-      "b2b marketing"
+      "b2b marketing",
+      "demand generation"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2026-12-29T09:30:26Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507020288",
+    "title": "Marketing Manager (m/w/d) Performance Marketing & B2B Lead Generation",
+    "company": "Erhardt Gruppe",
+    "location": "Karlsruhe, Baden-Württemberg, Germany",
+    "url": "https://de.linkedin.com/jobs/view/marketing-manager-m-w-d-performance-marketing-b2b-lead-generation-at-erhardt-gruppe-4507020288",
+    "posted_at": "2026-12-29T08:54:33Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-30T04:54:33Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -6511,7 +6777,8 @@
     "keywords": [
       "demand generation",
       "digital marketing",
-      "digital performance"
+      "digital performance",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -6946,30 +7213,6 @@
       "usa"
     ],
     "found_at": "2026-12-29T11:25:25Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505107117",
-    "title": "Viral Marketing Specialist",
-    "company": "Duetti",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/viral-marketing-specialist-at-duetti-4505107117",
-    "posted_at": "2026-12-29T04:54:26Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T00:54:26Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
