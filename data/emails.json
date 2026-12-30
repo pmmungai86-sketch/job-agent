@@ -1,5 +1,16 @@
 [
   {
+    "message_id": "<010001a2c7d6ad5b-79a0bd3c-66f4-4042-805f-610c8637dd36-000000@email.amazonses.com>",
+    "uid": 50071,
+    "category": "response",
+    "from_name": "Amy at Adzuna",
+    "subject": "100+ New Jobs that match your resume",
+    "snippet": "",
+    "date": "2026-12-30T16:44:24Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3C010001a2c7d6ad5b-79a0bd3c-66f4-4042-805f-610c8637dd36-000000%40email.amazonses.com%3E",
+    "found_at": "2026-12-30T17:02:47Z"
+  },
+  {
     "message_id": "<1364104998.40359607.1798625100445@lva2-app65662.prod.linkedin.com>",
     "uid": 50063,
     "category": "suggestion",
@@ -9,6 +20,17 @@
     "date": "2026-12-30T10:05:00Z",
     "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3C1364104998.40359607.1798625100445%40lva2-app65662.prod.linkedin.com%3E",
     "found_at": "2026-12-30T10:33:40Z"
+  },
+  {
+    "message_id": "<8db0e0ab2fdba52e72277b0929aadaa9@alerts.virtualvocations.com>",
+    "uid": 50070,
+    "category": "response",
+    "from_name": "\"Virtual Vocations\"",
+    "subject": "Job Opening for Inside Sales Manager",
+    "snippet": "Hello Patrick, New telecommute jobs for Wednesday have been posted at https://www.virtualvocations.com/er/?eid=8db0e0ab2fdba52e72277b0929aadaa9&r=https%3A%2F%2Fwww.virtualvocations.com%2Fjobs%3Foc%3Df7e385ad194e853e59db0…",
+    "date": "2026-12-30T09:56:06Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3C8db0e0ab2fdba52e72277b0929aadaa9%40alerts.virtualvocations.com%3E",
+    "found_at": "2026-12-30T17:02:47Z"
   },
   {
     "message_id": "<721357464.37255419.1798624365418@lva2-app68795.prod.linkedin.com>",

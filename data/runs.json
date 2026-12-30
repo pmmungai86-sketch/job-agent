@@ -1,49 +1,5 @@
 [
   {
-    "run_at": "2026-12-28T10:05:47Z",
-    "keywords": [
-      "paid search",
-      "search engine marketing",
-      "sem",
-      "ppc"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "paid search@usa": 10,
-      "search engine marketing@usa": 10,
-      "sem@usa": 10,
-      "ppc@usa": 10,
-      "paid search@europe": 10,
-      "search engine marketing@europe": 10,
-      "sem@europe": 10,
-      "ppc@europe": 10
-    },
-    "new_jobs": 6,
-    "verified_this_run": 1,
-    "remote_ok": 36,
-    "remote_rejected": 127,
-    "pruned_stale": 13,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 0,
-    "remote_classified_by_location": 1,
-    "regions": [
-      "usa",
-      "europe"
-    ],
-    "region_jobs": {
-      "usa": 171,
-      "europe": 21
-    },
-    "agency_jobs": 19,
-    "easy_apply_total": 62,
-    "total_jobs_tracked": 189,
-    "errors": [
-      "[europe/paid search f_AL] HTTP 429",
-      "[europe/sem f_AL] HTTP 429"
-    ]
-  },
-  {
     "run_at": "2026-12-28T10:25:16Z",
     "keywords": [
       "google ads",
@@ -2323,6 +2279,60 @@
       "[usa/customer acquisition f_AL] HTTP 429",
       "[europe/demand generation p0] HTTP 429",
       "[europe/growth marketing f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-30T17:02:45Z",
+    "keywords": [
+      "user acquisition",
+      "account-based marketing",
+      "b2b marketing",
+      "ecommerce marketing"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "user acquisition@usa": 0,
+      "account-based marketing@usa": 10,
+      "b2b marketing@usa": 0,
+      "ecommerce marketing@usa": 9,
+      "user acquisition@europe": 10,
+      "account-based marketing@europe": 0,
+      "b2b marketing@europe": 0,
+      "ecommerce marketing@europe": 0
+    },
+    "new_jobs": 22,
+    "verified_this_run": 0,
+    "remote_ok": 36,
+    "remote_rejected": 159,
+    "pruned_stale": 27,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 2,
+    "remote_classified_by_location": 12,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 137,
+      "europe": 80
+    },
+    "agency_jobs": 8,
+    "easy_apply_total": 82,
+    "total_jobs_tracked": 217,
+    "errors": [
+      "[usa/user acquisition p0] HTTP 429",
+      "[usa/user acquisition f_AL] HTTP 429",
+      "[usa/account-based marketing f_AL] HTTP 429",
+      "[usa/b2b marketing p0] HTTP 429",
+      "[usa/b2b marketing f_AL] HTTP 429",
+      "[europe/user acquisition f_AL] HTTP 429",
+      "[europe/account-based marketing p0] HTTP 429",
+      "[europe/account-based marketing f_AL] HTTP 429",
+      "[europe/b2b marketing p0] HTTP 429",
+      "[europe/ecommerce marketing p0] HTTP 429",
+      "[europe/ecommerce marketing f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
