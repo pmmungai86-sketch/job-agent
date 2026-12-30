@@ -1,5 +1,28 @@
 [
   {
+    "id": "li-4491785043",
+    "title": "Paid Media Performance Manager",
+    "company": "Super Star Car Wash",
+    "location": "Phoenix, AZ",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-performance-manager-at-super-star-car-wash-4491785043",
+    "posted_at": "2026-12-30T22:23:08Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T22:39:08Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4486871823",
     "title": "Director of Performance Marketing",
     "company": "Kickoff",
@@ -14,12 +37,62 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ppc"
+      "ppc",
+      "meta ads",
+      "facebook ads"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2026-12-30T20:46:13Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507521207",
+    "title": "Director of Growth",
+    "company": "Trade Coffee",
+    "location": "New York City Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/director-of-growth-at-trade-coffee-4507521207",
+    "posted_at": "2026-12-30T19:41:09Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T22:41:09Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506549918",
+    "title": "Senior Marketing Specialist",
+    "company": "Yami",
+    "location": "Brea, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-specialist-at-yami-4506549918",
+    "posted_at": "2026-12-30T19:41:09Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T22:41:09Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -63,7 +136,10 @@
     "keywords": [
       "media buyer",
       "paid search",
-      "ppc"
+      "ppc",
+      "meta ads",
+      "facebook ads",
+      "linkedin ads"
     ],
     "region": [
       "usa"
@@ -216,6 +292,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4475040281",
+    "title": "Head of Growth & Digital Marketing (H/F) - CDI",
+    "company": "Deskeo",
+    "location": "Paris, Île-de-France, France",
+    "url": "https://fr.linkedin.com/jobs/view/head-of-growth-digital-marketing-h-f-cdi-at-deskeo-4475040281",
+    "posted_at": "2026-12-30T17:51:12Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-30T22:51:12Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4507501360",
     "title": "Digital Marketing Performance & CRM Specialist",
     "company": "CDS - La tua Casa della Salute",
@@ -231,7 +331,8 @@
     "source": "linkedin",
     "keywords": [
       "marketing operations",
-      "google ads"
+      "google ads",
+      "linkedin ads"
     ],
     "region": [
       "europe"
@@ -375,12 +476,37 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid search"
+      "paid search",
+      "facebook ads"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2026-12-30T19:52:49Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507500205",
+    "title": "Account Manager with Dutch - AI Advertising Solutions",
+    "company": "TP",
+    "location": "Barcelona, Catalonia, Spain",
+    "url": "https://es.linkedin.com/jobs/view/account-manager-with-dutch-ai-advertising-solutions-at-tp-4507500205",
+    "posted_at": "2026-12-30T16:51:12Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-30T22:51:12Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -406,6 +532,29 @@
     ],
     "found_at": "2026-12-30T19:50:48Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4391201037",
+    "title": "User Acquisition Manager (social networks)",
+    "company": "Quadcode",
+    "location": "Poland",
+    "url": "https://pl.linkedin.com/jobs/view/user-acquisition-manager-social-networks-at-quadcode-4391201037",
+    "posted_at": "2026-12-30T16:47:11Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-30T22:47:11Z",
     "employer_type": "direct"
   },
   {
@@ -453,6 +602,54 @@
     ],
     "found_at": "2026-12-30T17:44:15Z",
     "employer_type": "direct"
+  },
+  {
+    "id": "li-4507376901",
+    "title": "Acquisition Marketing Strategist",
+    "company": "Torentify",
+    "location": "Washington, United States",
+    "url": "https://www.linkedin.com/jobs/view/acquisition-marketing-strategist-at-torentify-4507376901",
+    "posted_at": "2026-12-30T16:39:08Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T22:39:08Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505383482",
+    "title": "Growth Marketing Manager",
+    "company": "Jackson Green Recruitment Limited",
+    "location": "New York, United States",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-jackson-green-recruitment-limited-4505383482",
+    "posted_at": "2026-12-30T16:39:08Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "facebook ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T22:39:08Z",
+    "apply_verified": true,
+    "employer_type": "agency"
   },
   {
     "id": "li-4497641674",
@@ -566,7 +763,9 @@
     "keywords": [
       "ecommerce marketing",
       "media buyer",
-      "ppc"
+      "ppc",
+      "meta ads",
+      "facebook ads"
     ],
     "region": [
       "usa"
@@ -693,6 +892,31 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505386370",
+    "title": "Performance Marketer (m/w/d) – TikTok & Meta Ads",
+    "company": "RealStudio",
+    "location": "Germany",
+    "url": "https://de.linkedin.com/jobs/view/performance-marketer-m-w-d-%E2%80%93-tiktok-meta-ads-at-realstudio-4505386370",
+    "posted_at": "2026-12-30T15:47:11Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads",
+      "linkedin ads"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-30T22:47:11Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4483532198",
     "title": "Director of Marketing Operations",
     "company": "D.R. Horton",
@@ -739,6 +963,30 @@
     "employer_type": "agency"
   },
   {
+    "id": "li-4506543104",
+    "title": "Digital Marketing Manager",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-haystack-4506543104",
+    "posted_at": "2026-12-30T15:39:08Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "meta ads",
+      "linkedin ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T22:39:08Z",
+    "employer_type": "agency"
+  },
+  {
     "id": "li-4505384445",
     "title": "Performance Marketing Manager",
     "company": "People Partner Sweden AB",
@@ -755,7 +1003,9 @@
     "keywords": [
       "growth marketing",
       "user acquisition",
-      "google ads"
+      "google ads",
+      "facebook ads",
+      "linkedin ads"
     ],
     "region": [
       "europe"
@@ -1312,7 +1562,8 @@
     "source": "linkedin",
     "keywords": [
       "demand generation",
-      "account-based marketing"
+      "account-based marketing",
+      "linkedin ads"
     ],
     "region": [
       "usa"
@@ -1741,7 +1992,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid acquisition"
+      "paid acquisition",
+      "linkedin ads"
     ],
     "region": [
       "usa"
@@ -1836,7 +2088,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital advertising"
+      "digital advertising",
+      "facebook ads"
     ],
     "region": [
       "europe"
@@ -1889,7 +2142,8 @@
     "source": "linkedin",
     "keywords": [
       "paid social",
-      "media buyer"
+      "media buyer",
+      "facebook ads"
     ],
     "region": [
       "europe"
@@ -1912,7 +2166,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid social"
+      "paid social",
+      "meta ads"
     ],
     "region": [
       "usa"
@@ -1936,7 +2191,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "meta ads"
+      "meta ads",
+      "facebook ads"
     ],
     "region": [
       "europe"
@@ -2037,7 +2293,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "youtube ads"
+      "youtube ads",
+      "facebook ads"
     ],
     "region": [
       "europe"
@@ -2281,7 +2538,8 @@
     "source": "linkedin",
     "keywords": [
       "paid acquisition",
-      "search engine marketing"
+      "search engine marketing",
+      "linkedin ads"
     ],
     "region": [
       "usa"
@@ -2399,7 +2657,8 @@
     "source": "linkedin",
     "keywords": [
       "digital advertising",
-      "digital marketing"
+      "digital marketing",
+      "linkedin ads"
     ],
     "region": [
       "europe"
@@ -2700,7 +2959,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "microsoft ads"
+      "microsoft ads",
+      "linkedin ads"
     ],
     "region": [
       "europe"
@@ -3285,7 +3545,9 @@
     "source": "linkedin",
     "keywords": [
       "media buyer",
-      "google ads"
+      "google ads",
+      "facebook ads",
+      "linkedin ads"
     ],
     "region": [
       "europe"
@@ -3369,6 +3631,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4473688189",
+    "title": "Senior Paid Media Manager",
+    "company": "Bentley Systems",
+    "location": "Denver Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/senior-paid-media-manager-at-bentley-systems-4473688189",
+    "posted_at": "2026-12-30T04:45:10Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "linkedin ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T22:45:10Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505346202",
     "title": "Junior SEA/Google Ads-Account Manager | E-Commerce (m/w/d) | Frankfurt am Main",
     "company": "Hitaj Digital",
@@ -3389,7 +3674,8 @@
       "google ads",
       "tiktok ads",
       "pinterest ads",
-      "digital marketing"
+      "digital marketing",
+      "linkedin ads"
     ],
     "region": [
       "europe"
@@ -4077,7 +4363,7 @@
     "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-wildcat-media-llc-4506245914",
     "posted_at": "2026-12-29T22:52:10Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -4110,104 +4396,6 @@
     "posted_at": "2026-12-29T22:51:50Z",
     "posted_date_only": false,
     "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T05:51:50Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506257515",
-    "title": "Paid Media (PPC) Manager – Amazon & TikTok Shop (eCommerce)",
-    "company": "Prime Team Agency",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-ppc-manager-%E2%80%93-amazon-tiktok-shop-ecommerce-at-prime-team-agency-4506257515",
-    "posted_at": "2026-12-29T22:35:33Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ppc",
-      "pinterest ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T23:35:33Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507094612",
-    "title": "Product Marketing Strategist, Credit Cards",
-    "company": "Blend",
-    "location": "Wilmington, DE",
-    "url": "https://www.linkedin.com/jobs/view/product-marketing-strategist-credit-cards-at-blend-4507094612",
-    "posted_at": "2026-12-29T22:13:51Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T08:13:51Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507303209",
-    "title": "Digital Marketing Manager",
-    "company": "Casella Waste Systems, Inc.",
-    "location": "Rutland, VT",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-casella-waste-systems-inc-4507303209",
-    "posted_at": "2026-12-29T21:52:17Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing",
-      "demand generation"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T03:52:17Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507307158",
-    "title": "Product Marketing Manager",
-    "company": "Confidential",
-    "location": "Pittsburgh, PA",
-    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-at-confidential-4507307158",
-    "posted_at": "2026-12-29T21:51:50Z",
-    "posted_date_only": false,
-    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,

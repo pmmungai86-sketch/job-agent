@@ -1,50 +1,5 @@
 [
   {
-    "run_at": "2026-12-28T14:09:00Z",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "tiktok ads",
-      "linkedin ads"
-    ],
-    "keywords_total": 40,
-    "location": "United States",
-    "results_seen": {
-      "meta ads@usa": 10,
-      "facebook ads@usa": 10,
-      "tiktok ads@usa": 10,
-      "linkedin ads@usa": 10,
-      "meta ads@europe": 10,
-      "facebook ads@europe": 10,
-      "tiktok ads@europe": 0,
-      "linkedin ads@europe": 10
-    },
-    "new_jobs": 19,
-    "verified_this_run": 0,
-    "remote_ok": 36,
-    "remote_rejected": 100,
-    "pruned_stale": 20,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 1,
-    "remote_classified_by_location": 7,
-    "regions": [
-      "usa",
-      "europe"
-    ],
-    "region_jobs": {
-      "usa": 136,
-      "europe": 36
-    },
-    "agency_jobs": 18,
-    "easy_apply_total": 57,
-    "total_jobs_tracked": 168,
-    "errors": [
-      "[europe/tiktok ads p0] HTTP 429",
-      "[europe/tiktok ads f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-28T15:10:15Z",
     "keywords": [
       "pinterest ads",
@@ -2387,6 +2342,60 @@
       "[europe/microsoft ads f_AL] HTTP 429",
       "[europe/youtube ads p0] HTTP 429",
       "[europe/youtube ads f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-30T22:57:12Z",
+    "keywords": [
+      "meta ads",
+      "facebook ads",
+      "tiktok ads",
+      "linkedin ads"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "meta ads@usa": 10,
+      "facebook ads@usa": 0,
+      "tiktok ads@usa": 0,
+      "linkedin ads@usa": 10,
+      "meta ads@europe": 0,
+      "facebook ads@europe": 10,
+      "tiktok ads@europe": 0,
+      "linkedin ads@europe": 0
+    },
+    "new_jobs": 21,
+    "verified_this_run": 0,
+    "remote_ok": 14,
+    "remote_rejected": 138,
+    "pruned_stale": 8,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 6,
+    "remote_classified_by_location": 6,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 108,
+      "europe": 72
+    },
+    "agency_jobs": 12,
+    "easy_apply_total": 62,
+    "total_jobs_tracked": 180,
+    "errors": [
+      "[usa/meta ads f_AL] HTTP 429",
+      "[usa/facebook ads p0] HTTP 429",
+      "[usa/tiktok ads p0] HTTP 429",
+      "[usa/tiktok ads f_AL] HTTP 429",
+      "[usa/linkedin ads f_AL] HTTP 429",
+      "[europe/meta ads p0] HTTP 429",
+      "[europe/meta ads f_AL] HTTP 429",
+      "[europe/facebook ads f_AL] HTTP 429",
+      "[europe/tiktok ads p0] HTTP 429",
+      "[europe/tiktok ads f_AL] HTTP 429",
+      "[europe/linkedin ads p0] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
