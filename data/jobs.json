@@ -1,5 +1,76 @@
 [
   {
+    "id": "li-4505331863",
+    "title": "Director, Lifecycle Marketing",
+    "company": "Dollar Shave Club",
+    "location": "Durham, NC",
+    "url": "https://www.linkedin.com/jobs/view/director-lifecycle-marketing-at-dollar-shave-club-4505331863",
+    "posted_at": "2026-12-30T05:00:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T07:00:23Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505345260",
+    "title": "Manager, CRM and Loyalty Growth",
+    "company": "Habit Burger & Grill",
+    "location": "Irvine, CA",
+    "url": "https://www.linkedin.com/jobs/view/manager-crm-and-loyalty-growth-at-habit-burger-grill-4505345260",
+    "posted_at": "2026-12-30T05:00:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T07:00:23Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507347072",
+    "title": "Marketing Automation & Lifecycle Specialist",
+    "company": "PrestigePEO",
+    "location": "Denver, CO",
+    "url": "https://www.linkedin.com/jobs/view/marketing-automation-lifecycle-specialist-at-prestigepeo-4507347072",
+    "posted_at": "2026-12-30T04:58:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "marketing automation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T06:58:22Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4500432878",
     "title": "Field Marketing Manager",
     "company": "Cyara",
@@ -10,7 +81,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -217,6 +288,29 @@
     ],
     "found_at": "2026-12-29T23:37:34Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506254851",
+    "title": "Lifecycle Marketing Manager - Retention & Growth",
+    "company": "onXmaps, Inc.",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-retention-growth-at-onxmaps-inc-4506254851",
+    "posted_at": "2026-12-29T23:00:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T07:00:23Z",
     "employer_type": "direct"
   },
   {
@@ -780,6 +874,30 @@
       "europe"
     ],
     "found_at": "2026-12-29T19:55:06Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507092031",
+    "title": "Manager, Marketing Technology(MarTech)",
+    "company": "Aloola.io",
+    "location": "Beverly Hills, CA",
+    "url": "https://www.linkedin.com/jobs/view/manager-marketing-technology-martech-at-aloola-io-4507092031",
+    "posted_at": "2026-12-29T19:00:24Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing automation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T07:00:24Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1648,6 +1766,30 @@
     "apply_verified": true
   },
   {
+    "id": "li-4499472512",
+    "title": "Sr. Marketing Strategist, Lead Lifecycle Management",
+    "company": "Esri",
+    "location": "Redlands, CA",
+    "url": "https://www.linkedin.com/jobs/view/sr-marketing-strategist-lead-lifecycle-management-at-esri-4499472512",
+    "posted_at": "2026-12-29T18:00:24Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing automation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T07:00:24Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4499459931",
     "title": "Paid Social Strategist",
     "company": "Tinuiti",
@@ -1709,7 +1851,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 5,
+    "verify_attempts": 6,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -2032,7 +2174,8 @@
       "usa"
     ],
     "found_at": "2026-12-29T20:40:52Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4505301730",
@@ -2055,7 +2198,8 @@
       "usa"
     ],
     "found_at": "2026-12-29T20:40:52Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4507058931",
@@ -2100,7 +2244,8 @@
     "source": "linkedin",
     "keywords": [
       "lifecycle marketing",
-      "retention marketing"
+      "retention marketing",
+      "marketing automation"
     ],
     "region": [
       "usa"
@@ -3665,7 +3810,8 @@
     "source": "linkedin",
     "keywords": [
       "lifecycle marketing",
-      "retention marketing"
+      "retention marketing",
+      "marketing automation"
     ],
     "region": [
       "usa"
@@ -3706,7 +3852,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-lifecycle-marketing-manager-campaigns-at-network-solutions-4506211769",
     "posted_at": "2026-12-29T14:40:50Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -4737,6 +4883,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4499441662",
+    "title": "Marketing Coordinator",
+    "company": "Chazin",
+    "location": "Nashville, TN",
+    "url": "https://www.linkedin.com/jobs/view/marketing-coordinator-at-chazin-4499441662",
+    "posted_at": "2026-12-29T12:58:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T06:58:22Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4507030386",
     "title": "Junior Digital Marketing Manager",
     "company": "SMEG Deutschland GmbH",
@@ -5148,7 +5317,8 @@
     "keywords": [
       "email marketing",
       "lifecycle marketing",
-      "retention marketing"
+      "retention marketing",
+      "marketing automation"
     ],
     "region": [
       "usa"
@@ -5480,7 +5650,7 @@
     "url": "https://pt.linkedin.com/jobs/view/consultor-de-marketing-digital-automa%C3%A7%C3%A3o-m-f-at-sporting-clube-de-portugal-4505087302",
     "posted_at": "2026-12-29T11:51:44Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -5887,6 +6057,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4497343965",
+    "title": "Demand Generation Manager, ABM & Nurture",
+    "company": "Thatch",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/demand-generation-manager-abm-nurture-at-thatch-4497343965",
+    "posted_at": "2026-12-29T11:00:24Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing automation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T07:00:24Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4494101868",
     "title": "B2B Growth Marketeer Facilicom",
     "company": "Doxa",
@@ -6027,7 +6221,8 @@
       "account-based marketing",
       "lifecycle marketing",
       "retention marketing",
-      "growth marketing"
+      "growth marketing",
+      "marketing automation"
     ],
     "region": [
       "usa"
@@ -6194,7 +6389,7 @@
     "url": "https://www.linkedin.com/jobs/view/sr-growth-marketing-manager-new-products-at-samsara-4491297974",
     "posted_at": "2026-12-29T10:19:19Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -6655,13 +6850,15 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing operations"
+      "marketing operations",
+      "marketing automation"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2026-12-29T11:21:24Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4496825615",
@@ -6809,7 +7006,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing operations"
+      "marketing operations",
+      "marketing automation"
     ],
     "region": [
       "europe"
@@ -7271,97 +7469,5 @@
     "found_at": "2026-12-29T10:25:18Z",
     "employer_type": "direct",
     "apply_verified": true
-  },
-  {
-    "id": "li-4505061493",
-    "title": "Senior Growth Manager",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-growth-manager-at-talenthop-4505061493",
-    "posted_at": "2026-12-29T06:45:34Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "tiktok ads",
-      "pinterest ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T15:45:34Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4505050792",
-    "title": "Performance Marketing Specialist (Google Ads & AI)",
-    "company": "Digital Publications Group",
-    "location": "Thessaloniki, Central Macedonia, Greece",
-    "url": "https://gr.linkedin.com/jobs/view/performance-marketing-specialist-google-ads-ai-at-digital-publications-group-4505050792",
-    "posted_at": "2026-12-29T06:12:48Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid acquisition",
-      "digital performance",
-      "performance marketing",
-      "media buyer",
-      "paid search",
-      "search engine marketing",
-      "ppc",
-      "google ads",
-      "google shopping",
-      "microsoft ads",
-      "youtube ads",
-      "meta ads",
-      "facebook ads",
-      "tiktok ads",
-      "linkedin ads",
-      "user acquisition",
-      "pinterest ads"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T07:12:48Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4462357455",
-    "title": "Orascoptic Sr. Manager, Digital Paid Marketing-Growth & Performance (Madison, WI)",
-    "company": "Orascoptic",
-    "location": "Madison, WI",
-    "url": "https://www.linkedin.com/jobs/view/orascoptic-sr-manager-digital-paid-marketing-growth-performance-madison-wi-at-orascoptic-4462357455",
-    "posted_at": "2026-12-29T06:12:46Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital performance",
-      "growth marketing",
-      "performance marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T07:12:46Z",
-    "apply_verified": true,
-    "employer_type": "direct"
   }
 ]
