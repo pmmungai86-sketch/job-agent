@@ -240,5 +240,53 @@
   {
     "token": "ionos",
     "name": "IONOS"
+  },
+  {
+    "token": "mongodb",
+    "name": "MongoDB"
+  },
+  {
+    "token": "perfectserve",
+    "name": "PerfectServe"
+  },
+  {
+    "token": "mindgruve",
+    "name": "Mindgruve"
+  },
+  {
+    "token": "zoominfo",
+    "name": "ZoomInfo"
+  },
+  {
+    "token": "knowbe4",
+    "name": "KnowBe4"
+  },
+  {
+    "token": "genscript",
+    "name": "GenScript"
+  },
+  {
+    "token": "wolt",
+    "name": "Wolt"
+  },
+  {
+    "token": "voy",
+    "name": "Voy"
+  },
+  {
+    "token": "prove",
+    "name": "Prove"
+  },
+  {
+    "token": "samsara",
+    "name": "Samsara"
+  },
+  {
+    "token": "rithum",
+    "name": "Rithum"
+  },
+  {
+    "token": "tp",
+    "name": "TP"
   }
 ]

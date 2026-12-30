@@ -24,6 +24,54 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505320447",
+    "title": "Paid Media Specialist",
+    "company": "Life Fitness  / Hammer Strength",
+    "location": "Rosemont, IL",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-specialist-at-life-fitness-hammer-strength-4505320447",
+    "posted_at": "2026-12-29T22:54:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T00:54:26Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507305222",
+    "title": "Growth Marketing",
+    "company": "Outtake",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-at-outtake-4507305222",
+    "posted_at": "2026-12-29T22:54:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T00:54:26Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506257515",
     "title": "Paid Media (PPC) Manager – Amazon & TikTok Shop (eCommerce)",
     "company": "Prime Team Agency",
@@ -85,7 +133,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -321,6 +369,78 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4507085375",
+    "title": "PPC Manager, HVAC (Remote, Houston)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-hvac-remote-houston-at-blacksmith-agency-4507085375",
+    "posted_at": "2026-12-29T18:52:25Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "microsoft ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T00:52:25Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507085360",
+    "title": "PPC Manager, HVAC (Remote, Philadelphia)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-hvac-remote-philadelphia-at-blacksmith-agency-4507085360",
+    "posted_at": "2026-12-29T18:52:25Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "microsoft ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T00:52:25Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507083239",
+    "title": "Marketing Specialist",
+    "company": "BCforward",
+    "location": "Sacramento, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-bcforward-4507083239",
+    "posted_at": "2026-12-29T18:52:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "microsoft ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T00:52:25Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4499878157",
     "title": "Manager, Marketing",
     "company": "MongoDB",
@@ -481,7 +601,8 @@
     "keywords": [
       "paid search",
       "search engine marketing",
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "region": [
       "europe"
@@ -581,7 +702,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ppc"
+      "ppc",
+      "microsoft ads"
     ],
     "region": [
       "usa"
@@ -923,6 +1045,30 @@
       "usa"
     ],
     "found_at": "2026-12-29T19:53:04Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4499894599",
+    "title": "Senior Finance Manager, Marketing Finance Data, Analytics & AI",
+    "company": "Microsoft",
+    "location": "Redmond, WA",
+    "url": "https://www.linkedin.com/jobs/view/senior-finance-manager-marketing-finance-data-analytics-ai-at-microsoft-4499894599",
+    "posted_at": "2026-12-29T17:52:25Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "microsoft ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T00:52:25Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1315,7 +1461,8 @@
       "media buyer",
       "paid search",
       "search engine marketing",
-      "ppc"
+      "ppc",
+      "google shopping"
     ],
     "region": [
       "europe"
@@ -1526,6 +1673,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4498650251",
+    "title": "Senior Marketing Data Analyst",
+    "company": "Matrix Service Company",
+    "location": "Greater Houston",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-data-analyst-at-matrix-service-company-4498650251",
+    "posted_at": "2026-12-29T16:52:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance max"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T00:52:24Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4499233472",
     "title": "Responsable marketing acquisition & conversion",
     "company": "Assurances Mutuelles de Picardie - AMP",
@@ -1664,13 +1835,15 @@
     "source": "linkedin",
     "keywords": [
       "performance marketing",
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2026-12-29T22:37:22Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4487913579",
@@ -1688,13 +1861,15 @@
     "source": "linkedin",
     "keywords": [
       "growth marketing",
-      "performance marketing"
+      "performance marketing",
+      "google shopping"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2026-12-29T18:56:24Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4505095293",
@@ -1911,7 +2086,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "search engine marketing"
+      "search engine marketing",
+      "google shopping"
     ],
     "region": [
       "europe"
@@ -2041,7 +2217,8 @@
       "paid search",
       "performance marketing",
       "ppc",
-      "search engine marketing"
+      "search engine marketing",
+      "microsoft ads"
     ],
     "region": [
       "usa"
@@ -2716,6 +2893,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4507034995",
+    "title": "Digital Marketing Specialist – German Speakers Hybrid Role | Lisbon, Portugal - €23.000 A Year",
+    "company": "Avec",
+    "location": "Lisbon, Lisbon, Portugal",
+    "url": "https://pt.linkedin.com/jobs/view/digital-marketing-specialist-%E2%80%93-german-speakers-hybrid-role-lisbon-portugal-%E2%82%AC23-000-a-year-at-avec-4507034995",
+    "posted_at": "2026-12-29T13:58:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "microsoft ads"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-30T00:58:29Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4499835346",
     "title": "EU Sr. Regional Marketing Specialist",
     "company": "GenScript",
@@ -2736,6 +2936,54 @@
       "europe"
     ],
     "found_at": "2026-12-29T19:55:07Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505008453",
+    "title": "Entry Level Marketing and Sales",
+    "company": "Pace Marketing Inc.",
+    "location": "Wilmington, DE",
+    "url": "https://www.linkedin.com/jobs/view/entry-level-marketing-and-sales-at-pace-marketing-inc-4505008453",
+    "posted_at": "2026-12-29T13:52:24Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance max"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T00:52:24Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505007561",
+    "title": "Marketing Campaign Specialist -Entry Level",
+    "company": "Pace Marketing Inc.",
+    "location": "Newark, DE",
+    "url": "https://www.linkedin.com/jobs/view/marketing-campaign-specialist-entry-level-at-pace-marketing-inc-4505007561",
+    "posted_at": "2026-12-29T13:52:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance max"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T00:52:24Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -3206,7 +3454,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google ads"
+      "google ads",
+      "microsoft ads"
     ],
     "region": [
       "europe"
@@ -3406,7 +3655,8 @@
       "google ads",
       "youtube ads",
       "meta ads",
-      "facebook ads"
+      "facebook ads",
+      "google shopping"
     ],
     "region": [
       "europe"
@@ -3487,6 +3737,30 @@
       "europe"
     ],
     "found_at": "2026-12-29T19:55:07Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507037578",
+    "title": "Paid Media Manager",
+    "company": "Workshop Digital",
+    "location": "Cleveland, OH",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-at-workshop-digital-4507037578",
+    "posted_at": "2026-12-29T12:54:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T00:54:26Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -4250,7 +4524,8 @@
       "search engine marketing",
       "ppc",
       "google ads",
-      "microsoft ads"
+      "microsoft ads",
+      "google shopping"
     ],
     "region": [
       "europe"
@@ -4419,6 +4694,30 @@
       "europe"
     ],
     "found_at": "2026-12-29T19:55:06Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507017890",
+    "title": "Growth Manager",
+    "company": "Voluum",
+    "location": "Cracow, Małopolskie, Poland",
+    "url": "https://pl.linkedin.com/jobs/view/growth-manager-at-voluum-4507017890",
+    "posted_at": "2026-12-29T10:54:27Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-30T00:54:27Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -5840,6 +6139,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505107117",
+    "title": "Viral Marketing Specialist",
+    "company": "Duetti",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/viral-marketing-specialist-at-duetti-4505107117",
+    "posted_at": "2026-12-29T04:54:26Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "youtube ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T00:54:26Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505037879",
     "title": "Titre\n            \n                \n                    RESPONSABLE MARKETING ACQUISITION B2B - H/F - CDI",
     "company": "Citeo",
@@ -6085,293 +6408,6 @@
       "europe"
     ],
     "found_at": "2026-12-29T07:12:50Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4502575273",
-    "title": "Marketing & Brand Specialist / On-site",
-    "company": "gpac",
-    "location": "Milwaukee, WI",
-    "url": "https://www.linkedin.com/jobs/view/marketing-brand-specialist-on-site-at-gpac-4502575273",
-    "posted_at": "2026-12-29T00:57:05Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid social",
-      "digital advertising",
-      "facebook ads",
-      "linkedin ads",
-      "pinterest ads",
-      "ppc"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T06:57:05Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506885358",
-    "title": "Social + Brand Marketing Lead",
-    "company": "Pylon",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/social-%2B-brand-marketing-lead-at-pylon-4506885358",
-    "posted_at": "2026-12-29T00:47:25Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "social media advertising"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T16:47:25Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505099323",
-    "title": "Senior Social Media Buyer",
-    "company": "TNT Growth",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/senior-social-media-buyer-at-tnt-growth-4505099323",
-    "posted_at": "2026-12-29T00:45:36Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads",
-      "pinterest ads",
-      "paid media"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T15:45:36Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505810947",
-    "title": "B2B Marketing & Events Specialist",
-    "company": "e123",
-    "location": "Charlotte, NC",
-    "url": "https://www.linkedin.com/jobs/view/b2b-marketing-events-specialist-at-e123-4505810947",
-    "posted_at": "2026-12-29T00:30:22Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "b2b marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T09:30:22Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506874576",
-    "title": "Director of Digital Marketing",
-    "company": "Showpad",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/director-of-digital-marketing-at-showpad-4506874576",
-    "posted_at": "2026-12-29T00:29:45Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T08:29:45Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504603446",
-    "title": "16190 - Senior Marketing Manager - GA - On Site",
-    "company": "Vensure Employer Solutions",
-    "location": "Duluth, GA",
-    "url": "https://www.linkedin.com/jobs/view/16190-senior-marketing-manager-ga-on-site-at-vensure-employer-solutions-4504603446",
-    "posted_at": "2026-12-29T00:29:43Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T08:29:43Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505826419",
-    "title": "Public Sector Marketing Manager",
-    "company": "Sonatype",
-    "location": "Washington, DC",
-    "url": "https://www.linkedin.com/jobs/view/public-sector-marketing-manager-at-sonatype-4505826419",
-    "posted_at": "2026-12-29T00:12:47Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager",
-      "demand generation",
-      "account-based marketing",
-      "b2b marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T07:12:47Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506870814",
-    "title": "Director of Digital Marketing",
-    "company": "ParkingPass",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/director-of-digital-marketing-at-parkingpass-4506870814",
-    "posted_at": "2026-12-29T00:12:46Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital performance",
-      "growth marketing",
-      "user acquisition",
-      "search engine marketing",
-      "google shopping",
-      "ppc"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T07:12:46Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506245914",
-    "title": "Digital Marketing Specialist",
-    "company": "Wildcat Media LLC",
-    "location": "Schaumburg, IL",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-wildcat-media-llc-4506245914",
-    "posted_at": "2026-12-29T00:00:00Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "paid search",
-      "ppc",
-      "google ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T22:33:19Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505830259",
-    "title": "Digital Marketing & Content Specialist",
-    "company": "Myers Marketing Management",
-    "location": "Tulsa Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-content-specialist-at-myers-marketing-management-4505830259",
-    "posted_at": "2026-12-28T23:57:05Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid social",
-      "digital advertising",
-      "digital marketing",
-      "microsoft ads",
-      "youtube ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T06:57:05Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4502775803",
-    "title": "Consultant Senior Salesforce Marketing Cloud F/H",
-    "company": "KPMG France",
-    "location": "Courbevoie, Île-de-France, France",
-    "url": "https://fr.linkedin.com/jobs/view/consultant-senior-salesforce-marketing-cloud-f-h-at-kpmg-france-4502775803",
-    "posted_at": "2026-12-28T23:42:55Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing automation",
-      "marketing operations"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T20:42:55Z",
     "apply_verified": true,
     "employer_type": "direct"
   }

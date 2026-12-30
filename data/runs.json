@@ -1,41 +1,5 @@
 [
   {
-    "run_at": "2026-12-27T19:39:27Z",
-    "keywords": [
-      "customer acquisition",
-      "user acquisition",
-      "account-based marketing",
-      "b2b marketing",
-      "ecommerce marketing",
-      "retail media"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "customer acquisition": 10,
-      "user acquisition": 10,
-      "account-based marketing": 10,
-      "b2b marketing": 10,
-      "ecommerce marketing": 10,
-      "retail media": 10
-    },
-    "new_jobs": 16,
-    "verified_this_run": 2,
-    "remote_ok": 15,
-    "remote_rejected": 91,
-    "pruned_stale": 13,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 1,
-    "remote_classified_by_location": 7,
-    "agency_jobs": 10,
-    "easy_apply_total": 42,
-    "total_jobs_tracked": 117,
-    "errors": [
-      "[ecommerce marketing f_AL] HTTP 429",
-      "[verify li-4505514875] HTTP 404"
-    ]
-  },
-  {
     "run_at": "2026-12-27T20:41:52Z",
     "keywords": [
       "email marketing",
@@ -2144,6 +2108,54 @@
       "[europe/sem f_AL] HTTP 429",
       "[europe/ppc p0] HTTP 429",
       "[europe/google ads f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-30T01:06:41Z",
+    "keywords": [
+      "google shopping",
+      "performance max",
+      "microsoft ads",
+      "youtube ads"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "google shopping@usa": 0,
+      "performance max@usa": 10,
+      "microsoft ads@usa": 10,
+      "youtube ads@usa": 10,
+      "google shopping@europe": 10,
+      "performance max@europe": 10,
+      "microsoft ads@europe": 9,
+      "youtube ads@europe": 0
+    },
+    "new_jobs": 22,
+    "verified_this_run": 0,
+    "remote_ok": 36,
+    "remote_rejected": 187,
+    "pruned_stale": 15,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 5,
+    "remote_classified_by_location": 12,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 140,
+      "europe": 115
+    },
+    "agency_jobs": 9,
+    "easy_apply_total": 106,
+    "total_jobs_tracked": 255,
+    "errors": [
+      "[usa/google shopping p0] HTTP 429",
+      "[usa/google shopping f_AL] HTTP 429",
+      "[europe/microsoft ads f_AL] HTTP 429",
+      "[europe/youtube ads p0] HTTP 429",
+      "[europe/youtube ads f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
