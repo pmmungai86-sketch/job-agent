@@ -1,5 +1,99 @@
 [
   {
+    "id": "li-4505384445",
+    "title": "Performance Marketing Manager",
+    "company": "People Partner Sweden AB",
+    "location": "Greater Stockholm Metropolitan Area",
+    "url": "https://se.linkedin.com/jobs/view/performance-marketing-manager-at-people-partner-sweden-ab-4505384445",
+    "posted_at": "2026-12-30T15:36:08Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-30T15:49:08Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4485839478",
+    "title": "Chef de projet Growth Marketing Acquisition & Data",
+    "company": "Nexity",
+    "location": "Nice, Provence-Alpes-Côte d'Azur, France",
+    "url": "https://fr.linkedin.com/jobs/view/chef-de-projet-growth-marketing-acquisition-data-at-nexity-4485839478",
+    "posted_at": "2026-12-30T15:06:07Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-30T15:49:07Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507378554",
+    "title": "Senior Growth Specialist (Allegro Klik)",
+    "company": "Allegro",
+    "location": "Warsaw, Mazowieckie, Poland",
+    "url": "https://pl.linkedin.com/jobs/view/senior-growth-specialist-allegro-klik-at-allegro-4507378554",
+    "posted_at": "2026-12-30T14:49:08Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-30T15:49:08Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4490944953",
+    "title": "Demand Generation Lead",
+    "company": "Vendelux",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/demand-generation-lead-at-vendelux-4490944953",
+    "posted_at": "2026-12-30T14:45:04Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T15:45:04Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4497939609",
     "title": "Director & Team Lead, Paid Search",
     "company": "s360",
@@ -61,7 +155,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -81,11 +176,12 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing manager"
+      "marketing manager",
+      "demand generation"
     ],
     "region": [
       "europe"
@@ -109,7 +205,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing manager"
+      "marketing manager",
+      "demand generation"
     ],
     "region": [
       "usa"
@@ -143,6 +240,77 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4500246838",
+    "title": "Senior Performance Marketing Manager (all genders)",
+    "company": "Holidu",
+    "location": "Munich, Bavaria, Germany",
+    "url": "https://de.linkedin.com/jobs/view/senior-performance-marketing-manager-all-genders-at-holidu-4500246838",
+    "posted_at": "2026-12-30T13:49:08Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-30T15:49:08Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4491501896",
+    "title": "Integrated Marketing Manager",
+    "company": "Cognite",
+    "location": "Phoenix, AZ",
+    "url": "https://www.linkedin.com/jobs/view/integrated-marketing-manager-at-cognite-4491501896",
+    "posted_at": "2026-12-30T13:45:04Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T15:45:04Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4483236508",
+    "title": "Senior Account Based Marketing (ABM) Specialist",
+    "company": "MaintainX",
+    "location": "Raleigh, NC",
+    "url": "https://www.linkedin.com/jobs/view/senior-account-based-marketing-abm-specialist-at-maintainx-4483236508",
+    "posted_at": "2026-12-30T13:45:04Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T15:45:04Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4500021663",
     "title": "Digital Marketing & Demand Generation Specialist",
     "company": "SentriLock",
@@ -157,7 +325,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital advertising"
+      "digital advertising",
+      "demand generation"
     ],
     "region": [
       "usa"
@@ -347,7 +516,8 @@
     "source": "linkedin",
     "keywords": [
       "digital advertising",
-      "digital marketing"
+      "digital marketing",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -377,6 +547,54 @@
       "usa"
     ],
     "found_at": "2026-12-30T14:49:15Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505366401",
+    "title": "Performance-Marketing-Manager/in B2B Remote (m/w/d) 20h/w",
+    "company": "uNaice GmbH",
+    "location": "Germany",
+    "url": "https://de.linkedin.com/jobs/view/performance-marketing-manager-in-b2b-remote-m-w-d-20h-w-at-unaice-gmbh-4505366401",
+    "posted_at": "2026-12-30T11:49:07Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-30T15:49:07Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4491194244",
+    "title": "Global Commercial Marketing Manager, Demand Gen & ABM",
+    "company": "Qualcomm",
+    "location": "San Diego, CA",
+    "url": "https://www.linkedin.com/jobs/view/global-commercial-marketing-manager-demand-gen-abm-at-qualcomm-4491194244",
+    "posted_at": "2026-12-30T11:45:04Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T15:45:04Z",
+    "apply_verified": true,
     "employer_type": "direct"
   },
   {
@@ -419,7 +637,8 @@
     "source": "linkedin",
     "keywords": [
       "digital advertising",
-      "digital marketing"
+      "digital marketing",
+      "demand generation"
     ],
     "region": [
       "europe"
@@ -536,7 +755,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -954,18 +1173,67 @@
     "posted_at": "2026-12-30T09:57:20Z",
     "posted_date_only": false,
     "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing manager"
+      "marketing manager",
+      "demand generation"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2026-12-30T14:57:20Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505351689",
+    "title": "Head of Marketing (AI first) - B2B Demand Generation & Growth (m/w/d) - Remote",
+    "company": "ZEP",
+    "location": "Germany",
+    "url": "https://de.linkedin.com/jobs/view/head-of-marketing-ai-first-b2b-demand-generation-growth-m-w-d-remote-at-zep-4505351689",
+    "posted_at": "2026-12-30T09:49:07Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-30T15:49:07Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4475860787",
+    "title": "Demand Generation Manager",
+    "company": "Manhattan Associates",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/demand-generation-manager-at-manhattan-associates-4475860787",
+    "posted_at": "2026-12-30T09:45:04Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T15:45:04Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1027,7 +1295,7 @@
     "easy_apply": true,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1424,7 +1692,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "demand generation"
     ],
     "region": [
       "usa"
@@ -1898,7 +2167,8 @@
     "keywords": [
       "google ads",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "demand generation"
     ],
     "region": [
       "usa"
@@ -2016,7 +2286,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "growth marketing"
+      "growth marketing",
+      "demand generation"
     ],
     "region": [
       "usa"
@@ -2270,7 +2541,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "demand generation"
     ],
     "region": [
       "usa"
@@ -3184,6 +3456,30 @@
       "europe"
     ],
     "found_at": "2026-12-29T21:49:33Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506248009",
+    "title": "Demand Generation Specialist",
+    "company": "WellnessMats",
+    "location": "Troy, MI",
+    "url": "https://www.linkedin.com/jobs/view/demand-generation-specialist-at-wellnessmats-4506248009",
+    "posted_at": "2026-12-29T18:45:05Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T15:45:05Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -4873,7 +5169,7 @@
     "url": "https://fr.linkedin.com/jobs/view/responsable-marketing-acquisition-conversion-at-assurances-mutuelles-de-picardie-amp-4499233472",
     "posted_at": "2026-12-29T16:51:45Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -4884,7 +5180,8 @@
       "growth marketing",
       "user acquisition",
       "demand generation",
-      "account-based marketing"
+      "account-based marketing",
+      "lead generation"
     ],
     "region": [
       "europe"
@@ -4934,7 +5231,8 @@
     "source": "linkedin",
     "keywords": [
       "digital marketing",
-      "marketing manager"
+      "marketing manager",
+      "demand generation"
     ],
     "region": [
       "usa"
@@ -5251,7 +5549,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-growth-marketing-at-the-phoenix-group-4495427484",
     "posted_at": "2026-12-29T15:50:22Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -5295,244 +5593,6 @@
       "usa"
     ],
     "found_at": "2026-12-29T16:49:26Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4058642392",
-    "title": "Digital Media Buyer",
-    "company": "ReachMobi",
-    "location": "Bonita Springs, FL",
-    "url": "https://www.linkedin.com/jobs/view/digital-media-buyer-at-reachmobi-4058642392",
-    "posted_at": "2026-12-29T15:43:41Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid acquisition",
-      "meta ads",
-      "user acquisition"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T17:43:41Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4499409842",
-    "title": "Senior Growth Ops",
-    "company": "Pennylane",
-    "location": "Paris, Île-de-France, France",
-    "url": "https://fr.linkedin.com/jobs/view/senior-growth-ops-at-pennylane-4499409842",
-    "posted_at": "2026-12-29T15:43:31Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T21:43:31Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4496468962",
-    "title": "Engagement Marketing Lead, Core Program",
-    "company": "Block",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/engagement-marketing-lead-core-program-at-block-4496468962",
-    "posted_at": "2026-12-29T15:40:51Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing",
-      "retention marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T20:40:51Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4481456864",
-    "title": "Senior Google Shopping & Product Feed Manager (m/f/d)",
-    "company": "Redcare Pharmacy",
-    "location": "Berlin, Berlin, Germany",
-    "url": "https://de.linkedin.com/jobs/view/senior-google-shopping-product-feed-manager-m-f-d-at-redcare-pharmacy-4481456864",
-    "posted_at": "2026-12-29T15:39:35Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing",
-      "google shopping"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T23:39:35Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505307085",
-    "title": "Marketing Manager",
-    "company": "Windsor America",
-    "location": "North Little Rock, AR",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-windsor-america-4505307085",
-    "posted_at": "2026-12-29T15:35:21Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search",
-      "ppc"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T22:35:21Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4331570366",
-    "title": "Senior Digital Media Buyer",
-    "company": "ReachMobi",
-    "location": "Bonita Springs, FL",
-    "url": "https://www.linkedin.com/jobs/view/senior-digital-media-buyer-at-reachmobi-4331570366",
-    "posted_at": "2026-12-29T15:33:20Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media",
-      "digital advertising",
-      "user acquisition"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T22:33:20Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506214557",
-    "title": "Performance Marketing Manager",
-    "company": "Slogan Technology Solutions LLC",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-slogan-technology-solutions-llc-4506214557",
-    "posted_at": "2026-12-29T15:33:19Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "paid search",
-      "search engine marketing",
-      "google ads",
-      "digital performance",
-      "ppc",
-      "google shopping"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T22:33:19Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505087979",
-    "title": "Performance Marketing Specialist - Facebook Ads, Google Ads",
-    "company": "Alpha Zone",
-    "location": "Warsaw, Mazowieckie, Poland",
-    "url": "https://pl.linkedin.com/jobs/view/performance-marketing-specialist-facebook-ads-google-ads-at-alpha-zone-4505087979",
-    "posted_at": "2026-12-29T15:12:38Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "media buyer",
-      "paid social"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T15:45:38Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4457367854",
-    "title": "PPC Manager (Remote US) - Future Opening",
-    "company": "Directive",
-    "location": "Tampa, FL",
-    "url": "https://www.linkedin.com/jobs/view/ppc-manager-remote-us-future-opening-at-directive-4457367854",
-    "posted_at": "2026-12-29T15:00:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "linkedin ads",
-      "paid acquisition",
-      "paid search",
-      "performance marketing",
-      "ppc",
-      "search engine marketing",
-      "microsoft ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T15:45:37Z",
     "apply_verified": true,
     "employer_type": "direct"
   }

@@ -1,48 +1,5 @@
 [
   {
-    "run_at": "2026-12-28T09:38:26Z",
-    "keywords": [
-      "fractional marketing",
-      "performance marketing",
-      "paid media",
-      "media buyer"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "fractional marketing@usa": 10,
-      "performance marketing@usa": 10,
-      "paid media@usa": 10,
-      "media buyer@usa": 10,
-      "fractional marketing@europe": 8,
-      "performance marketing@europe": 10,
-      "paid media@europe": 10,
-      "media buyer@europe": 10
-    },
-    "new_jobs": 32,
-    "verified_this_run": 0,
-    "remote_ok": 36,
-    "remote_rejected": 134,
-    "pruned_stale": 9,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 6,
-    "remote_classified_by_location": 17,
-    "regions": [
-      "usa",
-      "europe"
-    ],
-    "region_jobs": {
-      "usa": 178,
-      "europe": 21
-    },
-    "agency_jobs": 18,
-    "easy_apply_total": 65,
-    "total_jobs_tracked": 196,
-    "errors": [
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-28T10:05:47Z",
     "keywords": [
       "paid search",
@@ -2317,6 +2274,55 @@
       "[europe/digital performance p0] HTTP 429",
       "[europe/digital performance f_AL] HTTP 429",
       "[europe/marketing manager p0] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-30T15:56:27Z",
+    "keywords": [
+      "demand generation",
+      "lead generation",
+      "growth marketing",
+      "customer acquisition"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "demand generation@usa": 10,
+      "lead generation@usa": 10,
+      "growth marketing@usa": 0,
+      "customer acquisition@usa": 10,
+      "demand generation@europe": 0,
+      "lead generation@europe": 10,
+      "growth marketing@europe": 10,
+      "customer acquisition@europe": 10
+    },
+    "new_jobs": 19,
+    "verified_this_run": 1,
+    "remote_ok": 39,
+    "remote_rejected": 158,
+    "pruned_stale": 13,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 3,
+    "remote_classified_by_location": 10,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 143,
+      "europe": 81
+    },
+    "agency_jobs": 7,
+    "easy_apply_total": 88,
+    "total_jobs_tracked": 224,
+    "errors": [
+      "[usa/lead generation f_AL] HTTP 429",
+      "[usa/growth marketing p0] HTTP 429",
+      "[usa/growth marketing f_AL] HTTP 429",
+      "[usa/customer acquisition f_AL] HTTP 429",
+      "[europe/demand generation p0] HTTP 429",
+      "[europe/growth marketing f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
