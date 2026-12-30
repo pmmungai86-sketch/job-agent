@@ -1,5 +1,54 @@
 [
   {
+    "id": "li-4506512606",
+    "title": "Head of Paid Media (Netherlands-based)",
+    "company": "RZ HR Studio",
+    "location": "Amsterdam, North Holland, Netherlands",
+    "url": "https://nl.linkedin.com/jobs/view/head-of-paid-media-netherlands-based-at-rz-hr-studio-4506512606",
+    "posted_at": "2026-12-30T10:23:37Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-30T10:25:37Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505363422",
+    "title": "Digital Marketing & E-commerce Manager",
+    "company": "Findigital",
+    "location": "Marousi, Attiki, Greece",
+    "url": "https://gr.linkedin.com/jobs/view/digital-marketing-e-commerce-manager-at-findigital-4505363422",
+    "posted_at": "2026-12-30T10:14:36Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing",
+      "google ads"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-30T10:23:36Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505359427",
     "title": "Account Manager Performance Marketing (m/w/d)",
     "company": "SPCTR.",
@@ -15,7 +64,9 @@
     "source": "linkedin",
     "keywords": [
       "paid media",
-      "media buyer"
+      "media buyer",
+      "search engine marketing",
+      "ppc"
     ],
     "region": [
       "europe"
@@ -39,7 +90,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "media buyer"
+      "media buyer",
+      "search engine marketing",
+      "google ads"
     ],
     "region": [
       "europe"
@@ -63,13 +116,17 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid search"
+      "paid search",
+      "search engine marketing",
+      "google ads",
+      "ppc"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2026-12-30T09:25:45Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4506296547",
@@ -292,20 +349,24 @@
     "url": "https://de.linkedin.com/jobs/view/junior-sea-google-ads-account-manager-e-commerce-m-w-d-frankfurt-am-main-at-hitaj-digital-4505346202",
     "posted_at": "2026-12-30T04:25:45Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid search"
+      "paid search",
+      "search engine marketing",
+      "ppc",
+      "google ads"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2026-12-30T09:25:45Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4505329866",
@@ -328,6 +389,30 @@
       "europe"
     ],
     "found_at": "2026-12-30T08:19:54Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4502575273",
+    "title": "Marketing & Brand Specialist / On-site",
+    "company": "gpac",
+    "location": "Milwaukee, WI",
+    "url": "https://www.linkedin.com/jobs/view/marketing-brand-specialist-on-site-at-gpac-4502575273",
+    "posted_at": "2026-12-30T04:19:34Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ppc"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T10:19:34Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -401,6 +486,32 @@
     ],
     "found_at": "2026-12-30T05:49:49Z",
     "employer_type": "direct"
+  },
+  {
+    "id": "li-4506273677",
+    "title": "Search Marketing Specialist",
+    "company": "24 Seven Talent",
+    "location": "Los Angeles, CA",
+    "url": "https://www.linkedin.com/jobs/view/search-marketing-specialist-at-24-seven-talent-4506273677",
+    "posted_at": "2026-12-30T01:17:33Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing",
+      "ppc",
+      "google ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T10:17:33Z",
+    "apply_verified": true,
+    "employer_type": "agency"
   },
   {
     "id": "li-4502408784",
@@ -908,7 +1019,9 @@
       "digital advertising",
       "digital performance",
       "digital marketing",
-      "paid search"
+      "paid search",
+      "ppc",
+      "google ads"
     ],
     "region": [
       "usa"
@@ -1063,7 +1176,8 @@
       "digital advertising",
       "paid acquisition",
       "digital performance",
-      "paid media"
+      "paid media",
+      "google ads"
     ],
     "region": [
       "europe"
@@ -1539,7 +1653,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "microsoft ads"
+      "microsoft ads",
+      "google ads"
     ],
     "region": [
       "usa"
@@ -1563,7 +1678,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "microsoft ads"
+      "microsoft ads",
+      "google ads"
     ],
     "region": [
       "usa"
@@ -1872,7 +1988,7 @@
     "url": "https://de.linkedin.com/jobs/view/senior-paid-media-specialist-at-datasite-4505305661",
     "posted_at": "2026-12-29T18:41:23Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -1962,7 +2078,8 @@
     "source": "linkedin",
     "keywords": [
       "ppc",
-      "microsoft ads"
+      "microsoft ads",
+      "google ads"
     ],
     "region": [
       "usa"
@@ -2196,6 +2313,126 @@
     "found_at": "2026-12-29T18:56:24Z",
     "employer_type": "direct",
     "apply_verified": true
+  },
+  {
+    "id": "li-4507083380",
+    "title": "PPC Manager, Senior Living (Remote, Salt Lake City)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/ppc-manager-senior-living-remote-salt-lake-city-at-blacksmith-agency-4507083380",
+    "posted_at": "2026-12-29T18:21:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T10:21:35Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507072667",
+    "title": "Digital Advertising Manager (Remote, Miami)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-advertising-manager-remote-miami-at-blacksmith-agency-4507072667",
+    "posted_at": "2026-12-29T18:21:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T10:21:35Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507073611",
+    "title": "Performance Marketing Manager (Remote, Salt Lake City)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-remote-salt-lake-city-at-blacksmith-agency-4507073611",
+    "posted_at": "2026-12-29T18:21:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T10:21:35Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507078613",
+    "title": "Google Ads Specialist (Remote, Charlotte)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/google-ads-specialist-remote-charlotte-at-blacksmith-agency-4507078613",
+    "posted_at": "2026-12-29T18:21:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T10:21:35Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507091081",
+    "title": "Digital Advertising Manager (Remote, Orlando)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-advertising-manager-remote-orlando-at-blacksmith-agency-4507091081",
+    "posted_at": "2026-12-29T18:21:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T10:21:35Z",
+    "apply_verified": true,
+    "employer_type": "direct"
   },
   {
     "id": "li-4507086116",
@@ -2827,7 +3064,8 @@
       "paid acquisition",
       "media buyer",
       "paid search",
-      "paid media"
+      "paid media",
+      "ppc"
     ],
     "region": [
       "europe"
@@ -2852,7 +3090,8 @@
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "ppc"
+      "ppc",
+      "search engine marketing"
     ],
     "region": [
       "usa"
@@ -2943,6 +3182,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4506502614",
+    "title": "Performance Marketing Specialist",
+    "company": "Leadtech Group",
+    "location": "Barcelona, Catalonia, Spain",
+    "url": "https://es.linkedin.com/jobs/view/performance-marketing-specialist-at-leadtech-group-4506502614",
+    "posted_at": "2026-12-29T17:27:38Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-30T10:27:38Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506232667",
     "title": "Senior Media Buyer Meta",
     "company": "Jobgether",
@@ -2969,7 +3232,8 @@
       "pinterest ads",
       "paid social",
       "social media advertising",
-      "paid media"
+      "paid media",
+      "google ads"
     ],
     "region": [
       "europe"
@@ -3376,7 +3640,8 @@
     "keywords": [
       "performance marketing",
       "google ads",
-      "google shopping"
+      "google shopping",
+      "ppc"
     ],
     "region": [
       "europe"
@@ -3721,7 +3986,7 @@
     "url": "https://de.linkedin.com/jobs/view/senior-google-shopping-product-feed-manager-m-f-d-at-redcare-pharmacy-4481456864",
     "posted_at": "2026-12-29T15:39:35Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3753,7 +4018,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid search"
+      "paid search",
+      "ppc"
     ],
     "region": [
       "usa"
@@ -3807,7 +4073,8 @@
       "paid search",
       "search engine marketing",
       "google ads",
-      "digital performance"
+      "digital performance",
+      "ppc"
     ],
     "region": [
       "usa"
@@ -4993,7 +5260,8 @@
       "paid search",
       "ppc",
       "pinterest ads",
-      "paid media"
+      "paid media",
+      "google ads"
     ],
     "region": [
       "europe"
@@ -5172,7 +5440,8 @@
       "ecommerce marketing",
       "meta ads",
       "paid social",
-      "user acquisition"
+      "user acquisition",
+      "ppc"
     ],
     "region": [
       "usa"
@@ -5278,7 +5547,8 @@
       "europe"
     ],
     "found_at": "2026-12-29T23:41:36Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4505088613",
@@ -5460,6 +5730,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4498646772",
+    "title": "Performance Marketing Specialist",
+    "company": "Xplor Technologies",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-specialist-at-xplor-technologies-4498646772",
+    "posted_at": "2026-12-29T13:21:35Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-30T10:21:35Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4507052085",
     "title": "Especialista en Marketing Digital y Paid Media",
     "company": "FRANQUISHOP",
@@ -5467,7 +5761,7 @@
     "url": "https://es.linkedin.com/jobs/view/especialista-en-marketing-digital-y-paid-media-at-franquishop-4507052085",
     "posted_at": "2026-12-29T13:04:18Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -6991,434 +7285,6 @@
       "europe"
     ],
     "found_at": "2026-12-29T11:29:28Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4499284330",
-    "title": "Marketing Technology Manager",
-    "company": "Kilpatrick Townsend & Stockton LLP",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-technology-manager-at-kilpatrick-townsend-stockton-llp-4499284330",
-    "posted_at": "2026-12-29T10:21:24Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T11:21:24Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4496820787",
-    "title": "Manager Enterprise Paid Media",
-    "company": "Covista",
-    "location": "Greater Minneapolis-St. Paul Area",
-    "url": "https://www.linkedin.com/jobs/view/manager-enterprise-paid-media-at-covista-4496820787",
-    "posted_at": "2026-12-29T10:19:42Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T09:19:42Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4491297974",
-    "title": "Sr. Growth Marketing Manager - New Products",
-    "company": "Samsara",
-    "location": "San Francisco, CA",
-    "url": "https://www.linkedin.com/jobs/view/sr-growth-marketing-manager-new-products-at-samsara-4491297974",
-    "posted_at": "2026-12-29T10:19:19Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing",
-      "growth marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T10:25:19Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504887141",
-    "title": "Especialista Junior en Paid Media i Analítica - Marketing Digital (GIRONA)",
-    "company": "BizMarketing",
-    "location": "Girona, Catalonia, Spain",
-    "url": "https://es.linkedin.com/jobs/view/especialista-junior-en-paid-media-i-anal%C3%ADtica-marketing-digital-girona-at-bizmarketing-4504887141",
-    "posted_at": "2026-12-29T10:16:43Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T12:16:43Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4473870674",
-    "title": "Manager, Commerce SEM",
-    "company": "Flywheel",
-    "location": "Atlanta, GA",
-    "url": "https://www.linkedin.com/jobs/view/manager-commerce-sem-at-flywheel-4473870674",
-    "posted_at": "2026-12-29T10:16:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search",
-      "search engine marketing",
-      "ecommerce marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T12:16:40Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4473864993",
-    "title": "Director, Commerce SEM",
-    "company": "Flywheel",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/director-commerce-sem-at-flywheel-4473864993",
-    "posted_at": "2026-12-29T10:16:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T12:16:40Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4498640745",
-    "title": "Senior Digital Advertising Coordinator",
-    "company": "Acadia Healthcare",
-    "location": "Franklin, TN",
-    "url": "https://www.linkedin.com/jobs/view/senior-digital-advertising-coordinator-at-acadia-healthcare-4498640745",
-    "posted_at": "2026-12-29T10:14:39Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "ppc"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T12:14:39Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4483748266",
-    "title": "Senior Growth Marketing Manager",
-    "company": "Rithum",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-growth-marketing-manager-at-rithum-4483748266",
-    "posted_at": "2026-12-29T10:14:37Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "search engine marketing",
-      "google ads",
-      "google shopping",
-      "growth marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T12:14:37Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4499497455",
-    "title": "Supervisor, Paid Social (Just Bare Chicken)",
-    "company": "Canvas Worldwide",
-    "location": "El Segundo, CA",
-    "url": "https://www.linkedin.com/jobs/view/supervisor-paid-social-just-bare-chicken-at-canvas-worldwide-4499497455",
-    "posted_at": "2026-12-29T09:56:43Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads",
-      "paid social"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T01:56:43Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4507028143",
-    "title": "Técnico/a de Marketing B2B",
-    "company": "Koxka",
-    "location": "Pamplona, Chartered Community of Navarre, Spain",
-    "url": "https://es.linkedin.com/jobs/view/t%C3%A9cnico-a-de-marketing-b2b-at-koxka-4507028143",
-    "posted_at": "2026-12-29T09:55:07Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing",
-      "account-based marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T19:55:07Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4499288957",
-    "title": "Sr Product Marketing Manager-US",
-    "company": "Certinia",
-    "location": "Austin, TX",
-    "url": "https://www.linkedin.com/jobs/view/sr-product-marketing-manager-us-at-certinia-4499288957",
-    "posted_at": "2026-12-29T09:53:04Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-29T19:53:04Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4493387573",
-    "title": "Email Marketing Specialist",
-    "company": "Digital Silk - Growing Brands Online",
-    "location": "Madrid, Community of Madrid, Spain",
-    "url": "https://es.linkedin.com/jobs/view/email-marketing-specialist-at-digital-silk-growing-brands-online-4493387573",
-    "posted_at": "2026-12-29T09:52:22Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "lifecycle marketing",
-      "marketing automation"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T10:27:22Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4499464322",
-    "title": "Responsable Marketing digital B2B F/H",
-    "company": "Fnac Darty",
-    "location": "Ivry-sur-Seine, Île-de-France, France",
-    "url": "https://fr.linkedin.com/jobs/view/responsable-marketing-digital-b2b-f-h-at-fnac-darty-4499464322",
-    "posted_at": "2026-12-29T09:51:44Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing",
-      "ecommerce marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T17:51:44Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4495979557",
-    "title": "Creative Strategist - Performance & Growth",
-    "company": "E-commerce Recruit",
-    "location": "Borås, Västra Götaland County, Sweden",
-    "url": "https://se.linkedin.com/jobs/view/creative-strategist-performance-growth-at-e-commerce-recruit-4495979557",
-    "posted_at": "2026-12-29T09:45:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads",
-      "paid social",
-      "ecommerce marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T15:45:40Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505009015",
-    "title": "CRM & Marketing Automation Expert",
-    "company": "Sportofino",
-    "location": "Poznań, Wielkopolskie, Poland",
-    "url": "https://pl.linkedin.com/jobs/view/crm-marketing-automation-expert-at-sportofino-4505009015",
-    "posted_at": "2026-12-29T09:40:22Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "marketing automation",
-      "marketing operations"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T10:27:22Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505863654",
-    "title": "Salesforce Marketing Cloud Dev (100% REMOTE)",
-    "company": "KCS iT",
-    "location": "Lisbon Metropolitan Area",
-    "url": "https://pt.linkedin.com/jobs/view/salesforce-marketing-cloud-dev-100%25-remote-at-kcs-it-4505863654",
-    "posted_at": "2026-12-29T09:31:24Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing automation",
-      "email marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T10:31:24Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505856884",
-    "title": "Senior marketing- en communicatiemedewerker",
-    "company": "Orthocenter",
-    "location": "Purmerend, North Holland, Netherlands",
-    "url": "https://nl.linkedin.com/jobs/view/senior-marketing-en-communicatiemedewerker-at-orthocenter-4505856884",
-    "posted_at": "2026-12-29T09:29:29Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-29T11:29:29Z",
     "apply_verified": true,
     "employer_type": "direct"
   }

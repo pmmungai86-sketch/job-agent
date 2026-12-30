@@ -1,42 +1,5 @@
 [
   {
-    "run_at": "2026-12-28T04:48:18Z",
-    "keywords": [
-      "retention marketing",
-      "marketing automation",
-      "marketing operations",
-      "martech",
-      "ai marketing",
-      "hubspot marketing"
-    ],
-    "keywords_total": 45,
-    "location": "United States",
-    "results_seen": {
-      "retention marketing": 0,
-      "marketing automation": 10,
-      "marketing operations": 10,
-      "martech": 10,
-      "ai marketing": 10,
-      "hubspot marketing": 10
-    },
-    "new_jobs": 16,
-    "verified_this_run": 0,
-    "remote_ok": 30,
-    "remote_rejected": 121,
-    "pruned_stale": 5,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 5,
-    "remote_classified_by_location": 5,
-    "agency_jobs": 14,
-    "easy_apply_total": 49,
-    "total_jobs_tracked": 170,
-    "errors": [
-      "[retention marketing p0] HTTP 429",
-      "[marketing automation f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-28T06:09:50Z",
     "keywords": [
       "gohighlevel",
@@ -2260,6 +2223,54 @@
       "[europe/performance marketing f_AL] HTTP 429",
       "[europe/media buyer p0] HTTP 429",
       "[europe/paid search f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-30T10:33:38Z",
+    "keywords": [
+      "search engine marketing",
+      "sem",
+      "ppc",
+      "google ads"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "search engine marketing@usa": 10,
+      "sem@usa": 0,
+      "ppc@usa": 10,
+      "google ads@usa": 10,
+      "search engine marketing@europe": 10,
+      "sem@europe": 0,
+      "ppc@europe": 10,
+      "google ads@europe": 10
+    },
+    "new_jobs": 20,
+    "verified_this_run": 0,
+    "remote_ok": 43,
+    "remote_rejected": 205,
+    "pruned_stale": 21,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 5,
+    "remote_classified_by_location": 10,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 183,
+      "europe": 105
+    },
+    "agency_jobs": 9,
+    "easy_apply_total": 110,
+    "total_jobs_tracked": 288,
+    "errors": [
+      "[usa/search engine marketing f_AL] HTTP 429",
+      "[usa/sem p0] HTTP 429",
+      "[usa/sem f_AL] HTTP 429",
+      "[europe/sem p0] HTTP 429",
+      "[europe/sem f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
