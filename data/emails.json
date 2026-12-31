@@ -1,5 +1,16 @@
 [
   {
+    "message_id": "<010001a2ccbb82c4-cac66895-dc71-4668-a683-2321e638b45d-000000@email.amazonses.com>",
+    "uid": 50098,
+    "category": "response",
+    "from_name": "Mia at Adzuna",
+    "subject": "Meet Amy, a smarter way to job search\n",
+    "snippet": "",
+    "date": "2026-12-31T15:32:50Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3C010001a2ccbb82c4-cac66895-dc71-4668-a683-2321e638b45d-000000%40email.amazonses.com%3E",
+    "found_at": "2026-12-31T16:02:19Z"
+  },
+  {
     "message_id": "<fCJruWrxSHOnnO1OeLMv8Q@geopod-ismtpd-48>",
     "uid": 50094,
     "category": "suggestion",
