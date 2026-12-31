@@ -23,6 +23,55 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4502575273",
+    "title": "Marketing & Brand Specialist / On-site",
+    "company": "gpac",
+    "location": "Milwaukee, WI",
+    "url": "https://www.linkedin.com/jobs/view/marketing-brand-specialist-on-site-at-gpac-4502575273",
+    "posted_at": "2026-12-31T06:22:55Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads",
+      "linkedin ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T09:22:55Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505710947",
+    "title": "Senior Director - Performance Marketing (Remote)",
+    "company": "Puffy",
+    "location": "Lisbon, Portugal",
+    "url": "https://pt.linkedin.com/jobs/view/senior-director-performance-marketing-remote-at-puffy-4505710947",
+    "posted_at": "2026-12-31T05:28:57Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads",
+      "linkedin ads"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T09:28:57Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505713480",
     "title": "Freelance Demandbase Marketing Coordinator (ABM)",
     "company": "Creative Circle",
@@ -112,7 +161,9 @@
       "paid acquisition",
       "performance marketing",
       "media buyer",
-      "youtube ads"
+      "youtube ads",
+      "facebook ads",
+      "linkedin ads"
     ],
     "region": [
       "usa"
@@ -203,7 +254,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -255,7 +306,8 @@
     "source": "linkedin",
     "keywords": [
       "paid acquisition",
-      "google ads"
+      "google ads",
+      "linkedin ads"
     ],
     "region": [
       "usa"
@@ -592,7 +644,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-marketing-specialist-at-yami-4506549918",
     "posted_at": "2026-12-30T19:41:09Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -708,7 +760,8 @@
       "growth marketing",
       "ai marketing",
       "performance marketing",
-      "google ads"
+      "google ads",
+      "linkedin ads"
     ],
     "region": [
       "usa"
@@ -1273,6 +1326,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505382799",
+    "title": "Senior Digital Performance & Social Insights Consultant",
+    "company": "Tenth Revolution Group",
+    "location": "Greater Barcelona Metropolitan Area",
+    "url": "https://es.linkedin.com/jobs/view/senior-digital-performance-social-insights-consultant-at-tenth-revolution-group-4505382799",
+    "posted_at": "2026-12-30T17:28:57Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "facebook ads"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T09:28:57Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4487011159",
     "title": "Senior Performance Marketing Manager – Amazon Ads & Retail Media (f/m/d)",
     "company": "Front Row Germany",
@@ -1653,7 +1729,8 @@
     "keywords": [
       "meta ads",
       "facebook ads",
-      "paid social"
+      "paid social",
+      "linkedin ads"
     ],
     "region": [
       "usa"
@@ -2150,7 +2227,8 @@
       "usa"
     ],
     "found_at": "2026-12-30T22:39:08Z",
-    "employer_type": "agency"
+    "employer_type": "agency",
+    "apply_verified": true
   },
   {
     "id": "li-4505384445",
@@ -2507,7 +2585,8 @@
     "source": "linkedin",
     "keywords": [
       "paid acquisition",
-      "search engine marketing"
+      "search engine marketing",
+      "linkedin ads"
     ],
     "region": [
       "europe"
@@ -3977,7 +4056,8 @@
     "keywords": [
       "youtube ads",
       "paid social",
-      "social media advertising"
+      "social media advertising",
+      "facebook ads"
     ],
     "region": [
       "europe"
@@ -4866,349 +4946,6 @@
       "usa"
     ],
     "found_at": "2026-12-30T15:45:04Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507365002",
-    "title": "Marketing Account Manager",
-    "company": "Mercedes-Benz Romania",
-    "location": "Voluntari, Ilfov, Romania",
-    "url": "https://ro.linkedin.com/jobs/view/marketing-account-manager-at-mercedes-benz-romania-4507365002",
-    "posted_at": "2026-12-30T09:19:25Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "microsoft ads",
-      "linkedin ads"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-30T11:19:25Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4500038279",
-    "title": "Team Lead, Display and Video Marketing",
-    "company": "HelloFresh",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/team-lead-display-and-video-marketing-at-hellofresh-4500038279",
-    "posted_at": "2026-12-30T09:15:23Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "youtube ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T11:15:23Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505354570",
-    "title": "Paid Media Performance & CRM Marketing Manager (FB, Google, Klaviyo)",
-    "company": "NOOD NEW YORK",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-performance-crm-marketing-manager-fb-google-klaviyo-at-nood-new-york-4505354570",
-    "posted_at": "2026-12-30T09:13:00Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 3,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "facebook ads",
-      "ecommerce marketing",
-      "media buyer"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T12:13:00Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505359427",
-    "title": "Account Manager Performance Marketing (m/w/d)",
-    "company": "SPCTR.",
-    "location": "Germany",
-    "url": "https://de.linkedin.com/jobs/view/account-manager-performance-marketing-m-w-d-at-spctr-4505359427",
-    "posted_at": "2026-12-30T09:00:44Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media",
-      "media buyer",
-      "search engine marketing",
-      "ppc",
-      "digital marketing",
-      "sem",
-      "google ads"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-30T09:23:44Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506508569",
-    "title": "Marketing- und E-Commerce Manager (m/w/d)",
-    "company": "Jobgether",
-    "location": "Germany",
-    "url": "https://de.linkedin.com/jobs/view/marketing-und-e-commerce-manager-m-w-d-at-jobgether-4506508569",
-    "posted_at": "2026-12-30T08:55:19Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-30T14:55:19Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4499423103",
-    "title": "Marketing com channels & content manager ( perioada determinata)",
-    "company": "ENGIE Romania",
-    "location": "Bucharest, Bucharest, Romania",
-    "url": "https://ro.linkedin.com/jobs/view/marketing-com-channels-content-manager-perioada-determinata-at-engie-romania-4499423103",
-    "posted_at": "2026-12-30T08:54:57Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-30T18:54:57Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4499421157",
-    "title": "Marketing communication channels & content manager (perioada determinata)",
-    "company": "ENGIE Romania",
-    "location": "Bucharest, Bucharest, Romania",
-    "url": "https://ro.linkedin.com/jobs/view/marketing-communication-channels-content-manager-perioada-determinata-at-engie-romania-4499421157",
-    "posted_at": "2026-12-30T08:54:57Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-30T18:54:57Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506507663",
-    "title": "Event Marketing Manager, US",
-    "company": "ByteDance",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/event-marketing-manager-us-at-bytedance-4506507663",
-    "posted_at": "2026-12-30T08:54:40Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T00:54:40Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506293325",
-    "title": "Marketing Director (Field Marketing & Demand Generation)",
-    "company": "Quantium",
-    "location": "Dallas, TX",
-    "url": "https://www.linkedin.com/jobs/view/marketing-director-field-marketing-demand-generation-at-quantium-4506293325",
-    "posted_at": "2026-12-30T08:52:29Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "b2b marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T02:52:29Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505360225",
-    "title": "Marketing Director",
-    "company": "TalentHop",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/marketing-director-at-talenthop-4505360225",
-    "posted_at": "2026-12-30T08:48:43Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T16:48:43Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4505356459",
-    "title": "Social Media Manager hos Cozze – få ansvar for social media, paid ads og influencer marketing i international vækstvirksomhed",
-    "company": "Millarco International A/S",
-    "location": "Greater Aarhus Area",
-    "url": "https://dk.linkedin.com/jobs/view/social-media-manager-hos-cozze-%E2%80%93-f%C3%A5-ansvar-for-social-media-paid-ads-og-influencer-marketing-i-international-v%C3%A6kstvirksomhed-at-millarco-international-a-s-4505356459",
-    "posted_at": "2026-12-30T08:47:27Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "social media advertising"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-30T23:47:27Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507346815",
-    "title": "Sr. Global Marketing Operations Specialist",
-    "company": "美国TSI集团中国公司",
-    "location": "St Paul, MN",
-    "url": "https://www.linkedin.com/jobs/view/sr-global-marketing-operations-specialist-at-%E7%BE%8E%E5%9B%BDtsi%E9%9B%86%E5%9B%A2%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%8F%B8-4507346815",
-    "posted_at": "2026-12-30T08:44:54Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T18:44:54Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4502083753",
-    "title": "Lifecycle Marketing Lead",
-    "company": "Embedding VC",
-    "location": "San Carlos, CA",
-    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-lead-at-embedding-vc-4502083753",
-    "posted_at": "2026-12-30T08:42:14Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T17:42:14Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507345854",
-    "title": "Paid Media Specialist - Divisione SEA",
-    "company": "PDR Web Agency",
-    "location": "Milan, Lombardy, Italy",
-    "url": "https://it.linkedin.com/jobs/view/paid-media-specialist-divisione-sea-at-pdr-web-agency-4507345854",
-    "posted_at": "2026-12-30T08:28:45Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "search engine marketing",
-      "google ads"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-30T09:25:45Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
