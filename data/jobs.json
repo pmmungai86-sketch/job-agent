@@ -1,5 +1,28 @@
 [
   {
+    "id": "li-4506593028",
+    "title": "Marketing Growth Specialist H/F",
+    "company": "Alpiq",
+    "location": "La Défense, Île-de-France, France",
+    "url": "https://fr.linkedin.com/jobs/view/marketing-growth-specialist-h-f-at-alpiq-4506593028",
+    "posted_at": "2026-12-31T01:05:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T02:05:24Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4507543230",
     "title": "Marketing Manager",
     "company": "The Ivy Hotel",
@@ -48,6 +71,75 @@
     "found_at": "2026-12-30T23:37:25Z",
     "apply_verified": true,
     "employer_type": "direct"
+  },
+  {
+    "id": "li-4507516683",
+    "title": "Field Demand Generation Specialist",
+    "company": "PTC",
+    "location": "Barcelona, Catalonia, Spain",
+    "url": "https://es.linkedin.com/jobs/view/field-demand-generation-specialist-at-ptc-4507516683",
+    "posted_at": "2026-12-30T23:05:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T02:05:24Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506582327",
+    "title": "Senior ABM & Digital Marketing Manager",
+    "company": "ReturnPro",
+    "location": "Miami, FL",
+    "url": "https://www.linkedin.com/jobs/view/senior-abm-digital-marketing-manager-at-returnpro-4506582327",
+    "posted_at": "2026-12-30T23:01:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T02:01:23Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506579470",
+    "title": "Growth Manager",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/growth-manager-at-haystack-4506579470",
+    "posted_at": "2026-12-30T23:01:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T02:01:23Z",
+    "employer_type": "agency"
   },
   {
     "id": "li-4505392865",
@@ -238,7 +330,8 @@
     "keywords": [
       "facebook ads",
       "paid social",
-      "digital advertising"
+      "digital advertising",
+      "growth marketing"
     ],
     "region": [
       "usa"
@@ -342,7 +435,8 @@
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "paid acquisition"
+      "paid acquisition",
+      "growth marketing"
     ],
     "region": [
       "usa"
@@ -471,6 +565,53 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505281690",
+    "title": "Marketing and Growth Lead",
+    "company": "Celar",
+    "location": "Poland",
+    "url": "https://pl.linkedin.com/jobs/view/marketing-and-growth-lead-at-celar-4505281690",
+    "posted_at": "2026-12-30T18:09:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T02:09:25Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507501495",
+    "title": "Performance & Growth Marketing Manager (m/w/d)",
+    "company": "WSCAD: AI-Powered Electrical CAD",
+    "location": "Bergkirchen, Bavaria, Germany",
+    "url": "https://de.linkedin.com/jobs/view/performance-growth-marketing-manager-m-w-d-at-wscad-ai-powered-electrical-cad-4507501495",
+    "posted_at": "2026-12-30T18:05:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T02:05:24Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4475040281",
     "title": "Head of Growth & Digital Marketing (H/F) - CDI",
     "company": "Deskeo",
@@ -485,7 +626,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "linkedin ads"
+      "linkedin ads",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -511,7 +653,8 @@
     "keywords": [
       "marketing operations",
       "google ads",
-      "linkedin ads"
+      "linkedin ads",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -606,7 +749,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "search engine marketing"
+      "search engine marketing",
+      "growth marketing"
     ],
     "region": [
       "usa"
@@ -990,7 +1134,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -1037,7 +1182,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "growth marketing"
     ],
     "region": [
       "usa"
@@ -1126,6 +1272,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4506530918",
+    "title": "Growth Marketing Manager",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-haystack-4506530918",
+    "posted_at": "2026-12-30T16:01:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T02:01:23Z",
+    "employer_type": "agency"
+  },
+  {
     "id": "li-4507374924",
     "title": "Marketing Manager",
     "company": "Manning Global AG",
@@ -1212,7 +1381,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "user acquisition"
+      "user acquisition",
+      "demand generation"
     ],
     "region": [
       "europe"
@@ -1405,13 +1575,60 @@
     "source": "linkedin",
     "keywords": [
       "demand generation",
-      "marketing operations"
+      "marketing operations",
+      "growth marketing"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2026-12-30T15:49:07Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4493891765",
+    "title": "Head of Demand Generation",
+    "company": "n8n",
+    "location": "Netherlands",
+    "url": "https://nl.linkedin.com/jobs/view/head-of-demand-generation-at-n8n-4493891765",
+    "posted_at": "2026-12-30T15:05:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T02:05:24Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4500283288",
+    "title": "Performance Marketing Manager:in (w/m/d)",
+    "company": "Enpal",
+    "location": "Berlin, Berlin, Germany",
+    "url": "https://de.linkedin.com/jobs/view/performance-marketing-manager-in-w-m-d-at-enpal-4500283288",
+    "posted_at": "2026-12-30T15:05:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T02:05:24Z",
     "employer_type": "direct"
   },
   {
@@ -1506,7 +1723,8 @@
       "europe"
     ],
     "found_at": "2026-12-30T15:49:08Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4500293005",
@@ -1701,6 +1919,76 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505387021",
+    "title": "Growth Analyst - Ecommerce & Marketing",
+    "company": "Actital",
+    "location": "Stockholm, Stockholm County, Sweden",
+    "url": "https://se.linkedin.com/jobs/view/growth-analyst-ecommerce-marketing-at-actital-4505387021",
+    "posted_at": "2026-12-30T14:09:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T02:09:25Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507388063",
+    "title": "Demand Generation Manager",
+    "company": "Blinqx",
+    "location": "Amsterdam, North Holland, Netherlands",
+    "url": "https://nl.linkedin.com/jobs/view/demand-generation-manager-at-blinqx-4507388063",
+    "posted_at": "2026-12-30T14:05:24Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T02:05:24Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506518774",
+    "title": "Head of Consumer Growth (backed by Y Combinator, $5M+ ARR, $23M+ raised)",
+    "company": "Legion Health",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/head-of-consumer-growth-backed-by-y-combinator-%245m%2B-arr-%2423m%2B-raised-at-legion-health-4506518774",
+    "posted_at": "2026-12-30T14:01:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T02:01:23Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4502927988",
     "title": "Regional Marketing Manager",
     "company": "Serrala",
@@ -1842,13 +2130,15 @@
     "keywords": [
       "growth marketing",
       "user acquisition",
-      "search engine marketing"
+      "search engine marketing",
+      "demand generation"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2026-12-30T15:49:08Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4490934979",
@@ -2541,7 +2831,8 @@
       "digital marketing",
       "demand generation",
       "b2b marketing",
-      "google ads"
+      "google ads",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -3107,7 +3398,8 @@
     "keywords": [
       "digital advertising",
       "digital marketing",
-      "linkedin ads"
+      "linkedin ads",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -3268,6 +3560,29 @@
     ],
     "found_at": "2026-12-30T10:23:36Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507348771",
+    "title": "Director of Marketing",
+    "company": "Kiln",
+    "location": "Lehi, UT",
+    "url": "https://www.linkedin.com/jobs/view/director-of-marketing-at-kiln-4507348771",
+    "posted_at": "2026-12-30T10:01:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T02:01:23Z",
     "employer_type": "direct"
   },
   {
@@ -3788,6 +4103,30 @@
     "apply_verified": true
   },
   {
+    "id": "li-4499233472",
+    "title": "Responsable marketing acquisition & conversion",
+    "company": "Assurances Mutuelles de Picardie - AMP",
+    "location": "Boves, Hauts-de-France, France",
+    "url": "https://fr.linkedin.com/jobs/view/responsable-marketing-acquisition-conversion-at-assurances-mutuelles-de-picardie-amp-4499233472",
+    "posted_at": "2026-12-30T08:09:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T02:09:25Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505362203",
     "title": "Lead Marketing Manager (m/w/d)",
     "company": "LIMITD",
@@ -3975,6 +4314,29 @@
     "found_at": "2026-12-30T08:15:52Z",
     "employer_type": "direct",
     "apply_verified": true
+  },
+  {
+    "id": "li-4506292607",
+    "title": "Growth Lead, First Growth Hire",
+    "company": "Clera-HQ",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/growth-lead-first-growth-hire-at-clera-hq-4506292607",
+    "posted_at": "2026-12-30T06:01:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T02:01:23Z",
+    "employer_type": "direct"
   },
   {
     "id": "li-4506295172",
@@ -4277,108 +4639,6 @@
       "usa"
     ],
     "found_at": "2026-12-30T08:13:51Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4507331313",
-    "title": "Regional Marketing Manager",
-    "company": "Zerorez, Inc.",
-    "location": "Sewickley, PA",
-    "url": "https://www.linkedin.com/jobs/view/regional-marketing-manager-at-zerorez-inc-4507331313",
-    "posted_at": "2026-12-30T01:51:17Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T14:51:17Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506276745",
-    "title": "Director of Growth & Performance Marketing",
-    "company": "The Raley's Companies",
-    "location": "West Sacramento, CA",
-    "url": "https://www.linkedin.com/jobs/view/director-of-growth-performance-marketing-at-the-raley-s-companies-4506276745",
-    "posted_at": "2026-12-30T01:50:16Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital performance"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T03:50:16Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506288150",
-    "title": "Marketing Manager",
-    "company": "Autonomize AI",
-    "location": "Austin, TX",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-autonomize-ai-4506288150",
-    "posted_at": "2026-12-30T01:49:49Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "marketing manager"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T05:49:49Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4506273677",
-    "title": "Search Marketing Specialist",
-    "company": "24 Seven Talent",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/search-marketing-specialist-at-24-seven-talent-4506273677",
-    "posted_at": "2026-12-30T01:17:33Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing",
-      "ppc",
-      "google ads",
-      "google shopping",
-      "media buyer",
-      "paid search"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T10:17:33Z",
     "apply_verified": true,
     "employer_type": "agency"
   }
