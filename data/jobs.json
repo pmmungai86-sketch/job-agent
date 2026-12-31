@@ -340,6 +340,54 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4506558475",
+    "title": "Loyalty MarTech Manager",
+    "company": "The Cheesecake Factory",
+    "location": "Calabasas, CA",
+    "url": "https://www.linkedin.com/jobs/view/loyalty-martech-manager-at-the-cheesecake-factory-4506558475",
+    "posted_at": "2026-12-30T19:52:18Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T03:52:18Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505392597",
+    "title": "Sr. eCommerce Marketing Manager",
+    "company": "Integrity Consulting, NC",
+    "location": "Valhalla, NY",
+    "url": "https://www.linkedin.com/jobs/view/sr-ecommerce-marketing-manager-at-integrity-consulting-nc-4505392597",
+    "posted_at": "2026-12-30T19:52:18Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T03:52:18Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4507521207",
     "title": "Director of Growth",
     "company": "Trade Coffee",
@@ -545,6 +593,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4420632025",
+    "title": "Marketing Associate",
+    "company": "AIPAC",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/marketing-associate-at-aipac-4420632025",
+    "posted_at": "2026-12-30T18:48:17Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T03:48:17Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4507391965",
     "title": "Search Engine Marketing Manager (Remote, Minneapolis)",
     "company": "Blacksmith Agency",
@@ -683,6 +754,79 @@
       "europe"
     ],
     "found_at": "2026-12-31T02:58:31Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4478894489",
+    "title": "Digital Marketing Specialist",
+    "company": "OnLogic",
+    "location": "Oosterhout, North Brabant, Netherlands",
+    "url": "https://nl.linkedin.com/jobs/view/digital-marketing-specialist-at-onlogic-4478894489",
+    "posted_at": "2026-12-30T17:56:19Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "marketing automation"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T03:56:19Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505380995",
+    "title": "Director of DTC and Lifecycle Marketing [85205]",
+    "company": "Onward Search",
+    "location": "Glendale Heights, IL",
+    "url": "https://www.linkedin.com/jobs/view/director-of-dtc-and-lifecycle-marketing-85205-at-onward-search-4505380995",
+    "posted_at": "2026-12-30T17:52:18Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T03:52:18Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4497980134",
+    "title": "Digital Marketing Specialist - B2B & B2C",
+    "company": "AVI Foodsystems",
+    "location": "Warren, OH",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-b2b-b2c-at-avi-foodsystems-4497980134",
+    "posted_at": "2026-12-30T17:52:18Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T03:52:18Z",
+    "apply_verified": true,
     "employer_type": "direct"
   },
   {
@@ -870,7 +1014,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing automation"
+      "marketing automation",
+      "email marketing"
     ],
     "region": [
       "usa"
@@ -899,6 +1044,30 @@
       "europe"
     ],
     "found_at": "2026-12-31T00:56:41Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4501365858",
+    "title": "CRM & Campaign Manager (H/F) - Prestation",
+    "company": "Deskeo",
+    "location": "Paris, Île-de-France, France",
+    "url": "https://fr.linkedin.com/jobs/view/crm-campaign-manager-h-f-prestation-at-deskeo-4501365858",
+    "posted_at": "2026-12-30T16:56:19Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T03:56:19Z",
+    "apply_verified": true,
     "employer_type": "direct"
   },
   {
@@ -1257,7 +1426,8 @@
     "source": "linkedin",
     "keywords": [
       "b2b marketing",
-      "growth marketing"
+      "growth marketing",
+      "marketing automation"
     ],
     "region": [
       "europe"
@@ -1515,6 +1685,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4504225510",
+    "title": "Growth Marketing Specialist",
+    "company": "AppCard, Inc.",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-specialist-at-appcard-inc-4504225510",
+    "posted_at": "2026-12-30T15:52:18Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T03:52:18Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4499340839",
     "title": "Head of Paid Growth - m/f/d",
     "company": "Voyage Privé",
@@ -1535,6 +1729,29 @@
       "europe"
     ],
     "found_at": "2026-12-30T16:50:44Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506525915",
+    "title": "Lifecycle Marketing/CRM Specialist",
+    "company": "Remote Hunter",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-crm-specialist-at-remote-hunter-4506525915",
+    "posted_at": "2026-12-30T15:48:17Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T03:48:17Z",
     "employer_type": "direct"
   },
   {
@@ -1872,6 +2089,29 @@
     "found_at": "2026-12-30T15:49:08Z",
     "employer_type": "direct",
     "apply_verified": true
+  },
+  {
+    "id": "li-4506540067",
+    "title": "Marketing Specialist",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-haystack-4506540067",
+    "posted_at": "2026-12-30T14:48:17Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T03:48:17Z",
+    "employer_type": "agency"
   },
   {
     "id": "li-4500293005",
@@ -2248,7 +2488,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing manager"
+      "marketing manager",
+      "retention marketing"
     ],
     "region": [
       "usa"
@@ -2502,6 +2743,55 @@
       "europe"
     ],
     "found_at": "2026-12-30T14:57:20Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505372364",
+    "title": "Customer Experience Manager (m/w/d) – CRM & Messenger Marketing",
+    "company": "Campaign | Part of Bertelsmann Marketing Services",
+    "location": "Gütersloh, North Rhine-Westphalia, Germany",
+    "url": "https://de.linkedin.com/jobs/view/customer-experience-manager-m-w-d-%E2%80%93-crm-messenger-marketing-at-campaign-part-of-bertelsmann-marketing-services-4505372364",
+    "posted_at": "2026-12-30T12:56:19Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "marketing automation"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T03:56:19Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505370522",
+    "title": "Customer Experience Manager (m/w/d) CRM & Cross-Channel Marketing",
+    "company": "Campaign | Part of Bertelsmann Marketing Services",
+    "location": "Gütersloh, North Rhine-Westphalia, Germany",
+    "url": "https://de.linkedin.com/jobs/view/customer-experience-manager-m-w-d-crm-cross-channel-marketing-at-campaign-part-of-bertelsmann-marketing-services-4505370522",
+    "posted_at": "2026-12-30T12:56:19Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T03:56:19Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -2935,6 +3225,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4506519401",
+    "title": "Email Marketing Manager",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/email-marketing-manager-at-haystack-4506519401",
+    "posted_at": "2026-12-30T11:48:17Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T03:48:17Z",
+    "employer_type": "agency"
+  },
+  {
     "id": "li-4491194244",
     "title": "Global Commercial Marketing Manager, Demand Gen & ABM",
     "company": "Qualcomm",
@@ -3286,6 +3599,31 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4507344959",
+    "title": "Marketing Manager Leadgenerierung & CRM (m/w/d)",
+    "company": "adcologne GmbH",
+    "location": "Cologne, North Rhine-Westphalia, Germany",
+    "url": "https://de.linkedin.com/jobs/view/marketing-manager-leadgenerierung-crm-m-w-d-at-adcologne-gmbh-4507344959",
+    "posted_at": "2026-12-30T10:56:19Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "marketing automation"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T03:56:19Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4491405157",
     "title": "Marketing Professional – Digital & Vertical Marketing",
     "company": "Siemens",
@@ -3384,6 +3722,30 @@
     "found_at": "2026-12-30T11:21:26Z",
     "employer_type": "direct",
     "apply_verified": true
+  },
+  {
+    "id": "li-4506526003",
+    "title": "Lifecycle Marketing Manager",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-at-jobgether-4506526003",
+    "posted_at": "2026-12-30T10:52:18Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T03:52:18Z",
+    "apply_verified": true,
+    "employer_type": "agency"
   },
   {
     "id": "li-4505357700",
@@ -3545,7 +3907,8 @@
     "source": "linkedin",
     "keywords": [
       "lifecycle marketing",
-      "marketing automation"
+      "marketing automation",
+      "email marketing"
     ],
     "region": [
       "usa"
@@ -4604,7 +4967,8 @@
       "usa"
     ],
     "found_at": "2026-12-30T07:00:23Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4505345260",
@@ -4628,7 +4992,8 @@
       "usa"
     ],
     "found_at": "2026-12-30T07:00:23Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4506232667",
@@ -4837,52 +5202,5 @@
     "found_at": "2026-12-30T10:19:34Z",
     "apply_verified": true,
     "employer_type": "direct"
-  },
-  {
-    "id": "li-4505312484",
-    "title": "Field Marketing Manager",
-    "company": "Talkiatry",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-at-talkiatry-4505312484",
-    "posted_at": "2026-12-30T03:52:29Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T02:52:29Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505332389",
-    "title": "Freelance Demandbase Marketing Coordinator (ABM)",
-    "company": "Creative Circle",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/freelance-demandbase-marketing-coordinator-abm-at-creative-circle-4505332389",
-    "posted_at": "2026-12-30T03:13:51Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T08:13:51Z",
-    "apply_verified": true,
-    "employer_type": "agency"
   }
 ]

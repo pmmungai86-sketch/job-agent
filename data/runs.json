@@ -1,52 +1,5 @@
 [
   {
-    "run_at": "2026-12-28T18:56:18Z",
-    "keywords": [
-      "email marketing",
-      "lifecycle marketing",
-      "retention marketing",
-      "marketing automation"
-    ],
-    "keywords_total": 40,
-    "location": "United States",
-    "results_seen": {
-      "email marketing@usa": 10,
-      "lifecycle marketing@usa": 0,
-      "retention marketing@usa": 10,
-      "marketing automation@usa": 0,
-      "email marketing@europe": 10,
-      "lifecycle marketing@europe": 10,
-      "retention marketing@europe": 10,
-      "marketing automation@europe": 10
-    },
-    "new_jobs": 37,
-    "verified_this_run": 1,
-    "remote_ok": 31,
-    "remote_rejected": 154,
-    "pruned_stale": 13,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 2,
-    "remote_classified_by_location": 24,
-    "regions": [
-      "usa",
-      "europe"
-    ],
-    "region_jobs": {
-      "usa": 149,
-      "europe": 95
-    },
-    "agency_jobs": 24,
-    "easy_apply_total": 112,
-    "total_jobs_tracked": 241,
-    "errors": [
-      "[usa/lifecycle marketing p0] HTTP 429",
-      "[usa/lifecycle marketing f_AL] HTTP 429",
-      "[usa/marketing automation p0] HTTP 429",
-      "[europe/email marketing f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-28T19:52:08Z",
     "keywords": [
       "marketing operations",
@@ -2442,6 +2395,61 @@
       "[europe/b2b marketing p0] HTTP 429",
       "[europe/ecommerce marketing p0] HTTP 429",
       "[europe/ecommerce marketing f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-31T04:08:20Z",
+    "keywords": [
+      "email marketing",
+      "lifecycle marketing",
+      "retention marketing",
+      "marketing automation"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "email marketing@usa": 10,
+      "lifecycle marketing@usa": 0,
+      "retention marketing@usa": 0,
+      "marketing automation@usa": 0,
+      "email marketing@europe": 0,
+      "lifecycle marketing@europe": 0,
+      "retention marketing@europe": 0,
+      "marketing automation@europe": 0
+    },
+    "new_jobs": 20,
+    "verified_this_run": 0,
+    "remote_ok": 12,
+    "remote_rejected": 163,
+    "pruned_stale": 6,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 1,
+    "remote_classified_by_location": 11,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 118,
+      "europe": 95
+    },
+    "agency_jobs": 15,
+    "easy_apply_total": 85,
+    "total_jobs_tracked": 213,
+    "errors": [
+      "[usa/email marketing f_AL] HTTP 429",
+      "[usa/lifecycle marketing p0] HTTP 429",
+      "[usa/lifecycle marketing f_AL] HTTP 429",
+      "[usa/retention marketing p0] HTTP 429",
+      "[usa/marketing automation p0] HTTP 429",
+      "[usa/marketing automation f_AL] HTTP 429",
+      "[europe/email marketing p0] HTTP 429",
+      "[europe/lifecycle marketing p0] HTTP 429",
+      "[europe/lifecycle marketing f_AL] HTTP 429",
+      "[europe/retention marketing p0] HTTP 429",
+      "[europe/retention marketing f_AL] HTTP 429",
+      "[europe/marketing automation p0] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
