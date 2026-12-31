@@ -86,7 +86,9 @@
     "keywords": [
       "paid social",
       "digital advertising",
-      "paid acquisition"
+      "paid acquisition",
+      "performance marketing",
+      "media buyer"
     ],
     "region": [
       "usa"
@@ -177,7 +179,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -276,7 +278,8 @@
     "source": "linkedin",
     "keywords": [
       "meta ads",
-      "digital advertising"
+      "digital advertising",
+      "media buyer"
     ],
     "region": [
       "usa"
@@ -375,7 +378,8 @@
       "facebook ads",
       "paid social",
       "digital advertising",
-      "paid acquisition"
+      "paid acquisition",
+      "performance marketing"
     ],
     "region": [
       "usa"
@@ -545,7 +549,8 @@
       "facebook ads",
       "paid social",
       "digital advertising",
-      "growth marketing"
+      "growth marketing",
+      "performance marketing"
     ],
     "region": [
       "usa"
@@ -624,7 +629,8 @@
       "facebook ads",
       "linkedin ads",
       "paid social",
-      "paid acquisition"
+      "paid acquisition",
+      "performance marketing"
     ],
     "region": [
       "usa"
@@ -651,7 +657,8 @@
       "paid search",
       "paid acquisition",
       "growth marketing",
-      "ai marketing"
+      "ai marketing",
+      "performance marketing"
     ],
     "region": [
       "usa"
@@ -1085,7 +1092,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid acquisition"
+      "paid acquisition",
+      "performance marketing"
     ],
     "region": [
       "usa"
@@ -1203,7 +1211,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid acquisition"
+      "paid acquisition",
+      "performance marketing"
     ],
     "region": [
       "europe"
@@ -1374,7 +1383,8 @@
       "search engine marketing",
       "sem",
       "ppc",
-      "paid acquisition"
+      "paid acquisition",
+      "performance marketing"
     ],
     "region": [
       "usa"
@@ -1698,7 +1708,8 @@
       "facebook ads",
       "paid social",
       "digital advertising",
-      "paid acquisition"
+      "paid acquisition",
+      "performance marketing"
     ],
     "region": [
       "usa"
@@ -1866,7 +1877,8 @@
     "source": "linkedin",
     "keywords": [
       "user acquisition",
-      "demand generation"
+      "demand generation",
+      "performance marketing"
     ],
     "region": [
       "europe"
@@ -2081,7 +2093,8 @@
       "user acquisition",
       "google ads",
       "facebook ads",
-      "linkedin ads"
+      "linkedin ads",
+      "performance marketing"
     ],
     "region": [
       "europe"
@@ -2802,7 +2815,8 @@
       "media buyer",
       "paid search",
       "ppc",
-      "paid acquisition"
+      "paid acquisition",
+      "performance marketing"
     ],
     "region": [
       "usa"
@@ -2829,7 +2843,8 @@
       "growth marketing",
       "user acquisition",
       "search engine marketing",
-      "demand generation"
+      "demand generation",
+      "performance marketing"
     ],
     "region": [
       "europe"
@@ -2854,7 +2869,8 @@
     "source": "linkedin",
     "keywords": [
       "search engine marketing",
-      "google ads"
+      "google ads",
+      "media buyer"
     ],
     "region": [
       "europe"
@@ -3337,7 +3353,8 @@
       "digital marketing",
       "growth marketing",
       "user acquisition",
-      "google ads"
+      "google ads",
+      "performance marketing"
     ],
     "region": [
       "europe"
@@ -3436,6 +3453,29 @@
       "europe"
     ],
     "found_at": "2026-12-31T01:00:42Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506223842",
+    "title": "Digital Advertising Performance Analyst",
+    "company": "Amadeus",
+    "location": "Barcelona, Catalonia, Spain",
+    "url": "https://es.linkedin.com/jobs/view/digital-advertising-performance-analyst-at-amadeus-4506223842",
+    "posted_at": "2026-12-30T11:56:06Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "performance marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T05:56:06Z",
     "employer_type": "direct"
   },
   {
@@ -3779,7 +3819,8 @@
     "source": "linkedin",
     "keywords": [
       "facebook ads",
-      "pinterest ads"
+      "pinterest ads",
+      "media buyer"
     ],
     "region": [
       "europe"
@@ -4416,7 +4457,8 @@
       "meta ads",
       "tiktok ads",
       "digital advertising",
-      "paid acquisition"
+      "paid acquisition",
+      "performance marketing"
     ],
     "region": [
       "europe"
@@ -5082,7 +5124,8 @@
     "keywords": [
       "linkedin ads",
       "pinterest ads",
-      "paid social"
+      "paid social",
+      "performance marketing"
     ],
     "region": [
       "europe"
@@ -5326,30 +5369,6 @@
       "usa"
     ],
     "found_at": "2026-12-31T02:01:23Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506295172",
-    "title": "Chief of Marketing Intern — WWO ALGOS",
-    "company": "Lifetime Reserve Artistry Collective",
-    "location": "Austin, Texas Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/chief-of-marketing-intern-%E2%80%94-wwo-algos-at-lifetime-reserve-artistry-collective-4506295172",
-    "posted_at": "2026-12-30T05:13:51Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T08:13:51Z",
-    "apply_verified": true,
     "employer_type": "direct"
   }
 ]

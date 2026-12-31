@@ -1,48 +1,5 @@
 [
   {
-    "run_at": "2026-12-28T20:45:33Z",
-    "keywords": [
-      "performance marketing",
-      "paid media",
-      "media buyer",
-      "paid search"
-    ],
-    "keywords_total": 40,
-    "location": "United States",
-    "results_seen": {
-      "performance marketing@usa": 10,
-      "paid media@usa": 10,
-      "media buyer@usa": 10,
-      "paid search@usa": 10,
-      "performance marketing@europe": 10,
-      "paid media@europe": 10,
-      "media buyer@europe": 10,
-      "paid search@europe": 10
-    },
-    "new_jobs": 26,
-    "verified_this_run": 0,
-    "remote_ok": 31,
-    "remote_rejected": 182,
-    "pruned_stale": 10,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 4,
-    "remote_classified_by_location": 16,
-    "regions": [
-      "usa",
-      "europe"
-    ],
-    "region_jobs": {
-      "usa": 171,
-      "europe": 110
-    },
-    "agency_jobs": 25,
-    "easy_apply_total": 123,
-    "total_jobs_tracked": 278,
-    "errors": [
-      "[usa/paid search f_AL] HTTP 429"
-    ]
-  },
-  {
     "run_at": "2026-12-28T21:47:12Z",
     "keywords": [
       "search engine marketing",
@@ -2463,6 +2420,61 @@
       "[europe/gohighlevel f_AL] HTTP 429",
       "[europe/fractional marketing p0] HTTP 429",
       "[europe/fractional marketing f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-31T06:06:17Z",
+    "keywords": [
+      "performance marketing",
+      "paid media",
+      "media buyer",
+      "paid search"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "performance marketing@usa": 0,
+      "paid media@usa": 0,
+      "media buyer@usa": 10,
+      "paid search@usa": 0,
+      "performance marketing@europe": 10,
+      "paid media@europe": 0,
+      "media buyer@europe": 10,
+      "paid search@europe": 0
+    },
+    "new_jobs": 10,
+    "verified_this_run": 0,
+    "remote_ok": 13,
+    "remote_rejected": 166,
+    "pruned_stale": 5,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 5,
+    "remote_classified_by_location": 1,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 125,
+      "europe": 95
+    },
+    "agency_jobs": 16,
+    "easy_apply_total": 86,
+    "total_jobs_tracked": 220,
+    "errors": [
+      "[usa/performance marketing p0] HTTP 429",
+      "[usa/paid media p0] HTTP 429",
+      "[usa/paid media f_AL] HTTP 429",
+      "[usa/media buyer f_AL] HTTP 429",
+      "[usa/paid search p0] HTTP 429",
+      "[usa/paid search f_AL] HTTP 429",
+      "[europe/performance marketing f_AL] HTTP 429",
+      "[europe/paid media p0] HTTP 429",
+      "[europe/paid media f_AL] HTTP 429",
+      "[europe/media buyer f_AL] HTTP 429",
+      "[europe/paid search p0] HTTP 429",
+      "[europe/paid search f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
