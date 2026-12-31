@@ -1,48 +1,5 @@
 [
   {
-    "run_at": "2026-12-28T17:50:15Z",
-    "keywords": [
-      "user acquisition",
-      "account-based marketing",
-      "b2b marketing",
-      "ecommerce marketing"
-    ],
-    "keywords_total": 40,
-    "location": "United States",
-    "results_seen": {
-      "user acquisition@usa": 10,
-      "account-based marketing@usa": 10,
-      "b2b marketing@usa": 10,
-      "ecommerce marketing@usa": 10,
-      "user acquisition@europe": 10,
-      "account-based marketing@europe": 10,
-      "b2b marketing@europe": 10,
-      "ecommerce marketing@europe": 9
-    },
-    "new_jobs": 40,
-    "verified_this_run": 1,
-    "remote_ok": 32,
-    "remote_rejected": 137,
-    "pruned_stale": 7,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 6,
-    "remote_classified_by_location": 19,
-    "regions": [
-      "usa",
-      "europe"
-    ],
-    "region_jobs": {
-      "usa": 141,
-      "europe": 81
-    },
-    "agency_jobs": 22,
-    "easy_apply_total": 99,
-    "total_jobs_tracked": 219,
-    "errors": [
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-28T18:56:18Z",
     "keywords": [
       "email marketing",
@@ -2430,6 +2387,61 @@
       "[europe/growth marketing p0] HTTP 429",
       "[europe/customer acquisition p0] HTTP 429",
       "[europe/customer acquisition f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-31T03:10:44Z",
+    "keywords": [
+      "user acquisition",
+      "account-based marketing",
+      "b2b marketing",
+      "ecommerce marketing"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "user acquisition@usa": 0,
+      "account-based marketing@usa": 10,
+      "b2b marketing@usa": 0,
+      "ecommerce marketing@usa": 0,
+      "user acquisition@europe": 10,
+      "account-based marketing@europe": 0,
+      "b2b marketing@europe": 0,
+      "ecommerce marketing@europe": 0
+    },
+    "new_jobs": 17,
+    "verified_this_run": 1,
+    "remote_ok": 13,
+    "remote_rejected": 152,
+    "pruned_stale": 4,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 3,
+    "remote_classified_by_location": 7,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 110,
+      "europe": 90
+    },
+    "agency_jobs": 13,
+    "easy_apply_total": 75,
+    "total_jobs_tracked": 200,
+    "errors": [
+      "[usa/user acquisition p0] HTTP 429",
+      "[usa/user acquisition f_AL] HTTP 429",
+      "[usa/account-based marketing f_AL] HTTP 429",
+      "[usa/b2b marketing p0] HTTP 429",
+      "[usa/ecommerce marketing p0] HTTP 429",
+      "[usa/ecommerce marketing f_AL] HTTP 429",
+      "[europe/user acquisition f_AL] HTTP 429",
+      "[europe/account-based marketing p0] HTTP 429",
+      "[europe/account-based marketing f_AL] HTTP 429",
+      "[europe/b2b marketing p0] HTTP 429",
+      "[europe/ecommerce marketing p0] HTTP 429",
+      "[europe/ecommerce marketing f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }

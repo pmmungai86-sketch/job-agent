@@ -80,20 +80,22 @@
     "url": "https://es.linkedin.com/jobs/view/field-demand-generation-specialist-at-ptc-4507516683",
     "posted_at": "2026-12-30T23:05:24Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "demand generation"
+      "demand generation",
+      "b2b marketing"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2026-12-31T02:05:24Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4506582327",
@@ -127,9 +129,9 @@
     "posted_at": "2026-12-30T23:01:23Z",
     "posted_date_only": false,
     "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -310,6 +312,30 @@
       "usa"
     ],
     "found_at": "2026-12-31T00:54:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4497234540",
+    "title": "Head of Event Marketing",
+    "company": "GMI Cloud",
+    "location": "Mountain View, CA",
+    "url": "https://www.linkedin.com/jobs/view/head-of-event-marketing-at-gmi-cloud-4497234540",
+    "posted_at": "2026-12-30T19:54:30Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T02:54:30Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -579,7 +605,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "growth marketing"
+      "growth marketing",
+      "b2b marketing"
     ],
     "region": [
       "europe"
@@ -609,6 +636,53 @@
       "europe"
     ],
     "found_at": "2026-12-31T02:05:24Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4495752315",
+    "title": "Senior B2B Marketing Campaigns Manager",
+    "company": "ACI Worldwide",
+    "location": "Romania",
+    "url": "https://ro.linkedin.com/jobs/view/senior-b2b-marketing-campaigns-manager-at-aci-worldwide-4495752315",
+    "posted_at": "2026-12-30T18:02:32Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T03:02:32Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505388565",
+    "title": "Head of Growth (AI-first) (f/m/d)",
+    "company": "getquin",
+    "location": "Berlin, Berlin, Germany",
+    "url": "https://de.linkedin.com/jobs/view/head-of-growth-ai-first-f-m-d-at-getquin-4505388565",
+    "posted_at": "2026-12-30T17:58:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "user acquisition"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T02:58:31Z",
     "employer_type": "direct"
   },
   {
@@ -900,6 +974,54 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4500404796",
+    "title": "Director, Demand Generation",
+    "company": "Sectigo",
+    "location": "Scottsdale, AZ",
+    "url": "https://www.linkedin.com/jobs/view/director-demand-generation-at-sectigo-4500404796",
+    "posted_at": "2026-12-30T16:54:30Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T02:54:30Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4447986745",
+    "title": "Vice President of Product Marketing",
+    "company": "Air",
+    "location": "Arlington, VA",
+    "url": "https://www.linkedin.com/jobs/view/vice-president-of-product-marketing-at-air-4447986745",
+    "posted_at": "2026-12-30T16:54:30Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T02:54:30Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4500241458",
     "title": "SEM Manager",
     "company": "SolarWinds",
@@ -1152,20 +1274,22 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-specialist-at-adhesives-research-inc-4507381940",
     "posted_at": "2026-12-30T16:25:42Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "account-based marketing"
+      "account-based marketing",
+      "b2b marketing"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2026-12-30T16:46:42Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4497465188",
@@ -1655,6 +1779,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4500243067",
+    "title": "Field Marketing Manager",
+    "company": "Cision",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-at-cision-4500243067",
+    "posted_at": "2026-12-30T14:52:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T02:52:29Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4500270914",
     "title": "Google Ads Manager:in (w/m/d)",
     "company": "Enpal",
@@ -1996,7 +2143,7 @@
     "url": "https://es.linkedin.com/jobs/view/regional-marketing-manager-at-serrala-4502927988",
     "posted_at": "2026-12-30T13:57:20Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 1,
@@ -2035,6 +2182,30 @@
       "europe"
     ],
     "found_at": "2026-12-30T18:54:57Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4500053810",
+    "title": "Director of Product Marketing AI, Data, and Orchestration",
+    "company": "Braze",
+    "location": "Atlanta, GA",
+    "url": "https://www.linkedin.com/jobs/view/director-of-product-marketing-ai-data-and-orchestration-at-braze-4500053810",
+    "posted_at": "2026-12-30T13:54:30Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T02:54:30Z",
+    "apply_verified": true,
     "employer_type": "direct"
   },
   {
@@ -2668,6 +2839,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505361897",
+    "title": "Field Marketing Manager",
+    "company": "NETSOL Technologies Inc.",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-at-netsol-technologies-inc-4505361897",
+    "posted_at": "2026-12-30T11:54:30Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T02:54:30Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4497316506",
     "title": "Personalised Marketing Assistant Manager (All Genders Welcome)",
     "company": "Kia Europe",
@@ -3145,7 +3340,7 @@
     "url": "https://nl.linkedin.com/jobs/view/b2b-marketing-lead-at-flash-connectivity-group-4496654842",
     "posted_at": "2026-12-30T10:54:45Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3931,6 +4126,31 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4506293325",
+    "title": "Marketing Director (Field Marketing & Demand Generation)",
+    "company": "Quantium",
+    "location": "Dallas, TX",
+    "url": "https://www.linkedin.com/jobs/view/marketing-director-field-marketing-demand-generation-at-quantium-4506293325",
+    "posted_at": "2026-12-30T08:52:29Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing",
+      "b2b marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T02:52:29Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505360225",
     "title": "Marketing Director",
     "company": "TalentHop",
@@ -4616,6 +4836,29 @@
     ],
     "found_at": "2026-12-30T10:19:34Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505312484",
+    "title": "Field Marketing Manager",
+    "company": "Talkiatry",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-at-talkiatry-4505312484",
+    "posted_at": "2026-12-30T03:52:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T02:52:29Z",
     "employer_type": "direct"
   },
   {
