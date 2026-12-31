@@ -1,49 +1,5 @@
 [
   {
-    "run_at": "2026-12-28T21:47:12Z",
-    "keywords": [
-      "search engine marketing",
-      "sem",
-      "ppc",
-      "google ads"
-    ],
-    "keywords_total": 40,
-    "location": "United States",
-    "results_seen": {
-      "search engine marketing@usa": 10,
-      "sem@usa": 10,
-      "ppc@usa": 10,
-      "google ads@usa": 10,
-      "search engine marketing@europe": 10,
-      "sem@europe": 10,
-      "ppc@europe": 10,
-      "google ads@europe": 10
-    },
-    "new_jobs": 21,
-    "verified_this_run": 1,
-    "remote_ok": 42,
-    "remote_rejected": 183,
-    "pruned_stale": 7,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 3,
-    "remote_classified_by_location": 13,
-    "regions": [
-      "usa",
-      "europe"
-    ],
-    "region_jobs": {
-      "usa": 181,
-      "europe": 111
-    },
-    "agency_jobs": 25,
-    "easy_apply_total": 123,
-    "total_jobs_tracked": 289,
-    "errors": [
-      "[europe/ppc f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-28T22:48:18Z",
     "keywords": [
       "google shopping",
@@ -2475,6 +2431,61 @@
       "[europe/media buyer f_AL] HTTP 429",
       "[europe/paid search p0] HTTP 429",
       "[europe/paid search f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-31T07:20:12Z",
+    "keywords": [
+      "search engine marketing",
+      "sem",
+      "ppc",
+      "google ads"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "search engine marketing@usa": 0,
+      "sem@usa": 10,
+      "ppc@usa": 0,
+      "google ads@usa": 10,
+      "search engine marketing@europe": 0,
+      "sem@europe": 0,
+      "ppc@europe": 0,
+      "google ads@europe": 10
+    },
+    "new_jobs": 9,
+    "verified_this_run": 0,
+    "remote_ok": 14,
+    "remote_rejected": 159,
+    "pruned_stale": 12,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 4,
+    "remote_classified_by_location": 1,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 122,
+      "europe": 91
+    },
+    "agency_jobs": 14,
+    "easy_apply_total": 83,
+    "total_jobs_tracked": 213,
+    "errors": [
+      "[usa/search engine marketing p0] HTTP 429",
+      "[usa/search engine marketing f_AL] HTTP 429",
+      "[usa/sem f_AL] HTTP 429",
+      "[usa/ppc p0] HTTP 429",
+      "[usa/ppc f_AL] HTTP 429",
+      "[usa/google ads f_AL] HTTP 429",
+      "[europe/search engine marketing p0] HTTP 429",
+      "[europe/search engine marketing f_AL] HTTP 429",
+      "[europe/sem p0] HTTP 429",
+      "[europe/ppc p0] HTTP 429",
+      "[europe/ppc f_AL] HTTP 429",
+      "[europe/google ads f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
