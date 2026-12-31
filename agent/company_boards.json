@@ -288,5 +288,45 @@
   {
     "token": "tp",
     "name": "TP"
+  },
+  {
+    "token": "allegro",
+    "name": "Allegro"
+  },
+  {
+    "token": "s360",
+    "name": "s360"
+  },
+  {
+    "token": "newsweek",
+    "name": "Newsweek"
+  },
+  {
+    "token": "cognite",
+    "name": "Cognite"
+  },
+  {
+    "token": "mammothbrands",
+    "name": "Mammoth Brands"
+  },
+  {
+    "token": "harrys",
+    "name": "Harry's"
+  },
+  {
+    "token": "archer",
+    "name": "Archer"
+  },
+  {
+    "token": "nextgenventures",
+    "name": "NextGen Ventures"
+  },
+  {
+    "token": "hellofresh",
+    "name": "HelloFresh"
+  },
+  {
+    "token": "dollarshaveclub",
+    "name": "Dollar Shave Club"
   }
 ]
