@@ -1,56 +1,5 @@
 [
   {
-    "run_at": "2026-12-29T17:58:23Z",
-    "keywords": [
-      "paid acquisition",
-      "digital performance",
-      "digital marketing",
-      "marketing manager"
-    ],
-    "keywords_total": 40,
-    "location": "United States",
-    "results_seen": {
-      "paid acquisition@usa": 10,
-      "digital performance@usa": 0,
-      "digital marketing@usa": 10,
-      "marketing manager@usa": 0,
-      "paid acquisition@europe": 10,
-      "digital performance@europe": 0,
-      "digital marketing@europe": 10,
-      "marketing manager@europe": 10
-    },
-    "new_jobs": 41,
-    "verified_this_run": 1,
-    "remote_ok": 55,
-    "remote_rejected": 144,
-    "pruned_stale": 32,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 5,
-    "remote_classified_by_location": 29,
-    "regions": [
-      "usa",
-      "europe"
-    ],
-    "region_jobs": {
-      "usa": 148,
-      "europe": 75
-    },
-    "agency_jobs": 11,
-    "easy_apply_total": 91,
-    "total_jobs_tracked": 223,
-    "errors": [
-      "[usa/paid acquisition f_AL] HTTP 429",
-      "[usa/digital performance p0] HTTP 429",
-      "[usa/digital performance f_AL] HTTP 429",
-      "[usa/marketing manager p0] HTTP 429",
-      "[usa/marketing manager f_AL] HTTP 429",
-      "[europe/paid acquisition f_AL] HTTP 429",
-      "[europe/digital performance p0] HTTP 429",
-      "[europe/digital performance f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-29T19:05:34Z",
     "keywords": [
       "demand generation",
@@ -2604,6 +2553,59 @@
       "[europe/social media advertising f_AL] HTTP 429",
       "[europe/digital advertising p0] HTTP 429",
       "[europe/digital advertising f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-31T21:49:28Z",
+    "keywords": [
+      "paid acquisition",
+      "digital performance",
+      "digital marketing",
+      "marketing manager"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "paid acquisition@usa": 10,
+      "digital performance@usa": 10,
+      "digital marketing@usa": 0,
+      "marketing manager@usa": 10,
+      "paid acquisition@europe": 0,
+      "digital performance@europe": 10,
+      "digital marketing@europe": 0,
+      "marketing manager@europe": 0
+    },
+    "new_jobs": 31,
+    "verified_this_run": 0,
+    "remote_ok": 10,
+    "remote_rejected": 113,
+    "pruned_stale": 5,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 3,
+    "remote_classified_by_location": 18,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 108,
+      "europe": 57
+    },
+    "agency_jobs": 9,
+    "easy_apply_total": 47,
+    "total_jobs_tracked": 165,
+    "errors": [
+      "[usa/paid acquisition f_AL] HTTP 429",
+      "[usa/digital performance f_AL] HTTP 429",
+      "[usa/digital marketing p0] HTTP 429",
+      "[usa/digital marketing f_AL] HTTP 429",
+      "[europe/paid acquisition p0] HTTP 429",
+      "[europe/paid acquisition f_AL] HTTP 429",
+      "[europe/digital performance f_AL] HTTP 429",
+      "[europe/digital marketing p0] HTTP 429",
+      "[europe/digital marketing f_AL] HTTP 429",
+      "[europe/marketing manager p0] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
