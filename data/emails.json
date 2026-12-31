@@ -1,5 +1,27 @@
 [
   {
+    "message_id": "<010001a2ca6b9241-29a23cd0-720d-41fb-a323-466c6e865222-000000@email.amazonses.com>",
+    "uid": 50083,
+    "category": "response",
+    "from_name": "Amy at Adzuna",
+    "subject": "100+ New Jobs that match your resume",
+    "snippet": "",
+    "date": "2026-12-31T04:46:17Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3C010001a2ca6b9241-29a23cd0-720d-41fb-a323-466c6e865222-000000%40email.amazonses.com%3E",
+    "found_at": "2026-12-31T05:12:57Z"
+  },
+  {
+    "message_id": "<1kb55rtdbgi9h80j@indeed.com>",
+    "uid": 50082,
+    "category": "suggestion",
+    "from_name": "\"Indeed\"",
+    "subject": "Digital Marketer in Remote: Content Marketing Specialist at Outset Medical",
+    "snippet": "Indeed Job Alert 15 new Digital Marketer jobs (Remote) Jobs 1-15 of 15 new jobs See matching results on Indeed: https://www.indeed.com/jobs?q=Digital+Marketer&hl=en&from=ja&l=Remote&radius=25&alid=5fa58ac1bcb0131905c5e66…",
+    "date": "2026-12-31T04:31:25Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3C1kb55rtdbgi9h80j%40indeed.com%3E",
+    "found_at": "2026-12-31T05:12:57Z"
+  },
+  {
     "message_id": "<6b359252.e4f54edc.43861.1743SMTPIN_ADDED_BROKEN@mx.google.com>",
     "uid": 50077,
     "category": "suggestion",

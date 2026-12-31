@@ -1,5 +1,28 @@
 [
   {
+    "id": "li-4505713480",
+    "title": "Freelance Demandbase Marketing Coordinator (ABM)",
+    "company": "Creative Circle",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/freelance-demandbase-marketing-coordinator-abm-at-creative-circle-4505713480",
+    "posted_at": "2026-12-31T02:58:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T04:58:45Z",
+    "employer_type": "agency"
+  },
+  {
     "id": "li-4506593028",
     "title": "Marketing Growth Specialist H/F",
     "company": "Alpiq",
@@ -144,6 +167,29 @@
     "employer_type": "agency"
   },
   {
+    "id": "li-4506564888",
+    "title": "Product Growth Contractor",
+    "company": "Greylock Partners",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/product-growth-contractor-at-greylock-partners-4506564888",
+    "posted_at": "2026-12-30T22:58:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T04:58:45Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505392865",
     "title": "Marketing Manager",
     "company": "Relais & Châteaux",
@@ -239,6 +285,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4506576346",
+    "title": "Marketing Executive",
+    "company": "PlanChecker.AI",
+    "location": "Los Angeles Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/marketing-executive-at-planchecker-ai-4506576346",
+    "posted_at": "2026-12-30T21:58:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T04:58:45Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506569419",
     "title": "Beauty Marketing Manager",
     "company": "Edge USA",
@@ -259,6 +328,30 @@
       "usa"
     ],
     "found_at": "2026-12-31T00:54:40Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505395672",
+    "title": "Digital Marketing & AI Specialist",
+    "company": "h2on",
+    "location": "Bucharest, Romania",
+    "url": "https://ro.linkedin.com/jobs/view/digital-marketing-ai-specialist-at-h2on-4505395672",
+    "posted_at": "2026-12-30T21:02:46Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T05:02:46Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -288,6 +381,53 @@
       "usa"
     ],
     "found_at": "2026-12-30T20:46:13Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507519239",
+    "title": "Performance Marketing & Growth Specialist",
+    "company": "Chérie Amour Inc.",
+    "location": "Washington, United States",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-growth-specialist-at-ch%C3%A9rie-amour-inc-4507519239",
+    "posted_at": "2026-12-30T19:58:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T04:58:45Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507508574",
+    "title": "AI Marketing Manager",
+    "company": "AI for B2B Marketers ·  WrkOrder.ai",
+    "location": "New York, United States",
+    "url": "https://www.linkedin.com/jobs/view/ai-marketing-manager-at-ai-for-b2b-marketers-%C2%B7-wrkorder-ai-4507508574",
+    "posted_at": "2026-12-30T19:56:44Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T04:56:44Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -510,7 +650,8 @@
     "keywords": [
       "paid search",
       "paid acquisition",
-      "growth marketing"
+      "growth marketing",
+      "ai marketing"
     ],
     "region": [
       "usa"
@@ -734,6 +875,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4507509170",
+    "title": "Marketing And Public Relations Specialist",
+    "company": "UpperEx National Outreach Coalition",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/marketing-and-public-relations-specialist-at-upperex-national-outreach-coalition-4507509170",
+    "posted_at": "2026-12-30T17:58:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T04:58:45Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505388565",
     "title": "Head of Growth (AI-first) (f/m/d)",
     "company": "getquin",
@@ -772,7 +936,8 @@
     "source": "linkedin",
     "keywords": [
       "email marketing",
-      "marketing automation"
+      "marketing automation",
+      "ai marketing"
     ],
     "region": [
       "europe"
@@ -1427,7 +1592,8 @@
     "keywords": [
       "b2b marketing",
       "growth marketing",
-      "marketing automation"
+      "marketing automation",
+      "ai marketing"
     ],
     "region": [
       "europe"
@@ -1587,6 +1753,30 @@
     ],
     "found_at": "2026-12-31T02:01:23Z",
     "employer_type": "agency"
+  },
+  {
+    "id": "li-4410972967",
+    "title": "Technical Marketing Manager, Data & AI Platforms",
+    "company": "Acceldata",
+    "location": "Campbell, CA",
+    "url": "https://www.linkedin.com/jobs/view/technical-marketing-manager-data-ai-platforms-at-acceldata-4410972967",
+    "posted_at": "2026-12-30T15:56:44Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T04:56:44Z",
+    "apply_verified": true,
+    "employer_type": "direct"
   },
   {
     "id": "li-4507374924",
@@ -1917,7 +2107,8 @@
     "keywords": [
       "demand generation",
       "marketing operations",
-      "growth marketing"
+      "growth marketing",
+      "ai marketing"
     ],
     "region": [
       "europe"
@@ -1970,6 +2161,30 @@
       "europe"
     ],
     "found_at": "2026-12-31T02:05:24Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4490658506",
+    "title": "Senior Product Marketing Manager, AI (Frontier Labs & Enterprise)",
+    "company": "Prolific",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-ai-frontier-labs-enterprise-at-prolific-4490658506",
+    "posted_at": "2026-12-30T14:56:44Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T04:56:44Z",
+    "apply_verified": true,
     "employer_type": "direct"
   },
   {
@@ -2376,6 +2591,52 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4500098155",
+    "title": "Marketing Communications Specialist (Contractor)",
+    "company": "Culture Biosciences",
+    "location": "South San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-communications-specialist-contractor-at-culture-biosciences-4500098155",
+    "posted_at": "2026-12-30T13:58:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T04:58:45Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507384255",
+    "title": "Growth Marketing Manager (Remote)",
+    "company": "Crewlia",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-remote-at-crewlia-4507384255",
+    "posted_at": "2026-12-30T13:58:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T04:58:45Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4502927988",
     "title": "Regional Marketing Manager",
     "company": "Serrala",
@@ -2398,6 +2659,30 @@
       "europe"
     ],
     "found_at": "2026-12-30T14:57:20Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507388006",
+    "title": "Product Marketing Manager",
+    "company": "Confidentiel",
+    "location": "Warrendale, PA",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-manager-at-confidentiel-4507388006",
+    "posted_at": "2026-12-30T13:56:44Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T04:56:44Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -2432,14 +2717,15 @@
     "url": "https://www.linkedin.com/jobs/view/director-of-product-marketing-ai-data-and-orchestration-at-braze-4500053810",
     "posted_at": "2026-12-30T13:54:30Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "b2b marketing"
+      "b2b marketing",
+      "ai marketing"
     ],
     "region": [
       "usa"
@@ -2721,6 +3007,30 @@
     "found_at": "2026-12-30T13:34:13Z",
     "apply_verified": true,
     "employer_type": "direct"
+  },
+  {
+    "id": "li-4505382031",
+    "title": "Product Marketing Manager",
+    "company": "The Adecco Group",
+    "location": "Italy",
+    "url": "https://it.linkedin.com/jobs/view/product-marketing-manager-at-the-adecco-group-4505382031",
+    "posted_at": "2026-12-30T13:02:46Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T05:02:46Z",
+    "apply_verified": true,
+    "employer_type": "agency"
   },
   {
     "id": "li-4481481479",
@@ -3340,7 +3650,8 @@
       "demand generation",
       "b2b marketing",
       "google ads",
-      "growth marketing"
+      "growth marketing",
+      "ai marketing"
     ],
     "region": [
       "europe"
@@ -3550,6 +3861,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4499023229",
+    "title": "Product Marketing Lead",
+    "company": "Cypress HCM",
+    "location": "San Francisco, CA",
+    "url": "https://www.linkedin.com/jobs/view/product-marketing-lead-at-cypress-hcm-4499023229",
+    "posted_at": "2026-12-30T10:58:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T04:58:45Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506522102",
     "title": "Marketing Manager Europe. FMCG – FOOD",
     "company": "W Hunt España",
@@ -3595,6 +3929,30 @@
       "europe"
     ],
     "found_at": "2026-12-30T14:57:20Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4487035447",
+    "title": "Head of Growth",
+    "company": "Dataworks",
+    "location": "San Francisco Bay Area",
+    "url": "https://www.linkedin.com/jobs/view/head-of-growth-at-dataworks-4487035447",
+    "posted_at": "2026-12-30T10:56:44Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T04:56:44Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -4167,6 +4525,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4499005581",
+    "title": "Senior Manager, Education Product Marketing",
+    "company": "Cypress HCM",
+    "location": "San Francisco Bay Area",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-education-product-marketing-at-cypress-hcm-4499005581",
+    "posted_at": "2026-12-30T09:58:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "fractional marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T04:58:45Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505363353",
     "title": "Regional Marketing Manager North-West Europe (UK & Benelux), Machine Control & Xwatch (f/m/d)",
     "company": "Leica Geosystems",
@@ -4189,6 +4570,30 @@
       "europe"
     ],
     "found_at": "2026-12-30T14:57:20Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4500043704",
+    "title": "Senior Director, Marketing Intelligence & Decision Science",
+    "company": "Freshworks",
+    "location": "San Mateo, CA",
+    "url": "https://www.linkedin.com/jobs/view/senior-director-marketing-intelligence-decision-science-at-freshworks-4500043704",
+    "posted_at": "2026-12-30T09:56:44Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "ai marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T04:56:44Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -4256,7 +4661,8 @@
     "source": "linkedin",
     "keywords": [
       "demand generation",
-      "b2b marketing"
+      "b2b marketing",
+      "ai marketing"
     ],
     "region": [
       "europe"
@@ -4754,7 +5160,8 @@
       "usa"
     ],
     "found_at": "2026-12-30T08:11:50Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4507343567",
@@ -4942,264 +5349,6 @@
       "usa"
     ],
     "found_at": "2026-12-30T08:13:51Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505331863",
-    "title": "Director, Lifecycle Marketing",
-    "company": "Dollar Shave Club",
-    "location": "Durham, NC",
-    "url": "https://www.linkedin.com/jobs/view/director-lifecycle-marketing-at-dollar-shave-club-4505331863",
-    "posted_at": "2026-12-30T05:00:23Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retention marketing",
-      "lifecycle marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T07:00:23Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505345260",
-    "title": "Manager, CRM and Loyalty Growth",
-    "company": "Habit Burger & Grill",
-    "location": "Irvine, CA",
-    "url": "https://www.linkedin.com/jobs/view/manager-crm-and-loyalty-growth-at-habit-burger-grill-4505345260",
-    "posted_at": "2026-12-30T05:00:23Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retention marketing",
-      "lifecycle marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T07:00:23Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4506232667",
-    "title": "Senior Media Buyer Meta",
-    "company": "Jobgether",
-    "location": "Netherlands",
-    "url": "https://nl.linkedin.com/jobs/view/senior-media-buyer-meta-at-jobgether-4506232667",
-    "posted_at": "2026-12-30T04:58:50Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "google ads",
-      "facebook ads",
-      "linkedin ads",
-      "paid acquisition"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-30T19:58:50Z",
-    "employer_type": "agency",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4507347072",
-    "title": "Marketing Automation & Lifecycle Specialist",
-    "company": "PrestigePEO",
-    "location": "Denver, CO",
-    "url": "https://www.linkedin.com/jobs/view/marketing-automation-lifecycle-specialist-at-prestigepeo-4507347072",
-    "posted_at": "2026-12-30T04:58:22Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "marketing automation"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T06:58:22Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4500432878",
-    "title": "Field Marketing Manager",
-    "company": "Cyara",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/field-marketing-manager-at-cyara-4500432878",
-    "posted_at": "2026-12-30T04:51:50Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 6,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "b2b marketing",
-      "demand generation"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T05:51:50Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504529905",
-    "title": "Manager, Digital & Marketing",
-    "company": "Orlando Utilities Commission (OUC - The Reliable One)",
-    "location": "Orlando, FL",
-    "url": "https://www.linkedin.com/jobs/view/manager-digital-marketing-at-orlando-utilities-commission-ouc-the-reliable-one-4504529905",
-    "posted_at": "2026-12-30T04:51:17Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T14:51:17Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4473688189",
-    "title": "Senior Paid Media Manager",
-    "company": "Bentley Systems",
-    "location": "Denver Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/senior-paid-media-manager-at-bentley-systems-4473688189",
-    "posted_at": "2026-12-30T04:45:10Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "linkedin ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T22:45:10Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505346202",
-    "title": "Junior SEA/Google Ads-Account Manager | E-Commerce (m/w/d) | Frankfurt am Main",
-    "company": "Hitaj Digital",
-    "location": "Frankfurt, Hesse, Germany",
-    "url": "https://de.linkedin.com/jobs/view/junior-sea-google-ads-account-manager-e-commerce-m-w-d-frankfurt-am-main-at-hitaj-digital-4505346202",
-    "posted_at": "2026-12-30T04:25:45Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid search",
-      "search engine marketing",
-      "ppc",
-      "google ads",
-      "tiktok ads",
-      "pinterest ads",
-      "digital marketing",
-      "linkedin ads"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-30T09:25:45Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4505329866",
-    "title": "Growth Marketing Manager | $20-$40/hr Remote",
-    "company": "Remotefolio",
-    "location": "Greece",
-    "url": "https://gr.linkedin.com/jobs/view/growth-marketing-manager-%2420-%2440-hr-remote-at-remotefolio-4505329866",
-    "posted_at": "2026-12-30T04:19:54Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-30T08:19:54Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4502575273",
-    "title": "Marketing & Brand Specialist / On-site",
-    "company": "gpac",
-    "location": "Milwaukee, WI",
-    "url": "https://www.linkedin.com/jobs/view/marketing-brand-specialist-on-site-at-gpac-4502575273",
-    "posted_at": "2026-12-30T04:19:34Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ppc",
-      "meta ads",
-      "facebook ads",
-      "paid social",
-      "digital advertising"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T10:19:34Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
