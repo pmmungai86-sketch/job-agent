@@ -1,57 +1,5 @@
 [
   {
-    "run_at": "2026-12-29T19:05:34Z",
-    "keywords": [
-      "demand generation",
-      "lead generation",
-      "growth marketing",
-      "customer acquisition"
-    ],
-    "keywords_total": 40,
-    "location": "United States",
-    "results_seen": {
-      "demand generation@usa": 0,
-      "lead generation@usa": 10,
-      "growth marketing@usa": 0,
-      "customer acquisition@usa": 9,
-      "demand generation@europe": 0,
-      "lead generation@europe": 0,
-      "growth marketing@europe": 10,
-      "customer acquisition@europe": 0
-    },
-    "new_jobs": 13,
-    "verified_this_run": 1,
-    "remote_ok": 26,
-    "remote_rejected": 130,
-    "pruned_stale": 52,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 1,
-    "remote_classified_by_location": 4,
-    "regions": [
-      "usa",
-      "europe"
-    ],
-    "region_jobs": {
-      "usa": 109,
-      "europe": 74
-    },
-    "agency_jobs": 11,
-    "easy_apply_total": 87,
-    "total_jobs_tracked": 183,
-    "errors": [
-      "[usa/demand generation p0] HTTP 429",
-      "[usa/demand generation f_AL] HTTP 429",
-      "[usa/lead generation f_AL] HTTP 429",
-      "[usa/growth marketing p0] HTTP 429",
-      "[europe/demand generation p0] HTTP 429",
-      "[europe/demand generation f_AL] HTTP 429",
-      "[europe/lead generation p0] HTTP 429",
-      "[europe/growth marketing f_AL] HTTP 429",
-      "[europe/customer acquisition p0] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-29T20:03:33Z",
     "keywords": [
       "user acquisition",
@@ -2606,6 +2554,61 @@
       "[europe/digital marketing p0] HTTP 429",
       "[europe/digital marketing f_AL] HTTP 429",
       "[europe/marketing manager p0] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2026-12-31T22:56:01Z",
+    "keywords": [
+      "demand generation",
+      "lead generation",
+      "growth marketing",
+      "customer acquisition"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "demand generation@usa": 0,
+      "lead generation@usa": 10,
+      "growth marketing@usa": 0,
+      "customer acquisition@usa": 0,
+      "demand generation@europe": 0,
+      "lead generation@europe": 0,
+      "growth marketing@europe": 0,
+      "customer acquisition@europe": 0
+    },
+    "new_jobs": 17,
+    "verified_this_run": 0,
+    "remote_ok": 10,
+    "remote_rejected": 113,
+    "pruned_stale": 11,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 3,
+    "remote_classified_by_location": 5,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 108,
+      "europe": 60
+    },
+    "agency_jobs": 11,
+    "easy_apply_total": 54,
+    "total_jobs_tracked": 168,
+    "errors": [
+      "[usa/demand generation p0] HTTP 429",
+      "[usa/demand generation f_AL] HTTP 429",
+      "[usa/lead generation f_AL] HTTP 429",
+      "[usa/growth marketing p0] HTTP 429",
+      "[usa/customer acquisition p0] HTTP 429",
+      "[usa/customer acquisition f_AL] HTTP 429",
+      "[europe/demand generation p0] HTTP 429",
+      "[europe/lead generation p0] HTTP 429",
+      "[europe/lead generation f_AL] HTTP 429",
+      "[europe/growth marketing p0] HTTP 429",
+      "[europe/customer acquisition p0] HTTP 429",
+      "[europe/customer acquisition f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }

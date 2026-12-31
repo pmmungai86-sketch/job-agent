@@ -1,5 +1,53 @@
 [
   {
+    "id": "li-4507851006",
+    "title": "Account Based Marketing (ABM) Specialist",
+    "company": "Scribe",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/account-based-marketing-abm-specialist-at-scribe-4507851006",
+    "posted_at": "2026-12-31T22:11:57Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lead generation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T22:37:57Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505764388",
+    "title": "Marketing Manager",
+    "company": "Bifrost Studios",
+    "location": "Copenhagen, Capital Region of Denmark, Denmark",
+    "url": "https://dk.linkedin.com/jobs/view/marketing-manager-at-bifrost-studios-4505764388",
+    "posted_at": "2026-12-31T22:00:59Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation",
+      "growth marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T22:43:59Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4507838285",
     "title": "Growth Marketing Strategist",
     "company": "Clients Blackbox, Inc.",
@@ -14,13 +62,15 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital performance"
+      "digital performance",
+      "growth marketing"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2026-12-31T21:35:12Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4502687398",
@@ -47,6 +97,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4506171962",
+    "title": "Revenue Marketing Manager - Base44",
+    "company": "Base44",
+    "location": "New York, United States",
+    "url": "https://www.linkedin.com/jobs/view/revenue-marketing-manager-base44-at-base44-4506171962",
+    "posted_at": "2026-12-31T20:39:58Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T22:39:58Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4507830557",
     "title": "Media Buyer",
     "company": "Clients Blackbox, Inc.",
@@ -67,6 +141,30 @@
       "usa"
     ],
     "found_at": "2026-12-31T20:38:02Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4498978887",
+    "title": "Director, Demand Generation | Product-Led Growth",
+    "company": "One Eighty Collective",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/director-demand-generation-product-led-growth-at-one-eighty-collective-4498978887",
+    "posted_at": "2026-12-31T19:39:58Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T22:39:58Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -165,6 +263,31 @@
       "europe"
     ],
     "found_at": "2026-12-31T19:48:41Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505748874",
+    "title": "Founding Marketing, B2B AI & SaaS (German speaking - m/f/d)",
+    "company": "PULT",
+    "location": "Spain",
+    "url": "https://es.linkedin.com/jobs/view/founding-marketing-b2b-ai-saas-german-speaking-m-f-d-at-pult-4505748874",
+    "posted_at": "2026-12-31T18:43:59Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation",
+      "growth marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T22:43:59Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -1019,7 +1142,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing manager"
+      "marketing manager",
+      "demand generation",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -1235,7 +1360,9 @@
       "meta ads",
       "facebook ads",
       "linkedin ads",
-      "digital performance"
+      "digital performance",
+      "demand generation",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -1260,7 +1387,9 @@
     "source": "linkedin",
     "keywords": [
       "ppc",
-      "linkedin ads"
+      "linkedin ads",
+      "demand generation",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -1641,7 +1770,8 @@
       "meta ads",
       "facebook ads",
       "linkedin ads",
-      "digital performance"
+      "digital performance",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -2186,7 +2316,7 @@
     "url": "https://www.linkedin.com/jobs/view/director-growth-marketing-industrials-at-ptc-4500461851",
     "posted_at": "2026-12-31T11:41:52Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -2200,6 +2330,55 @@
       "usa"
     ],
     "found_at": "2026-12-31T12:14:52Z",
+    "employer_type": "direct",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4506707853",
+    "title": "Senior Digital Growth Manager",
+    "company": "Jobgether",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/senior-digital-growth-manager-at-jobgether-4506707853",
+    "posted_at": "2026-12-31T11:39:58Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T22:39:58Z",
+    "apply_verified": true,
+    "employer_type": "agency"
+  },
+  {
+    "id": "li-4493697737",
+    "title": "Director of Performance Marketing - Eataly Corporate",
+    "company": "Eataly",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/director-of-performance-marketing-eataly-corporate-at-eataly-4493697737",
+    "posted_at": "2026-12-31T11:39:58Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T22:39:58Z",
+    "apply_verified": true,
     "employer_type": "direct"
   },
   {
@@ -2328,7 +2507,7 @@
     "url": "https://pl.linkedin.com/jobs/view/demand-generation-manager-at-juo-4507589185",
     "posted_at": "2026-12-31T11:18:54Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -2412,7 +2591,8 @@
       "usa"
     ],
     "found_at": "2026-12-31T12:14:52Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4478708102",
@@ -2435,7 +2615,8 @@
       "usa"
     ],
     "found_at": "2026-12-31T12:14:52Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4490318824",
@@ -2612,6 +2793,55 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4507583298",
+    "title": "Head of Marketing (B2B SaaS)",
+    "company": "ADVICE Consulting",
+    "location": "Greater Munich Metropolitan Area",
+    "url": "https://de.linkedin.com/jobs/view/head-of-marketing-b2b-saas-at-advice-consulting-4507583298",
+    "posted_at": "2026-12-31T10:43:59Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation",
+      "growth marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T22:43:59Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507571967",
+    "title": "Head of Marketing",
+    "company": "Strategic Staffing Solutions",
+    "location": "Latvia",
+    "url": "https://lv.linkedin.com/jobs/view/head-of-marketing-at-strategic-staffing-solutions-4507571967",
+    "posted_at": "2026-12-31T10:43:59Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "demand generation"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T22:43:59Z",
+    "apply_verified": true,
+    "employer_type": "agency"
+  },
+  {
     "id": "li-4475862568",
     "title": "Performance Marketing Specialist",
     "company": "GSM Outdoors",
@@ -2655,6 +2885,30 @@
       "usa"
     ],
     "found_at": "2026-12-31T18:41:39Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4492038473",
+    "title": "Director - Demand Generation",
+    "company": "Freshworks",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/director-demand-generation-at-freshworks-4492038473",
+    "posted_at": "2026-12-31T10:39:58Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T22:39:58Z",
+    "apply_verified": true,
     "employer_type": "direct"
   },
   {
@@ -2802,7 +3056,8 @@
       "europe"
     ],
     "found_at": "2026-12-31T12:22:55Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4507582286",
@@ -2812,7 +3067,7 @@
     "url": "https://de.linkedin.com/jobs/view/senior-demand-generation-manager-f-m-x-at-saiz-4507582286",
     "posted_at": "2026-12-31T10:18:54Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": null,
     "verified": false,
     "verify_attempts": 0,
@@ -3182,7 +3437,8 @@
       "usa"
     ],
     "found_at": "2026-12-31T12:14:52Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4506593935",
@@ -3203,7 +3459,9 @@
       "google shopping",
       "meta ads",
       "facebook ads",
-      "linkedin ads"
+      "linkedin ads",
+      "demand generation",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -3426,7 +3684,8 @@
     "source": "linkedin",
     "keywords": [
       "account-based marketing",
-      "marketing manager"
+      "marketing manager",
+      "demand generation"
     ],
     "region": [
       "europe"
@@ -3668,7 +3927,7 @@
     "url": "https://es.linkedin.com/jobs/view/field-demand-generation-specialist-at-ptc-4507516683",
     "posted_at": "2026-12-30T23:05:24Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -3708,7 +3967,8 @@
       "usa"
     ],
     "found_at": "2026-12-31T02:01:23Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4506579470",
@@ -3731,7 +3991,8 @@
       "usa"
     ],
     "found_at": "2026-12-31T02:01:23Z",
-    "employer_type": "agency"
+    "employer_type": "agency",
+    "apply_verified": true
   },
   {
     "id": "li-4506564888",
@@ -3807,176 +4068,6 @@
       "usa"
     ],
     "found_at": "2026-12-31T00:50:39Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505399564",
-    "title": "Marketing Specialist-CRM Platform (Acquisition)",
-    "company": "Upbound Group",
-    "location": "Plano, TX",
-    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-crm-platform-acquisition-at-upbound-group-4505399564",
-    "posted_at": "2026-12-30T22:49:23Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "marketing automation"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T14:49:23Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505702447",
-    "title": "Google Ads Media Buyer",
-    "company": "OAK Media",
-    "location": "Netherlands",
-    "url": "https://nl.linkedin.com/jobs/view/google-ads-media-buyer-at-oak-media-4505702447",
-    "posted_at": "2026-12-30T22:47:42Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google shopping"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-31T18:47:42Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505709172",
-    "title": "Senior Digital Marketing Strategist",
-    "company": "EducationDynamics",
-    "location": "Lenexa, KS",
-    "url": "https://www.linkedin.com/jobs/view/senior-digital-marketing-strategist-at-educationdynamics-4505709172",
-    "posted_at": "2026-12-30T22:41:26Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital advertising"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T23:41:26Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4491785043",
-    "title": "Paid Media Performance Manager",
-    "company": "Super Star Car Wash",
-    "location": "Phoenix, AZ",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-performance-manager-at-super-star-car-wash-4491785043",
-    "posted_at": "2026-12-30T22:23:08Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "meta ads",
-      "digital advertising",
-      "media buyer",
-      "paid media",
-      "paid acquisition",
-      "digital performance"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T22:39:08Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4507530163",
-    "title": "Digital Marketing Manager",
-    "company": "WealthPlus",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-wealthplus-4507530163",
-    "posted_at": "2026-12-30T22:21:53Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T11:21:53Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506576346",
-    "title": "Marketing Executive",
-    "company": "PlanChecker.AI",
-    "location": "Los Angeles Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/marketing-executive-at-planchecker-ai-4506576346",
-    "posted_at": "2026-12-30T21:58:45Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T04:58:45Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506569419",
-    "title": "Beauty Marketing Manager",
-    "company": "Edge USA",
-    "location": "Carlstadt, NJ",
-    "url": "https://www.linkedin.com/jobs/view/beauty-marketing-manager-at-edge-usa-4506569419",
-    "posted_at": "2026-12-30T21:54:40Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T00:54:40Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
