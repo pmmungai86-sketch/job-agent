@@ -1,5 +1,29 @@
 [
   {
+    "id": "li-4507830557",
+    "title": "Media Buyer",
+    "company": "Clients Blackbox, Inc.",
+    "location": "Utah, United States",
+    "url": "https://www.linkedin.com/jobs/view/media-buyer-at-clients-blackbox-inc-4507830557",
+    "posted_at": "2026-12-31T20:21:02Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "pinterest ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T20:38:02Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4507839177",
     "title": "Direct Response Media Buyer",
     "company": "Clients Blackbox, Inc.",
@@ -14,7 +38,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "facebook ads"
+      "facebook ads",
+      "pinterest ads"
     ],
     "region": [
       "usa"
@@ -62,7 +87,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "meta ads"
+      "meta ads",
+      "paid social"
     ],
     "region": [
       "europe"
@@ -82,7 +108,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -105,7 +131,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -318,7 +344,9 @@
     "source": "linkedin",
     "keywords": [
       "facebook ads",
-      "linkedin ads"
+      "linkedin ads",
+      "pinterest ads",
+      "social media advertising"
     ],
     "region": [
       "usa"
@@ -366,7 +394,8 @@
     "source": "linkedin",
     "keywords": [
       "facebook ads",
-      "linkedin ads"
+      "linkedin ads",
+      "pinterest ads"
     ],
     "region": [
       "usa"
@@ -497,6 +526,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4484220531",
+    "title": "Marketing Manager - Media",
+    "company": "Sporty Group",
+    "location": "Spain",
+    "url": "https://es.linkedin.com/jobs/view/marketing-manager-media-at-sporty-group-4484220531",
+    "posted_at": "2026-12-31T15:46:04Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2026-12-31T20:46:04Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4498311313",
     "title": "Director, Search Engine Marketing",
     "company": "Horizon Media",
@@ -566,6 +618,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4506732286",
+    "title": "Paid Media Strategist",
+    "company": "Mockins",
+    "location": "Brooklyn, NY",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-strategist-at-mockins-4506732286",
+    "posted_at": "2026-12-31T15:38:02Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "pinterest ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2026-12-31T20:38:02Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4481475063",
     "title": "Senior Google Shopping & Product Feed Manager (m/f/d)",
     "company": "Redcare Pharmacy",
@@ -606,7 +682,8 @@
     "keywords": [
       "media buyer",
       "facebook ads",
-      "linkedin ads"
+      "linkedin ads",
+      "pinterest ads"
     ],
     "region": [
       "usa"
@@ -1987,7 +2064,8 @@
       "performance marketing",
       "media buyer",
       "search engine marketing",
-      "meta ads"
+      "meta ads",
+      "paid social"
     ],
     "region": [
       "europe"
@@ -2201,7 +2279,8 @@
       "performance marketing",
       "media buyer",
       "search engine marketing",
-      "meta ads"
+      "meta ads",
+      "paid social"
     ],
     "region": [
       "europe"
@@ -2730,7 +2809,8 @@
       "facebook ads",
       "linkedin ads",
       "performance marketing",
-      "meta ads"
+      "meta ads",
+      "paid social"
     ],
     "region": [
       "europe"
@@ -3325,130 +3405,6 @@
       "europe"
     ],
     "found_at": "2026-12-31T05:02:46Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506563759",
-    "title": "Performance Marketing Manager E-Commerce (m/w/d)",
-    "company": "WECK",
-    "location": "Bonn, North Rhine-Westphalia, Germany",
-    "url": "https://de.linkedin.com/jobs/view/performance-marketing-manager-e-commerce-m-w-d-at-weck-4506563759",
-    "posted_at": "2026-12-30T20:46:03Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-31T13:46:03Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4486871823",
-    "title": "Director of Performance Marketing",
-    "company": "Kickoff",
-    "location": "New York City Metropolitan Area",
-    "url": "https://www.linkedin.com/jobs/view/director-of-performance-marketing-at-kickoff-4486871823",
-    "posted_at": "2026-12-30T20:32:13Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ppc",
-      "meta ads",
-      "facebook ads",
-      "paid social",
-      "digital advertising",
-      "paid acquisition",
-      "performance marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-30T20:46:13Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507507856",
-    "title": "Head of Growth, South Florida - ihateironing",
-    "company": "ihateironing",
-    "location": "Miami-Fort Lauderdale Area",
-    "url": "https://www.linkedin.com/jobs/view/head-of-growth-south-florida-ihateironing-at-ihateironing-4507507856",
-    "posted_at": "2026-12-30T20:16:53Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "customer acquisition"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T12:16:53Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507519239",
-    "title": "Performance Marketing & Growth Specialist",
-    "company": "Chérie Amour Inc.",
-    "location": "Washington, United States",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-growth-specialist-at-ch%C3%A9rie-amour-inc-4507519239",
-    "posted_at": "2026-12-30T19:58:45Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T04:58:45Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507508574",
-    "title": "AI Marketing Manager",
-    "company": "AI for B2B Marketers ·  WrkOrder.ai",
-    "location": "New York, United States",
-    "url": "https://www.linkedin.com/jobs/view/ai-marketing-manager-at-ai-for-b2b-marketers-%C2%B7-wrkorder-ai-4507508574",
-    "posted_at": "2026-12-30T19:56:44Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T04:56:44Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
