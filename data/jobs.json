@@ -37,7 +37,9 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid search"
+      "paid search",
+      "search engine marketing",
+      "google ads"
     ],
     "region": [
       "europe"
@@ -500,6 +502,52 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4507813956",
+    "title": "Search Engine Marketing Manager (Remote, Washington)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-washington-at-blacksmith-agency-4507813956",
+    "posted_at": "2026-12-31T18:52:17Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T03:52:17Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507813930",
+    "title": "Search Engine Marketing Manager (Remote, Tampa)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/search-engine-marketing-manager-remote-tampa-at-blacksmith-agency-4507813930",
+    "posted_at": "2026-12-31T18:52:17Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "search engine marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T03:52:17Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4492420597",
     "title": "Senior Paid Social Consultant",
     "company": "DEPT®",
@@ -659,7 +707,8 @@
     "source": "linkedin",
     "keywords": [
       "google shopping",
-      "paid acquisition"
+      "paid acquisition",
+      "search engine marketing"
     ],
     "region": [
       "usa"
@@ -894,7 +943,8 @@
     "source": "linkedin",
     "keywords": [
       "google shopping",
-      "user acquisition"
+      "user acquisition",
+      "google ads"
     ],
     "region": [
       "europe"
@@ -1329,7 +1379,8 @@
       "media buyer",
       "search engine marketing",
       "google shopping",
-      "paid search"
+      "paid search",
+      "google ads"
     ],
     "region": [
       "europe"
@@ -1447,7 +1498,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google shopping"
+      "google shopping",
+      "search engine marketing"
     ],
     "region": [
       "usa"
@@ -2632,7 +2684,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google shopping"
+      "google shopping",
+      "google ads"
     ],
     "region": [
       "europe"
@@ -2986,7 +3039,8 @@
       "search engine marketing",
       "google shopping",
       "microsoft ads",
-      "paid search"
+      "paid search",
+      "google ads"
     ],
     "region": [
       "europe"
@@ -3938,7 +3992,8 @@
       "paid social",
       "digital performance",
       "user acquisition",
-      "paid search"
+      "paid search",
+      "google ads"
     ],
     "region": [
       "europe"
@@ -4420,7 +4475,8 @@
       "facebook ads",
       "linkedin ads",
       "demand generation",
-      "growth marketing"
+      "growth marketing",
+      "google ads"
     ],
     "region": [
       "europe"
@@ -4652,55 +4708,5 @@
     "found_at": "2026-12-31T21:37:13Z",
     "apply_verified": true,
     "employer_type": "direct"
-  },
-  {
-    "id": "li-4506582904",
-    "title": "Regional Marketing Lead – Europe (m/w/d)",
-    "company": "Confidential",
-    "location": "Munich, Bavaria, Germany",
-    "url": "https://de.linkedin.com/jobs/view/regional-marketing-lead-%E2%80%93-europe-m-w-d-at-confidential-4506582904",
-    "posted_at": "2026-12-31T03:42:02Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing",
-      "marketing manager",
-      "demand generation"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-31T13:42:02Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4507546743",
-    "title": "Teamleiter Marketing (m/w/d) - Markenaktivierung & Kanalmanagement",
-    "company": "W. & L. Jordan GmbH",
-    "location": "Kassel, Hesse, Germany",
-    "url": "https://de.linkedin.com/jobs/view/teamleiter-marketing-m-w-d-markenaktivierung-kanalmanagement-at-w-l-jordan-gmbh-4507546743",
-    "posted_at": "2026-12-31T03:29:55Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-31T11:29:55Z",
-    "employer_type": "direct",
-    "apply_verified": true
   }
 ]
