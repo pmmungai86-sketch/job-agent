@@ -24,6 +24,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4504225510",
+    "title": "Growth Marketing Specialist",
+    "company": "AppCard, Inc.",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-specialist-at-appcard-inc-4504225510",
+    "posted_at": "2027-01-01T19:35:43Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T21:35:43Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4492761222",
     "title": "Growth Marketing Lead",
     "company": "MongoDB",
@@ -38,7 +62,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "growth marketing"
+      "growth marketing",
+      "retention marketing"
     ],
     "region": [
       "europe"
@@ -172,7 +197,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -229,6 +254,30 @@
       "usa"
     ],
     "found_at": "2027-01-01T20:38:23Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4499729087",
+    "title": "Marketing Audience Management Lead Analyst",
+    "company": "Citi",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/marketing-audience-management-lead-analyst-at-citi-4499729087",
+    "posted_at": "2027-01-01T17:35:43Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T21:35:43Z",
+    "apply_verified": true,
     "employer_type": "direct"
   },
   {
@@ -393,6 +442,29 @@
       "usa"
     ],
     "found_at": "2027-01-01T20:40:24Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4492480801",
+    "title": "Team Lead, Growth Lifecycle & Automation (m/f/d)",
+    "company": "Chaos",
+    "location": "Sofia, Sofia City, Bulgaria",
+    "url": "https://bg.linkedin.com/jobs/view/team-lead-growth-lifecycle-automation-m-f-d-at-chaos-4492480801",
+    "posted_at": "2027-01-01T16:39:44Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-01T21:39:44Z",
     "employer_type": "direct"
   },
   {
@@ -693,6 +765,31 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-analytics-and-digital-growth-manager-at-holt-group-4491899071",
     "posted_at": "2027-01-01T14:43:58Z",
     "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital performance",
+      "lifecycle marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T18:43:58Z",
+    "employer_type": "direct",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4499130812",
+    "title": "Customer Journey Marketing Manager (f/m/d)",
+    "company": "Thinkproject",
+    "location": "Bucharest, Bucharest, Romania",
+    "url": "https://ro.linkedin.com/jobs/view/customer-journey-marketing-manager-f-m-d-at-thinkproject-4499130812",
+    "posted_at": "2027-01-01T14:41:45Z",
+    "posted_date_only": false,
     "easy_apply": false,
     "remote": false,
     "verified": true,
@@ -700,12 +797,12 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital performance"
+      "retention marketing"
     ],
     "region": [
-      "usa"
+      "europe"
     ],
-    "found_at": "2027-01-01T18:43:58Z",
+    "found_at": "2027-01-01T21:41:45Z",
     "employer_type": "direct"
   },
   {
@@ -752,6 +849,30 @@
       "europe"
     ],
     "found_at": "2027-01-01T17:40:34Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4499702724",
+    "title": "CRM & Campaign Manager – Bestandskundenmarketing (all genders)",
+    "company": "PŸUR | Tele Columbus",
+    "location": "Germany",
+    "url": "https://de.linkedin.com/jobs/view/crm-campaign-manager-%E2%80%93-bestandskundenmarketing-all-genders-at-p%C3%BFur-tele-columbus-4499702724",
+    "posted_at": "2027-01-01T14:39:44Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "retention marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-01T21:39:44Z",
     "employer_type": "direct"
   },
   {
@@ -943,6 +1064,54 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4501039496",
+    "title": "Podcasts Growth Marketing Specialist",
+    "company": "Russell Tobin",
+    "location": "Culver City, CA",
+    "url": "https://www.linkedin.com/jobs/view/podcasts-growth-marketing-specialist-at-russell-tobin-4501039496",
+    "posted_at": "2027-01-01T13:35:43Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T21:35:43Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4501080599",
+    "title": "Sr Marketing Technology Product Manager",
+    "company": "Removery",
+    "location": "Austin, TX",
+    "url": "https://www.linkedin.com/jobs/view/sr-marketing-technology-product-manager-at-removery-4501080599",
+    "posted_at": "2027-01-01T13:35:43Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T21:35:43Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505795653",
     "title": "Performance Marketing Manager (m/w/d) – Paid Social & E-Commerce",
     "company": "Invisible Brands GmbH",
@@ -1107,6 +1276,54 @@
       "usa"
     ],
     "found_at": "2027-01-01T16:43:19Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506749212",
+    "title": "Marketing Consultant IV, Retention - Product",
+    "company": "Kaiser Permanente",
+    "location": "Oakland, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-consultant-iv-retention-product-at-kaiser-permanente-4506749212",
+    "posted_at": "2027-01-01T12:35:43Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T21:35:43Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4501022767",
+    "title": "Digital Marketing Manager",
+    "company": "Raising Cane's Chicken Fingers",
+    "location": "Plano, TX",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-raising-cane-s-chicken-fingers-4501022767",
+    "posted_at": "2027-01-01T12:35:43Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T21:35:43Z",
+    "apply_verified": true,
     "employer_type": "direct"
   },
   {
@@ -1393,6 +1610,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4497316506",
+    "title": "Personalised Marketing Assistant Manager (All Genders Welcome)",
+    "company": "Kia Europe",
+    "location": "Milan, Lombardy, Italy",
+    "url": "https://it.linkedin.com/jobs/view/personalised-marketing-assistant-manager-all-genders-welcome-at-kia-europe-4497316506",
+    "posted_at": "2027-01-01T11:41:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-01T21:41:45Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4491605810",
     "title": "Senior Performance Marketing Manager (x/w/m)",
     "company": "Allright Group",
@@ -1504,7 +1744,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing automation"
+      "marketing automation",
+      "lifecycle marketing"
     ],
     "region": [
       "usa"
@@ -1534,7 +1775,8 @@
       "usa"
     ],
     "found_at": "2027-01-01T11:17:34Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4465123774",
@@ -1737,7 +1979,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing automation"
+      "marketing automation",
+      "lifecycle marketing"
     ],
     "region": [
       "usa"
@@ -1767,7 +2010,8 @@
       "usa"
     ],
     "found_at": "2027-01-01T11:17:34Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4484780953",
@@ -1837,7 +2081,8 @@
       "usa"
     ],
     "found_at": "2027-01-01T10:25:01Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4491193292",
@@ -1982,6 +2227,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505791427",
+    "title": "CRM & Growth Specialist - Global Expansion",
+    "company": "Factorial",
+    "location": "Barcelona, Catalonia, Spain",
+    "url": "https://es.linkedin.com/jobs/view/crm-growth-specialist-global-expansion-at-factorial-4505791427",
+    "posted_at": "2027-01-01T08:41:45Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-01T21:41:45Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4505798139",
     "title": "Performance Marketing Manager French Market",
     "company": "Factorial",
@@ -2023,7 +2291,8 @@
     "source": "linkedin",
     "keywords": [
       "growth marketing",
-      "digital performance"
+      "digital performance",
+      "email marketing"
     ],
     "region": [
       "europe"
@@ -2069,7 +2338,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing automation"
+      "marketing automation",
+      "lifecycle marketing"
     ],
     "region": [
       "usa"
@@ -2247,7 +2517,8 @@
       "usa"
     ],
     "found_at": "2027-01-01T11:17:34Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4505775424",
@@ -2325,7 +2596,8 @@
       "usa"
     ],
     "found_at": "2027-01-01T00:57:27Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4507838779",
@@ -2797,54 +3069,5 @@
     "found_at": "2027-01-01T15:50:53Z",
     "apply_verified": true,
     "employer_type": "direct"
-  },
-  {
-    "id": "li-4505768250",
-    "title": "Customer Journey & Growth Marketeer",
-    "company": "Lecot",
-    "location": "Heule, Flemish Region, Belgium",
-    "url": "https://be.linkedin.com/jobs/view/customer-journey-growth-marketeer-at-lecot-4505768250",
-    "posted_at": "2026-12-31T21:01:29Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "retention marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2027-01-01T01:01:29Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507833456",
-    "title": "Meta Ads Specialist",
-    "company": "Clients Blackbox, Inc.",
-    "location": "Salt Lake City, UT",
-    "url": "https://www.linkedin.com/jobs/view/meta-ads-specialist-at-clients-blackbox-inc-4507833456",
-    "posted_at": "2026-12-31T20:58:47Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "microsoft ads",
-      "facebook ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2027-01-01T04:58:47Z",
-    "employer_type": "direct",
-    "apply_verified": true
   }
 ]
