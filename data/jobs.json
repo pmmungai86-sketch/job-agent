@@ -1,5 +1,29 @@
 [
   {
+    "id": "li-4500534326",
+    "title": "Senior Marketing Manager, Lifecycle Marketing - Email",
+    "company": "Remote",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-manager-lifecycle-marketing-email-at-remote-4500534326",
+    "posted_at": "2027-01-01T00:17:27Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing",
+      "retention marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T00:57:27Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4507851006",
     "title": "Account Based Marketing (ABM) Specialist",
     "company": "Scribe",
@@ -8,9 +32,9 @@
     "posted_at": "2026-12-31T22:11:57Z",
     "posted_date_only": false,
     "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -45,6 +69,30 @@
     ],
     "found_at": "2026-12-31T22:43:59Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505768250",
+    "title": "Customer Journey & Growth Marketeer",
+    "company": "Lecot",
+    "location": "Heule, Flemish Region, Belgium",
+    "url": "https://be.linkedin.com/jobs/view/customer-journey-growth-marketeer-at-lecot-4505768250",
+    "posted_at": "2026-12-31T21:01:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "retention marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-01T01:01:29Z",
     "employer_type": "direct"
   },
   {
@@ -239,6 +287,29 @@
     ],
     "found_at": "2026-12-31T19:44:39Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506738776",
+    "title": "Staff Marketing Manager (Customer Engagement)",
+    "company": "NerdWallet",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/staff-marketing-manager-customer-engagement-at-nerdwallet-4506738776",
+    "posted_at": "2026-12-31T18:59:28Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T00:59:28Z",
     "employer_type": "direct"
   },
   {
@@ -455,6 +526,53 @@
     ],
     "found_at": "2026-12-31T18:45:41Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506743302",
+    "title": "Lifecycle Marketing/CRM Specialist",
+    "company": "Remote Hunter",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-crm-specialist-at-remote-hunter-4506743302",
+    "posted_at": "2026-12-31T17:59:28Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T00:59:28Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507814347",
+    "title": "Customer Engagement Marketing Strategy Lead - Vice President",
+    "company": "JPMorganChase",
+    "location": "Columbus, OH",
+    "url": "https://www.linkedin.com/jobs/view/customer-engagement-marketing-strategy-lead-vice-president-at-jpmorganchase-4507814347",
+    "posted_at": "2026-12-31T17:57:27Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing",
+      "retention marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T00:57:27Z",
     "employer_type": "direct"
   },
   {
@@ -1312,7 +1430,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing automation"
+      "marketing automation",
+      "lifecycle marketing"
     ],
     "region": [
       "usa"
@@ -1335,7 +1454,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "region": [
       "usa"
@@ -1343,6 +1463,29 @@
     "found_at": "2026-12-31T14:51:24Z",
     "apply_verified": true,
     "employer_type": "agency"
+  },
+  {
+    "id": "li-4505740767",
+    "title": "Online Marketing Manager (m/w/d) Schwerpunkt Newsletter",
+    "company": "RSU GmbH - E-Commerce",
+    "location": "Ulm, Baden-Württemberg, Germany",
+    "url": "https://de.linkedin.com/jobs/view/online-marketing-manager-m-w-d-schwerpunkt-newsletter-at-rsu-gmbh-e-commerce-4505740767",
+    "posted_at": "2026-12-31T14:01:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-01T01:01:29Z",
+    "employer_type": "direct"
   },
   {
     "id": "li-4477435363",
@@ -1802,6 +1945,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4427881031",
+    "title": "Senior Marketing Manager, Lending Growth & Member Relationship Marketing",
+    "company": "Allegacy Financial",
+    "location": "Winston-Salem, NC",
+    "url": "https://www.linkedin.com/jobs/view/senior-marketing-manager-lending-growth-member-relationship-marketing-at-allegacy-financial-4427881031",
+    "posted_at": "2026-12-31T12:57:27Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T00:57:27Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4507515210",
     "title": "Marketing & Community Specialist",
     "company": "RIMKO",
@@ -2235,6 +2401,76 @@
     "found_at": "2026-12-31T13:32:00Z",
     "employer_type": "direct",
     "apply_verified": true
+  },
+  {
+    "id": "li-4457765092",
+    "title": "Marketing Automation Manager*in",
+    "company": "VDI GmbH",
+    "location": "Düsseldorf, North Rhine-Westphalia, Germany",
+    "url": "https://de.linkedin.com/jobs/view/marketing-automation-manager-in-at-vdi-gmbh-4457765092",
+    "posted_at": "2026-12-31T12:03:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-01T01:03:30Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4484212260",
+    "title": "Global Marketing Automation & Lifecycle Manager",
+    "company": "UiPath",
+    "location": "Bucharest, Romania",
+    "url": "https://ro.linkedin.com/jobs/view/global-marketing-automation-lifecycle-manager-at-uipath-4484212260",
+    "posted_at": "2026-12-31T12:01:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing",
+      "retention marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-01T01:01:29Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4499625087",
+    "title": "Director of Retention & Lifecycle Marketing",
+    "company": "Brello Health",
+    "location": "Greater Houston",
+    "url": "https://www.linkedin.com/jobs/view/director-of-retention-lifecycle-marketing-at-brello-health-4499625087",
+    "posted_at": "2026-12-31T11:59:28Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T00:59:28Z",
+    "employer_type": "direct"
   },
   {
     "id": "li-4505724987",
@@ -2770,6 +3006,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4500275100",
+    "title": "Especialista Salesforce Marketing Cloud",
+    "company": "GAMMAUX",
+    "location": "Barcelona, Catalonia, Spain",
+    "url": "https://es.linkedin.com/jobs/view/especialista-salesforce-marketing-cloud-at-gammaux-4500275100",
+    "posted_at": "2026-12-31T11:01:29Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "email marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-01T01:01:29Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4483109631",
     "title": "CRM Marketing Manager",
     "company": "OLX",
@@ -2784,12 +3043,37 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "retention marketing"
+      "retention marketing",
+      "email marketing"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2026-12-31T15:01:26Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4498322555",
+    "title": "Growth Marketing, Lifecycle",
+    "company": "Profound",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-lifecycle-at-profound-4498322555",
+    "posted_at": "2026-12-31T10:57:27Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing",
+      "retention marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T00:57:27Z",
     "employer_type": "direct"
   },
   {
@@ -2863,7 +3147,8 @@
     "source": "linkedin",
     "keywords": [
       "email marketing",
-      "marketing automation"
+      "marketing automation",
+      "lifecycle marketing"
     ],
     "region": [
       "usa"
@@ -3230,6 +3515,29 @@
     ],
     "found_at": "2026-12-31T12:18:54Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4466115640",
+    "title": "Email Marketing Manager",
+    "company": "SuperATV",
+    "location": "Louisville, KY",
+    "url": "https://www.linkedin.com/jobs/view/email-marketing-manager-at-superatv-4466115640",
+    "posted_at": "2026-12-31T09:59:28Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T00:59:28Z",
     "employer_type": "direct"
   },
   {
@@ -3730,7 +4038,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "retention marketing"
+      "retention marketing",
+      "email marketing"
     ],
     "region": [
       "europe"
@@ -3940,103 +4249,6 @@
     ],
     "found_at": "2026-12-31T16:50:48Z",
     "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506593028",
-    "title": "Marketing Growth Specialist H/F",
-    "company": "Alpiq",
-    "location": "La Défense, Île-de-France, France",
-    "url": "https://fr.linkedin.com/jobs/view/marketing-growth-specialist-h-f-at-alpiq-4506593028",
-    "posted_at": "2026-12-31T01:05:24Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation",
-      "growth marketing",
-      "retention marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-31T02:05:24Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4506583375",
-    "title": "Digital Marketing Specialist",
-    "company": "Leslie's",
-    "location": "Phoenix, AZ",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-leslie-s-4506583375",
-    "posted_at": "2026-12-31T00:42:30Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "search engine marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T17:42:30Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507543230",
-    "title": "Marketing Manager",
-    "company": "The Ivy Hotel",
-    "location": "Baltimore, MD",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-at-the-ivy-hotel-4507543230",
-    "posted_at": "2026-12-30T23:54:40Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T00:54:40Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506574549",
-    "title": "Marketing Specialist-CRM Platform (Acquisition)",
-    "company": "Acima",
-    "location": "Plano, TX",
-    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-crm-platform-acquisition-at-acima-4506574549",
-    "posted_at": "2026-12-30T23:49:23Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "marketing automation"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T14:49:23Z",
     "employer_type": "direct"
   }
 ]

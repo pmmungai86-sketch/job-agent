@@ -328,5 +328,33 @@
   {
     "token": "dollarshaveclub",
     "name": "Dollar Shave Club"
+  },
+  {
+    "token": "remote",
+    "name": "Remote"
+  },
+  {
+    "token": "dept",
+    "name": "DEPT®"
+  },
+  {
+    "token": "formic",
+    "name": "Formic"
+  },
+  {
+    "token": "sportygroup",
+    "name": "Sporty Group"
+  },
+  {
+    "token": "eab",
+    "name": "EAB"
+  },
+  {
+    "token": "monks",
+    "name": "Monks"
+  },
+  {
+    "token": "profound",
+    "name": "Profound"
   }
 ]
