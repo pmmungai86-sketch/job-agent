@@ -23,6 +23,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4506005612",
+    "title": "(Junior) Performance Marketing Specialist (m/w/d)",
+    "company": "Löwenzahn Organics GmbH",
+    "location": "Mainz, Rhineland-Palatinate, Germany",
+    "url": "https://de.linkedin.com/jobs/view/junior-performance-marketing-specialist-m-w-d-at-l%C3%B6wenzahn-organics-gmbh-4506005612",
+    "posted_at": "2027-01-01T20:42:20Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "media buyer"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-01T23:42:20Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506003768",
     "title": "Digital Sales & Marketing Manager (m/w/d)",
     "company": "CERTEX Hebetechnik GmbH",
@@ -94,6 +117,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4507827794",
+    "title": "Head of Paid Media – US (100% Remote)",
+    "company": "O'Connell Digital Media Group",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/head-of-paid-media-%E2%80%93-us-100%25-remote-at-o-connell-digital-media-group-4507827794",
+    "posted_at": "2027-01-01T19:32:18Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T23:32:18Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4492761222",
     "title": "Growth Marketing Lead",
     "company": "MongoDB",
@@ -128,7 +174,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -840,6 +886,78 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4507891938",
+    "title": "Meta Media Buyer",
+    "company": "Clients Blackbox, Inc.",
+    "location": "Lehi, UT",
+    "url": "https://www.linkedin.com/jobs/view/meta-media-buyer-at-clients-blackbox-inc-4507891938",
+    "posted_at": "2027-01-01T15:36:19Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T23:36:19Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507894799",
+    "title": "Direct Response Media Buyer",
+    "company": "Clients Blackbox, Inc.",
+    "location": "Lehi, UT",
+    "url": "https://www.linkedin.com/jobs/view/direct-response-media-buyer-at-clients-blackbox-inc-4507894799",
+    "posted_at": "2027-01-01T15:32:18Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media",
+      "paid search"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T23:32:18Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507893860",
+    "title": "Media Buyer",
+    "company": "Clients Blackbox, Inc.",
+    "location": "Lehi, UT",
+    "url": "https://www.linkedin.com/jobs/view/media-buyer-at-clients-blackbox-inc-4507893860",
+    "posted_at": "2027-01-01T15:32:18Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T23:32:18Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4492167802",
     "title": "Senior Digital Marketing Manager - App Acquisition",
     "company": "trivago",
@@ -1176,6 +1294,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4492774117",
+    "title": "Senior Manager, Paid Search B2B",
+    "company": "Wpromote",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-paid-search-b2b-at-wpromote-4492774117",
+    "posted_at": "2027-01-01T14:36:19Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid search"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T23:36:19Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4412177257",
     "title": "Manager, Paid Search (SEM)",
     "company": "Ovative Group",
@@ -1192,7 +1334,8 @@
     "keywords": [
       "search engine marketing",
       "ppc",
-      "paid acquisition"
+      "paid acquisition",
+      "paid media"
     ],
     "region": [
       "usa"
@@ -1254,7 +1397,7 @@
     "url": "https://www.linkedin.com/jobs/view/associate-director-performance-marketing-paid-search-at-manifest-4501512572",
     "posted_at": "2027-01-01T13:47:10Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -1262,13 +1405,16 @@
     "source": "linkedin",
     "keywords": [
       "search engine marketing",
-      "paid acquisition"
+      "paid acquisition",
+      "paid media",
+      "paid search"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2027-01-01T14:47:10Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4501064560",
@@ -2015,7 +2161,8 @@
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "meta ads"
+      "meta ads",
+      "media buyer"
     ],
     "region": [
       "europe"
@@ -2039,7 +2186,8 @@
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "microsoft ads"
+      "microsoft ads",
+      "media buyer"
     ],
     "region": [
       "europe"
@@ -2351,7 +2499,8 @@
     "keywords": [
       "meta ads",
       "tiktok ads",
-      "digital performance"
+      "digital performance",
+      "media buyer"
     ],
     "region": [
       "europe"
@@ -2610,6 +2759,29 @@
       "usa"
     ],
     "found_at": "2027-01-01T22:37:02Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4457175771",
+    "title": "Associate Director, Paid Social & Digital IO",
+    "company": "OMD",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/associate-director-paid-social-digital-io-at-omd-4457175771",
+    "posted_at": "2027-01-01T10:32:18Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid media"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T23:32:18Z",
     "employer_type": "direct"
   },
   {
@@ -3260,7 +3432,8 @@
       "paid search",
       "search engine marketing",
       "google ads",
-      "google shopping"
+      "google shopping",
+      "media buyer"
     ],
     "region": [
       "europe"
@@ -3441,151 +3614,6 @@
       "europe"
     ],
     "found_at": "2027-01-01T19:51:42Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506746779",
-    "title": "Head of Marketing, AI Market Unit",
-    "company": "Cognizant",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/head-of-marketing-ai-market-unit-at-cognizant-4506746779",
-    "posted_at": "2026-12-31T23:37:02Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ai marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2027-01-01T22:37:02Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507850146",
-    "title": "Vice President, Strategic Growth",
-    "company": "AffirmedRx, a Public Benefit Corporation",
-    "location": "Louisville, KY",
-    "url": "https://www.linkedin.com/jobs/view/vice-president-strategic-growth-at-affirmedrx-a-public-benefit-corporation-4507850146",
-    "posted_at": "2026-12-31T23:26:21Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "customer acquisition"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2027-01-01T09:26:21Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507838537",
-    "title": "Paid Media Planner/Buyer",
-    "company": "Red Carrot",
-    "location": "Washington, DC",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-planner-buyer-at-red-carrot-4507838537",
-    "posted_at": "2026-12-31T22:57:26Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "media buyer",
-      "paid media"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2027-01-01T02:57:26Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507836665",
-    "title": "Paid Social Specialist",
-    "company": "Clients Blackbox, Inc.",
-    "location": "North Carolina, United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-specialist-at-clients-blackbox-inc-4507836665",
-    "posted_at": "2026-12-31T22:57:19Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads",
-      "meta ads",
-      "social media advertising"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2027-01-01T05:57:19Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507848294",
-    "title": "Performance Marketing Strategist",
-    "company": "Clients Blackbox, Inc.",
-    "location": "Raleigh, NC",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-strategist-at-clients-blackbox-inc-4507848294",
-    "posted_at": "2026-12-31T22:55:25Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "performance marketing",
-      "digital advertising",
-      "digital performance"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2027-01-01T02:55:25Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507853071",
-    "title": "Growth Marketing Manager",
-    "company": "AffirmedRx, a Public Benefit Corporation",
-    "location": "Louisville, KY",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-affirmedrx-a-public-benefit-corporation-4507853071",
-    "posted_at": "2026-12-31T22:45:59Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2027-01-01T18:45:59Z",
     "employer_type": "direct"
   }
 ]
