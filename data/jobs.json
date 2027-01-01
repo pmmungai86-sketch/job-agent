@@ -1,5 +1,99 @@
 [
   {
+    "id": "li-4491331102",
+    "title": "Email Marketing Manager - Full-Time / Onsite / Irving, TX",
+    "company": "Creative Circle",
+    "location": "Irving, TX",
+    "url": "https://www.linkedin.com/jobs/view/email-marketing-manager-full-time-onsite-irving-tx-at-creative-circle-4491331102",
+    "posted_at": "2027-01-01T11:07:35Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing automation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T11:21:35Z",
+    "apply_verified": true,
+    "employer_type": "agency"
+  },
+  {
+    "id": "li-4476384343",
+    "title": "Director of CRM Lifecycle Marketing",
+    "company": "Visual Comfort & Co.",
+    "location": "Skokie, IL",
+    "url": "https://www.linkedin.com/jobs/view/director-of-crm-lifecycle-marketing-at-visual-comfort-co-4476384343",
+    "posted_at": "2027-01-01T11:03:34Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T11:17:34Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4492063710",
+    "title": "Director, Lifecycle Marketing",
+    "company": "GoFundMe",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/director-lifecycle-marketing-at-gofundme-4492063710",
+    "posted_at": "2027-01-01T10:21:35Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 1,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing automation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T11:21:35Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4498720633",
+    "title": "Auto Dealer Marketing Services Strategy, Senior Associate",
+    "company": "JPMorganChase",
+    "location": "Wilmington, DE",
+    "url": "https://www.linkedin.com/jobs/view/auto-dealer-marketing-services-strategy-senior-associate-at-jpmorganchase-4498720633",
+    "posted_at": "2027-01-01T10:17:34Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T11:17:34Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4500886404",
     "title": "Senior Field Marketing Manager",
     "company": "Snowflake",
@@ -37,7 +131,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "lifecycle marketing"
     ],
     "region": [
       "usa"
@@ -56,7 +151,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -161,6 +256,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4506721775",
+    "title": "Lifecycle Marketing Manager , SMS, Account Manager & In-Product",
+    "company": "Jobgether",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-sms-account-manager-in-product-at-jobgether-4506721775",
+    "posted_at": "2027-01-01T05:21:35Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing automation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T11:21:35Z",
+    "apply_verified": true,
+    "employer_type": "agency"
+  },
+  {
     "id": "li-4506772233",
     "title": "Lead Creative Strategist, Meta Ads (DTC E-commerce)",
     "company": "VANN Bottles",
@@ -250,13 +369,37 @@
       "google shopping",
       "paid acquisition",
       "marketing manager",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "lifecycle marketing"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2027-01-01T05:02:48Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507869054",
+    "title": "Director of Retention Marketing & CRM",
+    "company": "VICI",
+    "location": "Walnut Creek, CA",
+    "url": "https://www.linkedin.com/jobs/view/director-of-retention-marketing-crm-at-vici-4507869054",
+    "posted_at": "2027-01-01T03:17:34Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T11:17:34Z",
     "employer_type": "direct"
   },
   {
@@ -343,20 +486,22 @@
     "url": "https://es.linkedin.com/jobs/view/marketing-operations-sr-analyst-26416-at-enverus-4507838779",
     "posted_at": "2027-01-01T00:07:59Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": null,
     "verified": false,
     "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing operations"
+      "marketing operations",
+      "lifecycle marketing"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2027-01-01T02:07:59Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4507841590",
@@ -663,7 +808,8 @@
       "growth marketing",
       "paid acquisition",
       "marketing manager",
-      "account-based marketing"
+      "account-based marketing",
+      "lifecycle marketing"
     ],
     "region": [
       "europe"
@@ -835,7 +981,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "growth marketing"
+      "growth marketing",
+      "marketing automation"
     ],
     "region": [
       "usa"
@@ -1423,6 +1570,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4507827254",
+    "title": "Client Marketing Specialist",
+    "company": "Edelman Financial Engines",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/client-marketing-specialist-at-edelman-financial-engines-4507827254",
+    "posted_at": "2026-12-31T18:21:35Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "marketing automation"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T11:21:35Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4498311312",
     "title": "Analyst, SEM",
     "company": "Horizon Media",
@@ -1478,20 +1649,22 @@
     "url": "https://fr.linkedin.com/jobs/view/consultant-e-marketing-digital-sfmc-ac-at-devoteam-4492141244",
     "posted_at": "2026-12-31T18:07:59Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing operations"
+      "marketing operations",
+      "lifecycle marketing"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2027-01-01T02:07:59Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4505768048",
@@ -2114,7 +2287,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing operations"
+      "marketing operations",
+      "marketing automation"
     ],
     "region": [
       "usa"
@@ -2317,6 +2491,30 @@
       "usa"
     ],
     "found_at": "2026-12-31T20:38:02Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4482541022",
+    "title": "Senior Data Product Manager - Marketing (m/f/d)",
+    "company": "Redcare Pharmacy",
+    "location": "Cologne, North Rhine-Westphalia, Germany",
+    "url": "https://de.linkedin.com/jobs/view/senior-data-product-manager-marketing-m-f-d-at-redcare-pharmacy-4482541022",
+    "posted_at": "2026-12-31T15:25:36Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-01T11:25:36Z",
     "apply_verified": true,
     "employer_type": "direct"
   },
@@ -2684,7 +2882,8 @@
       "usa"
     ],
     "found_at": "2026-12-31T14:55:25Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4506733134",
@@ -2702,7 +2901,8 @@
     "source": "linkedin",
     "keywords": [
       "lifecycle marketing",
-      "retention marketing"
+      "retention marketing",
+      "marketing automation"
     ],
     "region": [
       "usa"
@@ -2919,7 +3119,8 @@
       "usa"
     ],
     "found_at": "2026-12-31T14:55:25Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4500475915",
@@ -2974,7 +3175,8 @@
       "linkedin ads",
       "demand generation",
       "growth marketing",
-      "paid acquisition"
+      "paid acquisition",
+      "lifecycle marketing"
     ],
     "region": [
       "europe"
@@ -3596,7 +3798,8 @@
     "source": "linkedin",
     "keywords": [
       "lifecycle marketing",
-      "marketing operations"
+      "marketing operations",
+      "marketing automation"
     ],
     "region": [
       "usa"
@@ -4045,6 +4248,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4503054475",
+    "title": "Chief Marketing Officer",
+    "company": "Creditsafe Group",
+    "location": "Dublin, County Dublin, Ireland",
+    "url": "https://ie.linkedin.com/jobs/view/chief-marketing-officer-at-creditsafe-group-4503054475",
+    "posted_at": "2026-12-31T12:25:36Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "lifecycle marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-01T11:25:36Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4487023939",
     "title": "Marketing Manager, Search & Discovery, Amazon Autos",
     "company": "Amazon",
@@ -4227,7 +4454,8 @@
       "usa"
     ],
     "found_at": "2026-12-31T14:55:25Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4482247725",
@@ -4572,616 +4800,6 @@
       "usa"
     ],
     "found_at": "2026-12-31T21:35:12Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506721271",
-    "title": "Marketing Manager - South Europe-Paris",
-    "company": "Alibaba Cloud",
-    "location": "Paris, Île-de-France, France",
-    "url": "https://fr.linkedin.com/jobs/view/marketing-manager-south-europe-paris-at-alibaba-cloud-4506721271",
-    "posted_at": "2026-12-31T11:24:55Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager",
-      "account-based marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-31T11:29:55Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4507589185",
-    "title": "Demand Generation Manager",
-    "company": "Juo",
-    "location": "Poland",
-    "url": "https://pl.linkedin.com/jobs/view/demand-generation-manager-at-juo-4507589185",
-    "posted_at": "2026-12-31T11:18:54Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-31T12:18:54Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506711731",
-    "title": "Digital Marketing Specialist",
-    "company": "Harmonic",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-harmonic-4506711731",
-    "posted_at": "2026-12-31T11:16:53Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T11:21:53Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4500437862",
-    "title": "Digital Marketing Specialist",
-    "company": "Christian Care Ministry",
-    "location": "Orlando, FL",
-    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-christian-care-ministry-4500437862",
-    "posted_at": "2026-12-31T11:14:53Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "digital marketing",
-      "digital performance"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T11:21:53Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4491007669",
-    "title": "Builder - Growth Marketing Leader",
-    "company": "Reevo",
-    "location": "San Francisco Bay Area",
-    "url": "https://www.linkedin.com/jobs/view/builder-growth-marketing-leader-at-reevo-4491007669",
-    "posted_at": "2026-12-31T11:14:52Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing",
-      "user acquisition"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T12:14:52Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4478708102",
-    "title": "Performance Marketing Manager",
-    "company": "North",
-    "location": "Brooklyn, NY",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-north-4478708102",
-    "posted_at": "2026-12-31T11:14:52Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing",
-      "user acquisition"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T12:14:52Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4498703696",
-    "title": "HubSpot and CRM Marketing Specialist",
-    "company": "Comarch",
-    "location": "Łódź, Łódzkie, Poland",
-    "url": "https://pl.linkedin.com/jobs/view/hubspot-and-crm-marketing-specialist-at-comarch-4498703696",
-    "posted_at": "2026-12-31T11:07:59Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2027-01-01T02:07:59Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4492101643",
-    "title": "Paid Social Associate",
-    "company": "Merkley + Partners",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/paid-social-associate-at-merkley-%2B-partners-4492101643",
-    "posted_at": "2026-12-31T11:03:31Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid social"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2027-01-01T07:03:31Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4490318824",
-    "title": "Paid Growth Manager",
-    "company": "OLX",
-    "location": "Lisbon, Lisbon, Portugal",
-    "url": "https://pt.linkedin.com/jobs/view/paid-growth-manager-at-olx-4490318824",
-    "posted_at": "2026-12-31T11:01:54Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid acquisition",
-      "ecommerce marketing",
-      "performance marketing",
-      "media buyer",
-      "digital performance",
-      "user acquisition",
-      "paid search",
-      "digital advertising"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-31T11:23:54Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4500275100",
-    "title": "Especialista Salesforce Marketing Cloud",
-    "company": "GAMMAUX",
-    "location": "Barcelona, Catalonia, Spain",
-    "url": "https://es.linkedin.com/jobs/view/especialista-salesforce-marketing-cloud-at-gammaux-4500275100",
-    "posted_at": "2026-12-31T11:01:29Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2027-01-01T01:01:29Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4483109631",
-    "title": "CRM Marketing Manager",
-    "company": "OLX",
-    "location": "Warsaw, Mazowieckie, Poland",
-    "url": "https://pl.linkedin.com/jobs/view/crm-marketing-manager-at-olx-4483109631",
-    "posted_at": "2026-12-31T11:01:26Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retention marketing",
-      "email marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-31T15:01:26Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4498322555",
-    "title": "Growth Marketing, Lifecycle",
-    "company": "Profound",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/growth-marketing-lifecycle-at-profound-4498322555",
-    "posted_at": "2026-12-31T10:57:27Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing",
-      "retention marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2027-01-01T00:57:27Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4500482366",
-    "title": "Performance Marketing Specialist - French Market (Barcelona)",
-    "company": "Lexroom",
-    "location": "Barcelona, Catalonia, Spain",
-    "url": "https://es.linkedin.com/jobs/view/performance-marketing-specialist-french-market-barcelona-at-lexroom-4500482366",
-    "posted_at": "2026-12-31T10:54:54Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid acquisition",
-      "demand generation",
-      "performance marketing",
-      "media buyer",
-      "search engine marketing",
-      "meta ads",
-      "paid social",
-      "user acquisition",
-      "paid search"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-31T11:23:54Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4491734566",
-    "title": "Senior Associate Consumer Marketing Manager - Digital Exp & Personalization - 80% On-Site Mon - Thurs",
-    "company": "Conexess Group",
-    "location": "Ann Arbor, MI",
-    "url": "https://www.linkedin.com/jobs/view/senior-associate-consumer-marketing-manager-digital-exp-personalization-80%25-on-site-mon-thurs-at-conexess-group-4491734566",
-    "posted_at": "2026-12-31T10:51:24Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T14:51:24Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4500666347",
-    "title": "Lifecycle Marketing Specialist",
-    "company": "Rivian",
-    "location": "El Segundo, CA",
-    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-specialist-at-rivian-4500666347",
-    "posted_at": "2026-12-31T10:49:23Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "email marketing",
-      "marketing automation",
-      "lifecycle marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T14:49:23Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4492225842",
-    "title": "Director, Paid Media",
-    "company": "Zeno Group",
-    "location": "Chicago, IL",
-    "url": "https://www.linkedin.com/jobs/view/director-paid-media-at-zeno-group-4492225842",
-    "posted_at": "2026-12-31T10:48:47Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid media"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T16:48:47Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4069924228",
-    "title": "E-commerce Marketing Manager",
-    "company": "Bloomfold",
-    "location": "Nijmegen, Gelderland, Netherlands",
-    "url": "https://nl.linkedin.com/jobs/view/e-commerce-marketing-manager-at-bloomfold-4069924228",
-    "posted_at": "2026-12-31T10:46:03Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ecommerce marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-31T13:46:03Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507583298",
-    "title": "Head of Marketing (B2B SaaS)",
-    "company": "ADVICE Consulting",
-    "location": "Greater Munich Metropolitan Area",
-    "url": "https://de.linkedin.com/jobs/view/head-of-marketing-b2b-saas-at-advice-consulting-4507583298",
-    "posted_at": "2026-12-31T10:43:59Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation",
-      "growth marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-31T22:43:59Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507571967",
-    "title": "Head of Marketing",
-    "company": "Strategic Staffing Solutions",
-    "location": "Latvia",
-    "url": "https://lv.linkedin.com/jobs/view/head-of-marketing-at-strategic-staffing-solutions-4507571967",
-    "posted_at": "2026-12-31T10:43:59Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "demand generation"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-31T22:43:59Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4475862568",
-    "title": "Performance Marketing Specialist",
-    "company": "GSM Outdoors",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/performance-marketing-specialist-at-gsm-outdoors-4475862568",
-    "posted_at": "2026-12-31T10:41:39Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google shopping"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T18:41:39Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4500611053",
-    "title": "Paid Media Manager",
-    "company": "Scorpion",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/paid-media-manager-at-scorpion-4500611053",
-    "posted_at": "2026-12-31T10:41:39Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google shopping"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T18:41:39Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4492038473",
-    "title": "Director - Demand Generation",
-    "company": "Freshworks",
-    "location": "Boston, MA",
-    "url": "https://www.linkedin.com/jobs/view/director-demand-generation-at-freshworks-4492038473",
-    "posted_at": "2026-12-31T10:39:58Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T22:39:58Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4499619690",
-    "title": "Marketing Manager, Product Marketing Go-to-Market Strategy – Cosmetics",
-    "company": "Kiss Beauty Group",
-    "location": "Port Washington, NY",
-    "url": "https://www.linkedin.com/jobs/view/marketing-manager-product-marketing-go-to-market-strategy-%E2%80%93-cosmetics-at-kiss-beauty-group-4499619690",
-    "posted_at": "2026-12-31T10:37:13Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T21:37:13Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4483692703",
-    "title": "Specialist, Paid Search (Auto)",
-    "company": "Canvas Worldwide",
-    "location": "El Segundo, CA",
-    "url": "https://www.linkedin.com/jobs/view/specialist-paid-search-auto-at-canvas-worldwide-4483692703",
-    "posted_at": "2026-12-31T10:33:11Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "paid acquisition"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T21:33:11Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4483748685",
-    "title": "Lead, Performance Marketing",
-    "company": "Duolingo",
-    "location": "New York, NY",
-    "url": "https://www.linkedin.com/jobs/view/lead-performance-marketing-at-duolingo-4483748685",
-    "posted_at": "2026-12-31T10:33:07Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "user acquisition"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T23:33:07Z",
     "employer_type": "direct"
   }
 ]
