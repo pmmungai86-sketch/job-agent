@@ -7,14 +7,15 @@
     "url": "https://gr.linkedin.com/jobs/view/lead-creative-strategist-meta-ads-dtc-e-commerce-at-vann-bottles-4506772233",
     "posted_at": "2027-01-01T05:05:21Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": true,
     "verified": true,
     "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "facebook ads"
+      "facebook ads",
+      "social media advertising"
     ],
     "region": [
       "europe"
@@ -182,7 +183,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "facebook ads"
+      "facebook ads",
+      "paid social"
     ],
     "region": [
       "usa"
@@ -199,14 +201,15 @@
     "url": "https://www.linkedin.com/jobs/view/performance-marketing-specialist-at-clients-blackbox-inc-4507846532",
     "posted_at": "2026-12-31T23:55:25Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "performance marketing",
+      "digital advertising"
     ],
     "region": [
       "usa"
@@ -270,14 +273,15 @@
     "url": "https://www.linkedin.com/jobs/view/performance-marketing-strategist-at-clients-blackbox-inc-4507848294",
     "posted_at": "2026-12-31T22:55:25Z",
     "posted_date_only": false,
-    "easy_apply": true,
+    "easy_apply": false,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "performance marketing"
+      "performance marketing",
+      "digital advertising"
     ],
     "region": [
       "usa"
@@ -307,6 +311,53 @@
       "usa"
     ],
     "found_at": "2026-12-31T22:37:57Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507848058",
+    "title": "Paid Media Specialist",
+    "company": "Clients Blackbox, Inc.",
+    "location": "Boise, ID",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-specialist-at-clients-blackbox-inc-4507848058",
+    "posted_at": "2026-12-31T22:07:32Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital advertising"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T07:07:32Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507829923",
+    "title": "Meta Media Buyer",
+    "company": "Clients Blackbox, Inc.",
+    "location": "Reno, NV",
+    "url": "https://www.linkedin.com/jobs/view/meta-media-buyer-at-clients-blackbox-inc-4507829923",
+    "posted_at": "2026-12-31T22:03:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T07:03:31Z",
     "employer_type": "direct"
   },
   {
@@ -423,7 +474,8 @@
     "source": "linkedin",
     "keywords": [
       "digital performance",
-      "growth marketing"
+      "growth marketing",
+      "digital advertising"
     ],
     "region": [
       "usa"
@@ -602,6 +654,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4507808836",
+    "title": "Paid Social Media Manager (Remote, Seattle)",
+    "company": "Blacksmith Agency",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-media-manager-remote-seattle-at-blacksmith-agency-4507808836",
+    "posted_at": "2026-12-31T19:03:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": true,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T07:03:31Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4507837117",
     "title": "Acquisition Marketing Strategist",
     "company": "Clients Blackbox, Inc.",
@@ -616,7 +691,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "facebook ads"
+      "facebook ads",
+      "digital advertising"
     ],
     "region": [
       "usa"
@@ -756,7 +832,8 @@
     "source": "linkedin",
     "keywords": [
       "meta ads",
-      "paid social"
+      "paid social",
+      "social media advertising"
     ],
     "region": [
       "europe"
@@ -806,7 +883,8 @@
     "source": "linkedin",
     "keywords": [
       "digital performance",
-      "youtube ads"
+      "youtube ads",
+      "digital advertising"
     ],
     "region": [
       "europe"
@@ -1187,7 +1265,8 @@
     "source": "linkedin",
     "keywords": [
       "linkedin ads",
-      "meta ads"
+      "meta ads",
+      "paid social"
     ],
     "region": [
       "usa"
@@ -1282,7 +1361,8 @@
       "facebook ads",
       "linkedin ads",
       "pinterest ads",
-      "social media advertising"
+      "social media advertising",
+      "paid social"
     ],
     "region": [
       "usa"
@@ -1630,7 +1710,8 @@
       "performance marketing",
       "digital performance",
       "user acquisition",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "digital advertising"
     ],
     "region": [
       "europe"
@@ -1780,6 +1861,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4492076080",
+    "title": "Digital Media Buyer",
+    "company": "Strategic Education, Inc",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/digital-media-buyer-at-strategic-education-inc-4492076080",
+    "posted_at": "2026-12-31T15:03:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T07:03:31Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4481475063",
     "title": "Senior Google Shopping & Product Feed Manager (m/f/d)",
     "company": "Redcare Pharmacy",
@@ -1823,7 +1927,8 @@
       "facebook ads",
       "linkedin ads",
       "pinterest ads",
-      "meta ads"
+      "meta ads",
+      "paid social"
     ],
     "region": [
       "usa"
@@ -2259,7 +2364,8 @@
       "digital performance",
       "demand generation",
       "growth marketing",
-      "user acquisition"
+      "user acquisition",
+      "digital advertising"
     ],
     "region": [
       "europe"
@@ -2832,7 +2938,8 @@
       "facebook ads",
       "linkedin ads",
       "digital performance",
-      "growth marketing"
+      "growth marketing",
+      "digital advertising"
     ],
     "region": [
       "europe"
@@ -2886,7 +2993,8 @@
       "paid acquisition",
       "digital performance",
       "user acquisition",
-      "performance marketing"
+      "performance marketing",
+      "digital advertising"
     ],
     "region": [
       "usa"
@@ -3208,6 +3316,29 @@
     "apply_verified": true
   },
   {
+    "id": "li-4491810127",
+    "title": "Staff Growth Technology Manager",
+    "company": "Intuit",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/staff-growth-technology-manager-at-intuit-4491810127",
+    "posted_at": "2026-12-31T12:03:30Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "pinterest ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T07:03:30Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4457765092",
     "title": "Marketing Automation Manager*in",
     "company": "VDI GmbH",
@@ -3418,7 +3549,8 @@
     "source": "linkedin",
     "keywords": [
       "meta ads",
-      "digital performance"
+      "digital performance",
+      "digital advertising"
     ],
     "region": [
       "europe"
@@ -3835,6 +3967,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4492101643",
+    "title": "Paid Social Associate",
+    "company": "Merkley + Partners",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/paid-social-associate-at-merkley-%2B-partners-4492101643",
+    "posted_at": "2026-12-31T11:03:31Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "paid social"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T07:03:31Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4490318824",
     "title": "Paid Growth Manager",
     "company": "OLX",
@@ -3855,7 +4010,8 @@
       "media buyer",
       "digital performance",
       "user acquisition",
-      "paid search"
+      "paid search",
+      "digital advertising"
     ],
     "region": [
       "europe"
@@ -4324,7 +4480,8 @@
       "digital performance",
       "user acquisition",
       "paid search",
-      "google ads"
+      "google ads",
+      "digital advertising"
     ],
     "region": [
       "europe"
@@ -4445,7 +4602,9 @@
       "ppc",
       "meta ads",
       "facebook ads",
-      "linkedin ads"
+      "linkedin ads",
+      "social media advertising",
+      "digital advertising"
     ],
     "region": [
       "europe"
@@ -4910,56 +5069,6 @@
       "europe"
     ],
     "found_at": "2026-12-31T08:27:13Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507567707",
-    "title": "CRM-Marketing-Manager (m/w/d)",
-    "company": "Arnulf Betzold GmbH",
-    "location": "Ellwangen, Baden-Württemberg, Germany",
-    "url": "https://de.linkedin.com/jobs/view/crm-marketing-manager-m-w-d-at-arnulf-betzold-gmbh-4507567707",
-    "posted_at": "2026-12-31T07:01:26Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "retention marketing",
-      "email marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-31T15:01:26Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4502575273",
-    "title": "Marketing & Brand Specialist / On-site",
-    "company": "gpac",
-    "location": "Milwaukee, WI",
-    "url": "https://www.linkedin.com/jobs/view/marketing-brand-specialist-on-site-at-gpac-4502575273",
-    "posted_at": "2026-12-31T06:22:55Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads",
-      "linkedin ads",
-      "ppc"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T09:22:55Z",
-    "apply_verified": true,
     "employer_type": "direct"
   }
 ]
