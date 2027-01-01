@@ -1,5 +1,74 @@
 [
   {
+    "id": "li-4505798139",
+    "title": "Performance Marketing Manager French Market",
+    "company": "Factorial",
+    "location": "Barcelona, Catalonia, Spain",
+    "url": "https://es.linkedin.com/jobs/view/performance-marketing-manager-french-market-at-factorial-4505798139",
+    "posted_at": "2027-01-01T08:32:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-01T09:30:22Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506781422",
+    "title": "SIEGE - Senior Digital Marketing & CRM Manager (H/F/X)",
+    "company": "Concept & Partners",
+    "location": "Wickrange, Canton of Esch-sur-Alzette, Luxembourg",
+    "url": "https://lu.linkedin.com/jobs/view/siege-senior-digital-marketing-crm-manager-h-f-x-at-concept-partners-4506781422",
+    "posted_at": "2027-01-01T08:30:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-01T09:30:22Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507876058",
+    "title": "Strategic Growth Executive",
+    "company": "AffirmedRx, a Public Benefit Corporation",
+    "location": "Louisville, KY",
+    "url": "https://www.linkedin.com/jobs/view/strategic-growth-executive-at-affirmedrx-a-public-benefit-corporation-4507876058",
+    "posted_at": "2027-01-01T05:26:21Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "customer acquisition"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T09:26:21Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4506772233",
     "title": "Lead Creative Strategist, Meta Ads (DTC E-commerce)",
     "company": "VANN Bottles",
@@ -161,7 +230,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 3,
+    "verify_attempts": 4,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -245,6 +314,29 @@
     ],
     "found_at": "2027-01-01T02:55:25Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507850146",
+    "title": "Vice President, Strategic Growth",
+    "company": "AffirmedRx, a Public Benefit Corporation",
+    "location": "Louisville, KY",
+    "url": "https://www.linkedin.com/jobs/view/vice-president-strategic-growth-at-affirmedrx-a-public-benefit-corporation-4507850146",
+    "posted_at": "2026-12-31T23:26:21Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "customer acquisition"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T09:26:21Z",
     "employer_type": "direct"
   },
   {
@@ -748,10 +840,12 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "growth marketing"
     ],
     "region": [
-      "usa"
+      "usa",
+      "europe"
     ],
     "found_at": "2027-01-01T08:31:07Z",
     "employer_type": "direct"
@@ -1115,6 +1209,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4506752198",
+    "title": "Growth Marketing Manager",
+    "company": "Tech",
+    "location": "A Coruña, Galicia, Spain",
+    "url": "https://es.linkedin.com/jobs/view/growth-marketing-manager-at-tech-4506752198",
+    "posted_at": "2026-12-31T18:30:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-01T09:30:22Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4498303567",
     "title": "Analyst, Search Engine Marketing",
     "company": "Horizon Media",
@@ -1391,7 +1508,8 @@
     "keywords": [
       "google shopping",
       "user acquisition",
-      "google ads"
+      "google ads",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -1782,7 +1900,8 @@
       "performance marketing",
       "google shopping",
       "digital performance",
-      "user acquisition"
+      "user acquisition",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -2378,6 +2497,29 @@
     "found_at": "2026-12-31T14:51:24Z",
     "apply_verified": true,
     "employer_type": "agency"
+  },
+  {
+    "id": "li-4492039699",
+    "title": "Growth Lead - Epidemic Canvas",
+    "company": "Epidemic Sound",
+    "location": "Stockholm, Stockholm County, Sweden",
+    "url": "https://se.linkedin.com/jobs/view/growth-lead-epidemic-canvas-at-epidemic-sound-4492039699",
+    "posted_at": "2026-12-31T14:30:22Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-01T09:30:22Z",
+    "employer_type": "direct"
   },
   {
     "id": "li-4436658446",
@@ -3637,6 +3779,29 @@
     "found_at": "2026-12-31T13:32:00Z",
     "employer_type": "direct",
     "apply_verified": true
+  },
+  {
+    "id": "li-4455795387",
+    "title": "Principal Demand Growth, Amazon Ads Strategy and Partnerships",
+    "company": "Amazon",
+    "location": "Seattle, WA",
+    "url": "https://www.linkedin.com/jobs/view/principal-demand-growth-amazon-ads-strategy-and-partnerships-at-amazon-4455795387",
+    "posted_at": "2026-12-31T12:26:21Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "customer acquisition"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-01T09:26:21Z",
+    "employer_type": "direct"
   },
   {
     "id": "li-4491810127",
@@ -5220,85 +5385,5 @@
     ],
     "found_at": "2026-12-31T10:20:58Z",
     "employer_type": "direct"
-  },
-  {
-    "id": "li-4500472222",
-    "title": "Director, Growth Marketing",
-    "company": "Suddath",
-    "location": "Jacksonville, FL",
-    "url": "https://www.linkedin.com/jobs/view/director-growth-marketing-at-suddath-4500472222",
-    "posted_at": "2026-12-31T09:14:52Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "growth marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2026-12-31T12:14:52Z",
-    "employer_type": "direct",
-    "apply_verified": true
-  },
-  {
-    "id": "li-4506701683",
-    "title": "Senior Growth Operations Manager",
-    "company": "Jobgether",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-growth-operations-manager-at-jobgether-4506701683",
-    "posted_at": "2026-12-31T09:01:57Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing operations"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2027-01-01T02:01:57Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4506593935",
-    "title": "Performance Marketing Specialist",
-    "company": "Jobgether",
-    "location": "Spain",
-    "url": "https://es.linkedin.com/jobs/view/performance-marketing-specialist-at-jobgether-4506593935",
-    "posted_at": "2026-12-31T08:54:34Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "ppc",
-      "google shopping",
-      "meta ads",
-      "facebook ads",
-      "linkedin ads",
-      "demand generation",
-      "growth marketing",
-      "google ads",
-      "paid acquisition"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2026-12-31T17:54:34Z",
-    "apply_verified": true,
-    "employer_type": "agency"
   }
 ]
