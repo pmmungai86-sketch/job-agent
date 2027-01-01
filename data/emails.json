@@ -1,5 +1,16 @@
 [
   {
+    "message_id": "<010101a2cf93905e-92d33cd1-d861-488d-88f6-ba3659efe1b3-000000@us-west-2.amazonses.com>",
+    "uid": 50114,
+    "category": "response",
+    "from_name": "Amy at Adzuna",
+    "subject": "100+ New Jobs that match your resume",
+    "snippet": "",
+    "date": "2027-01-01T04:48:04Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3C010101a2cf93905e-92d33cd1-d861-488d-88f6-ba3659efe1b3-000000%40us-west-2.amazonses.com%3E",
+    "found_at": "2027-01-01T05:14:50Z"
+  },
+  {
     "message_id": "<6b36e51d.031e413d.2d9865.8679SMTPIN_ADDED_BROKEN@mx.google.com>",
     "uid": 50112,
     "category": "suggestion",
