@@ -1,60 +1,5 @@
 [
   {
-    "run_at": "2026-12-30T19:00:57Z",
-    "keywords": [
-      "marketing operations",
-      "ai marketing",
-      "gohighlevel",
-      "fractional marketing"
-    ],
-    "keywords_total": 40,
-    "location": "United States",
-    "results_seen": {
-      "marketing operations@usa": 10,
-      "ai marketing@usa": 0,
-      "gohighlevel@usa": 10,
-      "fractional marketing@usa": 0,
-      "marketing operations@europe": 0,
-      "ai marketing@europe": 0,
-      "gohighlevel@europe": 0,
-      "fractional marketing@europe": 10
-    },
-    "new_jobs": 19,
-    "verified_this_run": 0,
-    "remote_ok": 15,
-    "remote_rejected": 135,
-    "pruned_stale": 56,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 0,
-    "remote_classified_by_location": 13,
-    "regions": [
-      "usa",
-      "europe"
-    ],
-    "region_jobs": {
-      "usa": 95,
-      "europe": 70
-    },
-    "agency_jobs": 7,
-    "easy_apply_total": 61,
-    "total_jobs_tracked": 165,
-    "errors": [
-      "[usa/marketing operations f_AL] HTTP 429",
-      "[usa/ai marketing p0] HTTP 429",
-      "[usa/ai marketing f_AL] HTTP 429",
-      "[usa/gohighlevel f_AL] HTTP 429",
-      "[usa/fractional marketing p0] HTTP 429",
-      "[usa/fractional marketing f_AL] HTTP 429",
-      "[europe/marketing operations p0] HTTP 429",
-      "[europe/ai marketing p0] HTTP 429",
-      "[europe/ai marketing f_AL] HTTP 429",
-      "[europe/gohighlevel p0] HTTP 429",
-      "[europe/gohighlevel f_AL] HTTP 429",
-      "[europe/fractional marketing f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-30T20:07:02Z",
     "keywords": [
       "performance marketing",
@@ -2740,6 +2685,61 @@
       "[europe/retention marketing f_AL] HTTP 429",
       "[europe/marketing automation p0] HTTP 429",
       "[europe/marketing automation f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2027-01-01T22:51:05Z",
+    "keywords": [
+      "marketing operations",
+      "ai marketing",
+      "gohighlevel",
+      "fractional marketing"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "marketing operations@usa": 0,
+      "ai marketing@usa": 10,
+      "gohighlevel@usa": 0,
+      "fractional marketing@usa": 10,
+      "marketing operations@europe": 0,
+      "ai marketing@europe": 10,
+      "gohighlevel@europe": 0,
+      "fractional marketing@europe": 10
+    },
+    "new_jobs": 36,
+    "verified_this_run": 0,
+    "remote_ok": 7,
+    "remote_rejected": 121,
+    "pruned_stale": 13,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 0,
+    "remote_classified_by_location": 27,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 81,
+      "europe": 70
+    },
+    "agency_jobs": 5,
+    "easy_apply_total": 22,
+    "total_jobs_tracked": 151,
+    "errors": [
+      "[usa/marketing operations p0] HTTP 429",
+      "[usa/marketing operations f_AL] HTTP 429",
+      "[usa/ai marketing f_AL] HTTP 429",
+      "[usa/gohighlevel p0] HTTP 429",
+      "[usa/gohighlevel f_AL] HTTP 429",
+      "[usa/fractional marketing f_AL] HTTP 429",
+      "[europe/marketing operations p0] HTTP 429",
+      "[europe/marketing operations f_AL] HTTP 429",
+      "[europe/ai marketing f_AL] HTTP 429",
+      "[europe/gohighlevel p0] HTTP 429",
+      "[europe/gohighlevel f_AL] HTTP 429",
+      "[europe/fractional marketing f_AL] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
