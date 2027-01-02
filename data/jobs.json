@@ -1,5 +1,28 @@
 [
   {
+    "id": "li-4506017325",
+    "title": "Performance Marketing Manager*in (m/w/d)",
+    "company": "Witty GmbH & Co. KG",
+    "location": "Dinkelscherben, Bavaria, Germany",
+    "url": "https://de.linkedin.com/jobs/view/performance-marketing-manager-in-m-w-d-at-witty-gmbh-co-kg-4506017325",
+    "posted_at": "2027-01-02T02:50:59Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "pinterest ads"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-02T03:50:59Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4507111927",
     "title": "Performance Marketing Manager (m/w/d) – Social Recruiting",
     "company": "TERRAS",
@@ -37,12 +60,36 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "meta ads"
+      "meta ads",
+      "pinterest ads"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2027-01-02T02:51:34Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507127193",
+    "title": "Senior Performance Marketing Manager – E-Commerce (m/w/d)",
+    "company": "Pammys",
+    "location": "Hamburg, Hamburg, Germany",
+    "url": "https://de.linkedin.com/jobs/view/senior-performance-marketing-manager-%E2%80%93-e-commerce-m-w-d-at-pammys-4507127193",
+    "posted_at": "2027-01-02T00:50:59Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "pinterest ads"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-02T03:50:59Z",
     "employer_type": "direct"
   },
   {
@@ -435,7 +482,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "meta ads"
+      "meta ads",
+      "pinterest ads"
     ],
     "region": [
       "europe"
@@ -477,7 +525,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 1,
+    "verify_attempts": 2,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -1127,20 +1175,22 @@
     "url": "https://www.linkedin.com/jobs/view/paid-media-specialist-at-clients-blackbox-inc-4507913022",
     "posted_at": "2027-01-01T15:58:20Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "microsoft ads"
+      "microsoft ads",
+      "paid social"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2027-01-02T01:58:20Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4507893852",
@@ -1204,13 +1254,15 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "tiktok ads"
+      "tiktok ads",
+      "paid social"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2027-01-02T02:47:33Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4492424438",
@@ -1316,7 +1368,7 @@
     "url": "https://www.linkedin.com/jobs/view/paid-social-strategist-at-clients-blackbox-inc-4507908173",
     "posted_at": "2027-01-01T15:38:33Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -1324,13 +1376,15 @@
     "source": "linkedin",
     "keywords": [
       "social media advertising",
-      "tiktok ads"
+      "tiktok ads",
+      "paid social"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2027-01-01T17:38:33Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4507891938",
@@ -1348,7 +1402,8 @@
     "source": "linkedin",
     "keywords": [
       "paid search",
-      "tiktok ads"
+      "tiktok ads",
+      "paid social"
     ],
     "region": [
       "usa"
@@ -1374,7 +1429,8 @@
     "keywords": [
       "paid media",
       "paid search",
-      "google shopping"
+      "google shopping",
+      "paid social"
     ],
     "region": [
       "usa"
@@ -3805,52 +3861,5 @@
     "found_at": "2027-01-01T05:02:48Z",
     "apply_verified": true,
     "employer_type": "direct"
-  },
-  {
-    "id": "li-4505753743",
-    "title": "Senior Growth Marketing Manager, Offline/Emerging Channels",
-    "company": "Talkiatry",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/senior-growth-marketing-manager-offline-emerging-channels-at-talkiatry-4505753743",
-    "posted_at": "2027-01-01T03:45:20Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "tiktok ads"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2027-01-01T16:45:20Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507869054",
-    "title": "Director of Retention Marketing & CRM",
-    "company": "VICI",
-    "location": "Walnut Creek, CA",
-    "url": "https://www.linkedin.com/jobs/view/director-of-retention-marketing-crm-at-vici-4507869054",
-    "posted_at": "2027-01-01T03:17:34Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "lifecycle marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2027-01-01T11:17:34Z",
-    "employer_type": "direct",
-    "apply_verified": true
   }
 ]
