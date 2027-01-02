@@ -1,5 +1,29 @@
 [
   {
+    "id": "li-4506005179",
+    "title": "Marketing Analytics Manager [AQ-33315]",
+    "company": "Aquent",
+    "location": "Irvine, CA",
+    "url": "https://www.linkedin.com/jobs/view/marketing-analytics-manager-aq-33315-at-aquent-4506005179",
+    "posted_at": "2027-01-02T06:56:28Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "retention marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T07:56:28Z",
+    "apply_verified": true,
+    "employer_type": "agency"
+  },
+  {
     "id": "li-4506017325",
     "title": "Performance Marketing Manager*in (m/w/d)",
     "company": "Witty GmbH & Co. KG",
@@ -330,7 +354,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "region": [
       "usa"
@@ -943,7 +968,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "region": [
       "usa"
@@ -1968,7 +1994,8 @@
     "source": "linkedin",
     "keywords": [
       "digital performance",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "region": [
       "usa"
@@ -2496,7 +2523,8 @@
     "source": "linkedin",
     "keywords": [
       "growth marketing",
-      "account-based marketing"
+      "account-based marketing",
+      "retention marketing"
     ],
     "region": [
       "usa"
@@ -2544,7 +2572,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "region": [
       "usa"
@@ -3021,7 +3050,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "region": [
       "usa"
@@ -3045,7 +3075,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "region": [
       "usa"
@@ -3637,7 +3668,8 @@
     "source": "linkedin",
     "keywords": [
       "marketing automation",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "region": [
       "usa"
@@ -4037,7 +4069,8 @@
     "source": "linkedin",
     "keywords": [
       "marketing automation",
-      "lifecycle marketing"
+      "lifecycle marketing",
+      "retention marketing"
     ],
     "region": [
       "usa"
@@ -4504,28 +4537,5 @@
     "found_at": "2027-01-01T09:30:22Z",
     "employer_type": "direct",
     "apply_verified": true
-  },
-  {
-    "id": "li-4506773608",
-    "title": "Marketing Director",
-    "company": "Transamerica Financial Advisors, Inc.",
-    "location": "San Jose, CA",
-    "url": "https://www.linkedin.com/jobs/view/marketing-director-at-transamerica-financial-advisors-inc-4506773608",
-    "posted_at": "2027-01-01T07:39:03Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2027-01-01T22:39:03Z",
-    "employer_type": "direct"
   }
 ]
