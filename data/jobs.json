@@ -70,6 +70,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4507132213",
+    "title": "Senior Product Marketing Manager - Go To Market",
+    "company": "Oblq",
+    "location": "San Francisco Bay Area",
+    "url": "https://www.linkedin.com/jobs/view/senior-product-marketing-manager-go-to-market-at-oblq-4507132213",
+    "posted_at": "2027-01-02T01:51:16Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T06:51:16Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4507126190",
     "title": "Junior Performance Marketing Manager International (m/f/d)",
     "company": "yfood",
@@ -109,7 +133,8 @@
     "source": "linkedin",
     "keywords": [
       "pinterest ads",
-      "digital performance"
+      "digital performance",
+      "user acquisition"
     ],
     "region": [
       "europe"
@@ -233,7 +258,8 @@
     "source": "linkedin",
     "keywords": [
       "ecommerce marketing",
-      "growth marketing"
+      "growth marketing",
+      "b2b marketing"
     ],
     "region": [
       "europe"
@@ -822,7 +848,8 @@
     "keywords": [
       "digital performance",
       "growth marketing",
-      "demand generation"
+      "demand generation",
+      "user acquisition"
     ],
     "region": [
       "europe"
@@ -885,7 +912,7 @@
     "url": "https://www.linkedin.com/jobs/view/marketing-manager-sr-central-at-datasite-4491656694",
     "posted_at": "2027-01-01T17:38:23Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -898,7 +925,8 @@
       "usa"
     ],
     "found_at": "2027-01-01T20:38:23Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4499729087",
@@ -1097,20 +1125,22 @@
     "url": "https://www.linkedin.com/jobs/view/growth-marketing-director-at-lucas-james-talent-partners-4474998533",
     "posted_at": "2027-01-01T16:43:23Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "growth marketing"
+      "growth marketing",
+      "account-based marketing"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2027-01-02T05:43:23Z",
-    "employer_type": "agency"
+    "employer_type": "agency",
+    "apply_verified": true
   },
   {
     "id": "li-4507106131",
@@ -1250,7 +1280,8 @@
       "usa"
     ],
     "found_at": "2027-01-01T20:38:23Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4495428485",
@@ -1260,7 +1291,7 @@
     "url": "https://www.linkedin.com/jobs/view/senior-field-marketing-manager-at-scout-global-4495428485",
     "posted_at": "2027-01-01T16:38:23Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -1273,7 +1304,8 @@
       "usa"
     ],
     "found_at": "2027-01-01T20:38:23Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4507906237",
@@ -1368,6 +1400,77 @@
     ],
     "found_at": "2027-01-02T01:54:19Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507914043",
+    "title": "Acquisition Marketing Strategist",
+    "company": "Clients Blackbox, Inc.",
+    "location": "Cheyenne, WY",
+    "url": "https://www.linkedin.com/jobs/view/acquisition-marketing-strategist-at-clients-blackbox-inc-4507914043",
+    "posted_at": "2027-01-01T15:51:16Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T06:51:16Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507894823",
+    "title": "Demand Generation Specialist",
+    "company": "Clients Blackbox, Inc.",
+    "location": "Cheyenne, WY",
+    "url": "https://www.linkedin.com/jobs/view/demand-generation-specialist-at-clients-blackbox-inc-4507894823",
+    "posted_at": "2027-01-01T15:51:16Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T06:51:16Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4474483146",
+    "title": "Director Marketing",
+    "company": "Bend Bioscience",
+    "location": "Gainesville, GA",
+    "url": "https://www.linkedin.com/jobs/view/director-marketing-at-bend-bioscience-4474483146",
+    "posted_at": "2027-01-01T15:51:16Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T06:51:16Z",
     "employer_type": "direct"
   },
   {
@@ -1484,7 +1587,9 @@
       "ecommerce marketing",
       "paid acquisition",
       "digital marketing",
-      "demand generation"
+      "demand generation",
+      "user acquisition",
+      "b2b marketing"
     ],
     "region": [
       "europe"
@@ -1640,7 +1745,8 @@
       "tiktok ads",
       "digital performance",
       "growth marketing",
-      "google ads"
+      "google ads",
+      "user acquisition"
     ],
     "region": [
       "europe"
@@ -1667,7 +1773,8 @@
       "google shopping",
       "microsoft ads",
       "ai marketing",
-      "google ads"
+      "google ads",
+      "user acquisition"
     ],
     "region": [
       "europe"
@@ -1697,6 +1804,29 @@
     ],
     "found_at": "2027-01-02T05:51:25Z",
     "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4482547983",
+    "title": "Sr Director, Marketing",
+    "company": "Copado",
+    "location": "New Orleans, LA",
+    "url": "https://www.linkedin.com/jobs/view/sr-director-marketing-at-copado-4482547983",
+    "posted_at": "2027-01-01T14:51:16Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T06:51:16Z",
     "employer_type": "direct"
   },
   {
@@ -1931,7 +2061,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "pinterest ads"
+      "pinterest ads",
+      "user acquisition"
     ],
     "region": [
       "europe"
@@ -2062,6 +2193,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4500133275",
+    "title": "Senior Channel Marketing Manager (Late working hours)",
+    "company": "Conga",
+    "location": "Sofia City, Bulgaria",
+    "url": "https://bg.linkedin.com/jobs/view/senior-channel-marketing-manager-late-working-hours-at-conga-4500133275",
+    "posted_at": "2027-01-01T13:57:18Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-02T06:57:18Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4491872168",
     "title": "Manager, Oncology Marketing, Germany",
     "company": "Regeneron",
@@ -2082,6 +2237,30 @@
       "europe"
     ],
     "found_at": "2027-01-01T18:52:01Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4483036237",
+    "title": "Senior Manager, Partner Marketing",
+    "company": "Acceldata",
+    "location": "California, United States",
+    "url": "https://www.linkedin.com/jobs/view/senior-manager-partner-marketing-at-acceldata-4483036237",
+    "posted_at": "2027-01-01T13:51:16Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T06:51:16Z",
+    "apply_verified": true,
     "employer_type": "direct"
   },
   {
@@ -2153,13 +2332,15 @@
     "source": "linkedin",
     "keywords": [
       "marketing manager",
-      "account-based marketing"
+      "account-based marketing",
+      "b2b marketing"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2027-01-01T18:45:59Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4500138032",
@@ -2307,20 +2488,22 @@
     "url": "https://www.linkedin.com/jobs/view/demand-generation-manager-hybrid-at-rewards-network-4475807491",
     "posted_at": "2027-01-01T13:43:23Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "growth marketing"
+      "growth marketing",
+      "account-based marketing"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2027-01-02T05:43:23Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4492734463",
@@ -2343,7 +2526,8 @@
       "usa"
     ],
     "found_at": "2027-01-01T20:38:23Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4501039496",
@@ -2425,6 +2609,30 @@
     "apply_verified": true
   },
   {
+    "id": "li-4499790176",
+    "title": "Director of B2B Marketing, Retail Media - Vendor",
+    "company": "Delivery Hero",
+    "location": "Berlin, Berlin, Germany",
+    "url": "https://de.linkedin.com/jobs/view/director-of-b2b-marketing-retail-media-vendor-at-delivery-hero-4499790176",
+    "posted_at": "2027-01-01T12:57:18Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-02T06:57:18Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4500139252",
     "title": "Founding Growth Marketer -  New voice AI Venture",
     "company": "Aircall",
@@ -2441,7 +2649,8 @@
     "keywords": [
       "growth marketing",
       "ai marketing",
-      "paid acquisition"
+      "paid acquisition",
+      "b2b marketing"
     ],
     "region": [
       "europe"
@@ -2846,6 +3055,54 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4499126621",
+    "title": "Regional Product Marketing Leader",
+    "company": "SOMFY Group",
+    "location": "Trezzano sul Naviglio, Lombardy, Italy",
+    "url": "https://it.linkedin.com/jobs/view/regional-product-marketing-leader-at-somfy-group-4499126621",
+    "posted_at": "2027-01-01T11:57:18Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-02T06:57:18Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4505196019",
+    "title": "Head of Marketing",
+    "company": "Methodius IT Recruitment",
+    "location": "County Galway, Ireland",
+    "url": "https://ie.linkedin.com/jobs/view/head-of-marketing-at-methodius-it-recruitment-4505196019",
+    "posted_at": "2027-01-01T11:57:18Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-02T06:57:18Z",
+    "apply_verified": true,
+    "employer_type": "agency"
+  },
+  {
     "id": "li-4498783449",
     "title": "Marketing Manager EMEA",
     "company": "EdgeConneX",
@@ -2866,6 +3123,31 @@
       "europe"
     ],
     "found_at": "2027-01-01T18:52:01Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4500839892",
+    "title": "Director of Product Marketing, Arena",
+    "company": "PTC",
+    "location": "San Mateo County, CA",
+    "url": "https://www.linkedin.com/jobs/view/director-of-product-marketing-arena-at-ptc-4500839892",
+    "posted_at": "2027-01-01T11:51:16Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing",
+      "b2b marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T06:51:16Z",
+    "apply_verified": true,
     "employer_type": "direct"
   },
   {
@@ -3254,7 +3536,8 @@
       "google ads",
       "youtube ads",
       "digital marketing",
-      "demand generation"
+      "demand generation",
+      "user acquisition"
     ],
     "region": [
       "europe"
@@ -3306,7 +3589,8 @@
       "usa"
     ],
     "found_at": "2027-01-01T20:38:23Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4484740235",
@@ -3327,7 +3611,8 @@
       "ai marketing",
       "paid acquisition",
       "demand generation",
-      "growth marketing"
+      "growth marketing",
+      "b2b marketing"
     ],
     "region": [
       "europe"
@@ -3406,6 +3691,29 @@
       "europe"
     ],
     "found_at": "2027-01-01T18:52:01Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4491353000",
+    "title": "Director, Marketing, Actimize",
+    "company": "NiCE",
+    "location": "Hoboken, NJ",
+    "url": "https://www.linkedin.com/jobs/view/director-marketing-actimize-at-nice-4491353000",
+    "posted_at": "2027-01-01T10:51:16Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T06:51:16Z",
     "employer_type": "direct"
   },
   {
@@ -3664,7 +3972,8 @@
       "usa"
     ],
     "found_at": "2027-01-01T20:38:23Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4501052556",
@@ -3879,6 +4188,77 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4501039607",
+    "title": "Senior Director, Head of Marketing (RapidScale)",
+    "company": "RapidScale",
+    "location": "Raleigh, NC",
+    "url": "https://www.linkedin.com/jobs/view/senior-director-head-of-marketing-rapidscale-at-rapidscale-4501039607",
+    "posted_at": "2027-01-01T09:51:16Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T06:51:16Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4501062288",
+    "title": "Director of B2B Marketing",
+    "company": "Purchasing Power",
+    "location": "Atlanta, GA",
+    "url": "https://www.linkedin.com/jobs/view/director-of-b2b-marketing-at-purchasing-power-4501062288",
+    "posted_at": "2027-01-01T09:51:16Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "b2b marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T06:51:16Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4498774893",
+    "title": "Sr. Field Marketing Manager, Lakebase",
+    "company": "Databricks",
+    "location": "Seattle, WA",
+    "url": "https://www.linkedin.com/jobs/view/sr-field-marketing-manager-lakebase-at-databricks-4498774893",
+    "posted_at": "2027-01-01T09:51:15Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing",
+      "b2b marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T06:51:15Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4499734256",
     "title": "Senior Search Marketing Manager, Google Ads and SEO — Layla AI",
     "company": "Expedia Group",
@@ -3985,13 +4365,15 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "account-based marketing"
+      "account-based marketing",
+      "b2b marketing"
     ],
     "region": [
       "usa"
     ],
     "found_at": "2027-01-01T10:23:00Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4499721692",
@@ -4019,6 +4401,30 @@
       "usa"
     ],
     "found_at": "2027-01-01T10:20:59Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507136119",
+    "title": "Hybrid Marketing Specialist - US REQUIRED",
+    "company": "Corvia Consulting",
+    "location": "Draper, UT",
+    "url": "https://www.linkedin.com/jobs/view/hybrid-marketing-specialist-us-required-at-corvia-consulting-4507136119",
+    "posted_at": "2027-01-01T08:51:16Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "account-based marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T06:51:16Z",
+    "apply_verified": true,
     "employer_type": "direct"
   },
   {
@@ -4062,7 +4468,8 @@
       "growth marketing",
       "performance marketing",
       "meta ads",
-      "digital performance"
+      "digital performance",
+      "user acquisition"
     ],
     "region": [
       "europe"
