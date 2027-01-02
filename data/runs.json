@@ -1,59 +1,5 @@
 [
   {
-    "run_at": "2026-12-31T10:39:40Z",
-    "keywords": [
-      "pinterest ads",
-      "paid social",
-      "social media advertising",
-      "digital advertising"
-    ],
-    "keywords_total": 40,
-    "location": "United States",
-    "results_seen": {
-      "pinterest ads@usa": 0,
-      "paid social@usa": 10,
-      "social media advertising@usa": 10,
-      "digital advertising@usa": 0,
-      "pinterest ads@europe": 0,
-      "paid social@europe": 0,
-      "social media advertising@europe": 0,
-      "digital advertising@europe": 0
-    },
-    "new_jobs": 13,
-    "verified_this_run": 1,
-    "remote_ok": 11,
-    "remote_rejected": 152,
-    "pruned_stale": 18,
-    "pruned_irrelevant": 0,
-    "dupes_removed": 1,
-    "remote_classified_by_location": 8,
-    "regions": [
-      "usa",
-      "europe"
-    ],
-    "region_jobs": {
-      "usa": 118,
-      "europe": 78
-    },
-    "agency_jobs": 12,
-    "easy_apply_total": 72,
-    "total_jobs_tracked": 196,
-    "errors": [
-      "[usa/pinterest ads p0] HTTP 429",
-      "[usa/pinterest ads f_AL] HTTP 429",
-      "[usa/paid social f_AL] HTTP 429",
-      "[usa/social media advertising f_AL] HTTP 429",
-      "[usa/digital advertising p0] HTTP 429",
-      "[europe/pinterest ads p0] HTTP 429",
-      "[europe/paid social p0] HTTP 429",
-      "[europe/paid social f_AL] HTTP 429",
-      "[europe/social media advertising p0] HTTP 429",
-      "[europe/digital advertising p0] HTTP 429",
-      "[europe/digital advertising f_AL] HTTP 429",
-      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
-    ]
-  },
-  {
     "run_at": "2026-12-31T11:35:55Z",
     "keywords": [
       "paid acquisition",
@@ -2750,6 +2696,59 @@
       "[europe/tiktok ads p0] HTTP 429",
       "[europe/linkedin ads p0] HTTP 429",
       "[europe/linkedin ads f_AL] HTTP 429",
+      "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
+    ]
+  },
+  {
+    "run_at": "2027-01-02T13:40:53Z",
+    "keywords": [
+      "pinterest ads",
+      "paid social",
+      "social media advertising",
+      "digital advertising"
+    ],
+    "keywords_total": 40,
+    "location": "United States",
+    "results_seen": {
+      "pinterest ads@usa": 10,
+      "paid social@usa": 10,
+      "social media advertising@usa": 0,
+      "digital advertising@usa": 10,
+      "pinterest ads@europe": 0,
+      "paid social@europe": 10,
+      "social media advertising@europe": 0,
+      "digital advertising@europe": 0
+    },
+    "new_jobs": 17,
+    "verified_this_run": 0,
+    "remote_ok": 14,
+    "remote_rejected": 99,
+    "pruned_stale": 26,
+    "pruned_irrelevant": 0,
+    "dupes_removed": 7,
+    "remote_classified_by_location": 5,
+    "regions": [
+      "usa",
+      "europe"
+    ],
+    "region_jobs": {
+      "usa": 75,
+      "europe": 52
+    },
+    "agency_jobs": 4,
+    "easy_apply_total": 32,
+    "total_jobs_tracked": 127,
+    "errors": [
+      "[usa/pinterest ads f_AL] HTTP 429",
+      "[usa/social media advertising p0] HTTP 429",
+      "[usa/social media advertising f_AL] HTTP 429",
+      "[usa/digital advertising f_AL] HTTP 429",
+      "[europe/pinterest ads p0] HTTP 429",
+      "[europe/pinterest ads f_AL] HTTP 429",
+      "[europe/paid social f_AL] HTTP 429",
+      "[europe/social media advertising p0] HTTP 429",
+      "[europe/social media advertising f_AL] HTTP 429",
+      "[europe/digital advertising p0] HTTP 429",
       "[verify] LinkedIn rate limit persists; rest of the queue retries next run"
     ]
   }
