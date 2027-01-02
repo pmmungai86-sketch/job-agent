@@ -14,12 +14,36 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "pinterest ads"
+      "pinterest ads",
+      "digital performance"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2027-01-02T03:50:59Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507959424",
+    "title": "Marketing Specialist, Strategy",
+    "company": "EliseAI",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/marketing-specialist-strategy-at-eliseai-4507959424",
+    "posted_at": "2027-01-02T02:45:14Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T04:45:14Z",
     "employer_type": "direct"
   },
   {
@@ -84,12 +108,36 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "pinterest ads"
+      "pinterest ads",
+      "digital performance"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2027-01-02T03:50:59Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507952220",
+    "title": "Digital Marketing Specialist",
+    "company": "Continental Properties",
+    "location": "Menomonee Falls, WI",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-continental-properties-4507952220",
+    "posted_at": "2027-01-01T23:45:14Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T04:45:14Z",
     "employer_type": "direct"
   },
   {
@@ -107,7 +155,10 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "tiktok ads"
+      "tiktok ads",
+      "paid acquisition",
+      "digital performance",
+      "digital marketing"
     ],
     "region": [
       "europe"
@@ -156,7 +207,8 @@
     "keywords": [
       "media buyer",
       "google ads",
-      "meta ads"
+      "meta ads",
+      "digital performance"
     ],
     "region": [
       "europe"
@@ -525,7 +577,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -548,7 +600,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 0,
+    "verify_attempts": 1,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -717,7 +769,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "marketing manager"
+      "marketing manager",
+      "digital marketing"
     ],
     "region": [
       "europe"
@@ -759,7 +812,7 @@
     "easy_apply": false,
     "remote": null,
     "verified": false,
-    "verify_attempts": 2,
+    "verify_attempts": 3,
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
@@ -914,6 +967,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4492216665",
+    "title": "Digital Marketing Specialist",
+    "company": "Broward Health",
+    "location": "Fort Lauderdale, FL",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-broward-health-4492216665",
+    "posted_at": "2027-01-01T16:45:14Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T04:45:14Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4483037410",
     "title": "Senior Marketing Manager - Maternity Cover",
     "company": "SharkNinja",
@@ -1044,7 +1120,8 @@
     "source": "linkedin",
     "keywords": [
       "paid acquisition",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "digital marketing"
     ],
     "region": [
       "usa"
@@ -1311,6 +1388,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4507905258",
+    "title": "Growth Marketing Strategist",
+    "company": "Clients Blackbox, Inc.",
+    "location": "Columbia, SC",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-strategist-at-clients-blackbox-inc-4507905258",
+    "posted_at": "2027-01-01T15:45:14Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T04:45:14Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4500314507",
     "title": "Senior Digital Marketing Manager",
     "company": "Scout Global",
@@ -1327,7 +1427,9 @@
     "keywords": [
       "google shopping",
       "growth marketing",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "paid acquisition",
+      "digital marketing"
     ],
     "region": [
       "europe"
@@ -1430,7 +1532,8 @@
       "paid media",
       "paid search",
       "google shopping",
-      "paid social"
+      "paid social",
+      "paid acquisition"
     ],
     "region": [
       "usa"
@@ -1566,6 +1669,29 @@
       "europe"
     ],
     "found_at": "2027-01-01T18:48:00Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4500883376",
+    "title": "Growth Marketing Manager",
+    "company": "Moloco",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-at-moloco-4500883376",
+    "posted_at": "2027-01-01T14:45:14Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T04:45:14Z",
     "employer_type": "direct"
   },
   {
@@ -1891,7 +2017,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital performance"
+      "digital performance",
+      "digital marketing"
     ],
     "region": [
       "europe"
@@ -1972,6 +2099,29 @@
       "usa"
     ],
     "found_at": "2027-01-01T18:45:59Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506780956",
+    "title": "Digital Marketing Manager",
+    "company": "Roylo Partners",
+    "location": "Houston, TX",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-manager-at-roylo-partners-4506780956",
+    "posted_at": "2027-01-01T13:45:14Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T04:45:14Z",
     "employer_type": "direct"
   },
   {
@@ -2134,7 +2284,8 @@
       "tiktok ads",
       "pinterest ads",
       "digital performance",
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "paid acquisition"
     ],
     "region": [
       "europe"
@@ -2151,7 +2302,7 @@
     "url": "https://fr.linkedin.com/jobs/view/founding-growth-marketer-new-voice-ai-venture-at-aircall-4500139252",
     "posted_at": "2027-01-01T12:51:42Z",
     "posted_date_only": false,
-    "easy_apply": false,
+    "easy_apply": true,
     "remote": false,
     "verified": true,
     "verify_attempts": 0,
@@ -2159,12 +2310,37 @@
     "source": "linkedin",
     "keywords": [
       "growth marketing",
-      "ai marketing"
+      "ai marketing",
+      "paid acquisition"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2027-01-01T19:51:42Z",
+    "employer_type": "direct",
+    "apply_verified": true
+  },
+  {
+    "id": "li-4507881787",
+    "title": "Online Marketing Manager (m/w/d)",
+    "company": "EPP-Design GmbH & Co. KG",
+    "location": "Stuttgart, Baden-Württemberg, Germany",
+    "url": "https://de.linkedin.com/jobs/view/online-marketing-manager-m-w-d-at-epp-design-gmbh-co-kg-4507881787",
+    "posted_at": "2027-01-01T12:51:16Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-02T04:51:16Z",
     "employer_type": "direct"
   },
   {
@@ -2234,6 +2410,29 @@
       "usa"
     ],
     "found_at": "2027-01-01T18:45:59Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4506785737",
+    "title": "Digital Marketing Specialist",
+    "company": "Roylo Partners",
+    "location": "Charlotte, NC",
+    "url": "https://www.linkedin.com/jobs/view/digital-marketing-specialist-at-roylo-partners-4506785737",
+    "posted_at": "2027-01-01T12:45:14Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T04:45:14Z",
     "employer_type": "direct"
   },
   {
@@ -2516,6 +2715,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4440322394",
+    "title": "Digital Marketing Executive",
+    "company": "Mandarin Oriental",
+    "location": "Cortina d’Ampezzo, Veneto, Italy",
+    "url": "https://it.linkedin.com/jobs/view/digital-marketing-executive-at-mandarin-oriental-4440322394",
+    "posted_at": "2027-01-01T11:51:16Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-02T04:51:16Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4489263783",
     "title": "Manager, Acquisition and Paid Media",
     "company": "Madison Reed",
@@ -2677,7 +2899,8 @@
       "meta ads",
       "media buyer",
       "youtube ads",
-      "tiktok ads"
+      "tiktok ads",
+      "paid acquisition"
     ],
     "region": [
       "europe"
@@ -2852,7 +3075,8 @@
       "google shopping",
       "meta ads",
       "google ads",
-      "youtube ads"
+      "youtube ads",
+      "digital marketing"
     ],
     "region": [
       "europe"
@@ -2922,7 +3146,8 @@
     "source": "linkedin",
     "keywords": [
       "marketing operations",
-      "ai marketing"
+      "ai marketing",
+      "paid acquisition"
     ],
     "region": [
       "europe"
@@ -3497,6 +3722,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4498728344",
+    "title": "Marketing Strategy Senior Associate-Acquisition Marketing",
+    "company": "JPMorganChase",
+    "location": "Columbus, OH",
+    "url": "https://www.linkedin.com/jobs/view/marketing-strategy-senior-associate-acquisition-marketing-at-jpmorganchase-4498728344",
+    "posted_at": "2027-01-01T09:45:14Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "digital marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T04:45:14Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4500893296",
     "title": "Paid Social Creative Strategy Lead (all genders)",
     "company": "HelloFresh",
@@ -3658,7 +3906,8 @@
     "keywords": [
       "growth marketing",
       "digital performance",
-      "email marketing"
+      "email marketing",
+      "digital marketing"
     ],
     "region": [
       "europe"
@@ -3760,105 +4009,6 @@
       "europe"
     ],
     "found_at": "2027-01-01T06:05:21Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4504591032",
-    "title": "Marketing Manager til DTU Learn for Life",
-    "company": "DTU - Technical University of Denmark",
-    "location": "Kongens Lyngby, Capital Region of Denmark, Denmark",
-    "url": "https://dk.linkedin.com/jobs/view/marketing-manager-til-dtu-learn-for-life-at-dtu-technical-university-of-denmark-4504591032",
-    "posted_at": "2027-01-01T04:41:09Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing manager"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2027-01-01T08:41:09Z",
-    "apply_verified": true,
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506760760",
-    "title": "Senior Field Marketing Manager",
-    "company": "Recorded Future",
-    "location": "Houston, TX",
-    "url": "https://www.linkedin.com/jobs/view/senior-field-marketing-manager-at-recorded-future-4506760760",
-    "posted_at": "2027-01-01T04:23:00Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "account-based marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2027-01-01T10:23:00Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506757983",
-    "title": "Asistente Virtual de Dirección y Apoyo en Marketing Digital",
-    "company": "Human to Human Hub",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/asistente-virtual-de-direcci%C3%B3n-y-apoyo-en-marketing-digital-at-human-to-human-hub-4506757983",
-    "posted_at": "2027-01-01T04:12:33Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "gohighlevel"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2027-01-01T12:12:33Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505791003",
-    "title": "Digital Marketing Manager (m/w/d) - Automotive & Performance",
-    "company": "AUTOHAUS WEGENER",
-    "location": "Berlin, Berlin, Germany",
-    "url": "https://de.linkedin.com/jobs/view/digital-marketing-manager-m-w-d-automotive-performance-at-autohaus-wegener-4505791003",
-    "posted_at": "2027-01-01T04:02:48Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "google shopping",
-      "paid acquisition",
-      "marketing manager",
-      "ecommerce marketing",
-      "lifecycle marketing",
-      "marketing operations"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2027-01-01T05:02:48Z",
     "apply_verified": true,
     "employer_type": "direct"
   }
