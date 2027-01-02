@@ -457,7 +457,8 @@
     "source": "linkedin",
     "keywords": [
       "paid acquisition",
-      "google ads"
+      "google ads",
+      "microsoft ads"
     ],
     "region": [
       "usa"
@@ -480,7 +481,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "google ads"
+      "google ads",
+      "google shopping"
     ],
     "region": [
       "europe"
@@ -954,6 +956,99 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4507906237",
+    "title": "Meta Ads Specialist",
+    "company": "Clients Blackbox, Inc.",
+    "location": "Lehi, UT",
+    "url": "https://www.linkedin.com/jobs/view/meta-ads-specialist-at-clients-blackbox-inc-4507906237",
+    "posted_at": "2027-01-01T15:58:20Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "microsoft ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T01:58:20Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507913022",
+    "title": "Paid Media Specialist",
+    "company": "Clients Blackbox, Inc.",
+    "location": "Lehi, UT",
+    "url": "https://www.linkedin.com/jobs/view/paid-media-specialist-at-clients-blackbox-inc-4507913022",
+    "posted_at": "2027-01-01T15:58:20Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "microsoft ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T01:58:20Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4507893852",
+    "title": "Meta Ads Strategist",
+    "company": "Clients Blackbox, Inc.",
+    "location": "Lehi, UT",
+    "url": "https://www.linkedin.com/jobs/view/meta-ads-strategist-at-clients-blackbox-inc-4507893852",
+    "posted_at": "2027-01-01T15:58:20Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "microsoft ads"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T01:58:20Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4499871915",
+    "title": "Vice President Marketing",
+    "company": "Scout Global",
+    "location": "New York City Metropolitan Area",
+    "url": "https://www.linkedin.com/jobs/view/vice-president-marketing-at-scout-global-4499871915",
+    "posted_at": "2027-01-01T15:54:19Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "google shopping"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T01:54:19Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4492424438",
     "title": "Paid Social Consultant",
     "company": "DEPT®",
@@ -1112,7 +1207,8 @@
     "source": "linkedin",
     "keywords": [
       "paid media",
-      "paid search"
+      "paid search",
+      "google shopping"
     ],
     "region": [
       "usa"
@@ -1451,7 +1547,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ai marketing"
+      "ai marketing",
+      "microsoft ads"
     ],
     "region": [
       "usa"
@@ -1497,7 +1594,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "paid search"
+      "paid search",
+      "google shopping"
     ],
     "region": [
       "usa"
@@ -1596,7 +1694,8 @@
       "search engine marketing",
       "paid acquisition",
       "paid media",
-      "paid search"
+      "paid search",
+      "google shopping"
     ],
     "region": [
       "usa"
@@ -2327,7 +2426,8 @@
     "keywords": [
       "paid search",
       "microsoft ads",
-      "pinterest ads"
+      "pinterest ads",
+      "youtube ads"
     ],
     "region": [
       "europe"
@@ -2352,7 +2452,8 @@
     "keywords": [
       "paid search",
       "meta ads",
-      "media buyer"
+      "media buyer",
+      "youtube ads"
     ],
     "region": [
       "europe"
@@ -2377,7 +2478,8 @@
     "keywords": [
       "paid search",
       "microsoft ads",
-      "media buyer"
+      "media buyer",
+      "youtube ads"
     ],
     "region": [
       "europe"
@@ -2497,7 +2599,8 @@
       "performance marketing",
       "google shopping",
       "digital performance",
-      "google ads"
+      "google ads",
+      "youtube ads"
     ],
     "region": [
       "europe"
@@ -2523,7 +2626,8 @@
       "performance marketing",
       "google shopping",
       "meta ads",
-      "google ads"
+      "google ads",
+      "youtube ads"
     ],
     "region": [
       "europe"
@@ -2692,7 +2796,8 @@
       "meta ads",
       "tiktok ads",
       "digital performance",
-      "media buyer"
+      "media buyer",
+      "youtube ads"
     ],
     "region": [
       "europe"
@@ -3631,29 +3736,6 @@
       "europe"
     ],
     "found_at": "2027-01-01T03:05:28Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4505769587",
-    "title": "Performance Marketing Manager - SEA / Paid Social / Freelancer (m/w/d)",
-    "company": "FinMent",
-    "location": "Berlin, Berlin, Germany",
-    "url": "https://de.linkedin.com/jobs/view/performance-marketing-manager-sea-paid-social-freelancer-m-w-d-at-finment-4505769587",
-    "posted_at": "2027-01-01T01:45:05Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "fractional marketing"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2027-01-01T22:45:05Z",
     "employer_type": "direct"
   }
 ]
