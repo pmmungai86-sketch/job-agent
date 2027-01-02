@@ -356,5 +356,37 @@
   {
     "token": "profound",
     "name": "Profound"
+  },
+  {
+    "token": "stackadapt",
+    "name": "StackAdapt"
+  },
+  {
+    "token": "trivago",
+    "name": "trivago"
+  },
+  {
+    "token": "tripledotstudios",
+    "name": "Tripledot Studios"
+  },
+  {
+    "token": "manifest",
+    "name": "Manifest"
+  },
+  {
+    "token": "edgeconnex",
+    "name": "EdgeConneX"
+  },
+  {
+    "token": "ecoatmgazelle",
+    "name": "ecoATM Gazelle"
+  },
+  {
+    "token": "gofundme",
+    "name": "GoFundMe"
+  },
+  {
+    "token": "recordedfuture",
+    "name": "Recorded Future"
   }
 ]
