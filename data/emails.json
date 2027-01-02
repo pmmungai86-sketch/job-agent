@@ -1,5 +1,16 @@
 [
   {
+    "message_id": "<1286878257.47713096.1798869166156@ltx1-app89226.prod.linkedin.com>",
+    "uid": 50140,
+    "category": "suggestion",
+    "from_name": "LinkedIn Job Alerts",
+    "subject": "You may be a fit for Clients Blackbox, Inc.’s Performance Marketing Specialist role",
+    "snippet": "Hi Patrick, Clients Blackbox, Inc. is hiring for a Performance Marketing Specialist role. This is based on your alert for “digital specialist Remote”. Performance Marketing Specialist Clients Blackbox, Inc. Irving, TX Ap…",
+    "date": "2027-01-02T05:52:46Z",
+    "gmail_link": "https://mail.google.com/mail/u/0/#search/rfc822msgid%3A%3C1286878257.47713096.1798869166156%40ltx1-app89226.prod.linkedin.com%3E",
+    "found_at": "2027-01-02T05:59:27Z"
+  },
+  {
     "message_id": "<010001a2d4bb58a0-d883ef2c-a309-407d-ba25-364450dd1407-000000@email.amazonses.com>",
     "uid": 50139,
     "category": "response",

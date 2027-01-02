@@ -158,7 +158,8 @@
       "tiktok ads",
       "paid acquisition",
       "digital performance",
-      "digital marketing"
+      "digital marketing",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -231,7 +232,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -517,7 +519,8 @@
       "europe"
     ],
     "found_at": "2027-01-01T19:51:42Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4506796965",
@@ -770,7 +773,8 @@
     "source": "linkedin",
     "keywords": [
       "marketing manager",
-      "digital marketing"
+      "digital marketing",
+      "demand generation"
     ],
     "region": [
       "europe"
@@ -817,13 +821,15 @@
     "source": "linkedin",
     "keywords": [
       "digital performance",
-      "growth marketing"
+      "growth marketing",
+      "demand generation"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2027-01-01T18:48:00Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4484936920",
@@ -957,7 +963,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "ecommerce marketing"
+      "ecommerce marketing",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -1050,7 +1057,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "account-based marketing"
+      "account-based marketing",
+      "demand generation"
     ],
     "region": [
       "europe"
@@ -1080,6 +1088,52 @@
     ],
     "found_at": "2027-01-01T18:43:58Z",
     "employer_type": "direct"
+  },
+  {
+    "id": "li-4474998533",
+    "title": "Growth Marketing Director",
+    "company": "Lucas James Talent Partners",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-director-at-lucas-james-talent-partners-4474998533",
+    "posted_at": "2027-01-01T16:43:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T05:43:23Z",
+    "employer_type": "agency"
+  },
+  {
+    "id": "li-4507106131",
+    "title": "Growth Manager",
+    "company": "Haystack",
+    "location": "United States",
+    "url": "https://www.linkedin.com/jobs/view/growth-manager-at-haystack-4507106131",
+    "posted_at": "2027-01-01T16:43:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": null,
+    "verified": false,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T05:43:23Z",
+    "employer_type": "agency"
   },
   {
     "id": "li-4500886156",
@@ -1429,7 +1483,8 @@
       "growth marketing",
       "ecommerce marketing",
       "paid acquisition",
-      "digital marketing"
+      "digital marketing",
+      "demand generation"
     ],
     "region": [
       "europe"
@@ -1621,6 +1676,30 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4505799603",
+    "title": "Marketing Manager Performance & CRM (m/w/d)",
+    "company": "Berliner Verlag",
+    "location": "Berlin, Berlin, Germany",
+    "url": "https://de.linkedin.com/jobs/view/marketing-manager-performance-crm-m-w-d-at-berliner-verlag-4505799603",
+    "posted_at": "2027-01-01T14:51:25Z",
+    "posted_date_only": false,
+    "easy_apply": true,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "europe"
+    ],
+    "found_at": "2027-01-02T05:51:25Z",
+    "apply_verified": true,
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4507891837",
     "title": "Full Time On-Site Media Buyer",
     "company": "ECP Agency",
@@ -1663,13 +1742,15 @@
     "keywords": [
       "digital performance",
       "marketing manager",
-      "growth marketing"
+      "growth marketing",
+      "demand generation"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2027-01-01T18:48:00Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4500883376",
@@ -1686,7 +1767,8 @@
     "apply_url": "",
     "source": "linkedin",
     "keywords": [
-      "digital marketing"
+      "digital marketing",
+      "growth marketing"
     ],
     "region": [
       "usa"
@@ -2018,7 +2100,8 @@
     "source": "linkedin",
     "keywords": [
       "digital performance",
-      "digital marketing"
+      "digital marketing",
+      "demand generation"
     ],
     "region": [
       "europe"
@@ -2194,6 +2277,52 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4467270854",
+    "title": "Performance Marketing Manager",
+    "company": "Ramp",
+    "location": "New York, NY",
+    "url": "https://www.linkedin.com/jobs/view/performance-marketing-manager-at-ramp-4467270854",
+    "posted_at": "2027-01-01T13:43:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T05:43:23Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4475807491",
+    "title": "Demand Generation Manager (Hybrid)",
+    "company": "Rewards Network",
+    "location": "Chicago, IL",
+    "url": "https://www.linkedin.com/jobs/view/demand-generation-manager-hybrid-at-rewards-network-4475807491",
+    "posted_at": "2027-01-01T13:43:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T05:43:23Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4492734463",
     "title": "Senior Account-Based Marketing Manager",
     "company": "Ramp",
@@ -2285,7 +2414,8 @@
       "pinterest ads",
       "digital performance",
       "ecommerce marketing",
-      "paid acquisition"
+      "paid acquisition",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -2497,12 +2627,36 @@
     "source": "linkedin",
     "keywords": [
       "account-based marketing",
-      "ai marketing"
+      "ai marketing",
+      "demand generation"
     ],
     "region": [
       "europe"
     ],
     "found_at": "2027-01-01T20:44:25Z",
+    "employer_type": "direct"
+  },
+  {
+    "id": "li-4476395830",
+    "title": "Growth Marketing Manager, Upper Funnel",
+    "company": "Verkada",
+    "location": "San Mateo, CA",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-manager-upper-funnel-at-verkada-4476395830",
+    "posted_at": "2027-01-01T12:43:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T05:43:23Z",
     "employer_type": "direct"
   },
   {
@@ -2982,6 +3136,29 @@
     "employer_type": "direct"
   },
   {
+    "id": "li-4492731593",
+    "title": "Growth Marketing Lead",
+    "company": "WebFX",
+    "location": "Harrisburg, PA",
+    "url": "https://www.linkedin.com/jobs/view/growth-marketing-lead-at-webfx-4492731593",
+    "posted_at": "2027-01-01T11:43:23Z",
+    "posted_date_only": false,
+    "easy_apply": false,
+    "remote": false,
+    "verified": true,
+    "verify_attempts": 0,
+    "apply_url": "",
+    "source": "linkedin",
+    "keywords": [
+      "growth marketing"
+    ],
+    "region": [
+      "usa"
+    ],
+    "found_at": "2027-01-02T05:43:23Z",
+    "employer_type": "direct"
+  },
+  {
     "id": "li-4501042359",
     "title": "Director/Senior Manager, Performance Marketing",
     "company": "Sid Mashburn and Ann Mashburn",
@@ -3076,7 +3253,8 @@
       "meta ads",
       "google ads",
       "youtube ads",
-      "digital marketing"
+      "digital marketing",
+      "demand generation"
     ],
     "region": [
       "europe"
@@ -3147,7 +3325,9 @@
     "keywords": [
       "marketing operations",
       "ai marketing",
-      "paid acquisition"
+      "paid acquisition",
+      "demand generation",
+      "growth marketing"
     ],
     "region": [
       "europe"
@@ -3832,7 +4012,8 @@
       "paid media",
       "ppc",
       "meta ads",
-      "paid acquisition"
+      "paid acquisition",
+      "growth marketing"
     ],
     "region": [
       "usa"
@@ -3887,7 +4068,8 @@
       "europe"
     ],
     "found_at": "2027-01-01T09:30:22Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4506781422",
@@ -3913,7 +4095,8 @@
       "europe"
     ],
     "found_at": "2027-01-01T09:30:22Z",
-    "employer_type": "direct"
+    "employer_type": "direct",
+    "apply_verified": true
   },
   {
     "id": "li-4506773608",
@@ -3936,80 +4119,6 @@
       "usa"
     ],
     "found_at": "2027-01-01T22:39:03Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4507876058",
-    "title": "Strategic Growth Executive",
-    "company": "AffirmedRx, a Public Benefit Corporation",
-    "location": "Louisville, KY",
-    "url": "https://www.linkedin.com/jobs/view/strategic-growth-executive-at-affirmedrx-a-public-benefit-corporation-4507876058",
-    "posted_at": "2027-01-01T05:26:21Z",
-    "posted_date_only": false,
-    "easy_apply": false,
-    "remote": false,
-    "verified": true,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "customer acquisition"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2027-01-01T09:26:21Z",
-    "employer_type": "direct"
-  },
-  {
-    "id": "li-4506721775",
-    "title": "Lifecycle Marketing Manager , SMS, Account Manager & In-Product",
-    "company": "Jobgether",
-    "location": "United States",
-    "url": "https://www.linkedin.com/jobs/view/lifecycle-marketing-manager-sms-account-manager-in-product-at-jobgether-4506721775",
-    "posted_at": "2027-01-01T05:21:35Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": null,
-    "verified": false,
-    "verify_attempts": 0,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "marketing automation",
-      "lifecycle marketing"
-    ],
-    "region": [
-      "usa"
-    ],
-    "found_at": "2027-01-01T11:21:35Z",
-    "apply_verified": true,
-    "employer_type": "agency"
-  },
-  {
-    "id": "li-4506772233",
-    "title": "Lead Creative Strategist, Meta Ads (DTC E-commerce)",
-    "company": "VANN Bottles",
-    "location": "Greece",
-    "url": "https://gr.linkedin.com/jobs/view/lead-creative-strategist-meta-ads-dtc-e-commerce-at-vann-bottles-4506772233",
-    "posted_at": "2027-01-01T05:05:21Z",
-    "posted_date_only": false,
-    "easy_apply": true,
-    "remote": true,
-    "verified": true,
-    "verify_attempts": 1,
-    "apply_url": "",
-    "source": "linkedin",
-    "keywords": [
-      "facebook ads",
-      "social media advertising",
-      "tiktok ads"
-    ],
-    "region": [
-      "europe"
-    ],
-    "found_at": "2027-01-01T06:05:21Z",
-    "apply_verified": true,
     "employer_type": "direct"
   }
 ]
